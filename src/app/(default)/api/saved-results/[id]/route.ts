@@ -16,7 +16,7 @@ export async function DELETE(request: NextRequest, { params }: Props): Promise<N
     return NextResponse.json({ success: false, error: 'Forbidden' }, { status: 403 });
   }
 
-  const rateLimitResult = rateLimit(request, { limit: 10, routeKey: 'saved-results-delete' });
+  const rateLimitResult = await rateLimit(request, { limit: 10, routeKey: 'saved-results-delete' });
   if (!rateLimitResult.success) {
     return NextResponse.json(
       { success: false, error: 'Too many requests. Please try again later.' },
