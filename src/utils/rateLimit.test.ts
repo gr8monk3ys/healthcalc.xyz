@@ -72,9 +72,9 @@ describe('rateLimit', () => {
   it('should use custom limit and windowMs', async () => {
     const opts = { limit: 3, windowMs: 30_000 };
     for (let i = 0; i < 3; i++) {
-      expect(await rateLimit(makeRequest('1.2.3.4'), opts).success).toBe(true);
+      expect((await rateLimit(makeRequest('1.2.3.4'), opts)).success).toBe(true);
     }
-    expect(await rateLimit(makeRequest('1.2.3.4'), opts).success).toBe(false);
+    expect((await rateLimit(makeRequest('1.2.3.4'), opts)).success).toBe(false);
   });
 
   it('should track different routeKeys independently', async () => {
@@ -82,13 +82,13 @@ describe('rateLimit', () => {
       await rateLimit(makeRequest('1.2.3.4'), { limit: 3, routeKey: 'newsletter' });
     }
     expect(
-      await rateLimit(makeRequest('1.2.3.4'), { limit: 3, routeKey: 'newsletter' }).success
+      (await rateLimit(makeRequest('1.2.3.4'), { limit: 3, routeKey: 'newsletter' })).success
     ).toBe(false);
 
     // Contact route should still work for the same IP
-    expect(await rateLimit(makeRequest('1.2.3.4'), { limit: 3, routeKey: 'contact' }).success).toBe(
-      true
-    );
+    expect(
+      (await rateLimit(makeRequest('1.2.3.4'), { limit: 3, routeKey: 'contact' })).success
+    ).toBe(true);
   });
 
   it('should track different IPs independently', async () => {
@@ -96,8 +96,8 @@ describe('rateLimit', () => {
     for (let i = 0; i < 2; i++) {
       await rateLimit(makeRequest('10.0.0.1'), opts);
     }
-    expect(await rateLimit(makeRequest('10.0.0.1'), opts).success).toBe(false);
-    expect(await rateLimit(makeRequest('10.0.0.2'), opts).success).toBe(true);
+    expect((await rateLimit(makeRequest('10.0.0.1'), opts)).success).toBe(false);
+    expect((await rateLimit(makeRequest('10.0.0.2'), opts)).success).toBe(true);
   });
 
   it('should reset after window expires', async () => {
@@ -105,10 +105,10 @@ describe('rateLimit', () => {
     for (let i = 0; i < 2; i++) {
       await rateLimit(makeRequest('1.2.3.4'), opts);
     }
-    expect(await rateLimit(makeRequest('1.2.3.4'), opts).success).toBe(false);
+    expect((await rateLimit(makeRequest('1.2.3.4'), opts)).success).toBe(false);
 
     vi.advanceTimersByTime(61_000);
-    expect(await rateLimit(makeRequest('1.2.3.4'), opts).success).toBe(true);
+    expect((await rateLimit(makeRequest('1.2.3.4'), opts)).success).toBe(true);
   });
 
   it('gives a repeat violator a fresh window of the SAME base length', async () => {
@@ -141,15 +141,15 @@ describe('rateLimit', () => {
     // minting a fresh one per request.
     const opts = { limit: 2, routeKey: 'xff-hop' };
 
-    expect(await rateLimit(makeRequest('1.2.3.4'), opts).success).toBe(true);
-    expect(await rateLimit(makeRequest('evil, 1.2.3.4'), opts).success).toBe(true);
+    expect((await rateLimit(makeRequest('1.2.3.4'), opts)).success).toBe(true);
+    expect((await rateLimit(makeRequest('evil, 1.2.3.4'), opts)).success).toBe(true);
 
     // Third request from the same real hop, however the caller dresses it up.
-    expect(await rateLimit(makeRequest('203.0.113.99, 1.2.3.4'), opts).success).toBe(false);
-    expect(await rateLimit(makeRequest('1.2.3.4'), opts).success).toBe(false);
+    expect((await rateLimit(makeRequest('203.0.113.99, 1.2.3.4'), opts)).success).toBe(false);
+    expect((await rateLimit(makeRequest('1.2.3.4'), opts)).success).toBe(false);
 
     // A different right-most hop is still a different bucket.
-    expect(await rateLimit(makeRequest('1.2.3.4, 5.6.7.8'), opts).success).toBe(true);
+    expect((await rateLimit(makeRequest('1.2.3.4, 5.6.7.8'), opts)).success).toBe(true);
   });
 
   it('should fall back to unknown when no IP info available', async () => {
