@@ -40,7 +40,7 @@ function toApiResult(row: Awaited<ReturnType<typeof upsertSavedResult>>): ApiSav
 }
 
 export async function GET(request: NextRequest): Promise<NextResponse> {
-  const rateLimitResult = rateLimit(request, { limit: 30, routeKey: 'saved-results-get' });
+  const rateLimitResult = await rateLimit(request, { limit: 30, routeKey: 'saved-results-get' });
   if (!rateLimitResult.success) {
     return NextResponse.json(
       { success: false, error: 'Too many requests. Please try again later.' },
@@ -74,7 +74,7 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
     return NextResponse.json({ success: false, error: 'Forbidden' }, { status: 403 });
   }
 
-  const rateLimitResult = rateLimit(request, { limit: 10, routeKey: 'saved-results-post' });
+  const rateLimitResult = await rateLimit(request, { limit: 10, routeKey: 'saved-results-post' });
   if (!rateLimitResult.success) {
     return NextResponse.json(
       { success: false, error: 'Too many requests. Please try again later.' },
@@ -110,7 +110,7 @@ export async function DELETE(request: NextRequest): Promise<NextResponse> {
     return NextResponse.json({ success: false, error: 'Forbidden' }, { status: 403 });
   }
 
-  const rateLimitResult = rateLimit(request, { limit: 10, routeKey: 'saved-results-delete' });
+  const rateLimitResult = await rateLimit(request, { limit: 10, routeKey: 'saved-results-delete' });
   if (!rateLimitResult.success) {
     return NextResponse.json(
       { success: false, error: 'Too many requests. Please try again later.' },

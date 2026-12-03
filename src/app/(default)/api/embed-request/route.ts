@@ -63,7 +63,7 @@ export async function POST(request: NextRequest): Promise<NextResponse<EmbedResp
     return NextResponse.json({ success: false, error: 'Forbidden' }, { status: 403 });
   }
 
-  const rateLimitResult = rateLimit(request, {
+  const rateLimitResult = await rateLimit(request, {
     limit: 5,
     windowMs: 60_000,
   });
