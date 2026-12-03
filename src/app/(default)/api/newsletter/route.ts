@@ -70,7 +70,7 @@ export async function POST(request: NextRequest): Promise<NextResponse<Subscribe
     return NextResponse.json({ success: false, error: 'Forbidden' }, { status: 403 });
   }
 
-  const rateLimitResult = rateLimit(request);
+  const rateLimitResult = await rateLimit(request, { routeKey: 'newsletter' });
   if (!rateLimitResult.success) {
     return NextResponse.json(
       {
