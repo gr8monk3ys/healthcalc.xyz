@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import { CALCULATOR_CATALOG } from '@/constants/calculatorCatalog';
+import { buildContentSecurityPolicy } from '@/lib/contentSecurityPolicy';
 import {
   defaultLocale,
   getLocaleFromPathname,
@@ -39,29 +40,13 @@ function getEmbedFrameAncestors(): string {
 // each once instead of re-joining the directive list on every request.
 const cspCache = new Map<string, string>();
 
-function buildContentSecurityPolicy(frameAncestors: string): string {
-  const unsafeEval = process.env.NODE_ENV === 'development' ? " 'unsafe-eval'" : '';
-  const cacheKey = `${unsafeEval}|${frameAncestors}`;
+function getContentSecurityPolicy(frameAncestors: string): string {
+  const development = process.env.NODE_ENV === 'development';
+  const cacheKey = `${development}|${frameAncestors}`;
   const cached = cspCache.get(cacheKey);
   if (cached) return cached;
 
-  const policy = [
-    "default-src 'self'",
-    `script-src 'self' 'unsafe-inline'${unsafeEval} https://www.googletagmanager.com https://pagead2.googlesyndication.com https://tpc.googlesyndication.com https://fundingchoicesmessages.google.com https://www.google-analytics.com https://va.vercel-scripts.com https://*.adtrafficquality.google`,
-    "worker-src 'self' blob:",
-    "style-src 'self' 'unsafe-inline'",
-    "img-src 'self' data: https:",
-    "font-src 'self'",
-    "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://va.vercel-scripts.com https://vitals.vercel-insights.com https://*.sentry.io https://*.ingest.sentry.io https://googleads.g.doubleclick.net https://www.googleadservices.com https://www.google.com https://google.com https://fundingchoicesmessages.google.com https://*.adtrafficquality.google",
-    'frame-src https://www.google.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://*.safeframe.googlesyndication.com https://fundingchoicesmessages.google.com https://*.adtrafficquality.google',
-    "object-src 'none'",
-    "base-uri 'self'",
-    `frame-ancestors ${frameAncestors}`,
-    "form-action 'self'",
-  ]
-    .join('; ')
-    .replace(/\s{2,}/g, ' ')
-    .trim();
+  const policy = buildContentSecurityPolicy({ frameAncestors, development });
   cspCache.set(cacheKey, policy);
   return policy;
 }
@@ -72,7 +57,7 @@ function applySecurityHeaders(request: NextRequest, response: NextResponse): Nex
   response.headers.set('X-Content-Type-Options', 'nosniff');
   response.headers.set(
     'Content-Security-Policy',
-    buildContentSecurityPolicy(embedAllowed ? getEmbedFrameAncestors() : "'self'")
+    getContentSecurityPolicy(embedAllowed ? getEmbedFrameAncestors() : "'self'")
   );
   // Allow framing for intentionally embeddable experiences (calculator widgets + /api/embed).
   if (!embedAllowed) {
