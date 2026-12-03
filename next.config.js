@@ -2,6 +2,7 @@
 // root export no longer has it, so requiring it from there yields undefined.
 const { withSentryConfig } = require('@sentry/nextjs/config');
 const path = require('node:path');
+const cspDirectives = require('./src/lib/contentSecurityPolicy.json');
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -39,23 +40,12 @@ const nextConfig = {
 
   // Security headers
   async headers() {
-    const ContentSecurityPolicy = [
-      "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://pagead2.googlesyndication.com https://www.google-analytics.com https://va.vercel-scripts.com https://*.adtrafficquality.google",
-      "style-src 'self' 'unsafe-inline'",
-      "img-src 'self' data: https:",
-      "font-src 'self'",
-      "connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://va.vercel-scripts.com https://vitals.vercel-insights.com https://*.sentry.io https://*.ingest.sentry.io https://googleads.g.doubleclick.net https://www.googleadservices.com https://www.google.com https://google.com https://*.adtrafficquality.google",
-      'frame-src https://www.google.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com',
-      "worker-src 'self' blob:",
-      "object-src 'none'",
-      "base-uri 'self'",
-      "form-action 'self'",
-      "frame-ancestors 'self'",
-    ]
-      .join('; ')
-      .replace(/\s{2,}/g, ' ')
-      .trim();
+    // Same directives as src/proxy.ts sends (src/lib/contentSecurityPolicy.ts).
+    // The proxy's header replaces this one on the paths it handles; this one
+    // covers what it skips, such as /offline.html.
+    const ContentSecurityPolicy = Object.entries(cspDirectives)
+      .map(([directive, sources]) => `${directive} ${sources.join(' ')}`)
+      .join('; ');
 
     return [
       {
