@@ -66,6 +66,10 @@ try {
       const reportPath = join(outputDir, `${artifactSlug(route)}-attempt-${attempt}.json`);
       const scores = runLighthouse(url, reportPath);
 
+      // Chrome sometimes fails to start on a shared runner ("waiting for
+      // dynamic debugging port"); that is an attempt lost, not a score.
+      if (!scores) continue;
+
       console.log(`[lighthouse] ${route} attempt ${attempt} -> ${JSON.stringify(scores)}`);
 
       if (!bestAttempt || totalScore(scores) > totalScore(bestAttempt.scores)) {
@@ -75,6 +79,13 @@ try {
       if (Object.entries(scores).every(([k, score]) => score >= (SCORE_FLOORS[k] ?? 100))) {
         break;
       }
+    }
+
+    if (!bestAttempt) {
+      console.error(
+        `[lighthouse] ${route}: Lighthouse did not complete in ${attemptsRun} attempt(s)`
+      );
+      process.exit(1);
     }
 
     const failures = Object.entries(bestAttempt.scores).filter(
@@ -136,7 +147,8 @@ function runLighthouse(url, reportPath) {
   if (result.status !== 0) {
     if (result.stdout) process.stdout.write(result.stdout);
     if (result.stderr) process.stderr.write(result.stderr);
-    process.exit(result.status ?? 1);
+    console.error(`[lighthouse] ${url}: Lighthouse exited with ${result.status}`);
+    return null;
   }
 
   const report = JSON.parse(readFileSync(reportPath, 'utf-8'));
