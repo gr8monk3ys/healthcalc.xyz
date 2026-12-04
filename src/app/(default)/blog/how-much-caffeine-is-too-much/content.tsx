@@ -43,7 +43,7 @@ const linkClass = 'text-accent hover:underline';
 const SOURCES = {
   fda: 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much',
   efsa: 'https://www.efsa.europa.eu/en/topics/topic/caffeine',
-  acog: 'https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2010/08/moderate-caffeine-consumption-during-pregnancy',
+  acog: 'https://www.acog.org/clinical/guidance/committee-opinion/2010/08/moderate-caffeine-consumption-during-pregnancy/',
   issn: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7777221/',
   drake: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807/',
 } as const;
@@ -104,10 +104,10 @@ const HowMuchCaffeineIsTooMuchPageContent = (
         </a>{' '}
         (current as of August 2024), says the agency &ldquo;has cited 400 milligrams a day&rdquo;
         for most adults &ldquo;as an amount not generally associated with negative effects.&rdquo;
-        The same page points to a 2017 systematic review by the Institute for the Advancement of
-        Food and Nutrition Sciences that confirmed that level for most adults. It also says, in the
-        next sentence, that people vary widely both in how sensitive they are to caffeine and in how
-        fast they get rid of it.
+        It also says that people vary widely both in how sensitive they are to caffeine and in how
+        fast they get rid of it. The same page points to a 2017 systematic review by the Institute
+        for the Advancement of Food and Nutrition Sciences that confirmed that level for most
+        adults.
       </p>
 
       <p>
@@ -227,8 +227,7 @@ const HowMuchCaffeineIsTooMuchPageContent = (
 
       <p>
         Take the calculator&rsquo;s default half-life of 5 hours and a 200 mg coffee at 3 pm. By 8
-        pm about 100 mg is left. By 1 am, about 50 mg. That 8 pm figure matches the single dose EFSA
-        flagged as able to affect sleep in some adults. Five half-lives, which is how the calculator
+        pm about 100 mg is left. By 1 am, about 50 mg. Five half-lives, which is how the calculator
         estimates clearance time, takes the amount down to about 3% of the dose.
       </p>
 
@@ -298,6 +297,9 @@ const HowMuchCaffeineIsTooMuchPageContent = (
         talking with a health care professional if you have any of them. The ISSN paper notes that
         very high doses, such as 9 mg/kg, come with a high incidence of side effects, and that
         performance benefits show up at 3 to 6 mg/kg, most often taken 60 minutes before exercise.
+        That range conflicts with the safety figures above. At 70 kg it is 210 to 420 mg in one
+        dose, all of it above EFSA&rsquo;s 200 mg single dose, and the top end is over 400 mg for
+        the whole day. A dose that helps performance is not thereby one the agencies cleared.
       </p>
 
       <p>
