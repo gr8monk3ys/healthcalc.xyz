@@ -972,6 +972,20 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
     seoTitle:
       'Body Surface Area Explained: The Mosteller Formula and Why Doses Use It | HealthCalc',
   },
+  {
+    title: 'How Much Caffeine Is Too Much? The 400 mg Figure and Where It Comes From',
+    description:
+      'Where the 400 mg daily caffeine figure comes from, how much caffeine common drinks actually hold, and why a cup at 3 pm is still in your blood at bedtime.',
+    slug: 'how-much-caffeine-is-too-much',
+    date: 'December 3, 2026',
+    readTime: '8 min read',
+    category: 'Nutrition',
+    image: '/images/blog/how-much-caffeine-is-too-much.jpg',
+    keywords:
+      'how much caffeine is too much, caffeine limit, 400 mg caffeine, caffeine per day, caffeine half-life, caffeine and sleep, caffeine in coffee, caffeine pregnancy 200 mg, caffeine calculator',
+    seoTitle:
+      'How Much Caffeine Is Too Much? The 400 mg Figure and Where It Comes From | HealthCalc',
+  },
 ];
 
 // ── SEO Metadata generator ────────────────────────────────────────

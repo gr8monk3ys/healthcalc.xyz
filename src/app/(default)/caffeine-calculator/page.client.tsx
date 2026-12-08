@@ -57,6 +57,15 @@ const faqs = [
 // Related articles data
 const blogArticles = [
   {
+    title: 'How Much Caffeine Is Too Much? The 400 mg Figure and Where It Comes From',
+    description:
+      'Where the 400 mg daily caffeine figure comes from, how much caffeine common drinks actually hold, and why a cup at 3 pm is still in your blood at bedtime.',
+    slug: 'how-much-caffeine-is-too-much',
+    date: 'December 3, 2026',
+    readTime: '8 min read',
+    category: 'Nutrition',
+  },
+  {
     title: 'TDEE Explained: Calculate Your Daily Calorie Needs',
     description:
       'Discover how Total Daily Energy Expenditure (TDEE) works, which formula is most accurate for you, and how to use it for weight management.',

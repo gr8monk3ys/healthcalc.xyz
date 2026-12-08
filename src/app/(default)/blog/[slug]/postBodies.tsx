@@ -397,4 +397,10 @@ export const POST_BODIES: Record<string, React.ComponentType<Record<string, neve
       loading: () => <BlogLoadingFallback />,
     }
   ),
+  'how-much-caffeine-is-too-much': dynamic(
+    () => import('@/app/blog/how-much-caffeine-is-too-much/content'),
+    {
+      loading: () => <BlogLoadingFallback />,
+    }
+  ),
 };
