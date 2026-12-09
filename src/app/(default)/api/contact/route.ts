@@ -79,7 +79,7 @@ export async function POST(request: NextRequest): Promise<NextResponse<ContactRe
     return NextResponse.json({ success: false, error: 'Forbidden' }, { status: 403 });
   }
 
-  const rateLimitResult = rateLimit(request);
+  const rateLimitResult = await rateLimit(request, { routeKey: 'contact' });
   if (!rateLimitResult.success) {
     return NextResponse.json(
       {

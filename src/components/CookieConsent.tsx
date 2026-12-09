@@ -204,14 +204,20 @@ function GoogleAnalyticsLoader(): React.JSX.Element | null {
     gtagScript.async = true;
     document.head.appendChild(gtagScript);
 
-    // Inline config
-    const inlineScript = document.createElement('script');
-    inlineScript.textContent = `
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    `;
-    document.head.appendChild(inlineScript);
+    // gtag.js's standard queue, defined here rather than in an inline <script>
+    // so nothing on the page depends on 'unsafe-inline' but Next's own
+    // payload scripts (see src/lib/contentSecurityPolicy.ts).
+    const gtagWindow = window as unknown as {
+      dataLayer?: unknown[];
+      gtag?: (...args: unknown[]) => void;
+    };
+    const dataLayer = (gtagWindow.dataLayer = gtagWindow.dataLayer ?? []);
+    gtagWindow.gtag ??= function gtag() {
+      // gtag.js reads the Arguments object itself, not an array copy of it.
+      // eslint-disable-next-line prefer-rest-params
+      dataLayer.push(arguments);
+    };
+    callGtag('js', new Date());
     callGtag('set', {
       page_location: pathOnlyUrl(window.location.href),
       page_referrer: pathOnlyUrl(document.referrer),

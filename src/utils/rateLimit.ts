@@ -1,5 +1,6 @@
 import { MemoryStore } from '@gr8monk3ys/next-kit/rate-limit';
 import { NextRequest } from 'next/server';
+import { hitSharedBucket } from '@/lib/db/rateLimitStore';
 
 interface RateLimitOptions {
   /** Maximum requests per window (default: 10). */
@@ -40,17 +41,11 @@ const DEFAULT_LIMIT = 10;
 const DEFAULT_WINDOW_MS = 60_000;
 
 /**
- * Fixed-window counters, from `@gr8monk3ys/next-kit/rate-limit`.
+ * Per-instance fixed-window counters, from `@gr8monk3ys/next-kit/rate-limit`.
  *
- * Replaces this module's own `Map` + `cleanupExpired()` sweeper: `MemoryStore`
- * keeps the same `{ count, resetAt }` shape per key and drops expired entries
- * opportunistically on write.
- *
- * Each serverless cold-start gets its own store, so this only protects against
- * bursts that hit the **same** warm instance. For sustained, cross-instance
- * protection in production you should layer an external store (Vercel KV,
- * Upstash Redis, etc. -- the kit ships a `RedisStore` for exactly this) or rely
- * on Vercel's built-in WAF / DDoS mitigation.
+ * Every hit is counted here too, so this store is ready the moment the shared
+ * Postgres store (`@/lib/db/rateLimitStore`) is missing or unreachable. On its
+ * own it only sees the hits that reach this warm instance.
  */
 const store = new MemoryStore();
 
@@ -117,7 +112,7 @@ function buildHeaders(
 }
 
 /**
- * In-memory, per-instance rate limiter for Next.js API routes.
+ * Rate limiter for Next.js API routes, shared across serverless instances.
  *
  * **Features**
  * - Composite key: limits are tracked per IP **and** per route, so one
@@ -125,28 +120,19 @@ function buildHeaders(
  * - Standard headers: returns `X-RateLimit-*` and `Retry-After` headers
  *   that callers can attach to their responses.
  *
- * **Serverless Limitations**
+ * **Storage**
  *
- * On Vercel (or any serverless platform) each cold-start creates a fresh
- * store, so the rate limiter only guards against bursts that reach the same
- * warm instance. This is still valuable -- it mitigates simple retry loops,
- * automated scanners, and misbehaving clients that happen to be routed to
- * the same instance -- but it is **not** a substitute for distributed rate
- * limiting.
- *
- * **Recommendations for production hardening:**
- * 1. Enable Vercel WAF / DDoS protection (available on Pro/Enterprise).
- * 2. Swap `MemoryStore` for the kit's `RedisStore` (Vercel KV / Upstash) so
- *    counters are shared across instances.
- * 3. Use Cloudflare Rate Limiting or AWS WAF in front of the origin.
+ * Counts live in Postgres (`rate_limit_buckets`, via `@/lib/db/rateLimitStore`)
+ * when a connection string is set (`RATE_LIMIT_POSTGRES_URL`,
+ * `SUBMISSIONS_POSTGRES_URL`, `DATABASE_URL` or `POSTGRES_URL`), so every
+ * instance enforces the same limit and a cold start does not reset it. With no
+ * connection string, `RATE_LIMIT_STORE=memory`, or when the database cannot be
+ * reached in time, it falls back to this instance's in-memory count: the
+ * limiter never fails a request because its store is down.
  *
  * @example
  * ```ts
- * // Basic usage (backward compatible)
- * const { success, remaining } = rateLimit(request)
- *
- * // Per-route limiting with headers
- * const result = rateLimit(request, {
+ * const result = await rateLimit(request, {
  *   limit: 5,
  *   windowMs: 60_000,
  *   routeKey: 'newsletter',
@@ -162,13 +148,17 @@ function buildHeaders(
  * return NextResponse.json(data, { headers: result.headers })
  * ```
  */
-export function rateLimit(request: NextRequest, options?: RateLimitOptions): RateLimitResult {
+export async function rateLimit(
+  request: NextRequest,
+  options?: RateLimitOptions
+): Promise<RateLimitResult> {
   const limit = options?.limit ?? DEFAULT_LIMIT;
   const windowMs = options?.windowMs ?? DEFAULT_WINDOW_MS;
   const routeKey = options?.routeKey ?? 'global';
 
   const key = buildKey(getClientIp(request), routeKey);
-  const { count, resetAt } = store.hit(key, windowMs);
+  const local = store.hit(key, windowMs);
+  const { count, resetAt } = (await hitSharedBucket(key, windowMs)) ?? local;
 
   const blocked = count > limit;
   const remaining = Math.max(0, limit - count);

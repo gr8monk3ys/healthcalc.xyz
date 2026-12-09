@@ -1,6 +1,5 @@
 import '../globals.css';
 import type { Metadata } from 'next';
-import Script from 'next/script';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { createOrganizationSchema, createWebsiteSchema } from '@/utils/schema';
@@ -98,10 +97,14 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
         <meta name="apple-mobile-web-app-title" content="HealthCalc" />
 
-        {/* Blocking script to apply dark mode and unit preference before first paint (prevents FOUC) */}
-        <Script id="dark-mode-bootstrap" strategy="beforeInteractive">
-          {preferencesBootstrapScript}
-        </Script>
+        {/* Applies dark mode and unit preference before first paint (prevents
+            FOUC). A plain inline script runs as the parser reaches it;
+            next/script's beforeInteractive only queues inline code until
+            Next's client bundle has loaded, which is after first paint. */}
+        <script
+          id="preferences-bootstrap"
+          dangerouslySetInnerHTML={{ __html: preferencesBootstrapScript }}
+        />
       </head>
       <body>
         <LayoutProviders>

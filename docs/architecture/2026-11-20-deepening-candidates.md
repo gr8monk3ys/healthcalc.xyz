@@ -128,7 +128,7 @@ Ranges come from `VALIDATION_RANGES` once, so forms, share tokens and chain step
 Evidence:
 
 - **No tests.** There's no test for `SavedResultsContext` (`src/context/` has only `AuthContext.test.tsx`).
-- **The H2 bug from `REVIEW.md` is still live.** `001_saved_results.sql:5` has `id text primary key` (global), `upsertResultToSupabase` upserts `onConflict: 'id'`, and the id is a 32-bit content hash. Two users saving the same input collide, RLS blocks the update and the save is silently lost.
+- **The H2 bug from `docs/2026-07-01-repo-audit.md` is still live.** `001_saved_results.sql:5` has `id text primary key` (global), `upsertResultToSupabase` upserts `onConflict: 'id'`, and the id is a 32-bit content hash. Two users saving the same input collide, RLS blocks the update and the save is silently lost.
 - **The result key is computed twice.** `generateResultId` lives in the context and `computeSavedResultKey` is called separately in `useSavedResultsManager`, so the "already saved?" check and the write must agree by convention.
 - **Guest sync clears local data before the remote write is known to have landed** (`confirmSync`).
 
@@ -229,7 +229,7 @@ export const POST = writeRoute({ key: 'contact', schema: contactSchema, handle: 
 ## Notes
 
 - **Open PR #129** (`claude/setup-matt-pocock-skills`, "Update the Matt Pocock skills setup to the current version") touches `CLAUDE.md` and `docs/agents/domain.md` only. It doesn't overlap this document or any file named above. If candidate 1 lands, `CLAUDE.md`'s "Where things live" and "Adding a calculator" sections will need updating, so sequence that edit after #129 merges.
-- Out of scope here, because they're product or medical decisions rather than module shape: the programmatic SEO pages, fabricated reviewers and invented formulas flagged in `REVIEW.md`.
+- Out of scope here, because they're product or medical decisions rather than module shape: the programmatic SEO pages, fabricated reviewers and invented formulas flagged in `docs/2026-07-01-repo-audit.md`.
 - The terms **calculator page identity** and **calculator inputs** aren't in any glossary yet. If either candidate goes ahead, they're worth pinning down with `/domain-modeling` (which would create `CONTEXT.md`).
 
 ## Decisions for Lorenzo

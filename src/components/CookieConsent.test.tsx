@@ -36,7 +36,7 @@ const provider = (
 describe('Google Analytics loading', () => {
   const nativeFetch = window.fetch;
   const nativeBeacon = navigator.sendBeacon;
-  // jsdom does not run the inline script that defines the real gtag.
+  // Stands in for gtag.js's queue; the loader keeps a gtag that already exists.
   const gtag = vi.fn();
 
   beforeEach(() => {
@@ -61,6 +61,7 @@ describe('Google Analytics loading', () => {
     vi.unstubAllGlobals();
     document.head.querySelectorAll('script').forEach(script => script.remove());
     delete (window as unknown as { gtag?: unknown }).gtag;
+    delete (window as unknown as { dataLayer?: unknown }).dataLayer;
     delete (window as unknown as Record<string, unknown>)['ga-disable-G-TEST123'];
     window.fetch = nativeFetch;
     navigator.sendBeacon = nativeBeacon;
@@ -87,12 +88,27 @@ describe('Google Analytics loading', () => {
     render(provider);
 
     expect(document.querySelector('script[src*="googletagmanager"]')).not.toBeNull();
-    expect(gtag.mock.calls[0]).toEqual([
+    expect(gtag.mock.calls[0]).toEqual(['js', expect.any(Date)]);
+    expect(gtag.mock.calls[1]).toEqual([
       'set',
       { page_location: `${window.location.origin}/bmi`, page_referrer: '' },
     ]);
-    expect(gtag.mock.calls[1]).toEqual(['config', 'G-TEST123']);
+    expect(gtag.mock.calls[2]).toEqual(['config', 'G-TEST123']);
     expect(JSON.stringify(gtag.mock.calls)).not.toContain(TOKEN);
+  });
+
+  it('defines the gtag queue itself instead of adding an inline script', () => {
+    delete (window as unknown as { gtag?: unknown }).gtag;
+    storeConsent(true);
+    render(provider);
+
+    const queued = (window as unknown as { dataLayer?: IArguments[] }).dataLayer ?? [];
+    expect(queued.slice(0, 3).map(entry => Array.from(entry))).toEqual([
+      ['js', expect.any(Date)],
+      ['set', { page_location: `${window.location.origin}/bmi`, page_referrer: '' }],
+      ['config', 'G-TEST123'],
+    ]);
+    expect(document.querySelectorAll('script:not([src])')).toHaveLength(0);
   });
 
   it('turns GA off when consent is withdrawn and back on when it is given again', async () => {

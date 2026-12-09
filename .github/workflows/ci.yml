@@ -94,6 +94,25 @@ jobs:
           echo "Bundle size analysis:"
           du -sh .next/static
 
+  cited-links:
+    # Needs the network, so it stays out of the test suite.
+    name: Cited links
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+
+      - name: Check links cited in changed blog posts
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git diff -z --name-only --diff-filter=AMR "$BASE_SHA...HEAD" -- 'src/app/(default)/blog/*/content.tsx' |
+            xargs -0 -r node scripts/check-cited-links.mjs
+
   lighthouse:
     # Named for what it enforces, not a number, so raising a floor does not
     # require a branch-protection change. Floors live in

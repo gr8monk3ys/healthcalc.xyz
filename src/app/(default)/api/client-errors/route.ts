@@ -52,7 +52,7 @@ function sanitizeReport(
 }
 
 export async function POST(request: NextRequest): Promise<NextResponse> {
-  const limit = rateLimit(request, {
+  const limit = await rateLimit(request, {
     limit: 20,
     windowMs: 60_000,
     routeKey: 'client-errors',

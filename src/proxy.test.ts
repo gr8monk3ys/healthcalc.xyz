@@ -103,6 +103,28 @@ describe('proxy', () => {
       expect(csp).toContain("default-src 'self'");
       expect(csp).toContain("frame-ancestors 'self'");
       expect(csp).toContain("object-src 'none'");
+      expect(csp).toContain("base-uri 'self'");
+      expect(csp).toContain("form-action 'self'");
+    });
+
+    it('blocks inline event handlers and eval while pages stay static (#74)', () => {
+      const csp =
+        proxy(makeRequest('https://www.healthcalc.xyz/bmi')).headers.get(
+          'Content-Security-Policy'
+        ) ?? '';
+
+      expect(csp).toContain("script-src-attr 'none'");
+      expect(csp).not.toContain("'unsafe-eval'");
+    });
+
+    it('allows eval only in development, for React dev tooling', () => {
+      vi.stubEnv('NODE_ENV', 'development');
+      const csp =
+        proxy(makeRequest('https://www.healthcalc.xyz/bmi')).headers.get(
+          'Content-Security-Policy'
+        ) ?? '';
+
+      expect(csp).toMatch(/script-src [^;]*'unsafe-eval'/);
     });
 
     it('allows the Google hosts AdSense creatives and consent messages load from', () => {
