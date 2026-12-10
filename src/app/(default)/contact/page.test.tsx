@@ -20,9 +20,9 @@ describe('Contact page', () => {
     render(<ContactPage />);
 
     expect(screen.getByRole('alert')).toHaveTextContent(/contact form is unavailable/i);
-    expect(screen.getByRole('link', { name: 'info@healthcalc.xyz' })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: 'lorenzosca7+healthcalc@gmail.com' })).toHaveAttribute(
       'href',
-      'mailto:info@healthcalc.xyz'
+      'mailto:lorenzosca7+healthcalc@gmail.com'
     );
     expect(screen.queryByRole('form', { name: 'Contact form' })).not.toBeInTheDocument();
   });
