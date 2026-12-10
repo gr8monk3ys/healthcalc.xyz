@@ -190,6 +190,23 @@ const HomeContent = (
       </nav>
     </section>
 
+    <section>
+      <h2 className={sectionTitleClass}>See It in 43 Seconds</h2>
+      <p className="mt-3 max-w-2xl text-ink-2">
+        A short narrated tour of what HealthCalc does and how it works.
+      </p>
+      <video
+        src="/videos/healthcalc-demo.mp4"
+        controls
+        playsInline
+        preload="metadata"
+        width={1280}
+        height={720}
+        aria-label="HealthCalc demo video"
+        className="mt-6 aspect-video h-auto w-full max-w-4xl border border-ink bg-ink"
+      />
+    </section>
+
     <section className="perf-defer-section">
       <div className="mb-8">
         <h2 className={sectionTitleClass}>Most Popular Calculators</h2>
