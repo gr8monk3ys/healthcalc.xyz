@@ -24,6 +24,14 @@ describe('i18n config helpers', () => {
     expect(getLocaleFromPathname('/blog')).toBeNull();
   });
 
+  it('only treats an exact locale code as a path prefix', () => {
+    // normalizeLocale is lenient for Accept-Language ("es-MX"); a path segment
+    // that merely starts with a code is a page, not a locale.
+    expect(getLocaleFromPathname('/energy-expenditure')).toBeNull();
+    expect(getLocaleFromPathname('/desk-stretches')).toBeNull();
+    expect(stripLocaleFromPathname('/energy-expenditure')).toBe('/energy-expenditure');
+  });
+
   it('strips locale prefixes from pathname', () => {
     expect(stripLocaleFromPathname('/es/blog/post')).toBe('/blog/post');
     expect(stripLocaleFromPathname('/fr')).toBe('/');

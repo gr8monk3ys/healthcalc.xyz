@@ -31,6 +31,28 @@ describe('proxy', () => {
       expect(response.headers.get('location')).toBe('https://www.healthcalc.xyz/tdee');
     });
 
+    it('301-redirects the legacy www host too, keeping path and query', () => {
+      vi.stubEnv('NEXT_PUBLIC_CANONICAL_HOST', 'www.healthcalc.xyz');
+      const response = proxy(makeRequest('http://www.heathcheck.info/tdee?unit=metric'));
+
+      expect(response.status).toBe(301);
+      expect(response.headers.get('location')).toBe('https://www.healthcalc.xyz/tdee?unit=metric');
+    });
+
+    it('does not redirect localhost or unrelated hosts', () => {
+      vi.stubEnv('NEXT_PUBLIC_CANONICAL_HOST', 'www.healthcalc.xyz');
+
+      expect(proxy(makeRequest('http://localhost:3000/bmi')).status).toBe(200);
+      expect(proxy(makeRequest('https://example.com/bmi')).status).toBe(200);
+    });
+
+    it('does not redirect the apex when no canonical host is configured', () => {
+      vi.stubEnv('NEXT_PUBLIC_CANONICAL_HOST', '');
+      const response = proxy(makeRequest('https://healthcalc.xyz/bmi'));
+
+      expect(response.status).toBe(200);
+    });
+
     it('does not redirect vercel preview hosts', () => {
       vi.stubEnv('NEXT_PUBLIC_CANONICAL_HOST', 'www.healthcalc.xyz');
       const response = proxy(makeRequest('https://preview-abc.vercel.app/bmi'));
@@ -84,10 +106,29 @@ describe('proxy', () => {
       expect(new URL(response.headers.get('location') ?? '').pathname).toBe('/bmi');
     });
 
+    it('pins the English locale cookie on locale redirects', () => {
+      for (const path of ['/en/bmi', '/es/bmi']) {
+        const cookie = proxy(makeRequest(`https://www.healthcalc.xyz${path}`)).cookies.get(
+          'hc_locale'
+        );
+        expect(cookie?.value, path).toBe('en');
+        expect(cookie?.path, path).toBe('/');
+      }
+    });
+
     it('serves unprefixed paths without redirecting', () => {
       const response = proxy(makeRequest('https://www.healthcalc.xyz/bmi'));
 
       expect(response.status).toBe(200);
+      expect(response.headers.get('x-middleware-request-x-hc-locale')).toBe('en');
+    });
+
+    it('serves API routes, auth routes and look-alike prefixes without a locale redirect', () => {
+      for (const path of ['/api/health', '/sign-in', '/es-not-a-locale']) {
+        const response = proxy(makeRequest(`https://www.healthcalc.xyz${path}`));
+        expect(response.status, path).toBe(200);
+        expect(response.headers.get('x-middleware-request-x-hc-locale'), path).toBe('en');
+      }
     });
   });
 

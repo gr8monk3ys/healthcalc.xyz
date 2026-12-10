@@ -221,13 +221,14 @@ describe('ABSI Calculation', () => {
     it('should return consistent metrics', () => {
       const result = calculateABSIMetrics(95, 180, 85, 45, 'male');
 
-      // ABSI should be calculated from waist, height, weight
-      const expectedABSI = calculateABSI(95, 180, 85);
-      expect(result.absi).toBeCloseTo(expectedABSI, 4);
+      // Krakauer & Krakauer (2012): ABSI = WC / (BMI^(2/3) × H^(1/2)), metres.
+      // BMI = 85 / 1.8² = 26.2346; 26.2346^(2/3) = 8.8291; √1.8 = 1.3416
+      // ABSI = 0.95 / (8.8291 × 1.3416) = 0.080199
+      expect(result.absi).toBeCloseTo(0.080199, 5);
 
-      // Z-score should match manual calculation
-      const expectedZScore = calculateABSIZScore(result.absi, 45, 'male');
-      expect(result.absiZScore).toBeCloseTo(expectedZScore, 4);
+      // Male 40–49 reference: mean 0.0812, SD 0.0038
+      // z = (0.080199 − 0.0812) / 0.0038 = −0.2633
+      expect(result.absiZScore).toBeCloseTo(-0.2633, 3);
 
       // Waist-height ratio should match
       expect(result.waistHeightRatio).toBeCloseTo(95 / 180, 4);
