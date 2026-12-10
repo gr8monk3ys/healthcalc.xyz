@@ -2,18 +2,18 @@ import type { Metadata } from 'next';
 import { ReactNode } from 'react';
 
 export const metadata: Metadata = {
-  title: 'BMR Calculator | HealthCalc',
+  title: 'BMR Calculator: Calories Burned at Rest | HealthCalc',
   description:
-    'Calculate your basal metabolic rate using popular formulas like Mifflin-St Jeor and Katch-McArdle.',
+    'Calculate your basal metabolic rate, the calories your body burns at rest, using the Mifflin-St Jeor or Katch-McArdle formula, in metric or imperial units.',
   keywords:
     'BMR calculator, basal metabolic rate, Mifflin-St Jeor, Katch-McArdle, calories at rest',
   alternates: {
     canonical: './',
   },
   openGraph: {
-    title: 'BMR Calculator | HealthCalc',
+    title: 'BMR Calculator: Calories Burned at Rest | HealthCalc',
     description:
-      'Calculate your basal metabolic rate using popular formulas like Mifflin-St Jeor and Katch-McArdle.',
+      'Calculate your basal metabolic rate, the calories your body burns at rest, using the Mifflin-St Jeor or Katch-McArdle formula, in metric or imperial units.',
     type: 'website',
     url: './',
     images: [
@@ -27,9 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'BMR Calculator | HealthCalc',
+    title: 'BMR Calculator: Calories Burned at Rest | HealthCalc',
     description:
-      'Calculate your basal metabolic rate using popular formulas like Mifflin-St Jeor and Katch-McArdle.',
+      'Calculate your basal metabolic rate, the calories your body burns at rest, using the Mifflin-St Jeor or Katch-McArdle formula, in metric or imperial units.',
     images: ['/images/calculators/bmr-calculator.jpg'],
   },
 };
