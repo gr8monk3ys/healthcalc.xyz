@@ -35,6 +35,15 @@ const faqs = [
 
 const relatedArticles = [
   {
+    title: 'What Is a Normal Resting Heart Rate? Where 60 to 100 Comes From and What It Misses',
+    description:
+      'Where the 60 to 100 bpm range for resting heart rate comes from, why one cardiologist argued for 50 to 90, and what large studies link to a resting rate above 80.',
+    slug: 'normal-resting-heart-rate',
+    date: 'December 10, 2026',
+    readTime: '7 min read',
+    category: 'Health & Science',
+  },
+  {
     title: 'TDEE Explained: Calculate Your Daily Calorie Needs',
     description: 'Understand how daily energy expenditure impacts your goals.',
     slug: 'tdee-explained',
