@@ -78,8 +78,8 @@ export function getLocaleFromAcceptLanguage(
 }
 
 export function getLocaleFromPathname(pathname: string): SupportedLocale | null {
-  const firstSegment = pathname.split('/').filter(Boolean)[0];
-  return normalizeLocale(firstSegment);
+  const firstSegment = pathname.split('/').filter(Boolean)[0]?.toLowerCase();
+  return isSupportedLocale(firstSegment) ? firstSegment : null;
 }
 
 export function stripLocaleFromPathname(pathname: string): string {
