@@ -403,4 +403,10 @@ export const POST_BODIES: Record<string, React.ComponentType<Record<string, neve
       loading: () => <BlogLoadingFallback />,
     }
   ),
+  'normal-resting-heart-rate': dynamic(
+    () => import('@/app/blog/normal-resting-heart-rate/content'),
+    {
+      loading: () => <BlogLoadingFallback />,
+    }
+  ),
 };
