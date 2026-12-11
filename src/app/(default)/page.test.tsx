@@ -68,6 +68,16 @@ describe('Home Page', () => {
     );
   });
 
+  it('renders the narrated demo video near the top', () => {
+    render(<Home />);
+
+    const video = screen.getByLabelText('HealthCalc demo video');
+    expect(video.tagName).toBe('VIDEO');
+    expect(video).toHaveAttribute('src', '/videos/healthcalc-demo.mp4');
+    expect(video).toHaveAttribute('controls');
+    expect(video).toHaveAttribute('preload', 'metadata');
+  });
+
   it('renders trust signals and Why HealthCalc section', () => {
     const { container } = render(<Home />);
 
