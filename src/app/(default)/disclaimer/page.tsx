@@ -1,4 +1,5 @@
 import React from 'react';
+import { CONTACT_EMAIL } from '@/constants/contact';
 
 export const metadata = {
   alternates: { canonical: './' },
@@ -50,7 +51,7 @@ export default function DisclaimerPage() {
 
       <div className="neumorph rounded-lg p-6">
         <h2 className="mb-4 text-2xl font-semibold">Contact</h2>
-        <p>Questions about this disclaimer: info@healthcalc.xyz</p>
+        <p>Questions about this disclaimer: {CONTACT_EMAIL}</p>
       </div>
     </div>
   );

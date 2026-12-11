@@ -9,6 +9,7 @@ import {
 } from '@/lib/db/submissions';
 import { runAfterResponse } from '@/lib/afterResponse';
 import { getContactMailApiKey } from '@/lib/contactMail';
+import { CONTACT_EMAIL } from '@/constants/contact';
 
 const logger = createLogger({ component: 'ContactAPI' });
 
@@ -103,7 +104,7 @@ export async function POST(request: NextRequest): Promise<NextResponse<ContactRe
     const { name, email, subject, message } = parsed.data;
 
     const resendApiKey = getContactMailApiKey();
-    const contactEmail = process.env.CONTACT_EMAIL?.trim() || 'info@healthcalc.xyz';
+    const contactEmail = process.env.CONTACT_EMAIL?.trim() || CONTACT_EMAIL;
     const resendFrom =
       process.env.RESEND_FROM_EMAIL?.trim() || 'HealthCalc Contact <noreply@healthcalc.xyz>';
 
@@ -204,8 +205,7 @@ export async function POST(request: NextRequest): Promise<NextResponse<ContactRe
     return NextResponse.json(
       {
         success: false,
-        error:
-          'Contact form is temporarily unavailable. Please email us directly at info@healthcalc.xyz',
+        error: `Contact form is temporarily unavailable. Please email us directly at ${CONTACT_EMAIL}`,
       },
       { status: 503 }
     );

@@ -28,7 +28,7 @@ describe('createOrganizationSchema', () => {
     expect(schema.contactPoint).toEqual({
       '@type': 'ContactPoint',
       contactType: 'customer support',
-      email: 'support@healthcalc.xyz',
+      email: 'lorenzosca7+healthcalc@gmail.com',
       url: 'https://www.healthcalc.xyz/contact',
     });
   });
