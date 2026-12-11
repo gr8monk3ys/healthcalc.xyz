@@ -1,6 +1,7 @@
 import React from 'react';
 import ContactForm from '@/components/ContactForm';
 import { getContactMailApiKey } from '@/lib/contactMail';
+import { CONTACT_EMAIL } from '@/constants/contact';
 
 export const metadata = {
   alternates: { canonical: './' },
@@ -33,8 +34,8 @@ export default function ContactPage() {
               <p className="font-semibold">The contact form is unavailable right now.</p>
               <p className="mt-2 text-sm">
                 Please email us at{' '}
-                <a href="mailto:info@healthcalc.xyz" className="underline">
-                  info@healthcalc.xyz
+                <a href={`mailto:${CONTACT_EMAIL}`} className="underline">
+                  {CONTACT_EMAIL}
                 </a>{' '}
                 instead.
               </p>
@@ -66,7 +67,7 @@ export default function ContactPage() {
                 </div>
                 <div className="ml-3">
                   <p className="text-sm font-medium">Email</p>
-                  <p className="text-sm text-gray-600">info@healthcalc.xyz</p>
+                  <p className="text-sm text-gray-600">{CONTACT_EMAIL}</p>
                 </div>
               </div>
 

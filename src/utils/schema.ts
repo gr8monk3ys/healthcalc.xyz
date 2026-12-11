@@ -3,6 +3,7 @@
  * These can be used in both client and server components
  */
 import { getPublicSiteUrl, toAbsoluteUrl } from '@/lib/site';
+import { CONTACT_EMAIL } from '@/constants/contact';
 
 const siteUrl = getPublicSiteUrl();
 
@@ -35,7 +36,7 @@ export function createOrganizationSchema() {
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'customer support',
-      email: 'support@healthcalc.xyz',
+      email: CONTACT_EMAIL,
       url: toAbsoluteUrl('/contact'),
     },
   };

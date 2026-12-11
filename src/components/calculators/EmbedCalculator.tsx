@@ -3,6 +3,7 @@
 import React, { useMemo, useReducer, useState } from 'react';
 import { buildEmbedCode } from '@/utils/embed';
 import { useUnsavedChangesWarning } from '@/hooks/useUnsavedChangesWarning';
+import { CONTACT_EMAIL } from '@/constants/contact';
 
 interface EmbedCalculatorProps {
   calculatorSlug: string;
@@ -89,7 +90,7 @@ export default function EmbedCalculator({
       `Notes: ${requestNotes || 'N/A'}`,
     ].join('\n');
 
-    const mailto = `mailto:info@healthcalc.xyz?subject=${encodeURIComponent(
+    const mailto = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
       subject
     )}&body=${encodeURIComponent(body)}`;
 

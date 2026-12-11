@@ -1,6 +1,7 @@
 import React from 'react';
 import { Metadata } from 'next';
 import Breadcrumb from '@/components/Breadcrumb';
+import { CONTACT_EMAIL } from '@/constants/contact';
 
 export const metadata: Metadata = {
   alternates: { canonical: './' },
@@ -56,7 +57,7 @@ export default function EmbedTermsPage() {
 
         <section>
           <h2 className="text-xl font-semibold mb-2">Contact</h2>
-          <p>Questions about embeds or partnerships? Email us at info@healthcalc.xyz.</p>
+          <p>Questions about embeds or partnerships? Email us at {CONTACT_EMAIL}.</p>
         </section>
       </div>
     </div>
