@@ -122,7 +122,11 @@ export default function Footer(): React.JSX.Element {
 
         <div className="mt-4 border-t border-ink pt-4 text-sm font-bold">
           &copy; <span suppressHydrationWarning>{new Date().getFullYear()}</span>{' '}
-          <span translate="no">HealthCalc</span>. {t('footer.rightsReserved')}
+          <span translate="no">HealthCalc</span>. {t('footer.rightsReserved')} Built by{' '}
+          <a href="https://lscaturchio.xyz" className="underline-offset-4 hover:underline">
+            Lorenzo Scaturchio
+          </a>
+          .
         </div>
       </div>
     </footer>

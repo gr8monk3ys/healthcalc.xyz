@@ -7,6 +7,15 @@ import { CONTACT_EMAIL } from '@/constants/contact';
 
 const siteUrl = getPublicSiteUrl();
 
+/** The maker, as the same Person entity (same @id) on every one of his sites. */
+export const LORENZO_PERSON = {
+  '@type': 'Person',
+  '@id': 'https://lscaturchio.xyz/#person',
+  name: 'Lorenzo Scaturchio',
+  url: 'https://lscaturchio.xyz',
+  sameAs: ['https://github.com/gr8monk3ys', 'https://linkedin.com/in/lorenzo-scaturchio'],
+};
+
 /**
  * Creates Organization schema for the website
  */
@@ -15,6 +24,7 @@ export function createOrganizationSchema() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'HealthCalc',
+    founder: LORENZO_PERSON,
     url: siteUrl,
     logo: toAbsoluteUrl('/icons/icon-512x512.png'),
     sameAs: [
@@ -159,5 +169,24 @@ export function createCalculatorSchema({
       priceCurrency: 'USD',
     },
     url: url,
+  };
+}
+
+/**
+ * Creates WebApplication schema for the site as a whole (home page)
+ */
+export function createWebApplicationSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'HealthCalc',
+    url: siteUrl,
+    description:
+      'Free health and fitness calculators for BMI, body fat, TDEE, calorie deficit, macros, heart rate, pregnancy and more, each built on a published formula.',
+    applicationCategory: 'HealthApplication',
+    operatingSystem: 'Web',
+    isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    creator: { '@id': LORENZO_PERSON['@id'] },
   };
 }

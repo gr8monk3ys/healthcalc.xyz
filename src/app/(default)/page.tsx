@@ -2,8 +2,10 @@ import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import CalculatorCard from '@/components/CalculatorCard';
+import StructuredData from '@/components/StructuredData';
 import { CALCULATOR_CHAINS } from '@/constants/calculatorChains';
 import { CALCULATOR_CATALOG, CALCULATOR_HUBS } from '@/constants/calculatorCatalog';
+import { createWebApplicationSchema } from '@/utils/schema';
 
 const CALCULATOR_COUNT = CALCULATOR_CATALOG.length;
 const HUB_ROWS = CALCULATOR_HUBS.map(hub => ({
@@ -346,5 +348,10 @@ const HomeContent = (
 );
 
 export default function Home() {
-  return HomeContent;
+  return (
+    <>
+      {HomeContent}
+      <StructuredData data={createWebApplicationSchema()} />
+    </>
+  );
 }
