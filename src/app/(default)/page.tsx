@@ -107,7 +107,7 @@ const whyReasons = [
   {
     title: 'Privacy First',
     description:
-      'No account required. No data leaves your browser. Your measurements stay on your device, not on our servers.',
+      'No account required. Every calculation runs in your browser, and your measurements stay on your device unless you sign in and choose to save a result.',
   },
   {
     title: 'Completely Free',
