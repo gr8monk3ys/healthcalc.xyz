@@ -1,6 +1,6 @@
 import React from 'react';
 import { Metadata } from 'next';
-import { SearchPage } from '@/components/Search';
+import { SearchPage } from '@/components/SearchPage';
 import StructuredData from '@/components/StructuredData';
 
 // Metadata for the search page
