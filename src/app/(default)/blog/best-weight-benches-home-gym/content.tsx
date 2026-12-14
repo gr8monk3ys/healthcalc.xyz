@@ -371,7 +371,7 @@ const BestWeightBenchesHomeGymPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B07BMDCWWL?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=REP+Fitness+AB-3000+FID+Adjustable+Bench&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -456,7 +456,7 @@ const BestWeightBenchesHomeGymPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B07BMDCWWL?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Bowflex+5.1S+Stowable+Weight+Bench&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -624,7 +624,7 @@ const BestWeightBenchesHomeGymPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B07DNLH44Q?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=FLYBIRD+Adjustable+Weight+Bench&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -707,7 +707,7 @@ const BestWeightBenchesHomeGymPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0BNP9VBYH?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Rogue+Adjustable+Bench+3.0&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"

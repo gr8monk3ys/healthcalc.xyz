@@ -537,7 +537,7 @@ const BestHomeGymEquipmentPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B001ARYU58?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Bowflex+SelectTech+552+Adjustable+Dumbbells&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -615,7 +615,7 @@ const BestHomeGymEquipmentPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B09SB34DPT?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Iron+Age+Pull+Up+Bar&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -700,7 +700,7 @@ const BestHomeGymEquipmentPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0731BQDVB?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Amazon+Basics+Cast+Iron+Kettlebell&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -783,7 +783,7 @@ const BestHomeGymEquipmentPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0C13L7KLN?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Crossrope+Get+Lean+Jump+Rope+Set&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"

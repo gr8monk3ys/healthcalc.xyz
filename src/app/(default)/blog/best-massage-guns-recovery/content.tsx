@@ -272,7 +272,7 @@ const BestMassageGunsRecoveryPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B09CC4W4CS?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Theragun+Elite&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -333,7 +333,7 @@ const BestMassageGunsRecoveryPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0B2TQKWVD?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Hypervolt+2&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -393,7 +393,7 @@ const BestMassageGunsRecoveryPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B08P4HZ1TQ?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=RENPHO+R3&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -454,7 +454,7 @@ const BestMassageGunsRecoveryPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B082YMKVVD?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Ekrin+B37&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -514,7 +514,7 @@ const BestMassageGunsRecoveryPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0B1BTBLJN?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Bob+and+Brad+Q2+Mini&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
