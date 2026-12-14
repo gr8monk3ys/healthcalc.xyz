@@ -352,7 +352,7 @@ const BestExerciseBikesWeightLossPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B086BYYLMZ?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Schwinn+IC4+Indoor+Cycling+Bike&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -428,7 +428,7 @@ const BestExerciseBikesWeightLossPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B09QG8P9MN?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Sunny+Health+SF-B1805&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -502,7 +502,7 @@ const BestExerciseBikesWeightLossPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B085WFH65Z?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Bowflex+VeloCore&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
