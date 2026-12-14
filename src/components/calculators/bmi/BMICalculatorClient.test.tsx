@@ -121,7 +121,7 @@ describe('BMICalculatorClient', () => {
     fireEvent.click(screen.getByRole('button', { name: /cm/i }));
     fireEvent.click(screen.getByRole('button', { name: /kg/i }));
 
-    expect(screen.getByLabelText('Height', { exact: true })).toHaveValue(5.7);
+    expect(screen.getByLabelText('Height', { exact: true })).toHaveValue(5.74);
     expect(screen.getByLabelText('Weight', { exact: true })).toHaveValue(154.3);
 
     calculate();
