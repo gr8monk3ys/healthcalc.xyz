@@ -321,7 +321,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B00074H5V4?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Harbinger+Pro+WristWrap+Gloves&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -396,7 +396,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B073P93DHZ?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Fit+Active+Sports+Ventilated+Gloves&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -472,7 +472,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B014QYSRJM?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=RIMSports+Gym+Gloves&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -546,7 +546,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B075FQ4QW9?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Trideer+Padded+Weight+Lifting+Gloves&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -621,7 +621,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B01F2MVRJ2?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Bear+Grips+Crossfit+2-Finger+Gloves&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"

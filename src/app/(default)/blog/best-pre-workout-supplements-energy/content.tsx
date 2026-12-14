@@ -322,7 +322,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B00QH6BIEK?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=C4+Original+Pre-Workout+Powder&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -390,7 +390,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B00J76JLHM?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Optimum+Nutrition+Gold+Standard+Pre-Workout&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -458,7 +458,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B077YSB4VK?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Legion+Pulse+Natural+Pre-Workout&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -526,7 +526,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B07GN27GCN?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Transparent+Labs+BULK+Pre-Workout&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -595,7 +595,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B07V9P5Z1V?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Ghost+Legend+Pre-Workout&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"

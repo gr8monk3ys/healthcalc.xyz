@@ -251,7 +251,7 @@ const BestMealPrepContainersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B071JCQMXS?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Prep+Naturals+Glass+Containers&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -318,7 +318,7 @@ const BestMealPrepContainersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B018STACQ8?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Freshware+15-Pack&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -387,7 +387,7 @@ const BestMealPrepContainersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B079QHPP2Y?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Fitpacker+Meal+Prep&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -456,7 +456,7 @@ const BestMealPrepContainersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B097BNGG8Q?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Bentgo+Prep+2-Compartment&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -530,7 +530,7 @@ const BestMealPrepContainersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B071RCDPFX?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Rubbermaid+Brilliance&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"

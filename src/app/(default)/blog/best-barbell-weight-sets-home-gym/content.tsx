@@ -488,7 +488,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B085DQWSMV?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=REP+Fitness+Iron+Plates&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -578,7 +578,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0C4Q44KBM?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=BalanceFrom+Cast+Iron+Plates&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -671,7 +671,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0868T2VD4?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Fitness+Gear+300+lb+Olympic+Weight+Set&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -764,7 +764,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B071YFQLVJ?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Rogue+Echo+Bumper+Plates&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
