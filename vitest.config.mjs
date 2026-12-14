@@ -37,6 +37,10 @@ export default defineConfig({
   resolve: {
     // Mirrors tsconfig.json `paths`; the more specific alias must come first.
     alias: {
+      'server-only': path.resolve(
+        __dirname,
+        './node_modules/next/dist/compiled/server-only/empty.js'
+      ),
       '@/app': path.resolve(__dirname, './src/app/(default)'),
       '@': path.resolve(__dirname, './src'),
     },
