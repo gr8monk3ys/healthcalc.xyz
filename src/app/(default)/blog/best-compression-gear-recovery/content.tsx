@@ -400,7 +400,7 @@ const BestCompressionGearRecoveryPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B07GY3N7ZD?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=CEP+Compression+Socks&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -461,7 +461,7 @@ const BestCompressionGearRecoveryPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0C73B5KM4?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Under+Armour+HeatGear+Compression&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -524,7 +524,7 @@ const BestCompressionGearRecoveryPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B001V6OGEM?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=CW-X+Stabilyx+Tights&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -586,7 +586,7 @@ const BestCompressionGearRecoveryPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B01N6AIOYL?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=CompressionZ+Men%E2%80%99s+Leggings&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"

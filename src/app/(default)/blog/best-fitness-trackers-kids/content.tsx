@@ -400,7 +400,7 @@ const BestFitnessTrackersKidsPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B08VG6J73Q?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Fitbit+Ace+3&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -478,7 +478,7 @@ const BestFitnessTrackersKidsPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0B5MJ6NJQ?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Garmin+Vivofit+Jr+3&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -551,7 +551,7 @@ const BestFitnessTrackersKidsPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B098TK1R2V?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=BIGGERFIVE+Vigor+2&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -632,7 +632,7 @@ const BestFitnessTrackersKidsPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0CFWMC8GL?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Garmin+Bounce&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -714,7 +714,7 @@ const BestFitnessTrackersKidsPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0BTLXQ9QM?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=XPLORA+X6+Play&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"

@@ -311,7 +311,7 @@ const BestAbRollersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B00BQ7BRZE?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Perfect+Fitness+Ab+Carver+Pro&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -378,7 +378,7 @@ const BestAbRollersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B07J2MNFXS?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Vinsguir+Ab+Roller+Wheel&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -446,7 +446,7 @@ const BestAbRollersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0BSZLHWPH?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=FLYBIRD+Ab+Roller&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -513,7 +513,7 @@ const BestAbRollersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B07TXWNJWZ?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Fitnessery+Ab+Roller&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -581,7 +581,7 @@ const BestAbRollersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B089B8HVRR?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=N1Fit+Ab+Roller+Wheel&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
