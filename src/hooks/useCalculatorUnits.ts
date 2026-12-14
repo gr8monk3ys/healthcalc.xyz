@@ -11,6 +11,11 @@ import { convertHeight, convertWeight } from '@/utils/conversions';
 import { useLocale } from '@/context/LocaleContext';
 import { useOptionalPreferences } from '@/context/PreferencesContext';
 
+// Feet keep two decimals: at one, 178 cm comes back as 176.8 cm.
+function roundHeight(value: number, unit: HeightUnit): number {
+  return parseFloat(value.toFixed(unit === 'ft' ? 2 : 1));
+}
+
 type NumericValue = number | '';
 
 interface HeightState {
@@ -66,7 +71,7 @@ export function useHeight(options: UseHeightOptions = {}): HeightState {
     const { unit: current, value: v } = latest.current;
     if (current === preferredUnit) return;
     if (typeof v === 'number') {
-      setValueRaw(parseFloat(convertHeight(v, current, preferredUnit).toFixed(1)));
+      setValueRaw(roundHeight(convertHeight(v, current, preferredUnit), preferredUnit));
     }
     setUnit(preferredUnit);
   }, [followsPreference, preferredUnit]);
@@ -78,14 +83,12 @@ export function useHeight(options: UseHeightOptions = {}): HeightState {
   const toggle = useCallback(() => {
     if (unit === 'cm') {
       if (typeof value === 'number') {
-        const converted = convertHeight(value, 'cm', 'ft');
-        setValueRaw(parseFloat(converted.toFixed(1)));
+        setValueRaw(roundHeight(convertHeight(value, 'cm', 'ft'), 'ft'));
       }
       setUnit('ft');
     } else {
       if (typeof value === 'number') {
-        const converted = convertHeight(value, 'ft', 'cm');
-        setValueRaw(parseFloat(converted.toFixed(1)));
+        setValueRaw(roundHeight(convertHeight(value, 'ft', 'cm'), 'cm'));
       }
       setUnit('cm');
     }

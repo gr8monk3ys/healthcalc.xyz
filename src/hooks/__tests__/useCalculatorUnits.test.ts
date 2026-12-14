@@ -85,6 +85,20 @@ describe('useHeight', () => {
     expect(result.current.placeholder).toBe('e.g. 175…');
   });
 
+  it('keeps a height when it is switched to feet and back', () => {
+    const { result } = renderHook(() => useHeight({ initialValue: 178 }), { wrapper });
+
+    act(() => {
+      result.current.toggle();
+    });
+    act(() => {
+      result.current.toggle();
+    });
+
+    expect(result.current.unit).toBe('cm');
+    expect(result.current.value).toBe(178);
+  });
+
   it('should toggle unit without value when value is empty', () => {
     const { result } = renderHook(() => useHeight(), { wrapper });
 
