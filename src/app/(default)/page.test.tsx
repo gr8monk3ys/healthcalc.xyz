@@ -1,3 +1,5 @@
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 /**
  * @vitest-environment jsdom
  */
@@ -73,9 +75,20 @@ describe('Home Page', () => {
 
     const video = screen.getByLabelText('HealthCalc demo video');
     expect(video.tagName).toBe('VIDEO');
-    expect(video).toHaveAttribute('src', '/videos/healthcalc-demo.mp4');
     expect(video).toHaveAttribute('controls');
-    expect(video).toHaveAttribute('preload', 'metadata');
+    expect(video).toHaveAttribute('preload', 'none');
+    expect(video).toHaveAttribute('poster', '/videos/healthcalc-demo-poster.jpg');
+    expect(video.querySelector('source')).toHaveAttribute('src', '/videos/healthcalc-demo.mp4');
+    const captions = video.querySelector('track');
+    expect(captions).toHaveAttribute('kind', 'captions');
+    expect(captions).toHaveAttribute('src', '/videos/healthcalc-demo.vtt');
+    for (const file of [
+      'healthcalc-demo.mp4',
+      'healthcalc-demo.vtt',
+      'healthcalc-demo-poster.jpg',
+    ]) {
+      expect(existsSync(join(process.cwd(), 'public', 'videos', file))).toBe(true);
+    }
   });
 
   it('renders trust signals and Why HealthCalc section', () => {
