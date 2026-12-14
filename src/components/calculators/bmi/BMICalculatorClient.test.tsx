@@ -1,0 +1,167 @@
+import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { LocaleProvider } from '@/context/LocaleContext';
+import { defaultLocale } from '@/i18n/config';
+import { getBMICopy } from '@/i18n/pages/bmi';
+import BMICalculatorClient from './BMICalculatorClient';
+
+vi.mock('next/navigation', () => ({
+  useRouter: () => ({ push: vi.fn(), replace: vi.fn(), prefetch: vi.fn() }),
+  usePathname: () => '/bmi',
+  useSearchParams: () => new URLSearchParams(),
+}));
+
+const copy = getBMICopy(defaultLocale);
+
+function renderBMI(props: Partial<React.ComponentProps<typeof BMICalculatorClient>> = {}) {
+  return render(
+    <LocaleProvider initialLocale={defaultLocale}>
+      <BMICalculatorClient copy={copy} {...props} />
+    </LocaleProvider>
+  );
+}
+
+function fill(label: string, value: string) {
+  fireEvent.change(screen.getByLabelText(label, { exact: true }), { target: { value } });
+}
+
+function calculate() {
+  fireEvent.click(screen.getByRole('button', { name: 'Calculate' }));
+}
+
+const scrollIntoView = vi.fn();
+
+describe('BMICalculatorClient', () => {
+  beforeEach(() => {
+    scrollIntoView.mockClear();
+    Element.prototype.scrollIntoView = scrollIntoView;
+  });
+
+  it('scrolls the result into view after a successful calculation', async () => {
+    renderBMI();
+    fill('Age', '30');
+    fill('Height', '175');
+    fill('Weight', '70');
+    calculate();
+
+    await waitFor(() => expect(scrollIntoView).toHaveBeenCalledTimes(1));
+  });
+
+  it('shows required-field errors and no result when submitted empty', () => {
+    renderBMI();
+    calculate();
+
+    expect(screen.getByText(copy.form.errors.ageRequired)).toBeInTheDocument();
+    expect(screen.getByText(copy.form.errors.heightRequired)).toBeInTheDocument();
+    expect(screen.getByText(copy.form.errors.weightRequired)).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: /Your BMI Results/i })).toBeNull();
+  });
+
+  it('shows a range error for an out-of-range age and clears it once corrected', async () => {
+    renderBMI();
+    fill('Age', '500');
+    fill('Height', '175');
+    fill('Weight', '70');
+    calculate();
+
+    expect(screen.queryByRole('heading', { name: /Your BMI Results/i })).toBeNull();
+    expect(screen.queryByText(copy.form.errors.ageRequired)).toBeNull();
+    expect(document.querySelector('[role="alert"], .text-red-600, .text-red-500')).not.toBeNull();
+
+    fill('Age', '30');
+    calculate();
+    expect(await screen.findByRole('heading', { name: /Your BMI Results/i })).toBeInTheDocument();
+  });
+
+  it('calculates an adult BMI of 22.9 in the normal category', async () => {
+    renderBMI();
+    fill('Age', '30');
+    fill('Height', '175');
+    fill('Weight', '70');
+    calculate();
+
+    expect(await screen.findByRole('heading', { name: /Your BMI Results/i })).toBeInTheDocument();
+    expect(screen.getByText('22.9')).toBeInTheDocument();
+    expect(screen.getAllByText(copy.result.gaugeLabels.normal).length).toBeGreaterThan(0);
+  });
+
+  it('uses the percentile result for a child under 20', async () => {
+    renderBMI();
+    fill('Age', '12');
+    fill('Height', '150');
+    fill('Weight', '40');
+    calculate();
+
+    expect(await screen.findByRole('heading', { name: /Your BMI Results/i })).toBeInTheDocument();
+    expect(screen.getByText('17.8')).toBeInTheDocument();
+    expect(screen.getAllByText(/percentile/i).length).toBeGreaterThan(0);
+  });
+
+  it('switches height and weight units on toggle', () => {
+    renderBMI();
+    const heightInput = screen.getByLabelText('Height', { exact: true });
+    const cmPlaceholder = heightInput.getAttribute('placeholder');
+
+    fireEvent.click(screen.getByRole('button', { name: /cm/i }));
+    expect(screen.getByRole('button', { name: /ft/i })).toBeInTheDocument();
+    expect(heightInput.getAttribute('placeholder')).not.toBe(cmPlaceholder);
+
+    const weightInput = screen.getByLabelText('Weight', { exact: true });
+    const kgPlaceholder = weightInput.getAttribute('placeholder');
+    fireEvent.click(screen.getByRole('button', { name: /kg/i }));
+    expect(screen.getByRole('button', { name: /lb/i })).toBeInTheDocument();
+    expect(weightInput.getAttribute('placeholder')).not.toBe(kgPlaceholder);
+  });
+
+  it('converts the entered values when the units toggle and still calculates', async () => {
+    renderBMI();
+    fill('Age', '30');
+    fill('Height', '175');
+    fill('Weight', '70');
+    fireEvent.click(screen.getByRole('button', { name: /cm/i }));
+    fireEvent.click(screen.getByRole('button', { name: /kg/i }));
+
+    expect(screen.getByLabelText('Height', { exact: true })).toHaveValue(5.7);
+    expect(screen.getByLabelText('Weight', { exact: true })).toHaveValue(154.3);
+
+    calculate();
+    expect(await screen.findByRole('heading', { name: /Your BMI Results/i })).toBeInTheDocument();
+  });
+
+  it('reset clears the fields, errors and result', async () => {
+    renderBMI();
+    fill('Age', '30');
+    fill('Height', '175');
+    fill('Weight', '70');
+    calculate();
+    await screen.findByRole('heading', { name: /Your BMI Results/i });
+
+    fireEvent.click(screen.getByRole('button', { name: copy.form.newCalculation }));
+
+    expect(screen.queryByRole('heading', { name: /Your BMI Results/i })).toBeNull();
+    expect(screen.getByLabelText('Age', { exact: true })).toHaveValue(null);
+    expect(screen.getByLabelText('Height', { exact: true })).toHaveValue(null);
+    expect(screen.getByLabelText('Weight', { exact: true })).toHaveValue(null);
+  });
+
+  it('reset after a failed validation clears the error messages', () => {
+    renderBMI();
+    calculate();
+    expect(screen.getByText(copy.form.errors.ageRequired)).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: /Reset/i }));
+    expect(screen.queryByText(copy.form.errors.ageRequired)).toBeNull();
+  });
+
+  it('prefills from a shared result and submits automatically', async () => {
+    renderBMI({
+      initialSharedPrefill: { age: 40, gender: 'female', heightCm: 165, weightKg: 60 },
+    });
+
+    expect(
+      await screen.findByRole('heading', { name: /Your BMI Results/i }, { timeout: 2000 })
+    ).toBeInTheDocument();
+    expect(screen.getByLabelText('Age', { exact: true })).toHaveValue(40);
+    await waitFor(() => expect(screen.getByText('22.0')).toBeInTheDocument());
+  });
+});
