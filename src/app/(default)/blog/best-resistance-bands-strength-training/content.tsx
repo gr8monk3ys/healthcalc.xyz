@@ -492,7 +492,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B07BKRTB3V?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Undersun+Fitness+Resistance+Bands&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -561,7 +561,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B004JLE6GY?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Perform+Better+Mini+Band+Set&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"

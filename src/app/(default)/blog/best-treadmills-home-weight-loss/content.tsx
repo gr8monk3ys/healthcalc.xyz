@@ -335,7 +335,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0BVGQGHRK?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=NordicTrack+Commercial+1750&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -400,7 +400,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0C1JNQVKJ?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Sole+F80&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -464,7 +464,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0BXLBMH96?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=ProForm+Pro+2000&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -528,7 +528,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0BPRZWDTH?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Horizon+7.0+AT&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -595,7 +595,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B003M2DW1E?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Sunny+Health+SF-T4400&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
