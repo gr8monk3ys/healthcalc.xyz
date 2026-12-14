@@ -5,10 +5,11 @@
  * Centralizes height/weight state management and unit conversion logic.
  */
 
-import { useState, useCallback, useMemo } from 'react';
+import { useState, useCallback, useMemo, useEffect, useRef } from 'react';
 import { HeightUnit, WeightUnit } from '@/types/common';
 import { convertHeight, convertWeight } from '@/utils/conversions';
 import { useLocale } from '@/context/LocaleContext';
+import { useOptionalPreferences } from '@/context/PreferencesContext';
 
 type NumericValue = number | '';
 
@@ -46,11 +47,29 @@ interface UseWeightOptions {
  * Hook for managing height input with unit toggle
  */
 export function useHeight(options: UseHeightOptions = {}): HeightState {
-  const { initialUnit = 'cm', initialValue = '' } = options;
+  const { initialValue = '' } = options;
+  // Without an explicit unit the field follows the site-wide Metric | Imperial
+  // switch: it starts in the stored unit and converts when the switch flips.
+  const preferredUnit = useOptionalPreferences()?.preferences.heightUnit;
+  const followsPreference = options.initialUnit === undefined;
 
   const { t } = useLocale();
   const [value, setValueRaw] = useState<NumericValue>(initialValue);
-  const [unit, setUnit] = useState<HeightUnit>(initialUnit);
+  const [unit, setUnit] = useState<HeightUnit>(options.initialUnit ?? preferredUnit ?? 'cm');
+
+  // Latest unit and value, read when the preference changes. Keeping them out
+  // of the effect's deps means the field's own toggle is not undone.
+  const latest = useRef({ unit, value });
+  latest.current = { unit, value };
+  useEffect(() => {
+    if (!followsPreference || !preferredUnit) return;
+    const { unit: current, value: v } = latest.current;
+    if (current === preferredUnit) return;
+    if (typeof v === 'number') {
+      setValueRaw(parseFloat(convertHeight(v, current, preferredUnit).toFixed(1)));
+    }
+    setUnit(preferredUnit);
+  }, [followsPreference, preferredUnit]);
 
   const setValue = useCallback((newValue: NumericValue) => {
     setValueRaw(newValue);
@@ -91,11 +110,27 @@ export function useHeight(options: UseHeightOptions = {}): HeightState {
  * Hook for managing weight input with unit toggle
  */
 export function useWeight(options: UseWeightOptions = {}): WeightState {
-  const { initialUnit = 'kg', initialValue = '' } = options;
+  const { initialValue = '' } = options;
+  const preferredUnit = useOptionalPreferences()?.preferences.weightUnit;
+  const followsPreference = options.initialUnit === undefined;
 
   const { t } = useLocale();
   const [value, setValueRaw] = useState<NumericValue>(initialValue);
-  const [unit, setUnit] = useState<WeightUnit>(initialUnit);
+  const [unit, setUnit] = useState<WeightUnit>(options.initialUnit ?? preferredUnit ?? 'kg');
+
+  // Latest unit and value, read when the preference changes. Keeping them out
+  // of the effect's deps means the field's own toggle is not undone.
+  const latest = useRef({ unit, value });
+  latest.current = { unit, value };
+  useEffect(() => {
+    if (!followsPreference || !preferredUnit) return;
+    const { unit: current, value: v } = latest.current;
+    if (current === preferredUnit) return;
+    if (typeof v === 'number') {
+      setValueRaw(parseFloat(convertWeight(v, current, preferredUnit).toFixed(1)));
+    }
+    setUnit(preferredUnit);
+  }, [followsPreference, preferredUnit]);
 
   const setValue = useCallback((newValue: NumericValue) => {
     setValueRaw(newValue);
