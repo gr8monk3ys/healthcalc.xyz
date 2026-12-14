@@ -1,8 +1,7 @@
 'use client';
 
-import React, { useCallback, useEffect, useMemo, useReducer, useRef } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
-import { createLogger } from '@/utils/logger';
 import {
   calculateBMI,
   getBMICategory,
@@ -25,6 +24,7 @@ import {
 } from '@/hooks/useCalculatorUnits';
 import { useLocale } from '@/context/LocaleContext';
 import { toAbsoluteUrl } from '@/lib/site';
+import { useCalculatorForm } from '@/hooks/useCalculatorForm';
 import { useChainPrefill } from '@/hooks/useChainPrefill';
 import {
   requestCalculatorFormSubmit,
@@ -33,8 +33,6 @@ import {
 import type { BMIPageCopy } from '@/i18n/pages/bmi';
 import type { SharedResultInputMap } from '@/utils/resultSharing';
 import { scrollBehavior } from '@/utils/scrollBehavior';
-
-const logger = createLogger({ component: 'BMICalculatorClient' });
 
 const BMIUnderstanding = dynamic(() => import('@/components/calculators/bmi/BMIUnderstanding'));
 const BMIResultDisplay = dynamic(() => import('@/components/calculators/bmi/BMIResult'));
@@ -89,48 +87,7 @@ function localizeBmiCategory(category: string, copy: BMIPageCopy): string {
   return category;
 }
 
-interface BMICalculatorState {
-  age: number | '';
-  gender: Gender;
-  isChild: boolean;
-  errors: {
-    age?: string;
-    height?: string;
-    weight?: string;
-  };
-  result: BMIResult | null;
-  showResult: boolean;
-  calculationError: string | null;
-}
-
-type BMICalculatorAction =
-  { type: 'patch'; patch: Partial<BMICalculatorState> } | { type: 'reset' };
-
-type BMIFormErrors = BMICalculatorState['errors'];
-
-const initialBMICalculatorState: BMICalculatorState = {
-  age: '',
-  gender: 'male',
-  isChild: false,
-  errors: {},
-  result: null,
-  showResult: false,
-  calculationError: null,
-};
-
-function bmiCalculatorReducer(
-  state: BMICalculatorState,
-  action: BMICalculatorAction
-): BMICalculatorState {
-  switch (action.type) {
-    case 'patch':
-      return { ...state, ...action.patch };
-    case 'reset':
-      return initialBMICalculatorState;
-    default:
-      return state;
-  }
-}
+type BMIFormErrors = Record<string, string>;
 
 type BMIFormFieldsArgs = {
   age: number | '';
@@ -252,33 +209,17 @@ function BMIResultPanel({
   );
 }
 
-type SubmitBMIFormArgs = {
-  age: number | '';
-  copy: BMIPageCopy;
-  gender: Gender;
-  height: ReturnType<typeof useHeight>;
-  setCalculationError: (value: string | null) => void;
-  setErrors: (value: BMIFormErrors) => void;
-  setIsChild: (value: boolean) => void;
-  setResult: (value: BMIResult | null) => void;
-  setShowResult: (value: boolean) => void;
-  weight: ReturnType<typeof useWeight>;
-};
-
-function submitBMIForm({
+function validateBMIForm({
   age,
   copy,
-  gender,
   height,
-  setCalculationError,
-  setErrors,
-  setIsChild,
-  setResult,
-  setShowResult,
   weight,
-}: SubmitBMIFormArgs): void {
-  setCalculationError(null);
-
+}: {
+  age: number | '';
+  copy: BMIPageCopy;
+  height: ReturnType<typeof useHeight>;
+  weight: ReturnType<typeof useWeight>;
+}): BMIFormErrors {
   const newErrors: BMIFormErrors = {};
 
   if (isEmpty(age)) {
@@ -286,7 +227,7 @@ function submitBMIForm({
   } else {
     const ageValidation = validateAge(age);
     if (!ageValidation.isValid) {
-      newErrors.age = ageValidation.error;
+      newErrors.age = ageValidation.error!;
     }
   }
 
@@ -296,7 +237,7 @@ function submitBMIForm({
     const unitSystem = height.unit === 'cm' ? 'metric' : 'imperial';
     const heightValidation = validateHeight(height.value, unitSystem);
     if (!heightValidation.isValid) {
-      newErrors.height = heightValidation.error;
+      newErrors.height = heightValidation.error!;
     }
   }
 
@@ -306,79 +247,60 @@ function submitBMIForm({
     const unitSystem = weight.unit === 'kg' ? 'metric' : 'imperial';
     const weightValidation = validateWeight(weight.value, unitSystem);
     if (!weightValidation.isValid) {
-      newErrors.weight = weightValidation.error;
+      newErrors.weight = weightValidation.error!;
     }
   }
 
-  setErrors(newErrors);
+  return newErrors;
+}
 
-  const heightCm = height.toCm();
-  const weightKg = weight.toKg();
+function computeBMIResult({
+  age,
+  gender,
+  heightCm,
+  weightKg,
+  weightUnit,
+}: {
+  age: number;
+  gender: Gender;
+  heightCm: number;
+  weightKg: number;
+  weightUnit: ReturnType<typeof useWeight>['unit'];
+}): BMIResult {
+  const bmi = calculateBMI(heightCm, weightKg);
+  const healthyWeightRange = calculateHealthyWeightRange(heightCm);
+  const displayHealthyWeightRange = {
+    min:
+      weightUnit === 'kg'
+        ? healthyWeightRange.min
+        : convertWeight(healthyWeightRange.min, 'kg', 'lb'),
+    max:
+      weightUnit === 'kg'
+        ? healthyWeightRange.max
+        : convertWeight(healthyWeightRange.max, 'kg', 'lb'),
+  };
 
-  if (
-    Object.keys(newErrors).length !== 0 ||
-    typeof age !== 'number' ||
-    heightCm === null ||
-    weightKg === null
-  ) {
-    return;
-  }
+  if (age < 20) {
+    const percentile = estimateBMIPercentile(bmi, age, gender);
+    const { name: category, color } = getBMIPercentileCategory(percentile);
 
-  try {
-    const childStatus = age < 20;
-    setIsChild(childStatus);
-
-    const bmi = calculateBMI(heightCm, weightKg);
-    const healthyWeightRange = calculateHealthyWeightRange(heightCm);
-    const displayHealthyWeightRange = {
-      min:
-        weight.unit === 'kg'
-          ? healthyWeightRange.min
-          : convertWeight(healthyWeightRange.min, 'kg', 'lb'),
-      max:
-        weight.unit === 'kg'
-          ? healthyWeightRange.max
-          : convertWeight(healthyWeightRange.max, 'kg', 'lb'),
+    return {
+      bmi: Math.round(bmi * 10) / 10,
+      category,
+      color,
+      healthyWeightRange: displayHealthyWeightRange,
+      percentile,
     };
-
-    const bmiResult = childStatus
-      ? (() => {
-          const percentile = estimateBMIPercentile(bmi, age, gender);
-          const { name: category, color } = getBMIPercentileCategory(percentile);
-
-          return {
-            bmi: Math.round(bmi * 10) / 10,
-            category,
-            color,
-            healthyWeightRange: displayHealthyWeightRange,
-            percentile,
-          };
-        })()
-      : (() => {
-          const { name: category, color } = getBMICategory(bmi);
-
-          return {
-            bmi: Math.round(bmi * 10) / 10,
-            category,
-            color,
-            healthyWeightRange: displayHealthyWeightRange,
-          };
-        })();
-
-    setResult(bmiResult);
-    setShowResult(true);
-
-    setTimeout(() => {
-      const resultElement = document.getElementById('bmi-result');
-      if (resultElement) {
-        resultElement.scrollIntoView({ behavior: scrollBehavior() });
-        resultElement.focus({ preventScroll: true });
-      }
-    }, 100);
-  } catch (error) {
-    logger.logError('Error calculating BMI', error);
-    setCalculationError(copy.form.calculationErrorGeneric);
   }
+
+  const { name: category, color } = getBMICategory(bmi);
+
+  return {
+    bmi: Math.round(bmi * 10) / 10,
+    category,
+    color,
+    healthyWeightRange: displayHealthyWeightRange,
+  };
 }
 
 export default function BMICalculatorClient({
@@ -391,8 +313,8 @@ export default function BMICalculatorClient({
   initialSharedPrefill?: SharedResultInputMap['bmi'] | null;
 }) {
   const { localizePath } = useLocale();
-  const [state, dispatchState] = useReducer(bmiCalculatorReducer, initialBMICalculatorState);
-  const { age, gender, isChild, errors, result, showResult, calculationError } = state;
+  const [age, setAge] = useState<number | ''>('');
+  const [gender, setGender] = useState<Gender>('male');
   const height = useHeight();
   const weight = useWeight();
   const chainPrefill = useChainPrefill('bmi');
@@ -400,16 +322,53 @@ export default function BMICalculatorClient({
   const sharedPrefill = initialSharedPrefill ?? querySharedPrefill;
   const hasAppliedSharedPrefill = useRef(false);
 
+  const { result, showResult, calculationError, errors, handleSubmit, handleReset } =
+    useCalculatorForm<BMIResult>({
+      calculationErrorMessage: copy.form.calculationErrorGeneric,
+      validate: () => validateBMIForm({ age, copy, height, weight }),
+      calculate: () => {
+        const computed = computeBMIResult({
+          age: age as number,
+          gender,
+          heightCm: height.toCm() as number,
+          weightKg: weight.toKg() as number,
+          weightUnit: weight.unit,
+        });
+        return computed;
+      },
+    });
+
+  useEffect(() => {
+    if (!showResult) return;
+    const timer = setTimeout(() => {
+      const resultElement = document.getElementById('bmi-result');
+      if (resultElement) {
+        resultElement.scrollIntoView({ behavior: scrollBehavior() });
+        resultElement.focus({ preventScroll: true });
+      }
+    }, 100);
+    return () => clearTimeout(timer);
+  }, [showResult, result]);
+  const isChild = result?.percentile !== undefined;
+
+  const onReset = () => {
+    handleReset(() => {
+      setAge('');
+      setGender('male');
+      height.setValue('');
+      weight.setValue('');
+    });
+  };
+
   const setHeightValue = height.setValue;
 
   const setWeightValue = weight.setValue;
 
   useEffect(() => {
     if (!chainPrefill) return;
-    if (typeof chainPrefill.age === 'number')
-      dispatchState({ type: 'patch', patch: { age: chainPrefill.age } });
+    if (typeof chainPrefill.age === 'number') setAge(chainPrefill.age);
     if (chainPrefill.gender === 'male' || chainPrefill.gender === 'female')
-      dispatchState({ type: 'patch', patch: { gender: chainPrefill.gender as Gender } });
+      setGender(chainPrefill.gender as Gender);
     if (typeof chainPrefill.height === 'number') setHeightValue(chainPrefill.height);
     if (typeof chainPrefill.weight === 'number') setWeightValue(chainPrefill.weight);
   }, [chainPrefill, setHeightValue, setWeightValue]);
@@ -418,13 +377,8 @@ export default function BMICalculatorClient({
     if (!sharedPrefill || hasAppliedSharedPrefill.current) return;
 
     hasAppliedSharedPrefill.current = true;
-    dispatchState({
-      type: 'patch',
-      patch: {
-        age: sharedPrefill.age,
-        gender: sharedPrefill.gender,
-      },
-    });
+    setAge(sharedPrefill.age);
+    setGender(sharedPrefill.gender);
     height.setValue(sharedPrefill.heightCm);
     weight.setValue(sharedPrefill.weightKg);
     requestCalculatorFormSubmit();
@@ -460,34 +414,6 @@ export default function BMICalculatorClient({
     };
   }, [age, gender, height, showResult, weight]);
 
-  const setAge = useCallback((value: number | '') => {
-    dispatchState({ type: 'patch', patch: { age: value } });
-  }, []);
-
-  const setGender = useCallback((value: Gender) => {
-    dispatchState({ type: 'patch', patch: { gender: value } });
-  }, []);
-
-  const setIsChild = useCallback((value: boolean) => {
-    dispatchState({ type: 'patch', patch: { isChild: value } });
-  }, []);
-
-  const setErrors = useCallback((value: BMICalculatorState['errors']) => {
-    dispatchState({ type: 'patch', patch: { errors: value } });
-  }, []);
-
-  const setResult = useCallback((value: BMIResult | null) => {
-    dispatchState({ type: 'patch', patch: { result: value } });
-  }, []);
-
-  const setShowResult = useCallback((value: boolean) => {
-    dispatchState({ type: 'patch', patch: { showResult: value } });
-  }, []);
-
-  const setCalculationError = useCallback((value: string | null) => {
-    dispatchState({ type: 'patch', patch: { calculationError: value } });
-  }, []);
-
   const relatedArticles =
     copy.relatedArticles.length > 0 ? copy.relatedArticles : FALLBACK_RELATED_ARTICLES;
 
@@ -501,42 +427,6 @@ export default function BMICalculatorClient({
 
   const structuredDataUrl = useMemo(() => toAbsoluteUrl(localizePath('/bmi')), [localizePath]);
 
-  const handleSubmit = useCallback(
-    (e: React.FormEvent) => {
-      e.preventDefault();
-      submitBMIForm({
-        age,
-        copy,
-        gender,
-        height,
-        setCalculationError,
-        setErrors,
-        setIsChild,
-        setResult,
-        setShowResult,
-        weight,
-      });
-    },
-    [
-      age,
-      copy,
-      gender,
-      height,
-      setCalculationError,
-      setErrors,
-      setIsChild,
-      setResult,
-      setShowResult,
-      weight,
-    ]
-  );
-
-  const handleReset = () => {
-    dispatchState({ type: 'reset' });
-    height.setValue('');
-    weight.setValue('');
-  };
-
   const formFields = useMemo(
     () =>
       createBMIFormFields({
@@ -549,7 +439,7 @@ export default function BMICalculatorClient({
         setGender,
         weight,
       }),
-    [age, copy, errors, gender, height, setAge, setGender, weight]
+    [age, copy, errors, gender, height, weight]
   );
 
   return (
@@ -582,7 +472,7 @@ export default function BMICalculatorClient({
           title={copy.form.title}
           fields={formFields}
           onSubmit={handleSubmit}
-          onReset={handleReset}
+          onReset={onReset}
         />
 
         {calculationError && (
@@ -599,7 +489,7 @@ export default function BMICalculatorClient({
         age={age}
         copy={copy}
         gender={gender}
-        handleReset={handleReset}
+        handleReset={onReset}
         isChild={isChild}
         localizedResult={localizedResult}
         result={result}
