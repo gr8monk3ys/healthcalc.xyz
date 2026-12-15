@@ -557,7 +557,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B001ARYU58?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Bowflex+SelectTech+552&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -608,7 +608,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B00A21NRQO?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=PowerBlock+Elite&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -663,7 +663,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B002OP14NS?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=CAP+Barbell+300-lb+Olympic+Set&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -717,7 +717,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B07BMDCWWL?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=REP+Fitness+Iron+Plates&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"

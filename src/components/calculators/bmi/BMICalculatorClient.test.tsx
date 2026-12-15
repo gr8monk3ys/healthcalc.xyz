@@ -3,7 +3,13 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { LocaleProvider } from '@/context/LocaleContext';
 import { defaultLocale } from '@/i18n/config';
 import { getBMICopy } from '@/i18n/pages/bmi';
+import { calculateBMI } from '@/utils/calculators/bmi';
 import BMICalculatorClient from './BMICalculatorClient';
+
+vi.mock('@/utils/calculators/bmi', async importOriginal => {
+  const actual = await importOriginal<typeof import('@/utils/calculators/bmi')>();
+  return { ...actual, calculateBMI: vi.fn(actual.calculateBMI) };
+});
 
 vi.mock('next/navigation', () => ({
   useRouter: () => ({ push: vi.fn(), replace: vi.fn(), prefetch: vi.fn() }),
@@ -66,11 +72,26 @@ describe('BMICalculatorClient', () => {
 
     expect(screen.queryByRole('heading', { name: /Your BMI Results/i })).toBeNull();
     expect(screen.queryByText(copy.form.errors.ageRequired)).toBeNull();
-    expect(document.querySelector('[role="alert"], .text-red-600, .text-red-500')).not.toBeNull();
+    expect(screen.getByText('Age must be less than 120 years')).toBeInTheDocument();
 
     fill('Age', '30');
     calculate();
     expect(await screen.findByRole('heading', { name: /Your BMI Results/i })).toBeInTheDocument();
+    expect(screen.queryByText('Age must be less than 120 years')).toBeNull();
+  });
+
+  it('shows the localized message and no result when the calculation throws', async () => {
+    vi.mocked(calculateBMI).mockImplementationOnce(() => {
+      throw new Error('boom');
+    });
+    renderBMI();
+    fill('Age', '30');
+    fill('Height', '175');
+    fill('Weight', '70');
+    calculate();
+
+    expect(await screen.findByText(copy.form.calculationErrorGeneric)).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: /Your BMI Results/i })).toBeNull();
   });
 
   it('calculates an adult BMI of 22.9 in the normal category', async () => {
@@ -162,6 +183,7 @@ describe('BMICalculatorClient', () => {
       await screen.findByRole('heading', { name: /Your BMI Results/i }, { timeout: 2000 })
     ).toBeInTheDocument();
     expect(screen.getByLabelText('Age', { exact: true })).toHaveValue(40);
+    expect(screen.getByRole('radio', { name: copy.form.genderFemale })).toBeChecked();
     await waitFor(() => expect(screen.getByText('22.0')).toBeInTheDocument());
   });
 });
