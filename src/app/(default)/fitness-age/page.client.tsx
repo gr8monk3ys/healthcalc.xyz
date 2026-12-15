@@ -13,6 +13,7 @@ import {
 } from '@/hooks/useSharedResultPrefill';
 import { Gender } from '@/types/common';
 import { formatNumber } from '@/utils/formatNumber';
+import { useCalculatorForm } from '@/hooks/useCalculatorForm';
 import { focusFirstInvalidField } from '@/utils/focusFirstInvalidField';
 
 type FitnessAgeFormState = {
@@ -483,9 +484,22 @@ function FitnessAgeFormCard({
 export default function FitnessAgePageClient(): React.JSX.Element {
   const { localizePath } = useLocale();
   const [form, setForm] = useState<FitnessAgeFormState>(INITIAL_STATE);
-  const [result, setResult] = useState<FitnessAgeResult | null>(null);
-  const [error, setError] = useState<string | null>(null);
-  const [fieldErrors, setFieldErrors] = useState<FieldErrors>({});
+  const { result, calculationError, errors, handleSubmit, handleReset } =
+    useCalculatorForm<FitnessAgeResult>({
+      validate: () => validateFitnessAgeForm(form),
+      calculate: () =>
+        calculateFitnessAge({
+          age: form.age as number,
+          gender: form.gender,
+          vo2Max: form.vo2Max as number,
+          restingHeartRate: form.restingHeartRate as number,
+          bmi: form.bmi as number,
+          bodyFatPercentage: form.bodyFatPercentage as number,
+          weeklyTrainingDays: form.weeklyTrainingDays as number,
+          balanceScore: form.balanceScore,
+          flexibilityScore: form.flexibilityScore,
+        }),
+    });
   const sharedPrefill = useSharedResultPrefill('fitness-age');
   const hasAppliedSharedPrefill = useRef(false);
 
@@ -543,45 +557,14 @@ export default function FitnessAgePageClient(): React.JSX.Element {
   }, [form, result]);
 
   const handleCalculate = (event: React.FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    setError(null);
-
-    const nextFieldErrors = validateFitnessAgeForm(form);
-    setFieldErrors(nextFieldErrors);
-    if (
-      Object.keys(nextFieldErrors).length > 0 ||
-      typeof form.age !== 'number' ||
-      typeof form.vo2Max !== 'number' ||
-      typeof form.restingHeartRate !== 'number' ||
-      typeof form.bmi !== 'number' ||
-      typeof form.bodyFatPercentage !== 'number' ||
-      typeof form.weeklyTrainingDays !== 'number'
-    ) {
-      focusFirstInvalidField(event.currentTarget);
-      return;
+    const formElement = event.currentTarget;
+    handleSubmit(event);
+    if (Object.keys(validateFitnessAgeForm(form)).length > 0) {
+      focusFirstInvalidField(formElement);
     }
-
-    const computed = calculateFitnessAge({
-      age: form.age,
-      gender: form.gender,
-      vo2Max: form.vo2Max,
-      restingHeartRate: form.restingHeartRate,
-      bmi: form.bmi,
-      bodyFatPercentage: form.bodyFatPercentage,
-      weeklyTrainingDays: form.weeklyTrainingDays,
-      balanceScore: form.balanceScore,
-      flexibilityScore: form.flexibilityScore,
-    });
-
-    setResult(computed);
   };
 
-  const handleReset = () => {
-    setForm(INITIAL_STATE);
-    setResult(null);
-    setError(null);
-    setFieldErrors({});
-  };
+  const onReset = () => handleReset(() => setForm(INITIAL_STATE));
 
   return (
     <ResultsShareProvider>
@@ -595,11 +578,11 @@ export default function FitnessAgePageClient(): React.JSX.Element {
 
         <div className="grid gap-8 md:grid-cols-2">
           <FitnessAgeFormCard
-            error={error}
-            fieldErrors={fieldErrors}
+            error={calculationError}
+            fieldErrors={errors}
             form={form}
             handleCalculate={handleCalculate}
-            handleReset={handleReset}
+            handleReset={onReset}
             setForm={setForm}
           />
           <FitnessAgeResultCard

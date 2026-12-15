@@ -6,6 +6,8 @@ const logger = createLogger({ component: 'useCalculatorForm' });
 interface UseCalculatorFormOptions<TResult> {
   calculate: () => TResult;
   validate: () => Record<string, string>;
+  /** Shown when `calculate` throws. Defaults to a generic English message. */
+  calculationErrorMessage?: string;
 }
 
 interface UseCalculatorFormReturn<TResult> {
@@ -64,11 +66,13 @@ export function useCalculatorForm<TResult>(
         setShowResult(true);
       } catch (error) {
         logger.logError('Error during calculation', error);
-        setCalculationError('An error occurred. Please check your inputs.');
+        setCalculationError(
+          options.calculationErrorMessage ?? 'An error occurred. Please check your inputs.'
+        );
       }
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [options.calculate, options.validate]
+    [options.calculate, options.validate, options.calculationErrorMessage]
   );
 
   const handleReset = useCallback((resetFields?: () => void) => {
