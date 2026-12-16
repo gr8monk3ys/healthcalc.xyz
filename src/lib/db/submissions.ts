@@ -60,6 +60,12 @@ const ZERO_COUNTS: SubmissionCounts = {
   embedRequests: 0,
 };
 
+// Once the email provider has accepted an address it holds the subscriber, and nothing here reads
+// the address back (retention sweeps by created_at, counts are COUNT(*)), so those rows keep no
+// address. Rows the provider did not accept keep it: they are the only copy for a manual retry.
+// Rows written earlier are scrubbed by migrations/*/002_scrub_accepted_newsletter_emails.sql.
+const PROVIDER_ACCEPTED_STATUSES = ['subscribed', 'already-subscribed'];
+
 const SQLITE_SCHEMA_SQL = `
   PRAGMA journal_mode = WAL;
   PRAGMA synchronous = NORMAL;
@@ -400,10 +406,10 @@ async function executeWrite(
 export async function saveNewsletterSubmission(
   input: NewsletterSubmissionInput
 ): Promise<SubmissionWriteResult> {
-  const email = input.email.trim().toLowerCase();
+  const status = input.status;
+  const email = PROVIDER_ACCEPTED_STATUSES.includes(status) ? '' : input.email.trim().toLowerCase();
   const source = normalizeOptional(input.source);
   const provider = input.provider;
-  const status = input.status;
   const error = normalizeOptional(input.error);
   const createdAt = nowIso();
 
