@@ -7,7 +7,7 @@ date: 2026-12-13
 
 Issue #83 asked whether the blog posts should move out of large TSX files, for example to MDX.
 
-**Measured on master.** There are 75 posts, 53,930 lines in all, 327 to 1,021 lines each (about 719 on average). The posts use plain elements and a few shared components:
+**Measured on master.** There are 75 posts, 53,930 lines in all, 327 to 1,310 lines each (about 719 on average). The posts use plain elements and a few shared components:
 
 - `<li>` 3,643, `<p>` 3,118, `<td>` 2,028, `<strong>` 1,781, `<h2>` 808, `<h3>` 738, `<table>` 82
 - Tailwind callout `<div>` 1,952, `<Link>` 1,241
