@@ -88,6 +88,54 @@ describe.skipIf(!hasSqlite)('Submission store (SQLite)', () => {
     });
   });
 
+  it('keeps no address for provider-accepted newsletter rows and keeps it for the rest', async () => {
+    for (const status of ['subscribed', 'already-subscribed', 'failed', 'queued', 'unavailable']) {
+      await saveNewsletterSubmission({
+        email: '  Jane@Example.com ',
+        provider: 'mailchimp',
+        status,
+      });
+    }
+    await resetSubmissionStoreForTests();
+
+    const { DatabaseSync } = await import('node:sqlite');
+    const db = new DatabaseSync(dbPath);
+    const rows = db.prepare('SELECT status, email FROM newsletter_submissions').all();
+    db.close();
+
+    expect(Object.fromEntries(rows.map(r => [r.status, r.email]))).toEqual({
+      subscribed: '',
+      'already-subscribed': '',
+      failed: 'jane@example.com',
+      queued: 'jane@example.com',
+      unavailable: 'jane@example.com',
+    });
+  });
+
+  it('migration 002 scrubs accepted rows already stored and is idempotent', async () => {
+    await saveNewsletterSubmission({ email: 'a@example.com', provider: 'none', status: 'queued' });
+    await resetSubmissionStoreForTests();
+
+    const { DatabaseSync } = await import('node:sqlite');
+    const db = new DatabaseSync(dbPath);
+    db.prepare(
+      "INSERT INTO newsletter_submissions (email, source, provider, status, error, created_at) VALUES ('old@example.com', '', 'resend', 'subscribed', '', '2026-01-01T00:00:00.000Z')"
+    ).run();
+    const migration = fs.readFileSync(
+      path.join(process.cwd(), 'migrations/sqlite/002_scrub_accepted_newsletter_emails.sql'),
+      'utf8'
+    );
+    db.exec(migration);
+    db.exec(migration);
+    const rows = db.prepare('SELECT status, email FROM newsletter_submissions ORDER BY id').all();
+    db.close();
+
+    expect(rows).toEqual([
+      { status: 'queued', email: 'a@example.com' },
+      { status: 'subscribed', email: '' },
+    ]);
+  });
+
   it('retains data across store reinitialization', async () => {
     await saveNewsletterSubmission({
       email: 'user@example.com',
