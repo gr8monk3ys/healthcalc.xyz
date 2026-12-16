@@ -1,4 +1,4 @@
-import { describe, it, expect, vi } from 'vitest';
+import { beforeAll, describe, it, expect, vi } from 'vitest';
 import { renderHook, act } from '@testing-library/react';
 import React from 'react';
 import {
@@ -9,6 +9,7 @@ import {
   createWeightField,
 } from '../useCalculatorUnits';
 import { LocaleProvider } from '@/context/LocaleContext';
+import { PreferencesProvider, usePreferences } from '@/context/PreferencesContext';
 
 vi.mock('next/navigation', () => ({
   useRouter: () => ({
@@ -82,6 +83,20 @@ describe('useHeight', () => {
     expect(result.current.unit).toBe('cm');
     expect(result.current.value).toBeCloseTo(182.9, 1);
     expect(result.current.placeholder).toBe('e.g. 175…');
+  });
+
+  it('keeps a height when it is switched to feet and back', () => {
+    const { result } = renderHook(() => useHeight({ initialValue: 178 }), { wrapper });
+
+    act(() => {
+      result.current.toggle();
+    });
+    act(() => {
+      result.current.toggle();
+    });
+
+    expect(result.current.unit).toBe('cm');
+    expect(result.current.value).toBe(178);
   });
 
   it('should toggle unit without value when value is empty', () => {
@@ -318,5 +333,70 @@ describe('createWeightField', () => {
     const field = createWeightField(result.current);
 
     expect(field.error).toBeUndefined();
+  });
+});
+
+describe('the site-wide Metric | Imperial switch', () => {
+  beforeAll(() => {
+    // PreferencesProvider reads the system colour scheme.
+    window.matchMedia ??= vi.fn().mockReturnValue({
+      matches: false,
+      addEventListener: vi.fn(),
+      removeEventListener: vi.fn(),
+      addListener: vi.fn(),
+      removeListener: vi.fn(),
+    });
+  });
+
+  // The header toggle writes the preference; the calculators used to ignore it.
+  const prefsWrapper = ({ children }: { children: React.ReactNode }) =>
+    React.createElement(
+      LocaleProvider,
+      null,
+      React.createElement(PreferencesProvider, null, children)
+    );
+
+  function useUnitsWithSwitch() {
+    const units = useCalculatorUnits();
+    const { setUnitSystem } = usePreferences();
+    return { ...units, setUnitSystem };
+  }
+
+  it('starts the fields in the stored unit system', () => {
+    localStorage.setItem(
+      'unit-system-preferences:v1',
+      JSON.stringify({
+        unitSystem: 'imperial',
+        heightUnit: 'ft',
+        weightUnit: 'lb',
+        energyUnit: 'kcal',
+      })
+    );
+    const { result } = renderHook(() => useCalculatorUnits(), { wrapper: prefsWrapper });
+
+    expect(result.current.height.unit).toBe('ft');
+    expect(result.current.weight.unit).toBe('lb');
+    localStorage.clear();
+  });
+
+  it('converts the fields when the switch flips', () => {
+    localStorage.clear();
+    const { result } = renderHook(() => useUnitsWithSwitch(), { wrapper: prefsWrapper });
+    act(() => {
+      result.current.weight.setValue(80);
+    });
+
+    act(() => {
+      result.current.setUnitSystem('imperial');
+    });
+
+    expect(result.current.height.unit).toBe('ft');
+    expect(result.current.weight.unit).toBe('lb');
+    expect(result.current.weight.value).toBeCloseTo(176.4, 1);
+  });
+
+  it('still works without a preferences provider', () => {
+    const { result } = renderHook(() => useHeight(), { wrapper });
+    expect(result.current.unit).toBe('cm');
   });
 });

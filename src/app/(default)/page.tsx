@@ -107,7 +107,7 @@ const whyReasons = [
   {
     title: 'Privacy First',
     description:
-      'No account required. No data leaves your browser. Your measurements stay on your device, not on our servers.',
+      'No account required. Every calculation runs in your browser, and your measurements stay on your device unless you sign in and choose to save a result.',
   },
   {
     title: 'Completely Free',
@@ -193,20 +193,30 @@ const HomeContent = (
     </section>
 
     <section>
-      <h2 className={sectionTitleClass}>See It in 43 Seconds</h2>
+      <h2 className={sectionTitleClass}>See Every Feature in 70 Seconds</h2>
       <p className="mt-3 max-w-2xl text-ink-2">
-        A short narrated tour of what HealthCalc does and how it works.
+        Search, the calorie, body fat and heart rate calculators, and the Metric | Imperial switch,
+        each used for real and narrated.
       </p>
       <video
-        src="/videos/healthcalc-demo.mp4"
         controls
         playsInline
-        preload="metadata"
+        preload="none"
+        poster="/videos/healthcalc-demo-poster.jpg"
         width={1280}
-        height={720}
+        height={800}
         aria-label="HealthCalc demo video"
-        className="mt-6 aspect-video h-auto w-full max-w-4xl border border-ink bg-ink"
-      />
+        className="mt-6 aspect-[16/10] h-auto w-full max-w-4xl border border-ink bg-ink"
+      >
+        <source src="/videos/healthcalc-demo.mp4" type="video/mp4" />
+        <track
+          kind="captions"
+          src="/videos/healthcalc-demo.vtt"
+          srcLang="en"
+          label="English"
+          default
+        />
+      </video>
     </section>
 
     <section className="perf-defer-section">
