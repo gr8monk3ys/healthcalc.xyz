@@ -167,10 +167,9 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
 
         {/* Intro */}
         <p>
-          I spent three years training with a mismatched pile of fixed dumbbells that took up half
-          my garage floor. Pairs of 15s, 20s, 25s, 30s, and 35s scattered everywhere. Then I
-          switched to adjustable dumbbells and got that entire rack of weights down to a single pair
-          sitting on a small stand. It changed how I train at home.
+          A mismatched pile of fixed dumbbells can take up half a garage floor: pairs of 15s, 20s,
+          25s, 30s, and 35s scattered everywhere. Adjustable dumbbells replace that entire rack with
+          a single pair on a small stand.
         </p>
 
         <p>
@@ -189,8 +188,8 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         </p>
 
         <p>
-          I have tested five different options across a range of price points, from a budget
-          neoprene starter set to premium adjustables. Here is what is actually worth buying.
+          This guide compares five options across a range of price points, from a budget neoprene
+          starter set to premium adjustables.
         </p>
 
         {/* Toolkit Box */}
@@ -273,7 +272,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         </div>
 
         {/* What to Look For */}
-        <h2 className="text-2xl font-bold mt-8 mb-4">What I looked for when testing</h2>
+        <h2 className="text-2xl font-bold mt-8 mb-4">What to look for</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
           <ul className="list-disc list-outside pl-5 space-y-2">
@@ -290,8 +289,8 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
               and supersets become a hassle.
             </li>
             <li>
-              <strong>Build quality:</strong> Plastic parts wear out. Metal parts last. I checked
-              for plate rattle, handle comfort, and how well the locking mechanism holds up.
+              <strong>Build quality:</strong> Plastic parts wear out. Metal parts last. Check for
+              plate rattle, handle comfort, and a solid locking mechanism.
             </li>
             <li>
               <strong>Size at lower weights:</strong> Some adjustable dumbbells are the same
@@ -321,11 +320,10 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           </div>
 
           <p className="mb-4">
-            The SelectTech 552 is the most popular adjustable dumbbell on the market, and after
-            using them for over a year I understand why. You turn a dial on each end of the handle,
-            and the internal mechanism picks up or leaves behind the weight plates you need. The
-            whole process takes about two seconds. Going from a set of heavy rows straight into
-            light lateral raises requires zero interruption.
+            The SelectTech 552 is the most popular adjustable dumbbell on the market. You turn a
+            dial on each end of the handle, and the internal mechanism picks up or leaves behind the
+            weight plates you need. The whole process takes about two seconds. Going from a set of
+            heavy rows straight into light lateral raises requires zero interruption.
           </p>
 
           <p className="mb-4">
@@ -405,12 +403,11 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           </div>
 
           <p className="mb-4">
-            I was skeptical of the PowerBlock design at first. It looks like a stack of nested metal
-            rectangles, and it does not resemble a traditional dumbbell at all. But after training
-            with them for several weeks, I came around. The steel construction is noticeably more
-            solid than the Bowflex. There are no plastic parts in the weight selection mechanism.
-            And the block design means the weight is distributed close to your hand, which actually
-            feels more natural during curls and presses than a long-bar design.
+            The PowerBlock design looks odd at first: a stack of nested metal rectangles that does
+            not resemble a traditional dumbbell at all. The steel construction is more solid than
+            the Bowflex, with no plastic parts in the weight selection mechanism. The block design
+            also keeps the weight close to your hand, which can feel more natural during curls and
+            presses than a long-bar design.
           </p>
 
           <p className="mb-4">
@@ -418,7 +415,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
             You can buy Stage 2 and Stage 3 kits that push the weight up to 70 lbs and then 90 lbs.
             That kind of growth potential means you will not outgrow these even if you get seriously
             strong. You change weight by pulling a magnetic pin and reinserting it at the desired
-            setting. It is not as fast as the Bowflex dial, but it takes maybe four seconds.
+            setting. It is not as fast as the Bowflex dial, but it only takes a few seconds.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -578,18 +575,17 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           <p className="mb-4">
             Here is the honest truth about the FLYBIRD: it does about 80% of what the Bowflex does
             for less than half the price. The set covers 5 to 25 lbs per hand across five weight
-            options, and you change settings by turning the handle. The adjustment is quick, maybe
-            three seconds. The anti-slip metal handle feels secure, and the overall build quality is
-            better than I expected for a budget pair.
+            options, and you change settings by turning the handle. The adjustment is quick, and the
+            anti-slip metal handle gives a secure grip.
           </p>
 
           <p className="mb-4">
             The obvious limitation is the 25-lb max. That is enough for beginners and will cover
             lateral raises, front raises, curls, and tricep work for most people. But you will
-            outgrow it for presses and rows relatively quickly if you train consistently. I think of
-            these as a great entry point, not a forever purchase. If you are testing whether you
-            actually enjoy dumbbell training at home before spending on a premium set, the FLYBIRD
-            makes a lot of sense.
+            outgrow it for presses and rows relatively quickly if you train consistently. Treat
+            these as an entry point, not a forever purchase. If you are testing whether you actually
+            enjoy dumbbell training at home before spending on a premium set, the FLYBIRD makes a
+            lot of sense.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -662,10 +658,10 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           </div>
 
           <p className="mb-4">
-            This is not an adjustable dumbbell. I am including it because sometimes the right answer
-            is the simplest one. If you have never lifted a weight in your life, spending premium
-            money on a Bowflex before you know whether you will stick with it is a gamble. The
-            Amazon Basics neoprene set gives you three pairs of color-coded dumbbells on a small
+            This is not an adjustable dumbbell. It is on this list because sometimes the right
+            answer is the simplest one. If you have never lifted a weight in your life, spending
+            premium money on a Bowflex before you know whether you will stick with it is a gamble.
+            The Amazon Basics neoprene set gives you three pairs of color-coded dumbbells on a small
             stand, and you can start building the habit at a budget price.
           </p>
 
@@ -674,8 +670,8 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
             weights easy to grip. You get pairs in 2, 3, and 5 lbs (or similar light combos
             depending on the set you choose). Obviously this is not for serious strength training.
             But for someone doing their first dumbbell workout, following along with a YouTube
-            video, or adding light resistance to cardio sessions, these work fine. I recommend them
-            as a stepping stone. Use these for a month, decide you like training, then upgrade.
+            video, or adding light resistance to cardio sessions, these work fine. Treat them as a
+            stepping stone. Use these for a month, decide you like training, then upgrade.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -838,9 +834,8 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best for most people:</strong> The <strong>Bowflex SelectTech 552</strong> hits
-            the sweet spot of weight range, increment precision, and adjustment speed. It is the
-            pair I recommend most often because it works for beginners through intermediate lifters
-            without compromise.
+            the sweet spot of weight range, increment precision, and adjustment speed. It works for
+            beginners through intermediate lifters without compromise.
           </li>
           <li>
             <strong>Best for long-term growth:</strong> The <strong>PowerBlock Elite EXP</strong>{' '}

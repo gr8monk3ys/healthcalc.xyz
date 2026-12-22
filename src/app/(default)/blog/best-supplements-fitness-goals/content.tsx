@@ -294,9 +294,9 @@ const BestSupplementsFitnessGoalsPageContent = (
         <p>
           In this guide, we review six supplements that cover the most common fitness needs: protein
           for muscle recovery, creatine for strength, a multivitamin for micronutrient gaps,
-          omega-3s for joint and heart health, and a pre-workout for training performance. Every
-          product below was selected based on third-party testing, ingredient transparency, value
-          for money, and thousands of verified user reviews.
+          omega-3s for joint and heart health, and a pre-workout for training performance. What
+          matters most when comparing them is third-party testing, ingredient transparency, and
+          value for money.
         </p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">What to Look for in Fitness Supplements</h2>
@@ -844,41 +844,35 @@ const BestSupplementsFitnessGoalsPageContent = (
           </table>
         </div>
 
-        {/* How We Chose */}
-        <h2 className="text-2xl font-bold mt-8 mb-4">How We Chose These Supplements</h2>
+        {/* What to look for */}
+        <h2 className="text-2xl font-bold mt-8 mb-4">How to Judge a Supplement</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">
-            Our selection process prioritized evidence-based effectiveness and ingredient
-            transparency:
+            Put evidence-based effectiveness and ingredient transparency first:
           </p>
           <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Scientific Evidence:</strong> Every supplement category (protein, creatine,
-              omega-3, etc.) is backed by robust peer-reviewed research. We did not include any
-              trendy or unproven ingredients.
+              omega-3, etc.) is backed by robust peer-reviewed research. Skip trendy or unproven
+              ingredients.
             </li>
             <li>
-              <strong>Third-Party Verification:</strong> We gave preference to products with NSF
-              Certified for Sport, Informed Sport, or equivalent third-party testing to verify label
-              accuracy and purity.
+              <strong>Third-Party Verification:</strong> Look for products with NSF Certified for
+              Sport, Informed Sport, or equivalent third-party testing to verify label accuracy and
+              purity.
             </li>
             <li>
-              <strong>Ingredient Transparency:</strong> Products with fully disclosed labels and
-              clinically effective dosages were ranked higher. Proprietary blends were penalized.
+              <strong>Ingredient Transparency:</strong> Favor products with fully disclosed labels
+              and clinically effective dosages. Avoid proprietary blends.
+            </li>
+
+            <li>
+              <strong>Value for Money:</strong> Compare cost per serving against quality. The best
+              supplements are not always the cheapest or the most expensive.
             </li>
             <li>
-              <strong>User Reviews:</strong> We analyzed thousands of verified purchase reviews
-              across Amazon and other retailers, focusing on taste, mixability, effectiveness, and
-              side effects.
-            </li>
-            <li>
-              <strong>Value for Money:</strong> We calculated cost per serving and compared it
-              against quality. The best supplements are not always the cheapest or the most
-              expensive.
-            </li>
-            <li>
-              <strong>Brand Reputation:</strong> We considered each brand’s track record, history of
+              <strong>Brand Reputation:</strong> Consider each brand’s track record, history of
               recalls, manufacturing practices (GMP certified), and responsiveness to quality
               issues.
             </li>

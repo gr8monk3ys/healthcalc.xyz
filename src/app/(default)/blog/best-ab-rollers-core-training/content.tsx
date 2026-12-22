@@ -179,10 +179,9 @@ const BestAbRollersPageContent = (
         </div>
 
         <p>
-          I’m going to be honest here. The ab roller intimidated me for years. It looked simple, but
-          the first time I tried one, I face-planted after three reps. Turns out that’s normal. The
-          ab roller is one of the most effective core training tools you can own, but it’s also
-          brutally humbling.
+          The ab roller looks simple, but most beginners struggle through their first few reps. It’s
+          one of the most effective core training tools you can own, and it’s also brutally
+          humbling.
         </p>
 
         <p>
@@ -266,9 +265,9 @@ const BestAbRollersPageContent = (
           </div>
 
           <p className="mb-4">
-            The Ab Carver Pro is the only roller I recommend for beginners. The wider wheel and
-            built-in resistance spring give you better stability and control, which means you can
-            focus on form instead of just trying not to collapse.
+            The Ab Carver Pro is the one to buy if you’re a beginner. The wider wheel and built-in
+            resistance spring give you better stability and control, which means you can focus on
+            form instead of just trying not to collapse.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -290,9 +289,8 @@ const BestAbRollersPageContent = (
           </p>
 
           <p className="mt-2">
-            I’ve used cheaper ab rollers that twist sideways mid-rep. The Ab Carver Pro’s wide wheel
-            tracks perfectly straight every time. After 6 months of regular use, mine still rolls
-            smoothly with zero wobble.
+            Cheaper, narrower ab rollers can twist sideways mid-rep. The Ab Carver Pro’s wide wheel
+            is built to track straight.
           </p>
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
@@ -333,8 +331,8 @@ const BestAbRollersPageContent = (
           <p className="mb-4">
             For a budget price, the Vinsguir delivers everything you need without the fancy
             features. Dual wheels provide decent stability, the handles are comfortable enough, and
-            it comes with a knee pad. This is what I recommend when someone wants to try ab rolling
-            without spending much.
+            it comes with a knee pad. It’s a good choice if you want to try ab rolling without
+            spending much.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -356,8 +354,7 @@ const BestAbRollersPageContent = (
 
           <p className="mt-2">
             The dual wheels help with stability, though you’ll still wobble more than with the Ab
-            Carver Pro’s wide single wheel. But at this price, I’m not complaining. I bought one for
-            my garage gym and it’s held up fine for a year.
+            Carver Pro’s wide single wheel. At this price, that’s a fair trade.
           </p>
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
@@ -414,9 +411,8 @@ const BestAbRollersPageContent = (
           <h4 className="font-semibold mt-4 mb-2">Who needs this:</h4>
           <p>
             Anyone with previous wrist injuries, carpal tunnel issues, or just weak wrists will
-            appreciate the elbow support. I have friends who gave up on traditional ab rollers
-            because their wrists gave out before their abs. The FLYBIRD solved that problem
-            completely.
+            appreciate the elbow support. With a traditional roller, weak wrists can give out before
+            your abs do. The elbow pads take that load instead.
           </p>
 
           <p className="mt-2">
@@ -486,9 +482,9 @@ const BestAbRollersPageContent = (
           </p>
 
           <p className="mt-2">
-            I wouldn’t say the build quality is better than other budget options, but at this price
-            point, you’re getting everything you need to start training. The knee pad is noticeably
-            thicker than most, which matters if you’re doing rollouts on hardwood floors.
+            Don’t expect better build quality than other budget options, but at this price point,
+            you’re getting everything you need to start training. The knee pad is 15mm thick, which
+            matters if you’re doing rollouts on hardwood floors.
           </p>
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
@@ -544,17 +540,15 @@ const BestAbRollersPageContent = (
 
           <h4 className="font-semibold mt-4 mb-2">The portability angle:</h4>
           <p>
-            I travel for work a lot, and hotel gyms are usually terrible. The N1Fit lives in my
-            carry-on. Takes up less space than a pair of shoes, and I can get a solid core workout
-            in any hotel room. The handles twist off in seconds, and everything fits in the included
-            carry bag.
+            Hotel gyms are often terrible, and the N1Fit gives you a solid core workout in any hotel
+            room. It fits in a carry-on and takes up less space than a pair of shoes. The handles
+            twist off, and everything fits in the included carry bag.
           </p>
 
           <p className="mt-2">
             The single-wheel design is less stable than dual wheels, so you’ll need decent core
-            strength to keep it tracking straight. I wouldn’t recommend this as your first ab roller
-            unless you’re already fairly strong. But for experienced users who need portability,
-            it’s perfect.
+            strength to keep it tracking straight. This isn’t a good first ab roller unless you’re
+            already fairly strong. But for experienced users who need portability, it’s perfect.
           </p>
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
@@ -583,8 +577,8 @@ const BestAbRollersPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <p>
-            Here’s the progression I followed, and what I recommend to anyone starting out. Don’t
-            rush these phases. Bad form on ab rollouts can wreck your lower back.
+            Here’s a sensible progression if you’re starting out. Don’t rush these phases. Bad form
+            on ab rollouts can wreck your lower back.
           </p>
 
           <h3 className="font-semibold mt-4 mb-2">Phase 1: Wall Rollouts (Weeks 1-2)</h3>

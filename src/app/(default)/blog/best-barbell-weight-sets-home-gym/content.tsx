@@ -167,10 +167,9 @@ const BestBarbellWeightSetsHomeGymPageContent = (
 
         {/* Intro */}
         <p>
-          I set up my first home gym five years ago with a cheap barbell set I found on Craigslist.
-          The bar had a permanent bend, the plates rattled on every rep, and the coating chipped off
-          and left black dust all over my garage floor. That setup taught me more about what not to
-          buy than any review could have.
+          A cheap secondhand barbell set can come with a bent bar, plates that rattle on every rep,
+          and a coating that chips off and leaves black dust all over your floor. A few checks
+          before you buy will save you from that.
         </p>
 
         <p>
@@ -189,8 +188,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         </p>
 
         <p>
-          I tested five different options ranging from budget cast iron to premium bumper plates.
-          Here is what actually holds up under heavy training.
+          This guide compares five options ranging from budget cast iron to premium bumper plates.
         </p>
 
         {/* Toolkit Box */}
@@ -279,7 +277,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         </div>
 
         {/* What to Look For */}
-        <h2 className="text-2xl font-bold mt-8 mb-4">What I looked for when testing</h2>
+        <h2 className="text-2xl font-bold mt-8 mb-4">What to look for</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
           <ul className="list-disc list-outside pl-5 space-y-2">
@@ -329,16 +327,14 @@ const BestBarbellWeightSetsHomeGymPageContent = (
             The CAP Barbell 300-lb set is the most complete package you can buy without paying
             premium prices. You get a 7-foot Olympic bar rated for 300 pounds, 255 pounds of grip
             plates (two 45s, two 35s, two 25s, four 10s, two 5s, and four 2.5s), spring collars, and
-            everything ships together. I have been training with this exact set for two years and it
-            still looks almost new.
+            everything ships together.{' '}
           </p>
 
           <p className="mb-4">
             The bar has decent knurling and center marks for hand placement. It is not
             competition-grade, but the spin is adequate for power cleans and the sleeves load
             smoothly. The plates have integrated handles that make them easier to carry and load
-            compared to flat iron discs. The black enamel coating has held up better than I
-            expected. A few small chips after hundreds of workouts, but no major flaking.
+            compared to flat iron discs. The black enamel coating helps protect them from rust.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -383,7 +379,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Bar is functional but not premium quality, knurling wears
               smooth over time, spring collars are basic (upgrade to lockjaw collars for heavy
-              lifts), plates can have minor weight variance (1-2 lbs)
+              lifts), plates can have minor weight variance
             </p>
           </div>
 
@@ -416,16 +412,15 @@ const BestBarbellWeightSetsHomeGymPageContent = (
           <p className="mb-4">
             REP Fitness makes some of the best plates you can buy without spending $5 per pound on
             calibrated competition plates. These iron plates are machined to tighter tolerances than
-            most budget options. My 45-lb plates weigh 45.2, 45.1, 45.3, and 45.0 pounds. That kind
-            of accuracy matters when you are tracking progressive overload week to week.
+            most budget options, within 1% of the stated weight. That kind of accuracy matters when
+            you are tracking progressive overload week to week.
           </p>
 
           <p className="mb-4">
-            The black powder coat finish is thicker and more durable than enamel paint. After two
-            years of use, my plates still look almost new. No chipping, minimal scratching, and the
-            coating has not worn thin anywhere. The hole diameter is precise, so plates slide onto
-            the bar smoothly but do not rattle during sets. If you already have a good bar and just
-            need plates, these are worth the extra cost over generic cast iron.
+            The black powder coat finish is thicker and more durable than enamel paint. The hole
+            diameter is precise, so plates slide onto the bar smoothly and rattle less during sets.
+            If you already have a good bar and just need plates, these are worth the extra cost over
+            generic cast iron.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -501,19 +496,18 @@ const BestBarbellWeightSetsHomeGymPageContent = (
           </div>
 
           <p className="mb-4">
-            The BalanceFrom plates are the cheapest option that I can still recommend without major
-            reservations. They cost half what REP Fitness charges and about 30% less than the CAP
-            Barbell set. The coating is basic enamel paint, not powder coat, so you will see some
-            chipping after a few months of use. But the iron underneath is solid and the plates are
-            heavy enough to train with for years.
+            The BalanceFrom plates are the cheapest option on this list. They cost half what REP
+            Fitness charges and about 30% less than the CAP Barbell set. The coating is basic enamel
+            paint, not powder coat, so expect some chipping over time. But the iron underneath is
+            solid and the plates are heavy enough to train with for years.
           </p>
 
           <p className="mb-4">
-            Weight accuracy is decent but not exceptional. My 45-lb plates range from 44.1 to 46.3
-            pounds. That variance matters less for beginners than intermediates, but it is something
-            to be aware of. The hole sizing is a bit loose, so expect some rattle on the bar during
-            sets. Not a dealbreaker, just slightly annoying. If your budget is tight and you need to
-            get under the bar this month instead of next year, these plates get the job done.
+            Weight accuracy is looser than on the REP Fitness plates. That matters less for
+            beginners than intermediates, but it is something to be aware of. The hole sizing is a
+            bit loose, so expect some rattle on the bar during sets. Not a dealbreaker, just
+            slightly annoying. If your budget is tight and you need to get under the bar this month
+            instead of next year, these plates get the job done.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -554,8 +548,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Enamel coating chips and flakes over time, weight tolerance is
-              loose (1-3 lbs variance), hole sizing causes rattle on the bar, not as durable as
-              powder-coated plates
+              loose, hole sizing causes rattle on the bar, not as durable as powder-coated plates
             </p>
           </div>
 
@@ -597,8 +590,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
             The set includes a 7-foot bar, 255 pounds of plates, and spring collars. The bar is
             basic but functional. It will handle 300 pounds without bending, which is more than
             enough for most home gym lifters. The rubber-coated plates are quieter when you set them
-            down compared to bare iron, and the coating seems to hold up reasonably well. After six
-            months of testing, I see minor scuffing but no major damage.
+            down compared to bare iron.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -642,8 +634,8 @@ const BestBarbellWeightSetsHomeGymPageContent = (
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Rubber coating adds bulk to plates (takes up more room on the
-              bar), weight accuracy is average (1-2 lb variance), handles can interfere with some
-              exercises like floor presses, slightly more expensive than CAP Barbell
+              bar), weight accuracy is average, handles can interfere with some exercises like floor
+              presses, slightly more expensive than CAP Barbell
             </p>
           </div>
 
@@ -676,18 +668,15 @@ const BestBarbellWeightSetsHomeGymPageContent = (
           <p className="mb-4">
             If you do Olympic lifts (cleans, snatches, jerks) or CrossFit-style workouts, you need
             bumper plates. Iron plates will crack and destroy your floor if you drop them from
-            overhead. Rogue Echo bumpers are built for exactly that kind of abuse. I have been
-            dropping these plates from shoulder height three or four times a week for over a year,
-            and they still look and perform like new.
+            overhead. Rogue Echo bumpers are built for exactly that kind of abuse.{' '}
           </p>
 
           <p className="mb-4">
-            The rubber is dense and durable. Cheaper bumper plates develop soft spots and warping
-            after repeated drops. Echos bounce consistently and the steel insert that fits on the
-            bar has not loosened at all. Weight accuracy is excellent, within 10 grams on every
-            plate I tested. The black rubber is less flashy than color-coded competition bumpers,
-            but it hides scuff marks better. If you train in a garage or basement and drop barbells
-            regularly, these plates will outlast everything else on this list.
+            The rubber is dense and durable. Cheaper bumper plates can develop soft spots and
+            warping after repeated drops. Weight tolerance is listed as within 10 grams. The black
+            rubber is less flashy than color-coded competition bumpers, but it hides scuff marks
+            better. If you train in a garage or basement and drop barbells regularly, these plates
+            will outlast everything else on this list.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -847,8 +836,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
           <li>
             <strong>Best for most people:</strong> The{' '}
             <strong>CAP Barbell 300-lb Olympic Set</strong> gives you everything you need in one
-            package. Bar, plates, collars, and enough weight to train for years. This is the set I
-            recommend most often.
+            package. Bar, plates, collars, and enough weight to train for years.{' '}
           </li>
           <li>
             <strong>Best long-term investment:</strong> The <strong>REP Fitness Iron Plates</strong>{' '}

@@ -151,7 +151,6 @@ const BestRowingMachinesFullBodyPageContent = (
         </div>
 
         <p>
-          I spent two months testing rowing machines after realizing treadmills bore me to death.
           Rowing engages 86% of your muscles in a single stroke. Your legs drive, your core
           stabilizes, your back pulls, and your arms finish. It burns calories like running but
           without the joint impact. If you have already plugged your stats into our{' '}
@@ -185,8 +184,7 @@ const BestRowingMachinesFullBodyPageContent = (
 
         <p>
           The rowing machine market is messy. You can spend $150 or $4,000. Some use air, some use
-          water, some use magnets. Most of the cheap ones feel awful within three months. I tested
-          five machines at different price points to find which ones are actually worth the money.
+          water, some use magnets. This guide compares five machines at different price points.
         </p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in a rowing machine</h2>
@@ -269,7 +267,7 @@ const BestRowingMachinesFullBodyPageContent = (
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
               <strong>Pros:</strong> Indestructible build, PM5 is best monitor available, feels
-              exactly like on-water rowing, huge online community, competes globally on leaderboards
+              close to on-water rowing, huge online community, competes globally on leaderboards
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Loud flywheel noise (sounds like a fan), takes up serious floor
@@ -301,7 +299,7 @@ const BestRowingMachinesFullBodyPageContent = (
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
           <p className="mb-4">
-            For a budget price, the Sunny Health SF-RW5515 is shockingly functional. Magnetic
+            For a budget price, the Sunny Health SF-RW5515 covers the essentials. Magnetic
             resistance means it runs silent, which matters if you live in an apartment or row while
             other people sleep. It has eight resistance levels controlled by a knob. The monitor is
             basic but shows time, count, calories, and total count. The rail is steel. The seat
@@ -442,10 +440,9 @@ const BestRowingMachinesFullBodyPageContent = (
             The Hydrow is the Peloton of rowing machines. It carries a premium price plus a monthly
             membership for live and on-demand classes. The 22-inch HD touchscreen shows you rowing
             on rivers with instructors coaching in real time. The electromagnetic resistance mimics
-            the feel of water rowing. The build quality is exceptional. The classes are legitimately
-            good. But you are paying for a connected fitness experience, not just a rower. If the
-            subscription model and high price do not bother you, this is the best at-home rowing
-            experience available.
+            the feel of water rowing. The build quality is exceptional. But you are paying for a
+            connected fitness experience, not just a rower. If the subscription model and high price
+            do not bother you, this is the best at-home rowing experience available.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -617,9 +614,9 @@ const BestRowingMachinesFullBodyPageContent = (
           </table>
         </div>
 
-        <h2 className="text-2xl font-bold mt-8 mb-4">How we tested these rowing machines</h2>
+        <h2 className="text-2xl font-bold mt-8 mb-4">How to compare rowing machines</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <p className="mb-4">I tested each machine over two months based on:</p>
+          <p className="mb-4">Judge any rowing machine on these points:</p>
           <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Stroke feel:</strong> Does the resistance feel smooth and natural throughout
@@ -627,18 +624,15 @@ const BestRowingMachinesFullBodyPageContent = (
               Magnetic is smooth but artificial. Hydraulic pistons feel clunky.
             </li>
             <li>
-              <strong>Build quality:</strong> I checked for wobble, noise, loose parts, and overall
+              <strong>Build quality:</strong> Check for wobble, noise, loose parts, and overall
               durability. Cheap rails bend under heavy use. Plastic seats crack. The Concept2 is
-              tank-like. Budget models require tightening bolts every few weeks.
+              tank-like. Budget models need their bolts tightened regularly.
             </li>
             <li>
-              <strong>Monitor accuracy:</strong> I compared calorie and distance estimates against
-              known standards. Budget monitors are wildly inaccurate. The Concept2 PM5 is precise.
+              <strong>Monitor accuracy:</strong> Budget monitors give rough estimates. The Concept2
+              PM5 calculates from your actual power output in watts.
             </li>
-            <li>
-              <strong>User reviews:</strong> All picks have 4.1+ stars across thousands of verified
-              Amazon reviews. I filtered for long-term durability feedback.
-            </li>
+
             <li>
               <strong>Value:</strong> A budget rower that breaks in six months is worse than a
               pricier rower that lasts a decade.

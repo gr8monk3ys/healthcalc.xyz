@@ -134,12 +134,8 @@ const BestMassageGunsRecoveryPageContent = (
         </div>
 
         <p>
-          I ignored massage guns for two years because they seemed overpriced and overhyped. Then I
-          borrowed a friend’s Hypervolt after a hard leg day and spent 15 minutes on my quads and IT
-          bands. The next morning I woke up sore, but not the kind of sore where you walk down
-          stairs sideways. The kind where you can still train. That is the point of percussion
-          massage. It will not eliminate soreness, but it reduces the severity and shortens the
-          recovery window. Use our{' '}
+          Massage guns can look overpriced and overhyped. Percussion massage will not eliminate
+          soreness, but it reduces the severity and shortens the recovery window. Use our{' '}
           <Link href="/body-fat-burn" className="text-accent hover:underline">
             Body Fat Burn Calculator
           </Link>{' '}
@@ -214,8 +210,7 @@ const BestMassageGunsRecoveryPageContent = (
           <p>
             The key metrics are amplitude (how deep the head travels), stall force (how much
             pressure before it stops), and battery life. Cheap massage guns stall out when you apply
-            pressure, which makes them useless for deep tissue work. The guns below all handle
-            real-world use without stalling.
+            pressure, which makes them useless for deep tissue work.{' '}
           </p>
         </div>
 

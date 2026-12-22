@@ -142,12 +142,9 @@ const BestTreadmillsHomeWeightLossPageContent = (
         </div>
 
         <p>
-          I bought a treadmill in 2023 that lasted six months before the belt started slipping and
-          the console died. Turns out a $600 treadmill from a brand I had never heard of was not the
-          bargain I thought it was. Treadmills are not cheap, but a good one will last ten years if
-          you maintain it. A bad one will become an expensive coat rack. The difference between
-          those two outcomes is knowing what actually matters in a treadmill motor, belt, and frame.
-          Use our{' '}
+          Treadmills are not cheap, but a good one will last ten years if you maintain it. A bad one
+          will become an expensive coat rack. The difference between those two outcomes is knowing
+          what actually matters in a treadmill motor, belt, and frame. Use our{' '}
           <Link href="/body-fat-burn" className="text-accent hover:underline">
             Body Fat Burn Calculator
           </Link>{' '}
@@ -227,11 +224,8 @@ const BestTreadmillsHomeWeightLossPageContent = (
             you run.
           </p>
           <p className="mb-4">
-            I lost 30 pounds in 2024 by walking on my treadmill every morning before work. Not
-            running. Walking. 30 minutes at 3.5 mph while watching YouTube. That was it. Some days I
-            felt energized and ran for 10 minutes. Most days I walked. The treadmill made it easy
-            enough that I actually did it, which matters more than any fitness metric. If you are
-            creating a{' '}
+            You do not have to run. A 30-minute walk at 3.5 mph while watching YouTube counts, and a
+            habit you keep matters more than any fitness metric. If you are creating a{' '}
             <Link href="/calorie-deficit" className="text-accent hover:underline">
               calorie deficit
             </Link>{' '}
@@ -241,8 +235,8 @@ const BestTreadmillsHomeWeightLossPageContent = (
           <p>
             The treadmills below range from budget to premium. That is a big spread, but each one
             serves a different need. If you are walking for weight loss, you do not need the most
-            expensive model. If you are training for a marathon, the cheapest model will break. I
-            will tell you what each treadmill does well and who should buy it.
+            expensive model. If you are training for a marathon, the cheapest model will break. This
+            guide covers what each treadmill does well and who should buy it.
           </p>
         </div>
 
@@ -274,7 +268,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
             </li>
             <li>
               <strong>Subscription requirements:</strong> Some treadmills lock features behind
-              monthly subscriptions. I avoid these unless the base functionality is still strong.
+              monthly subscriptions. Avoid these unless the base functionality is still strong.
             </li>
           </ul>
         </div>
@@ -292,13 +286,12 @@ const BestTreadmillsHomeWeightLossPageContent = (
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
           <p className="mb-4">
-            The Commercial 1750 is the treadmill I own and the one I recommend to anyone who can
-            afford it. The 3.75 CHP motor handles running without straining. The 22″ x 60″ belt is
-            wide enough that I never feel like I am going to step off the side. The incline goes up
-            to 15% and declines to -3%, which lets you simulate real outdoor running conditions. The
-            14″ touchscreen is bright and responsive. iFit integration is optional (it requires a
-            subscription), but the treadmill works fine without it. Manual mode gives you full
-            control over speed and incline.
+            The Commercial 1750 is the one to buy if you can afford it. The 3.75 CHP motor handles
+            running without straining. The 22″ x 60″ belt gives you plenty of room to run without
+            drifting off the side. The incline goes up to 15% and declines to -3%, which lets you
+            simulate real outdoor running conditions. The 14″ touchscreen is bright and responsive.
+            iFit integration is optional (it requires a subscription), but the treadmill works fine
+            without it. Manual mode gives you full control over speed and incline.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -352,13 +345,12 @@ const BestTreadmillsHomeWeightLossPageContent = (
           </div>
           <p className="mb-4">
             Sole builds treadmills for hotels and physical therapy clinics. The F80 is their
-            residential model, but it feels like commercial equipment. The 3.5 CHP motor runs
-            quietly and does not overheat. The frame is welded steel, not bolted plastic like
-            cheaper treadmills. The deck uses a wax-lubrication system that reduces friction and
-            extends belt life. No touchscreen, no apps, no subscription. Just a simple LCD that
-            shows speed, distance, and calories. I like this approach because there is less to
-            break. The warranty backs it up: lifetime frame, lifetime motor, lifetime deck, 3 years
-            parts.
+            residential model, but it is built like commercial equipment. The 3.5 CHP motor runs
+            quietly. The frame is welded steel, not bolted plastic like cheaper treadmills. The deck
+            uses a wax-lubrication system that reduces friction and extends belt life. No
+            touchscreen, no apps, no subscription. Just a simple LCD that shows speed, distance, and
+            calories. The upside is that there is less to break. The warranty backs it up: lifetime
+            frame, lifetime motor, lifetime deck, 3 years parts.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -372,9 +364,9 @@ const BestTreadmillsHomeWeightLossPageContent = (
           </ul>
           <h4 className="font-semibold mt-4 mb-2">Who it is best for:</h4>
           <p>
-            People who want a treadmill that will last 15 years without repairs. The lack of a
-            touchscreen is a feature, not a bug. No software means no obsolescence. Great for
-            walkers and runners who do not care about streaming classes.
+            People who want a treadmill that is built to last. The lack of a touchscreen is a
+            feature, not a bug. No software means no obsolescence. Great for walkers and runners who
+            do not care about streaming classes.
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
@@ -412,12 +404,12 @@ const BestTreadmillsHomeWeightLossPageContent = (
           </div>
           <p className="mb-4">
             ProForm is owned by the same company as NordicTrack, so the Pro 2000 shares some DNA
-            with the Commercial 1750 at a lower price. The 3.5 CHP motor is quieter than you would
-            expect at this price point. The belt is 20″ x 60″, which is narrower than the
-            NordicTrack but still comfortable for most runners. The incline goes up to 15% and
-            declines to -3%, which is rare in this price range. The 10″ touchscreen is smaller and
-            less responsive than the NordicTrack, but it works. iFit is optional. The treadmill
-            functions perfectly in manual mode without a subscription.
+            with the Commercial 1750 at a lower price. The 3.5 CHP motor is strong enough for
+            running. The belt is 20″ x 60″, which is narrower than the NordicTrack but still
+            comfortable for most runners. The incline goes up to 15% and declines to -3%, which is
+            rare in this price range. The 10″ touchscreen is smaller than the one on the
+            NordicTrack. iFit is optional. The treadmill functions perfectly in manual mode without
+            a subscription.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -470,13 +462,13 @@ const BestTreadmillsHomeWeightLossPageContent = (
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
           <p className="mb-4">
-            The 7.0 AT is what I recommend to friends who want a treadmill for walking and
-            occasional jogging but do not want to pay premium prices. The 3.0 CHP motor is adequate
-            for speeds up to 10 mph. The 20″ x 60″ belt is standard size. The incline goes to 15%
-            but there is no decline. The console is basic: backlit LCD with speed, time, distance,
-            and calories. No touchscreen, no apps, no Bluetooth. That simplicity keeps the price
-            down and reduces long-term maintenance. Horizon offers a lifetime frame warranty and a
-            10-year motor warranty, which tells me they trust the build quality.
+            The 7.0 AT is the pick if you want a treadmill for walking and occasional jogging but do
+            not want to pay premium prices. The 3.0 CHP motor is adequate for speeds up to 10 mph.
+            The 20″ x 60″ belt is standard size. The incline goes to 15% but there is no decline.
+            The console is basic: backlit LCD with speed, time, distance, and calories. No
+            touchscreen, no apps, no Bluetooth. That simplicity keeps the price down and reduces
+            long-term maintenance. Horizon offers a lifetime frame warranty and a 10-year motor
+            warranty, which is a good sign for build quality.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -644,12 +636,10 @@ const BestTreadmillsHomeWeightLossPageContent = (
             to compare calorie burn at different speeds and inclines.
           </p>
           <p className="mb-4">
-            I started with walking because my knees hurt when I ran. After three months of daily
-            walking, I gradually added short running intervals. Now I can run 5 miles comfortably.
-            But I still walk most days because it is easier to stay consistent. Walking on a 10-15%
-            incline burns nearly as many calories as jogging on flat ground, with less joint stress.
-            All of the treadmills on this list (except the budget Sunny Health model) have powered
-            incline adjustment.
+            If your knees hurt when you run, start with daily walking and add short running
+            intervals gradually. Walking on a 10-15% incline burns nearly as many calories as
+            jogging on flat ground, with less joint stress. All of the treadmills on this list
+            (except the budget Sunny Health model) have powered incline adjustment.
           </p>
           <p>
             If you are tracking your{' '}
@@ -701,7 +691,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
             more than flat walking, which builds muscle and increases your resting metabolism.
           </p>
           <p>
-            I do incline intervals: 5 minutes at 0%, 5 minutes at 10%, repeat for 30 minutes. It is
+            Try incline intervals: 5 minutes at 0%, 5 minutes at 10%, repeat for 30 minutes. It is
             harder than flat walking but easier than running, and it burns more calories than either
             one alone. If you are starting out, begin with 2-3% incline and work your way up. Track
             your progress with our{' '}
