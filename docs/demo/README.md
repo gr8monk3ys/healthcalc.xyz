@@ -20,3 +20,5 @@ The video loads only when played (`preload="none"`), with a poster image.
 
 `before-units.jpg` / `after-units.jpg`: the header switch set to Imperial on
 `/tdee`. Before, the fields stayed in cm and kg; after, they follow the switch.
+`before-units.jpg` was taken before the printed-label redesign (#166), so it
+shows the old look; the video and the other pictures show the current design.
