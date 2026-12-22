@@ -773,8 +773,10 @@ html[data-units='imperial'] .unit-toggle-option[data-unit='imperial'] {
   border-bottom: 4px solid var(--ink);
 }
 
+/* The band stops short of the line box: set solid it paints over the commas
+   and descenders of the line above. */
 .text-gradient {
-  background: var(--mark);
+  background: linear-gradient(transparent 16%, var(--mark) 16% 90%, transparent 90%);
   color: var(--on-mark);
   padding: 0 0.12em;
   box-decoration-break: clone;
