@@ -60,11 +60,11 @@ export default function HealthDashboard(): React.JSX.Element {
   const { summaries, chartTypes } = useDashboardData(savedResults);
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-14">
       <h2 className="sr-only">Health Overview</h2>
       {/* Metric Cards */}
       {summaries.length > 0 && (
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-6 sm:grid-cols-3 lg:grid-cols-4">
           {summaries.map(s => {
             const metric = CALCULATOR_METRICS[s.slug];
             if (!metric) return null;
@@ -84,7 +84,7 @@ export default function HealthDashboard(): React.JSX.Element {
 
       {/* Trend Charts */}
       {chartTypes.length > 0 && (
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
           {chartTypes.map(slug => {
             const metric = CALCULATOR_METRICS[slug];
             if (!metric) return null;

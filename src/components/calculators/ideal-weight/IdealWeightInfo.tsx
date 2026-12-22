@@ -9,7 +9,7 @@ export default function IdealWeightInfo() {
         population averages, not personalized medical guidance. Use these numbers as a starting
         point and consider body composition, fitness level, and health goals.
       </p>
-      <ul className="list-disc list-inside text-gray-600 space-y-2">
+      <ul className="list-disc list-outside pl-5 text-gray-600 space-y-2">
         <li>Formulas are most accurate for adults of average frame size.</li>
         <li>Athletes may have higher lean mass than formulas suggest.</li>
         <li>Use with other metrics like BMI and body fat percentage.</li>

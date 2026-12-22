@@ -312,128 +312,128 @@ function renderIntermittentFastingCalculatorView({
       }}
       showResultsCapture={showResult}
     >
-      <div className="space-y-8">
-        <div className="neumorph-card p-6 md:p-8">
+      <>
+        <div className="md:col-span-1">
           <CalculatorForm
             fields={formFields}
             onSubmit={handleSubmit}
             onReset={onReset}
             title="Calculate My IF Schedule"
           />
-        </div>
 
-        {calculationError && (
-          <div className="neumorph-inset rounded-lg border-red-500/40 p-4" role="alert">
-            <p className="text-red-600 dark:text-red-400">{calculationError}</p>
-          </div>
-        )}
-
-        {showResult && result && (
-          <div id="if-result" className="space-y-6">
-            <div className="flex items-center justify-between">
-              <h2 className="text-2xl font-bold text-gray-900 dark:text-white">
-                Your Personalized Fasting Plan
-              </h2>
-              <SaveResult
-                calculatorType="intermittent-fasting"
-                calculatorName="Intermittent Fasting Calculator"
-                data={{
-                  protocol: result.protocol,
-                  eatingWindow: `${result.eatingWindowStart} - ${result.eatingWindowEnd}`,
-                  dailyCalories: result.dailyCalories,
-                  mealsPerDay: result.mealsInWindow,
-                }}
-              />
+          {calculationError && (
+            <div className="neumorph-inset rounded-lg border-red-500/40 p-4" role="alert">
+              <p className="text-red-600 dark:text-red-400">{calculationError}</p>
             </div>
+          )}
+        </div>
 
-            <IFResult result={result} weightUnit={weight.unit} />
-          </div>
-        )}
+        <div className="calc-aside space-y-10 md:col-span-2">
+          {showResult && result && (
+            <div id="if-result" className="space-y-6">
+              <div className="flex items-center justify-between">
+                <h2 className="text-2xl font-bold text-gray-900 dark:text-white">
+                  Your Personalized Fasting Plan
+                </h2>
+                <SaveResult
+                  calculatorType="intermittent-fasting"
+                  calculatorName="Intermittent Fasting Calculator"
+                  data={{
+                    protocol: result.protocol,
+                    eatingWindow: `${result.eatingWindowStart} - ${result.eatingWindowEnd}`,
+                    dailyCalories: result.dailyCalories,
+                    mealsPerDay: result.mealsInWindow,
+                  }}
+                />
+              </div>
 
-        <div className="neumorph-card p-6 md:p-8">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
-            Understanding Intermittent Fasting
-          </h2>
-          <div className="prose dark:prose-invert max-w-none">
-            <p className="text-gray-700 dark:text-gray-300 mb-4">
-              Intermittent fasting (IF) is an eating pattern that cycles between periods of fasting
-              and eating. Rather than focusing on what you eat, IF emphasizes when you eat. This
-              approach has gained popularity due to its potential benefits for weight loss,
-              metabolic health, and longevity.
-            </p>
+              <IFResult result={result} weightUnit={weight.unit} />
+            </div>
+          )}
 
-            <h3 className="text-xl font-semibold text-gray-900 dark:text-white mt-6 mb-3">
-              Popular Fasting Protocols
-            </h3>
-            <ul className="space-y-3">
-              <li className="text-gray-700 dark:text-gray-300">
-                <strong className="text-primary-600 dark:text-primary-400">16:8 Method:</strong>{' '}
-                Fast for 16 hours, eat within an 8-hour window. Most beginner-friendly and
-                sustainable long-term.
-              </li>
-              <li className="text-gray-700 dark:text-gray-300">
-                <strong className="text-primary-600 dark:text-primary-400">18:6 Method:</strong>{' '}
-                Extended fasting window for enhanced autophagy and fat burning. Intermediate
-                difficulty.
-              </li>
-              <li className="text-gray-700 dark:text-gray-300">
-                <strong className="text-primary-600 dark:text-primary-400">
-                  20:4 Warrior Diet:
-                </strong>{' '}
-                Very restricted eating window. Advanced protocol requiring careful meal planning.
-              </li>
-              <li className="text-gray-700 dark:text-gray-300">
-                <strong className="text-primary-600 dark:text-primary-400">OMAD:</strong> One meal a
-                day within a 1-hour window. Maximum simplicity but requires experience.
-              </li>
-              <li className="text-gray-700 dark:text-gray-300">
-                <strong className="text-primary-600 dark:text-primary-400">5:2 Diet:</strong> Eat
-                normally 5 days, restrict to 500-600 calories on 2 non-consecutive days. Flexible
-                approach.
-              </li>
-            </ul>
+          <div className="neumorph">
+            <h2>Understanding Intermittent Fasting</h2>
+            <div className="prose dark:prose-invert max-w-none">
+              <p className="text-gray-700 dark:text-gray-300 mb-4">
+                Intermittent fasting (IF) is an eating pattern that cycles between periods of
+                fasting and eating. Rather than focusing on what you eat, IF emphasizes when you
+                eat. This approach has gained popularity due to its potential benefits for weight
+                loss, metabolic health, and longevity.
+              </p>
 
-            <h3 className="text-xl font-semibold text-gray-900 dark:text-white mt-6 mb-3">
-              Science-Backed Benefits
-            </h3>
-            <ul className="space-y-2 text-gray-700 dark:text-gray-300">
-              <li>Improved insulin sensitivity and blood sugar control</li>
-              <li>Enhanced autophagy (cellular cleanup and repair)</li>
-              <li>Increased fat oxidation and metabolic flexibility</li>
-              <li>Reduced inflammation markers</li>
-              <li>Potential longevity and anti-aging effects</li>
-              <li>Simplified eating schedule and meal planning</li>
-            </ul>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-white mt-6 mb-3">
+                Popular Fasting Protocols
+              </h3>
+              <ul className="space-y-3">
+                <li className="text-gray-700 dark:text-gray-300">
+                  <strong className="text-primary-600 dark:text-primary-400">16:8 Method:</strong>{' '}
+                  Fast for 16 hours, eat within an 8-hour window. Most beginner-friendly and
+                  sustainable long-term.
+                </li>
+                <li className="text-gray-700 dark:text-gray-300">
+                  <strong className="text-primary-600 dark:text-primary-400">18:6 Method:</strong>{' '}
+                  Extended fasting window for enhanced autophagy and fat burning. Intermediate
+                  difficulty.
+                </li>
+                <li className="text-gray-700 dark:text-gray-300">
+                  <strong className="text-primary-600 dark:text-primary-400">
+                    20:4 Warrior Diet:
+                  </strong>{' '}
+                  Very restricted eating window. Advanced protocol requiring careful meal planning.
+                </li>
+                <li className="text-gray-700 dark:text-gray-300">
+                  <strong className="text-primary-600 dark:text-primary-400">OMAD:</strong> One meal
+                  a day within a 1-hour window. Maximum simplicity but requires experience.
+                </li>
+                <li className="text-gray-700 dark:text-gray-300">
+                  <strong className="text-primary-600 dark:text-primary-400">5:2 Diet:</strong> Eat
+                  normally 5 days, restrict to 500-600 calories on 2 non-consecutive days. Flexible
+                  approach.
+                </li>
+              </ul>
 
-            <h3 className="text-xl font-semibold text-gray-900 dark:text-white mt-6 mb-3">
-              Who Should Avoid IF
-            </h3>
-            <p className="text-gray-700 dark:text-gray-300">
-              Intermittent fasting is not suitable for everyone. Avoid IF if you are pregnant,
-              breastfeeding, under 18, have a history of eating disorders, are underweight, have
-              Type 1 diabetes (without medical supervision), or are taking medications requiring
-              food intake. Always consult with a healthcare provider before starting any fasting
-              regimen.
-            </p>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-white mt-6 mb-3">
+                Science-Backed Benefits
+              </h3>
+              <ul className="space-y-2 text-gray-700 dark:text-gray-300">
+                <li>Improved insulin sensitivity and blood sugar control</li>
+                <li>Enhanced autophagy (cellular cleanup and repair)</li>
+                <li>Increased fat oxidation and metabolic flexibility</li>
+                <li>Reduced inflammation markers</li>
+                <li>Potential longevity and anti-aging effects</li>
+                <li>Simplified eating schedule and meal planning</li>
+              </ul>
 
-            <h3 className="text-xl font-semibold text-gray-900 dark:text-white mt-6 mb-3">
-              Tips for Success
-            </h3>
-            <ol className="space-y-2 text-gray-700 dark:text-gray-300 list-decimal list-inside">
-              <li>Start with 16:8 and gradually extend fasting windows as you adapt</li>
-              <li>
-                Stay hydrated during fasting periods with water, black coffee, or unsweetened tea
-              </li>
-              <li>Break your fast with nutrient-dense whole foods, not processed junk</li>
-              <li>
-                Listen to your body and adjust timing based on hunger signals and energy levels
-              </li>
-              <li>Combine with resistance training for optimal body composition results</li>
-              <li>Track your progress but focus on how you feel, not just the scale</li>
-            </ol>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-white mt-6 mb-3">
+                Who Should Avoid IF
+              </h3>
+              <p className="text-gray-700 dark:text-gray-300">
+                Intermittent fasting is not suitable for everyone. Avoid IF if you are pregnant,
+                breastfeeding, under 18, have a history of eating disorders, are underweight, have
+                Type 1 diabetes (without medical supervision), or are taking medications requiring
+                food intake. Always consult with a healthcare provider before starting any fasting
+                regimen.
+              </p>
+
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-white mt-6 mb-3">
+                Tips for Success
+              </h3>
+              <ol className="space-y-2 text-gray-700 dark:text-gray-300 list-decimal list-outside pl-5">
+                <li>Start with 16:8 and gradually extend fasting windows as you adapt</li>
+                <li>
+                  Stay hydrated during fasting periods with water, black coffee, or unsweetened tea
+                </li>
+                <li>Break your fast with nutrient-dense whole foods, not processed junk</li>
+                <li>
+                  Listen to your body and adjust timing based on hunger signals and energy levels
+                </li>
+                <li>Combine with resistance training for optimal body composition results</li>
+                <li>Track your progress but focus on how you feel, not just the scale</li>
+              </ol>
+            </div>
           </div>
         </div>
-      </div>
+      </>
     </CalculatorPageLayout>
   );
 }

@@ -90,9 +90,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Resistance Bands for Strength Training in 2026
         </h1>
@@ -124,7 +122,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#fit-simplify" className="text-accent hover:underline">
                 Fit Simplify Resistance Loop Bands
@@ -189,7 +187,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/body-fat-burn" className="text-accent hover:underline">
                 Body Fat Burn Calculator
@@ -219,7 +217,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-home-gym-equipment-beginners"
@@ -256,7 +254,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in resistance bands</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Band type:</strong> Loop bands wrap around your body, tube bands have handles.
               Loops are better for lower body and warm-ups. Tubes are better for upper body pressing
@@ -288,13 +286,8 @@ const BestResistanceBandsStrengthTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Loop Bands
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Loop Bands</span>
               <h3 className="text-xl font-semibold">Fit Simplify Resistance Loop Exercise Bands</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -307,7 +300,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
             training.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Five resistance levels: extra light, light, medium, heavy, extra heavy</li>
             <li>Natural latex construction</li>
             <li>Includes carry bag and instruction guide</li>
@@ -361,13 +354,8 @@ const BestResistanceBandsStrengthTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">WHATAFIT Resistance Bands Set with Handles</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -380,7 +368,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
             hard to beat.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Five tube bands: 10, 20, 30, 40, and 50 lbs individually</li>
             <li>Stackable up to 150 lbs total resistance</li>
             <li>Includes two foam-grip handles, door anchor, two ankle straps</li>
@@ -436,13 +424,8 @@ const BestResistanceBandsStrengthTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Premium Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Premium Pick</span>
               <h3 className="text-xl font-semibold">Undersun Fitness Resistance Bands</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -455,7 +438,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
             training program, which is helpful if you are building a routine from scratch.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Five long-loop bands from light to extra heavy</li>
             <li>Heavy-duty natural latex with multi-layer construction</li>
             <li>Lifetime warranty against snapping or elasticity loss</li>
@@ -509,13 +492,8 @@ const BestResistanceBandsStrengthTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Rehab
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Rehab</span>
               <h3 className="text-xl font-semibold">Perform Better Mini Band Set</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -528,7 +506,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
             to. That alone is worth the small price premium.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Four resistance levels: light, medium, heavy, extra heavy</li>
             <li>Extra-wide design resists rolling and bunching</li>
             <li>Durable construction used by physical therapists</li>
@@ -578,13 +556,8 @@ const BestResistanceBandsStrengthTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Budget Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Budget Pick</span>
               <h3 className="text-xl font-semibold">VEICK Resistance Bands Set</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -597,7 +570,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
             for you and do not want to spend more than the cost of a coffee, these work.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Five resistance levels from extra light to extra heavy</li>
             <li>Non-slip textured surface for better grip</li>
             <li>Natural latex construction</li>
@@ -648,7 +621,6 @@ const BestResistanceBandsStrengthTrainingPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Type</th>
                 <th className="border p-3 text-center">Best for</th>
               </tr>
@@ -657,35 +629,30 @@ const BestResistanceBandsStrengthTrainingPageContent = (
               <tr>
                 <td className="border p-3">Fit Simplify Loop Bands</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Loop (5)</td>
                 <td className="border p-3 text-center">Beginners</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">WHATAFIT Tube Set</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.6</td>
                 <td className="border p-3 text-center">Tube (5)</td>
                 <td className="border p-3 text-center">Full-body strength</td>
               </tr>
               <tr>
                 <td className="border p-3">Undersun Fitness</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.6</td>
                 <td className="border p-3 text-center">Long-loop (5)</td>
                 <td className="border p-3 text-center">Serious training</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Perform Better Mini</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Mini-loop (4)</td>
                 <td className="border p-3 text-center">Rehab</td>
               </tr>
               <tr>
                 <td className="border p-3">VEICK Loop Bands</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Loop (5)</td>
                 <td className="border p-3 text-center">Budget</td>
               </tr>
@@ -696,7 +663,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">How we chose these bands</h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">We compared each set based on:</p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Durability:</strong> We stretched each band repeatedly and checked for
               elasticity loss and surface wear after extended use.
@@ -723,7 +690,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
           Tips for getting the most out of resistance bands
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Control the eccentric:</strong> Bands create the most tension at full stretch.
               Slow down the return phase instead of letting the band snap back. That is where the
@@ -749,7 +716,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best overall value:</strong> The <strong>WHATAFIT tube band set</strong> gives
             you the most training versatility. Handles, door anchor, ankle straps, and 150 lbs of

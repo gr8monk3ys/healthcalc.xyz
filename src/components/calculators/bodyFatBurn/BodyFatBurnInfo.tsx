@@ -11,7 +11,7 @@ export default function BodyFatBurnInfo() {
           total energy expenditure and how it can be used for weight management.
         </p>
         <p>The calculator breaks down your energy expenditure into two main components:</p>
-        <ul className="list-disc list-inside space-y-2 mt-2 mb-4">
+        <ul className="list-disc list-outside pl-5 space-y-2 mt-2 mb-4">
           <li>
             <strong>Resting Energy Expenditure (REE):</strong> The calories your body burns at rest
             for basic functions like breathing, circulation, and cell production. This is calculated
@@ -33,7 +33,7 @@ export default function BodyFatBurnInfo() {
           calorie per kilogram of body weight per hour.
         </p>
         <p className="mb-4">Activities are assigned MET values based on their intensity:</p>
-        <ul className="list-disc list-inside space-y-1 mb-4">
+        <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
           <li>Light activities (like casual walking) have MET values of 2-3</li>
           <li>Moderate activities (like brisk walking) have MET values of 3-6</li>
           <li>Vigorous activities (like running) have MET values of 6+</li>
@@ -68,7 +68,7 @@ export default function BodyFatBurnInfo() {
           While this calculator provides useful estimates, several factors can affect actual
           results:
         </p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>Individual variations in metabolism and efficiency of movement</li>
           <li>
             The body’s adaptation to regular exercise (you may burn fewer calories doing the same

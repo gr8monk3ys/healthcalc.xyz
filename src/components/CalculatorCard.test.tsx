@@ -77,8 +77,7 @@ describe('CalculatorCard', () => {
     it('should render "Use Calculator" call to action', () => {
       render(<CalculatorCard {...defaultProps} />);
 
-      expect(screen.getByText(/use calculator/i)).toBeInTheDocument();
-      expect(screen.getByText('→')).toBeInTheDocument();
+      expect(screen.getByText('Use Calculator')).toBeInTheDocument();
     });
   });
 

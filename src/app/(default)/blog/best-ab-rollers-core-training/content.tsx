@@ -113,9 +113,7 @@ const BestAbRollersPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Ab Rollers for Core Training in 2026
         </h1>
@@ -151,7 +149,7 @@ const BestAbRollersPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#perfect-fitness-ab-carver-pro" className="text-accent hover:underline">
                 Best Overall: Perfect Fitness Ab Carver Pro
@@ -229,7 +227,7 @@ const BestAbRollersPageContent = (
 
         <p>Here’s what makes ab rollers so effective:</p>
 
-        <ul className="list-disc list-inside my-4 space-y-2">
+        <ul className="list-disc list-outside pl-5 my-4 space-y-2">
           <li>
             <strong>Anti-extension training:</strong> Your core has to prevent your lower back from
             sagging, building real functional strength
@@ -261,9 +259,7 @@ const BestAbRollersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Editor’s Choice
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Editor’s Choice</span>
               <h3 className="text-xl font-semibold">Perfect Fitness Ab Carver Pro</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -276,7 +272,7 @@ const BestAbRollersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Ultra-wide wheel (4 inches) provides superior stability</li>
             <li>Internal kinetic spring adds resistance on the rollout and assistance on return</li>
             <li>Ergonomic hand grips angled for better wrist alignment</li>
@@ -328,9 +324,7 @@ const BestAbRollersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">Vinsguir Ab Roller Wheel</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -344,7 +338,7 @@ const BestAbRollersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Dual-wheel design for improved balance</li>
             <li>Non-slip rubber wheels work on any surface</li>
             <li>Comfortable foam handles with secure grip</li>
@@ -395,9 +389,7 @@ const BestAbRollersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Wrist Issues
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Wrist Issues</span>
               <h3 className="text-xl font-semibold">FLYBIRD Ab Roller</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -410,7 +402,7 @@ const BestAbRollersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Ergonomic elbow support pads eliminate wrist pressure</li>
             <li>Auto-rebound spring system assists the return motion</li>
             <li>Extra-wide wheel (5 inches) for maximum stability</li>
@@ -463,9 +455,7 @@ const BestAbRollersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">Fitnessery Ab Roller</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -478,7 +468,7 @@ const BestAbRollersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Dual non-slip wheels for steady rolling</li>
             <li>Ergonomic handles with comfort foam grips</li>
             <li>Extra thick knee pad (15mm) for joint protection</li>
@@ -530,9 +520,7 @@ const BestAbRollersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Most Compact
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Most Compact</span>
               <h3 className="text-xl font-semibold">N1Fit Ab Roller Wheel</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -545,7 +533,7 @@ const BestAbRollersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Single compact wheel design (7 inch diameter)</li>
             <li>Handles detach for ultimate portability</li>
             <li>High-density PVC wheel with smooth bearings</li>
@@ -619,7 +607,7 @@ const BestAbRollersPageContent = (
           </p>
 
           <h3 className="font-semibold mt-4 mb-2">Form checklist:</h3>
-          <ul className="list-disc list-inside mt-2 space-y-1">
+          <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
             <li>Keep your core braced like someone’s about to punch your stomach</li>
             <li>Don’t let your hips sag or your lower back arch</li>
             <li>Roll out only as far as you can maintain form</li>
@@ -683,7 +671,7 @@ const BestAbRollersPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final Recommendations</h2>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>If you’re new to ab rollers:</strong> Get the{' '}
             <strong>Perfect Fitness Ab Carver Pro</strong>. The stability and spring assistance will
@@ -723,7 +711,7 @@ const BestAbRollersPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-resistance-bands-strength-training"

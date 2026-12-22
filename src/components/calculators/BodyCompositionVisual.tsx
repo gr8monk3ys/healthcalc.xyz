@@ -137,13 +137,13 @@ export default function BodyCompositionVisual({
         <BodySilhouette
           model={userModel}
           label="Your Profile"
-          caption={`BMI ${formatNumber(userModel.bmi, 1)} • Body fat ${formatNumber(userModel.bodyFatPercentage, 1)}%`}
+          caption={`BMI ${formatNumber(userModel.bmi, 1)}, Body fat ${formatNumber(userModel.bodyFatPercentage, 1)}%`}
         />
         <BodySilhouette
           model={referenceModel}
           label={hasPersonalizedReference ? 'Age & Sex Reference' : 'Reference'}
           outlined
-          caption={`BMI ${formatNumber(referenceModel.bmi, 1)} • Body fat ${formatNumber(referenceModel.bodyFatPercentage, 1)}%`}
+          caption={`BMI ${formatNumber(referenceModel.bmi, 1)}, Body fat ${formatNumber(referenceModel.bodyFatPercentage, 1)}%`}
         />
       </div>
     </section>

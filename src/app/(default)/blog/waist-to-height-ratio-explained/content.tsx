@@ -39,9 +39,7 @@ export const metadata: Metadata = {
 const WaistToHeightRatioExplainedPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Health &amp; Science
-      </span>
+      <span className="text-sm font-bold">Health &amp; Science</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         Waist-to-height ratio explained: why half your height matters
       </h1>
@@ -120,7 +118,7 @@ const WaistToHeightRatioExplainedPageContent = (
       <p>A few general tape-measure habits make the reading more repeatable:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ol className="list-decimal list-inside space-y-2">
+        <ol className="list-decimal list-outside pl-5 space-y-2">
           <li>Stand up straight and measure against bare skin or thin clothing</li>
           <li>Find the bottom of your lowest rib and the top of your hip bone</li>
           <li>Place the tape midway between the two</li>
@@ -188,7 +186,7 @@ const WaistToHeightRatioExplainedPageContent = (
       <p>These are the ratios and categories our calculator returns for a few measurements:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>Waist 85 cm, height 175 cm: 0.49 - lower risk range.</li>
           <li>
             Waist 82 cm, height 160 cm: 0.51 - increased risk range, even though an 82 cm waist
@@ -226,7 +224,7 @@ const WaistToHeightRatioExplainedPageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             A 2010 systematic review by Browning, Hsieh, and Ashwell covered 78 studies and
             concluded that 0.5 was a reasonable global boundary for increased cardiovascular and
@@ -266,7 +264,7 @@ const WaistToHeightRatioExplainedPageContent = (
       <h2 className="text-2xl font-bold mt-8 mb-4">How it compares with other waist measures</h2>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             Waist-to-hip ratio compares your waist with your hips. It needs a second tape
             measurement and has separate cut-offs for men and women. Our{' '}
@@ -292,7 +290,7 @@ const WaistToHeightRatioExplainedPageContent = (
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Limitations</h2>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>
           It is a screening measure: a ratio above 0.5 means higher average risk across a
           population, not that you have or will develop a condition.
@@ -323,7 +321,7 @@ const WaistToHeightRatioExplainedPageContent = (
 
       <p>A higher ratio is a prompt to look at the rest of the picture. Useful next steps:</p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>
           Check your{' '}
           <Link href="/blood-pressure" className="text-accent hover:underline">

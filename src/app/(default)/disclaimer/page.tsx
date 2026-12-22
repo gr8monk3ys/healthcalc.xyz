@@ -9,10 +9,10 @@ export const metadata = {
 
 export default function DisclaimerPage() {
   return (
-    <div className="mx-auto max-w-4xl">
-      <h1 className="mb-6 text-3xl font-bold">Medical Disclaimer</h1>
+    <div className="facts-doc mx-auto max-w-[44rem]">
+      <h1 className="mb-6 text-4xl font-black md:text-5xl">Medical Disclaimer</h1>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <p className="mb-4">
           <strong>Last Updated:</strong> February 6, 2026
         </p>
@@ -22,7 +22,7 @@ export default function DisclaimerPage() {
         </p>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">Not a Substitute for Professional Care</h2>
         <p>
           Always consult a qualified healthcare professional for diagnosis, treatment, and health
@@ -30,7 +30,7 @@ export default function DisclaimerPage() {
         </p>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">Results Are Estimates</h2>
         <p className="mb-3">
           Calculator outputs are model-based estimates and depend on your inputs. Individual
@@ -41,7 +41,7 @@ export default function DisclaimerPage() {
         </p>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">Use at Your Own Risk</h2>
         <p>
           Any decisions about diet, exercise, supplementation, or medication should be made with a

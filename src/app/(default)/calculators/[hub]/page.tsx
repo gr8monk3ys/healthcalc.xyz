@@ -1,7 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
 import { Metadata } from 'next';
-import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import Breadcrumb from '@/components/Breadcrumb';
 import {
@@ -52,7 +51,7 @@ export default async function CalculatorHubPage({ params }: CalculatorHubPagePro
   const guide = CALCULATOR_HUB_GUIDES[hub.slug];
 
   return (
-    <div className="max-w-5xl mx-auto px-4 py-8">
+    <div className="mx-auto max-w-5xl">
       <Breadcrumb
         customItems={[
           { name: 'Home', path: '/' },
@@ -61,58 +60,35 @@ export default async function CalculatorHubPage({ params }: CalculatorHubPagePro
         ]}
       />
 
-      <div className="mb-8">
-        <h1 className="text-3xl md:text-4xl font-bold mb-2">{hub.title} Calculators</h1>
-        <p className="text-gray-600">{hub.description}</p>
-      </div>
+      <h1 className="text-4xl font-black md:text-6xl">{hub.title} Calculators</h1>
+      <p className="mt-3 max-w-2xl text-lg text-ink-2">{hub.description}</p>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <ul className="facts-list mt-8">
         {calculators.map(calculator => (
-          <Link
-            key={calculator.slug}
-            href={`/${calculator.slug}`}
-            className="neumorph rounded-xl p-6 transition hover:shadow-neumorph-inset"
-          >
-            <div className="flex items-start gap-4">
-              <div className="w-20 h-20 rounded-lg overflow-hidden bg-gray-100 flex-shrink-0">
-                <Image
-                  src={calculator.image}
-                  alt={calculator.title}
-                  width={80}
-                  height={80}
-                  className="h-full w-full object-cover"
-                />
-              </div>
-              <div>
-                <div className="text-xs uppercase tracking-wide text-gray-500">
-                  {calculator.category}
-                </div>
-                <h2 className="text-lg font-semibold mt-1">{calculator.title}</h2>
-                <p className="text-sm text-gray-600 mt-2">{calculator.description}</p>
-                <span className="text-sm text-accent font-medium mt-3 inline-flex items-center gap-1">
-                  View details <span aria-hidden="true">→</span>
-                </span>
-              </div>
-            </div>
-          </Link>
+          <li key={calculator.slug}>
+            <Link href={`/${calculator.slug}`} className="facts-link facts-link--split">
+              <h2 className="text-lg font-extrabold">{calculator.title}</h2>
+              <p className="text-ink-2">{calculator.description}</p>
+            </Link>
+          </li>
         ))}
-      </div>
+      </ul>
 
       {guide && (
-        <article className="mt-12 space-y-8">
+        <article className="mt-14 max-w-[44rem] space-y-8">
           {guide.sections.map(section => (
             <section key={section.heading}>
-              <h2 className="text-2xl font-semibold mb-3">{section.heading}</h2>
+              <h2 className="facts-title mb-3 border-t-4 border-ink pt-3">{section.heading}</h2>
               {section.paragraphs.map(paragraph => (
-                <p key={paragraph.slice(0, 40)} className="text-gray-600 mb-3">
+                <p key={paragraph.slice(0, 40)} className="mb-3">
                   {paragraph}
                 </p>
               ))}
             </section>
           ))}
-          <section className="border-t pt-8">
-            <h2 className="text-xl font-semibold mb-4">References</h2>
-            <ul className="space-y-3 text-sm text-gray-600">
+          <section>
+            <h2 className="mb-3 border-t-4 border-ink pt-3 text-xl font-black">References</h2>
+            <ul className="space-y-2 text-sm">
               {guide.references.map(reference => (
                 <li key={reference}>{reference}</li>
               ))}
@@ -122,8 +98,8 @@ export default async function CalculatorHubPage({ params }: CalculatorHubPagePro
       )}
 
       <div className="mt-10">
-        <Link href="/calculators" className="text-accent hover:underline">
-          Browse all categories →
+        <Link href="/calculators" className="font-bold underline">
+          All calculators
         </Link>
       </div>
     </div>

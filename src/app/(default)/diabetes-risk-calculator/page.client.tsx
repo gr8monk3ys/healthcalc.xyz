@@ -397,378 +397,378 @@ function renderDiabetesRiskCalculatorView({
       }}
       showResultsCapture={hasResult}
     >
-      <div className="space-y-8">
-        {/* Tab Buttons */}
-        <div className="flex gap-2">
-          <button
-            type="button"
-            onClick={() => {
-              setActiveMode('risk');
-            }}
-            className={`flex-1 px-4 py-3 rounded-lg font-medium transition duration-200 ${
-              activeMode === 'risk' ? 'neumorph-inset text-accent' : 'neumorph hover:shadow-lg'
-            }`}
-          >
-            Risk Assessment
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              setActiveMode('a1c');
-            }}
-            className={`flex-1 px-4 py-3 rounded-lg font-medium transition duration-200 ${
-              activeMode === 'a1c' ? 'neumorph-inset text-accent' : 'neumorph hover:shadow-lg'
-            }`}
-          >
-            A1C Converter
-          </button>
+      <>
+        <div className="calc-form-long md:col-span-1">
+          {/* Tab Buttons */}
+          <div className="mb-4 flex gap-2">
+            <button
+              type="button"
+              onClick={() => {
+                setActiveMode('risk');
+              }}
+              aria-pressed={activeMode === 'risk'}
+              className="facts-toggle flex-1"
+            >
+              Risk Assessment
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setActiveMode('a1c');
+              }}
+              aria-pressed={activeMode === 'a1c'}
+              className="facts-toggle flex-1"
+            >
+              A1C Converter
+            </button>
+          </div>
+
+          {/* Risk Assessment Form */}
+          {activeMode === 'risk' && (
+            <form
+              onSubmit={e => {
+                handleRiskSubmit(e);
+                focusFirstInvalidField(e.currentTarget);
+              }}
+              className="neumorph p-6 rounded-lg space-y-6"
+            >
+              <h2 className="text-xl font-semibold mb-4">Type 2 Diabetes Risk Assessment</h2>
+
+              {/* Age */}
+              <div>
+                <label htmlFor="age" className="block text-sm font-medium mb-1">
+                  Age
+                </label>
+                <input
+                  aria-invalid={riskErrors.age ? true : undefined}
+                  aria-describedby={riskErrors.age ? 'age-error' : undefined}
+                  name="age"
+                  autoComplete="off"
+                  inputMode="decimal"
+                  type="number"
+                  id="age"
+                  value={age}
+                  onChange={e => setAge(e.target.value === '' ? '' : parseInt(e.target.value, 10))}
+                  className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                    riskErrors.age ? 'border border-red-500' : ''
+                  }`}
+                  placeholder="e.g. 45…"
+                  min="1"
+                  max="120"
+                />
+                {riskErrors.age && (
+                  <p id="age-error" role="alert" className="text-red-500 text-sm mt-1">
+                    {riskErrors.age}
+                  </p>
+                )}
+              </div>
+
+              {/* Gender */}
+              <div>
+                <label htmlFor="gender" className="block text-sm font-medium mb-1">
+                  Gender
+                </label>
+                <select
+                  name="gender"
+                  id="gender"
+                  value={gender}
+                  onChange={e => setGender(e.target.value as 'male' | 'female')}
+                  className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                </select>
+              </div>
+
+              {/* BMI */}
+              <div>
+                <label htmlFor="bmi" className="block text-sm font-medium mb-1">
+                  BMI
+                </label>
+                <input
+                  aria-invalid={riskErrors.bmi ? true : undefined}
+                  aria-describedby={riskErrors.bmi ? 'bmi-error' : undefined}
+                  name="bmi"
+                  autoComplete="off"
+                  inputMode="decimal"
+                  type="number"
+                  id="bmi"
+                  value={bmi}
+                  onChange={e => setBmi(e.target.value === '' ? '' : parseFloat(e.target.value))}
+                  className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                    riskErrors.bmi ? 'border border-red-500' : ''
+                  }`}
+                  placeholder="e.g. 27.5…"
+                  step="0.1"
+                  min="1"
+                  max="100"
+                />
+                {riskErrors.bmi && (
+                  <p id="bmi-error" role="alert" className="text-red-500 text-sm mt-1">
+                    {riskErrors.bmi}
+                  </p>
+                )}
+                <p className="text-xs text-gray-500 mt-1">
+                  If you do not know your BMI, use our{' '}
+                  <Link href="/bmi" className="text-accent underline">
+                    BMI Calculator
+                  </Link>{' '}
+                  first.
+                </p>
+              </div>
+
+              {/* Ethnicity */}
+              <div>
+                <label htmlFor="ethnicity" className="block text-sm font-medium mb-1">
+                  Ethnicity
+                </label>
+                <select
+                  name="ethnicity"
+                  id="ethnicity"
+                  value={ethnicity}
+                  onChange={e => setEthnicity(e.target.value as EthnicityRisk)}
+                  className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  {Object.entries(ETHNICITY_LABELS).map(([value, label]) => (
+                    <option key={value} value={value}>
+                      {label}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              {/* Waist Circumference (Optional) */}
+              <div>
+                <label htmlFor="waist" className="block text-sm font-medium mb-1">
+                  Waist Circumference (cm){' '}
+                  <span className="text-gray-400 font-normal">- optional</span>
+                </label>
+                <input
+                  aria-invalid={riskErrors.waistCircumference ? true : undefined}
+                  aria-describedby={
+                    riskErrors.waistCircumference ? 'waistCircumference-error' : undefined
+                  }
+                  name="waist"
+                  autoComplete="off"
+                  inputMode="decimal"
+                  type="number"
+                  id="waist"
+                  value={waistCircumference}
+                  onChange={e =>
+                    setWaistCircumference(e.target.value === '' ? '' : parseFloat(e.target.value))
+                  }
+                  className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                    riskErrors.waistCircumference ? 'border border-red-500' : ''
+                  }`}
+                  placeholder="e.g. 90…"
+                  step="0.1"
+                  min="20"
+                  max="300"
+                />
+                {riskErrors.waistCircumference && (
+                  <p
+                    id="waistCircumference-error"
+                    role="alert"
+                    className="text-red-500 text-sm mt-1"
+                  >
+                    {riskErrors.waistCircumference}
+                  </p>
+                )}
+              </div>
+
+              {/* Checkboxes */}
+              <div className="space-y-3">
+                <label className="flex items-center">
+                  <input
+                    type="checkbox"
+                    name="familyHistory"
+                    checked={familyHistory}
+                    onChange={e => setFamilyHistory(e.target.checked)}
+                    className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
+                  />
+                  <span className="text-sm font-medium">
+                    Family history of diabetes (parent, sibling)
+                  </span>
+                </label>
+
+                <label className="flex items-center">
+                  <input
+                    type="checkbox"
+                    name="highBloodPressure"
+                    checked={highBloodPressure}
+                    onChange={e => setHighBloodPressure(e.target.checked)}
+                    className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
+                  />
+                  <span className="text-sm font-medium">
+                    High blood pressure (or taking medication for it)
+                  </span>
+                </label>
+
+                <label className="flex items-center">
+                  <input
+                    type="checkbox"
+                    name="physicallyActive"
+                    checked={physicallyActive}
+                    onChange={e => setPhysicallyActive(e.target.checked)}
+                    className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
+                  />
+                  <span className="text-sm font-medium">
+                    Physically active (at least 150 min/week of moderate exercise)
+                  </span>
+                </label>
+
+                {/* Female-specific factors */}
+                {gender === 'female' && (
+                  <>
+                    <label className="flex items-center">
+                      <input
+                        type="checkbox"
+                        name="gestationalDiabetes"
+                        checked={gestationalDiabetes}
+                        onChange={e => setGestationalDiabetes(e.target.checked)}
+                        className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
+                      />
+                      <span className="text-sm font-medium">History of gestational diabetes</span>
+                    </label>
+
+                    <label className="flex items-center">
+                      <input
+                        type="checkbox"
+                        name="polycysticOvary"
+                        checked={polycysticOvary}
+                        onChange={e => setPolycysticOvary(e.target.checked)}
+                        className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
+                      />
+                      <span className="text-sm font-medium">Polycystic ovary syndrome (PCOS)</span>
+                    </label>
+                  </>
+                )}
+              </div>
+
+              {/* Buttons */}
+              <div>
+                <button type="submit" className="ui-btn-primary w-full">
+                  Assess Risk
+                </button>
+                <button
+                  type="button"
+                  onClick={handleReset}
+                  className="mt-1 block px-1 text-sm font-semibold underline decoration-[1.5px] underline-offset-[0.18em] hover:bg-mark hover:text-[var(--on-mark)]"
+                >
+                  Reset
+                </button>
+              </div>
+            </form>
+          )}
+
+          {/* A1C Converter Form */}
+          {activeMode === 'a1c' && (
+            <form
+              onSubmit={e => {
+                handleA1CSubmit(e);
+                focusFirstInvalidField(e.currentTarget);
+              }}
+              className="neumorph p-6 rounded-lg space-y-6"
+            >
+              <h2 className="text-xl font-semibold mb-4">A1C to Estimated Average Glucose</h2>
+
+              <div>
+                <label htmlFor="a1c" className="block text-sm font-medium mb-1">
+                  A1C Percentage (%)
+                </label>
+                <input
+                  aria-invalid={a1cErrors.a1c ? true : undefined}
+                  aria-describedby={a1cErrors.a1c ? 'a1c-error' : undefined}
+                  name="a1c"
+                  autoComplete="off"
+                  inputMode="decimal"
+                  type="number"
+                  id="a1c"
+                  value={a1cPercentage}
+                  onChange={e =>
+                    setA1cPercentage(e.target.value === '' ? '' : parseFloat(e.target.value))
+                  }
+                  className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                    a1cErrors.a1c ? 'border border-red-500' : ''
+                  }`}
+                  placeholder="e.g. 5.7…"
+                  step="0.1"
+                  min="3"
+                  max="20"
+                />
+                {a1cErrors.a1c && (
+                  <p id="a1c-error" role="alert" className="text-red-500 text-sm mt-1">
+                    {a1cErrors.a1c}
+                  </p>
+                )}
+                <p className="text-xs text-gray-500 mt-1">
+                  Enter your A1C test result as a percentage (typically between 4% and 14%).
+                </p>
+              </div>
+
+              {/* Buttons */}
+              <div>
+                <button type="submit" className="ui-btn-primary w-full">
+                  Convert A1C
+                </button>
+                <button
+                  type="button"
+                  onClick={handleReset}
+                  className="mt-1 block px-1 text-sm font-semibold underline decoration-[1.5px] underline-offset-[0.18em] hover:bg-mark hover:text-[var(--on-mark)]"
+                >
+                  Reset
+                </button>
+              </div>
+            </form>
+          )}
+
+          {/* Calculation Error */}
+          {calculationError && (
+            <div className="neumorph-inset rounded-lg border-red-500/40 p-4" role="alert">
+              <p className="text-red-600 dark:text-red-400">{calculationError}</p>
+            </div>
+          )}
         </div>
 
-        {/* Risk Assessment Form */}
-        {activeMode === 'risk' && (
-          <form
-            onSubmit={e => {
-              handleRiskSubmit(e);
-              focusFirstInvalidField(e.currentTarget);
-            }}
-            className="neumorph p-6 rounded-lg space-y-6"
-          >
-            <h2 className="text-xl font-semibold mb-4">Type 2 Diabetes Risk Assessment</h2>
-
-            {/* Age */}
-            <div>
-              <label htmlFor="age" className="block text-sm font-medium mb-1">
-                Age
-              </label>
-              <input
-                aria-invalid={riskErrors.age ? true : undefined}
-                aria-describedby={riskErrors.age ? 'age-error' : undefined}
-                name="age"
-                autoComplete="off"
-                inputMode="decimal"
-                type="number"
-                id="age"
-                value={age}
-                onChange={e => setAge(e.target.value === '' ? '' : parseInt(e.target.value, 10))}
-                className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                  riskErrors.age ? 'border border-red-500' : ''
-                }`}
-                placeholder="e.g. 45…"
-                min="1"
-                max="120"
-              />
-              {riskErrors.age && (
-                <p id="age-error" role="alert" className="text-red-500 text-sm mt-1">
-                  {riskErrors.age}
-                </p>
-              )}
-            </div>
-
-            {/* Gender */}
-            <div>
-              <label htmlFor="gender" className="block text-sm font-medium mb-1">
-                Gender
-              </label>
-              <select
-                name="gender"
-                id="gender"
-                value={gender}
-                onChange={e => setGender(e.target.value as 'male' | 'female')}
-                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-              >
-                <option value="male">Male</option>
-                <option value="female">Female</option>
-              </select>
-            </div>
-
-            {/* BMI */}
-            <div>
-              <label htmlFor="bmi" className="block text-sm font-medium mb-1">
-                BMI
-              </label>
-              <input
-                aria-invalid={riskErrors.bmi ? true : undefined}
-                aria-describedby={riskErrors.bmi ? 'bmi-error' : undefined}
-                name="bmi"
-                autoComplete="off"
-                inputMode="decimal"
-                type="number"
-                id="bmi"
-                value={bmi}
-                onChange={e => setBmi(e.target.value === '' ? '' : parseFloat(e.target.value))}
-                className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                  riskErrors.bmi ? 'border border-red-500' : ''
-                }`}
-                placeholder="e.g. 27.5…"
-                step="0.1"
-                min="1"
-                max="100"
-              />
-              {riskErrors.bmi && (
-                <p id="bmi-error" role="alert" className="text-red-500 text-sm mt-1">
-                  {riskErrors.bmi}
-                </p>
-              )}
-              <p className="text-xs text-gray-500 mt-1">
-                If you do not know your BMI, use our{' '}
-                <Link href="/bmi" className="text-accent underline">
-                  BMI Calculator
-                </Link>{' '}
-                first.
-              </p>
-            </div>
-
-            {/* Ethnicity */}
-            <div>
-              <label htmlFor="ethnicity" className="block text-sm font-medium mb-1">
-                Ethnicity
-              </label>
-              <select
-                name="ethnicity"
-                id="ethnicity"
-                value={ethnicity}
-                onChange={e => setEthnicity(e.target.value as EthnicityRisk)}
-                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-              >
-                {Object.entries(ETHNICITY_LABELS).map(([value, label]) => (
-                  <option key={value} value={value}>
-                    {label}
-                  </option>
-                ))}
-              </select>
-            </div>
-
-            {/* Waist Circumference (Optional) */}
-            <div>
-              <label htmlFor="waist" className="block text-sm font-medium mb-1">
-                Waist Circumference (cm){' '}
-                <span className="text-gray-400 font-normal">- optional</span>
-              </label>
-              <input
-                aria-invalid={riskErrors.waistCircumference ? true : undefined}
-                aria-describedby={
-                  riskErrors.waistCircumference ? 'waistCircumference-error' : undefined
-                }
-                name="waist"
-                autoComplete="off"
-                inputMode="decimal"
-                type="number"
-                id="waist"
-                value={waistCircumference}
-                onChange={e =>
-                  setWaistCircumference(e.target.value === '' ? '' : parseFloat(e.target.value))
-                }
-                className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                  riskErrors.waistCircumference ? 'border border-red-500' : ''
-                }`}
-                placeholder="e.g. 90…"
-                step="0.1"
-                min="20"
-                max="300"
-              />
-              {riskErrors.waistCircumference && (
-                <p id="waistCircumference-error" role="alert" className="text-red-500 text-sm mt-1">
-                  {riskErrors.waistCircumference}
-                </p>
-              )}
-            </div>
-
-            {/* Checkboxes */}
-            <div className="space-y-3">
-              <label className="flex items-center">
-                <input
-                  type="checkbox"
-                  name="familyHistory"
-                  checked={familyHistory}
-                  onChange={e => setFamilyHistory(e.target.checked)}
-                  className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
+        <div className="md:col-span-2">
+          {/* Results */}
+          {activeMode === 'risk' && (
+            <div className="space-y-6">
+              <DiabetesRiskResultDisplay result={riskResult} />
+              {riskResult && (
+                <SaveResult
+                  calculatorType="diabetes-risk-calculator"
+                  calculatorName="Diabetes Risk Calculator"
+                  data={{
+                    riskScore: riskResult.riskScore,
+                    riskLevel: riskResult.riskLevel,
+                    riskPercentage: riskResult.riskPercentage,
+                    riskFactorsCount: riskResult.riskFactors.length,
+                    protectiveFactorsCount: riskResult.protectiveFactors.length,
+                  }}
                 />
-                <span className="text-sm font-medium">
-                  Family history of diabetes (parent, sibling)
-                </span>
-              </label>
-
-              <label className="flex items-center">
-                <input
-                  type="checkbox"
-                  name="highBloodPressure"
-                  checked={highBloodPressure}
-                  onChange={e => setHighBloodPressure(e.target.checked)}
-                  className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
-                />
-                <span className="text-sm font-medium">
-                  High blood pressure (or taking medication for it)
-                </span>
-              </label>
-
-              <label className="flex items-center">
-                <input
-                  type="checkbox"
-                  name="physicallyActive"
-                  checked={physicallyActive}
-                  onChange={e => setPhysicallyActive(e.target.checked)}
-                  className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
-                />
-                <span className="text-sm font-medium">
-                  Physically active (at least 150 min/week of moderate exercise)
-                </span>
-              </label>
-
-              {/* Female-specific factors */}
-              {gender === 'female' && (
-                <>
-                  <label className="flex items-center">
-                    <input
-                      type="checkbox"
-                      name="gestationalDiabetes"
-                      checked={gestationalDiabetes}
-                      onChange={e => setGestationalDiabetes(e.target.checked)}
-                      className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
-                    />
-                    <span className="text-sm font-medium">History of gestational diabetes</span>
-                  </label>
-
-                  <label className="flex items-center">
-                    <input
-                      type="checkbox"
-                      name="polycysticOvary"
-                      checked={polycysticOvary}
-                      onChange={e => setPolycysticOvary(e.target.checked)}
-                      className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
-                    />
-                    <span className="text-sm font-medium">Polycystic ovary syndrome (PCOS)</span>
-                  </label>
-                </>
               )}
             </div>
+          )}
 
-            {/* Buttons */}
-            <div className="flex gap-4">
-              <button
-                type="submit"
-                className="flex-1 neumorph px-6 py-3 rounded-lg hover:shadow-lg transition duration-200 font-medium"
-              >
-                Assess Risk
-              </button>
-              <button
-                type="button"
-                onClick={handleReset}
-                className="flex-1 neumorph px-6 py-3 rounded-lg hover:shadow-lg transition duration-200 font-medium"
-              >
-                Reset
-              </button>
-            </div>
-          </form>
-        )}
-
-        {/* A1C Converter Form */}
-        {activeMode === 'a1c' && (
-          <form
-            onSubmit={e => {
-              handleA1CSubmit(e);
-              focusFirstInvalidField(e.currentTarget);
-            }}
-            className="neumorph p-6 rounded-lg space-y-6"
-          >
-            <h2 className="text-xl font-semibold mb-4">A1C to Estimated Average Glucose</h2>
-
-            <div>
-              <label htmlFor="a1c" className="block text-sm font-medium mb-1">
-                A1C Percentage (%)
-              </label>
-              <input
-                aria-invalid={a1cErrors.a1c ? true : undefined}
-                aria-describedby={a1cErrors.a1c ? 'a1c-error' : undefined}
-                name="a1c"
-                autoComplete="off"
-                inputMode="decimal"
-                type="number"
-                id="a1c"
-                value={a1cPercentage}
-                onChange={e =>
-                  setA1cPercentage(e.target.value === '' ? '' : parseFloat(e.target.value))
-                }
-                className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                  a1cErrors.a1c ? 'border border-red-500' : ''
-                }`}
-                placeholder="e.g. 5.7…"
-                step="0.1"
-                min="3"
-                max="20"
-              />
-              {a1cErrors.a1c && (
-                <p id="a1c-error" role="alert" className="text-red-500 text-sm mt-1">
-                  {a1cErrors.a1c}
-                </p>
+          {activeMode === 'a1c' && (
+            <div className="space-y-6">
+              <A1CResultDisplay result={a1cResult} />
+              {a1cResult && (
+                <SaveResult
+                  calculatorType="diabetes-risk-calculator"
+                  calculatorName="A1C Converter"
+                  data={{
+                    a1cPercentage: a1cResult.a1cPercentage,
+                    estimatedGlucose: a1cResult.estimatedAverageGlucose.mgdl,
+                    category: a1cResult.category,
+                  }}
+                />
               )}
-              <p className="text-xs text-gray-500 mt-1">
-                Enter your A1C test result as a percentage (typically between 4% and 14%).
-              </p>
             </div>
-
-            {/* Buttons */}
-            <div className="flex gap-4">
-              <button
-                type="submit"
-                className="flex-1 neumorph px-6 py-3 rounded-lg hover:shadow-lg transition duration-200 font-medium"
-              >
-                Convert A1C
-              </button>
-              <button
-                type="button"
-                onClick={handleReset}
-                className="flex-1 neumorph px-6 py-3 rounded-lg hover:shadow-lg transition duration-200 font-medium"
-              >
-                Reset
-              </button>
-            </div>
-          </form>
-        )}
-
-        {/* Calculation Error */}
-        {calculationError && (
-          <div className="neumorph-inset rounded-lg border-red-500/40 p-4" role="alert">
-            <p className="text-red-600 dark:text-red-400">{calculationError}</p>
-          </div>
-        )}
-
-        {/* Results */}
-        {activeMode === 'risk' && (
-          <div className="space-y-6">
-            <DiabetesRiskResultDisplay result={riskResult} />
-            {riskResult && (
-              <SaveResult
-                calculatorType="diabetes-risk-calculator"
-                calculatorName="Diabetes Risk Calculator"
-                data={{
-                  riskScore: riskResult.riskScore,
-                  riskLevel: riskResult.riskLevel,
-                  riskPercentage: riskResult.riskPercentage,
-                  riskFactorsCount: riskResult.riskFactors.length,
-                  protectiveFactorsCount: riskResult.protectiveFactors.length,
-                }}
-              />
-            )}
-          </div>
-        )}
-
-        {activeMode === 'a1c' && (
-          <div className="space-y-6">
-            <A1CResultDisplay result={a1cResult} />
-            {a1cResult && (
-              <SaveResult
-                calculatorType="diabetes-risk-calculator"
-                calculatorName="A1C Converter"
-                data={{
-                  a1cPercentage: a1cResult.a1cPercentage,
-                  estimatedGlucose: a1cResult.estimatedAverageGlucose.mgdl,
-                  category: a1cResult.category,
-                }}
-              />
-            )}
-          </div>
-        )}
-      </div>
+          )}
+        </div>
+      </>
     </CalculatorPageLayout>
   );
 }

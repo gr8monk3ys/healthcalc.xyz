@@ -24,7 +24,7 @@ export default function CaloriesBurnedSwimmingResult({
         <p className="text-sm text-gray-500 dark:text-gray-400">Estimated Calories Burned</p>
         <p className="text-3xl font-bold text-accent">{result.calories} calories</p>
         <p className="text-xs text-gray-500 dark:text-gray-400 mt-2">
-          Intensity: {result.intensity} • {result.durationMinutes} minutes
+          Intensity: {result.intensity}, {result.durationMinutes} minutes
         </p>
       </div>
 

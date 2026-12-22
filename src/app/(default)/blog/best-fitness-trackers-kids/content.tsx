@@ -113,9 +113,7 @@ const BestFitnessTrackersKidsPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Fitness Trackers for Kids in 2026
         </h1>
@@ -151,7 +149,7 @@ const BestFitnessTrackersKidsPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#fitbit-ace-3" className="text-accent hover:underline">
                 Best Overall: Fitbit Ace 3
@@ -247,7 +245,7 @@ const BestFitnessTrackersKidsPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Age recommendations at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Ages 4-6:</strong> Garmin Vivofit Jr 3 or BIGGERFIVE Vigor 2. Simple
               interfaces, durable bands, game-based rewards.
@@ -274,7 +272,7 @@ const BestFitnessTrackersKidsPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-4">Key Privacy Considerations</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>COPPA compliance:</strong> In the US, apps collecting data from children under
               13 must comply with the Children’s Online Privacy Protection Act. Fitbit and Garmin
@@ -312,7 +310,7 @@ const BestFitnessTrackersKidsPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/steps-to-calories" className="text-accent hover:underline">
                 Steps to Calories Calculator
@@ -341,9 +339,7 @@ const BestFitnessTrackersKidsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Editor’s Choice
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Editor’s Choice</span>
               <h3 className="text-xl font-semibold">Fitbit Ace 3</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -365,7 +361,7 @@ const BestFitnessTrackersKidsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Animated clock faces that respond to activity</li>
             <li>Water resistant to 50 meters (shower and swim safe)</li>
             <li>Up to 8-day battery life</li>
@@ -417,9 +413,7 @@ const BestFitnessTrackersKidsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Most Engaging
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Most Engaging</span>
               <h3 className="text-xl font-semibold">Garmin Vivofit Jr 3</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
@@ -446,7 +440,7 @@ const BestFitnessTrackersKidsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Adventure quests unlocked through daily movement</li>
             <li>1-year replaceable battery (no charging required)</li>
             <li>Swim-proof (5 ATM water resistance)</li>
@@ -495,9 +489,7 @@ const BestFitnessTrackersKidsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Budget Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Budget Pick</span>
               <h3 className="text-xl font-semibold">BIGGERFIVE Vigor 2</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -519,7 +511,7 @@ const BestFitnessTrackersKidsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Continuous heart rate monitoring</li>
             <li>Sleep tracking with detailed sleep stages</li>
             <li>IP68 waterproof rating</li>
@@ -568,9 +560,7 @@ const BestFitnessTrackersKidsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Premium Choice
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Premium Choice</span>
               <h3 className="text-xl font-semibold">Garmin Bounce</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -599,7 +589,7 @@ const BestFitnessTrackersKidsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Real-time GPS location tracking</li>
             <li>Geofence alerts for parents (arrive/depart notifications)</li>
             <li>Two-way messaging with approved contacts</li>
@@ -649,9 +639,7 @@ const BestFitnessTrackersKidsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Phone Replacement
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Phone Replacement</span>
               <h3 className="text-xl font-semibold">XPLORA X6 Play</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -679,7 +667,7 @@ const BestFitnessTrackersKidsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>GPS tracking with safe zone alerts</li>
             <li>Dedicated SOS button with location sharing</li>
             <li>Phone calls to and from approved contacts</li>
@@ -730,7 +718,7 @@ const BestFitnessTrackersKidsPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-4">Features That Actually Matter</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Durability:</strong> Kids are rough on things. Look for water resistance (at
               minimum splash-proof, ideally swim-proof) and a band that can survive the playground.
@@ -837,7 +825,7 @@ const BestFitnessTrackersKidsPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-fitness-trackers-calorie-tracking"
@@ -864,7 +852,7 @@ const BestFitnessTrackersKidsPageContent = (
           whether you need communication features or just activity tracking.
         </p>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>For most families:</strong> The <strong>Fitbit Ace 3</strong> is the safest bet.
             Good parental controls, fun for kids, and affordable enough that you will not be upset

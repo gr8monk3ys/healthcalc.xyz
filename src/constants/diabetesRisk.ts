@@ -50,13 +50,6 @@ export const RISK_LEVEL_LABELS: Record<RiskLevel, string> = {
   'very-high': 'Very High Risk',
 };
 
-export const RISK_LEVEL_COLORS: Record<RiskLevel, string> = {
-  low: '#22c55e',
-  moderate: '#eab308',
-  high: '#f97316',
-  'very-high': '#ef4444',
-};
-
 export const A1C_CATEGORIES = [
   {
     maxA1C: 5.6,

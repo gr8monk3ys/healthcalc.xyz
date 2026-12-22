@@ -316,11 +316,7 @@ function MeasurementConversionsView({
                 type="button"
                 onClick={() => handleCategoryChange(key as ConversionCategory)}
                 aria-pressed={category === key}
-                className={`w-full p-3 rounded-lg text-left transition ${
-                  category === key
-                    ? 'bg-accent text-white shadow-lg'
-                    : 'neumorph hover:shadow-neumorph-inset'
-                }`}
+                className="facts-toggle w-full text-left"
               >
                 {config.name}
               </button>
@@ -379,7 +375,7 @@ function MeasurementConversionsView({
               <button
                 type="button"
                 onClick={handleSwapUnits}
-                className="p-3 neumorph rounded-lg hover:shadow-neumorph-inset transition"
+                className="ui-btn-soft px-4"
                 title={copy.ui.swapUnitsTitle}
                 aria-label={copy.ui.swapUnitsTitle}
               >
@@ -421,10 +417,7 @@ function MeasurementConversionsView({
             </div>
 
             {/* Convert Button */}
-            <button
-              onClick={handleConvert}
-              className="w-full py-3 px-4 neumorph text-accent font-medium rounded-lg hover:shadow-neumorph-inset transition"
-            >
+            <button onClick={handleConvert} className="ui-btn-primary w-full">
               {copy.ui.convertButton}
             </button>
 
@@ -441,20 +434,20 @@ function MeasurementConversionsView({
             {/* Result (announced when it appears or changes) */}
             <div aria-live="polite">
               {result !== null && (
-                <div className="p-6 bg-gradient-to-br from-blue-50 to-purple-50 dark:from-blue-900/20 dark:to-purple-900/20 rounded-lg text-center">
-                  <div className="text-sm text-gray-600 dark:text-gray-400 mb-2">
-                    {copy.ui.resultLabel}
+                <div className="border-t-4 border-ink pt-2">
+                  <div className="facts-row facts-row--figure flex-wrap border-t-0">
+                    <span>
+                      {copy.ui.resultLabel}
+                      <span className="block text-sm font-normal">
+                        {categoryConfig.labels[toUnit]}
+                      </span>
+                    </span>
+                    <span>{formatNumber(result, 4)}</span>
                   </div>
-                  <div className="text-4xl font-bold text-blue-600 dark:text-blue-400 mb-2">
-                    {formatNumber(result, 4)}
-                  </div>
-                  <div className="text-sm text-gray-600 dark:text-gray-400">
-                    {categoryConfig.labels[toUnit]}
-                  </div>
-                  <div className="mt-4 text-sm text-gray-500 dark:text-gray-500">
+                  <p className="pt-2">
                     {inputValue} {categoryConfig.labels[fromUnit]} = {formatNumber(result, 4)}{' '}
                     {categoryConfig.labels[toUnit]}
-                  </div>
+                  </p>
                 </div>
               )}
             </div>
@@ -463,9 +456,9 @@ function MeasurementConversionsView({
 
         {/* Quick Reference */}
         {category === 'weight' && (
-          <Card className="p-4 mt-4 bg-blue-50 dark:bg-blue-900/20">
-            <h3 className="font-semibold mb-2 text-sm">{copy.ui.quickReference}</h3>
-            <div className="text-xs text-gray-600 dark:text-gray-400 space-y-1">
+          <Card className="mt-10">
+            <h3>{copy.ui.quickReference}</h3>
+            <div className="space-y-1">
               {copy.quickReferenceLines.weight.map(line => (
                 <div key={line}>{line}</div>
               ))}
@@ -474,9 +467,9 @@ function MeasurementConversionsView({
         )}
 
         {category === 'height' && (
-          <Card className="p-4 mt-4 bg-blue-50 dark:bg-blue-900/20">
-            <h3 className="font-semibold mb-2 text-sm">{copy.ui.quickReference}</h3>
-            <div className="text-xs text-gray-600 dark:text-gray-400 space-y-1">
+          <Card className="mt-10">
+            <h3>{copy.ui.quickReference}</h3>
+            <div className="space-y-1">
               {copy.quickReferenceLines.height.map(line => (
                 <div key={line}>{line}</div>
               ))}
@@ -485,9 +478,9 @@ function MeasurementConversionsView({
         )}
 
         {category === 'temperature' && (
-          <Card className="p-4 mt-4 bg-blue-50 dark:bg-blue-900/20">
-            <h3 className="font-semibold mb-2 text-sm">{copy.ui.quickReference}</h3>
-            <div className="text-xs text-gray-600 dark:text-gray-400 space-y-1">
+          <Card className="mt-10">
+            <h3>{copy.ui.quickReference}</h3>
+            <div className="space-y-1">
               {copy.quickReferenceLines.temperature.map(line => (
                 <div key={line}>{line}</div>
               ))}

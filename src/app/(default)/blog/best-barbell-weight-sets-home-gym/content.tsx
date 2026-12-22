@@ -98,9 +98,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Barbell Weight Sets for Your Home Gym in 2026
         </h1>
@@ -138,7 +136,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#cap-barbell" className="text-accent hover:underline">
                 CAP Barbell 300-lb Olympic Set - Best Overall
@@ -221,7 +219,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         {/* More Guides Box */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-adjustable-dumbbells-home-gym"
@@ -253,7 +251,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">Why barbell training beats everything else</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Progressive overload:</strong> You can add weight in small increments (2.5 lbs
               at a time with micro plates) and track every single increase. That measurable progress
@@ -284,7 +282,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">What I looked for when testing</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Bar quality:</strong> Does the bar spin smoothly? Is the knurling sharp enough
               to grip but not tear up your hands? Will it bend under heavy loads?
@@ -321,13 +319,8 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">CAP Barbell 300-lb Olympic Set</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -349,7 +342,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>7-foot Olympic bar, 300 lb weight capacity, standard 2-inch sleeves</li>
             <li>255 lbs of grip plates with integrated handles</li>
             <li>
@@ -414,13 +407,8 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Quality
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Quality</span>
               <h3 className="text-xl font-semibold">REP Fitness Iron Plates</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.8 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -441,7 +429,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>
               Machined cast iron with precision weight tolerances (within 1% of stated weight)
             </li>
@@ -506,13 +494,8 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">BalanceFrom Cast Iron Plates</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -534,7 +517,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Cast iron construction with black enamel paint coating</li>
             <li>Standard 2-inch Olympic hole diameter</li>
             <li>Available in sets or individual pairs: 2.5, 5, 10, 25, 35, 45 lb plates</li>
@@ -596,13 +579,8 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Beginners
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Beginners</span>
               <h3 className="text-xl font-semibold">Fitness Gear 300 lb Olympic Weight Set</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -624,7 +602,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>7-foot Olympic bar rated for 300 lbs</li>
             <li>255 lbs of rubber-coated grip plates with large handles</li>
             <li>
@@ -689,13 +667,8 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Bumper Plates
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Bumper Plates</span>
               <h3 className="text-xl font-semibold">Rogue Echo Bumper Plates</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.9 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -718,7 +691,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>High-density rubber construction designed for dropping from overhead</li>
             <li>Steel insert with low-bounce design and precise fit</li>
             <li>Available in 10, 15, 25, 35, 45 lb plates (all same diameter)</li>
@@ -785,7 +758,6 @@ const BestBarbellWeightSetsHomeGymPageContent = (
                 <th className="border p-3 text-center">Price tier</th>
                 <th className="border p-3 text-center">Weight Included</th>
                 <th className="border p-3 text-center">Material</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Best For</th>
               </tr>
             </thead>
@@ -795,7 +767,6 @@ const BestBarbellWeightSetsHomeGymPageContent = (
                 <td className="border p-3 text-center">Mid-range</td>
                 <td className="border p-3 text-center">255 lbs + bar</td>
                 <td className="border p-3 text-center">Cast iron</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.6</td>
                 <td className="border p-3 text-center">Overall</td>
               </tr>
               <tr className="bg-gray-50">
@@ -803,7 +774,6 @@ const BestBarbellWeightSetsHomeGymPageContent = (
                 <td className="border p-3 text-center">Mid-range</td>
                 <td className="border p-3 text-center">Varies by pair</td>
                 <td className="border p-3 text-center">Machined iron</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.8</td>
                 <td className="border p-3 text-center">Quality</td>
               </tr>
               <tr>
@@ -811,7 +781,6 @@ const BestBarbellWeightSetsHomeGymPageContent = (
                 <td className="border p-3 text-center">Budget</td>
                 <td className="border p-3 text-center">Varies by set</td>
                 <td className="border p-3 text-center">Cast iron</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Budget</td>
               </tr>
               <tr className="bg-gray-50">
@@ -819,7 +788,6 @@ const BestBarbellWeightSetsHomeGymPageContent = (
                 <td className="border p-3 text-center">Mid-range</td>
                 <td className="border p-3 text-center">255 lbs + bar</td>
                 <td className="border p-3 text-center">Rubber-coated</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Beginners</td>
               </tr>
               <tr>
@@ -827,7 +795,6 @@ const BestBarbellWeightSetsHomeGymPageContent = (
                 <td className="border p-3 text-center">Premium</td>
                 <td className="border p-3 text-center">Sold individually</td>
                 <td className="border p-3 text-center">Rubber bumper</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.9</td>
                 <td className="border p-3 text-center">Bumper plates</td>
               </tr>
             </tbody>
@@ -840,7 +807,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         </h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Store plates off the ground:</strong> Use a plate tree or wall-mounted storage
               to keep plates off concrete floors. Direct contact with concrete accelerates rust,
@@ -876,7 +843,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         {/* Final Recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best for most people:</strong> The{' '}
             <strong>CAP Barbell 300-lb Olympic Set</strong> gives you everything you need in one

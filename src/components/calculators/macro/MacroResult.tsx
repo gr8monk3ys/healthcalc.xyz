@@ -32,21 +32,11 @@ const MacroResult: React.FC<MacroResultProps> = ({ result }) => {
     }
   };
 
-  /**
-   * Gets the color class for each macro
-   */
-  const getMacroColor = (macro: 'protein' | 'carbs' | 'fat'): string => {
-    switch (macro) {
-      case 'protein':
-        return 'bg-blue-500';
-      case 'carbs':
-        return 'bg-green-500';
-      case 'fat':
-        return 'bg-yellow-500';
-      default:
-        return 'bg-gray-500';
-    }
-  };
+  const macros = [
+    { label: 'Protein', bar: 'bg-ink text-[var(--paper)]', ...protein },
+    { label: 'Carbs', bar: 'bg-[var(--paper-2)] text-ink', ...carbs },
+    { label: 'Fat', bar: 'bg-[var(--paper)] text-ink', ...fat },
+  ];
 
   return (
     <div
@@ -57,133 +47,92 @@ const MacroResult: React.FC<MacroResultProps> = ({ result }) => {
       role="region"
       aria-label="Your Macro Results"
     >
-      <h2 className="text-xl font-semibold mb-4">Your Macro Results</h2>
+      <h2>Your Macro Results</h2>
 
-      {/* Calorie Summary */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-        <div className="neumorph-inset p-4 rounded-lg">
-          <h3 className="text-sm font-medium text-gray-500 dark:text-gray-400">BMR</h3>
-          <p className="text-2xl font-bold">{bmr}</p>
-          <p className="text-xs text-gray-500 dark:text-gray-400">calories/day at rest</p>
-        </div>
-
-        <div className="neumorph-inset p-4 rounded-lg">
-          <h3 className="text-sm font-medium text-gray-500 dark:text-gray-400">TDEE</h3>
-          <p className="text-2xl font-bold">{tdee}</p>
-          <p className="text-xs text-gray-500 dark:text-gray-400">total daily expenditure</p>
-        </div>
-
-        <div className="neumorph-inset p-4 rounded-lg bg-primary/5">
-          <h3 className="text-sm font-medium text-gray-500 dark:text-gray-400">Target Calories</h3>
-          <p className="text-2xl font-bold text-primary">{targetCalories}</p>
-          <p className="text-xs text-gray-500 dark:text-gray-400">{getGoalLabel()} goal</p>
-        </div>
+      <div className="facts-row facts-row--figure">
+        <span>Target Calories</span>
+        <span>{targetCalories}</span>
+      </div>
+      <div className="facts-row">
+        <span>Goal</span>
+        <span>{getGoalLabel()}</span>
       </div>
 
-      {/* Visual Macro Bar */}
-      <div className="mb-6">
-        <h3 className="font-medium mb-3">Macro Distribution</h3>
-        <div className="h-8 rounded-lg overflow-hidden flex">
+      <div className="mb-3 mt-3 flex h-9 border border-ink text-xs font-bold" aria-hidden="true">
+        {macros.map(macro => (
           <div
-            className={`${getMacroColor('protein')} flex items-center justify-center text-white text-sm font-medium`}
-            style={{ width: `${protein.percentage}%` }}
+            key={macro.label}
+            className={`flex min-w-0 items-center overflow-hidden whitespace-nowrap border-l border-ink px-2 first:border-l-0 ${macro.bar}`}
+            style={{ width: `${macro.percentage}%` }}
           >
-            {protein.percentage}%
+            {macro.label}
           </div>
-          <div
-            className={`${getMacroColor('carbs')} flex items-center justify-center text-white text-sm font-medium`}
-            style={{ width: `${carbs.percentage}%` }}
-          >
-            {carbs.percentage}%
-          </div>
-          <div
-            className={`${getMacroColor('fat')} flex items-center justify-center text-white text-sm font-medium`}
-            style={{ width: `${fat.percentage}%` }}
-          >
-            {fat.percentage}%
-          </div>
-        </div>
-        <div className="flex justify-between mt-2 text-sm text-gray-600 dark:text-gray-400">
-          <span className="flex items-center gap-1">
-            <span className={`w-3 h-3 rounded ${getMacroColor('protein')}`}></span>
-            Protein
-          </span>
-          <span className="flex items-center gap-1">
-            <span className={`w-3 h-3 rounded ${getMacroColor('carbs')}`}></span>
-            Carbs
-          </span>
-          <span className="flex items-center gap-1">
-            <span className={`w-3 h-3 rounded ${getMacroColor('fat')}`}></span>
-            Fat
-          </span>
-        </div>
+        ))}
       </div>
 
-      {/* Detailed Macro Breakdown */}
-      <div className="mb-6">
-        <h3 className="font-medium mb-3">Daily Macro Targets</h3>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {/* Protein */}
-          <div className="neumorph-inset p-4 rounded-lg border-blue-500/40">
-            <h4 className="text-lg font-semibold text-blue-600 dark:text-blue-400">Protein</h4>
-            <p className="text-3xl font-bold">{protein.grams}g</p>
-            <div className="text-sm text-gray-500 dark:text-gray-400 mt-2">
-              <p>{protein.calories} calories</p>
-              <p>{protein.percentage}% of total</p>
-            </div>
-          </div>
+      <table className="facts-table border-t-4 border-ink tabular-nums">
+        <caption className="sr-only">Daily Macro Targets</caption>
+        <thead className="text-sm">
+          <tr>
+            <th scope="col" className="py-1.5 text-left font-bold">
+              Per day
+            </th>
+            <th scope="col" className="py-1.5 text-right font-bold">
+              Grams
+            </th>
+            <th scope="col" className="py-1.5 text-right font-bold">
+              Calories
+            </th>
+            <th scope="col" className="py-1.5 text-right font-bold">
+              Share
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {macros.map(macro => (
+            <tr key={macro.label} className="border-t border-ink">
+              <th scope="row" className="py-2 text-left font-extrabold">
+                {macro.label}
+              </th>
+              <td className="py-2 text-right text-xl font-black">{macro.grams}g</td>
+              <td className="py-2 text-right">{macro.calories}</td>
+              <td className="py-2 text-right">{macro.percentage}%</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
 
-          {/* Carbohydrates */}
-          <div className="neumorph-inset p-4 rounded-lg border-green-500/40">
-            <h4 className="text-lg font-semibold text-green-600 dark:text-green-400">Carbs</h4>
-            <p className="text-3xl font-bold">{carbs.grams}g</p>
-            <div className="text-sm text-gray-500 dark:text-gray-400 mt-2">
-              <p>{carbs.calories} calories</p>
-              <p>{carbs.percentage}% of total</p>
-            </div>
+      <h3 className="mt-6 border-t-4 border-ink pt-2">Per Meal (3 meals/day)</h3>
+      <dl className="mt-2">
+        {[
+          ['Calories', perMeal.calories],
+          ['Protein', `${perMeal.protein}g`],
+          ['Carbs', `${perMeal.carbs}g`],
+          ['Fat', `${perMeal.fat}g`],
+        ].map(([label, value]) => (
+          <div key={label} className="facts-row">
+            <dt>{label}</dt>
+            <dd>{value}</dd>
           </div>
+        ))}
+      </dl>
 
-          {/* Fat */}
-          <div className="neumorph-inset p-4 rounded-lg border-yellow-500/40">
-            <h4 className="text-lg font-semibold text-yellow-600 dark:text-yellow-400">Fat</h4>
-            <p className="text-3xl font-bold">{fat.grams}g</p>
-            <div className="text-sm text-gray-500 dark:text-gray-400 mt-2">
-              <p>{fat.calories} calories</p>
-              <p>{fat.percentage}% of total</p>
-            </div>
-          </div>
+      <h3 className="mt-6 border-t-4 border-ink pt-2">What You Burn</h3>
+      <dl className="mb-6 mt-2">
+        <div className="facts-row">
+          <dt>At rest (BMR)</dt>
+          <dd>{bmr} calories/day</dd>
         </div>
-      </div>
-
-      {/* Per Meal Breakdown */}
-      <div className="mb-6">
-        <h3 className="font-medium mb-3">Per Meal (3 meals/day)</h3>
-        <div className="neumorph-inset p-4 rounded-lg">
-          <div className="grid grid-cols-4 gap-4 text-center">
-            <div>
-              <p className="text-sm text-gray-500 dark:text-gray-400">Calories</p>
-              <p className="text-lg font-semibold">{perMeal.calories}</p>
-            </div>
-            <div>
-              <p className="text-sm text-gray-500 dark:text-gray-400">Protein</p>
-              <p className="text-lg font-semibold text-blue-600">{perMeal.protein}g</p>
-            </div>
-            <div>
-              <p className="text-sm text-gray-500 dark:text-gray-400">Carbs</p>
-              <p className="text-lg font-semibold text-green-600">{perMeal.carbs}g</p>
-            </div>
-            <div>
-              <p className="text-sm text-gray-500 dark:text-gray-400">Fat</p>
-              <p className="text-lg font-semibold text-yellow-600">{perMeal.fat}g</p>
-            </div>
-          </div>
+        <div className="facts-row">
+          <dt>In total (TDEE)</dt>
+          <dd>{tdee} calories/day</dd>
         </div>
-      </div>
+      </dl>
 
       {/* Tips Section */}
       <div>
-        <h3 className="font-medium mb-2">Tips for Hitting Your Macros</h3>
-        <ul className="list-disc pl-5 space-y-1 text-sm text-gray-600 dark:text-gray-400">
+        <h3 className="mb-2 border-t-4 border-ink pt-2">Tips for Hitting Your Macros</h3>
+        <ul className="list-disc pl-5 space-y-1">
           <li>
             <strong>Protein:</strong> Include a protein source at every meal - chicken, fish, eggs,
             tofu, or legumes.
@@ -199,7 +148,7 @@ const MacroResult: React.FC<MacroResultProps> = ({ result }) => {
           <li>Track your food intake with an app to ensure you are hitting your targets.</li>
         </ul>
 
-        <p className="text-sm text-gray-500 dark:text-gray-400 mt-4">
+        <p className="facts-note mt-6">
           Note: These calculations are estimates based on standard formulas. Individual needs may
           vary. Adjust based on your progress and consult a healthcare professional for personalized
           advice.

@@ -8,7 +8,7 @@ export default function HeartRateZonesInfo() {
         Training in specific heart rate zones helps target different energy systems. Lower zones
         build aerobic endurance and recovery, while higher zones improve speed and VO2 max.
       </p>
-      <ul className="list-disc list-inside text-gray-600 space-y-2">
+      <ul className="list-disc list-outside pl-5 text-gray-600 space-y-2">
         <li>Zone 2 is ideal for steady-state endurance work.</li>
         <li>Zone 3-4 improves tempo and threshold performance.</li>
         <li>Zone 5 is best reserved for short, intense intervals.</li>

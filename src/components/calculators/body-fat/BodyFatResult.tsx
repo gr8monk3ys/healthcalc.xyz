@@ -137,10 +137,22 @@ const BodyFatResultDisplay: React.FC<BodyFatResultDisplayProps> = ({
 
         <div className="relative h-6 neumorph-inset rounded-full overflow-hidden">
           <div className="absolute inset-0 flex">
-            <div className="h-full bg-blue-200 dark:bg-blue-800" style={{ width: '15%' }}></div>
-            <div className="h-full bg-green-200 dark:bg-green-800" style={{ width: '25%' }}></div>
-            <div className="h-full bg-yellow-200 dark:bg-yellow-800" style={{ width: '20%' }}></div>
-            <div className="h-full bg-red-200 dark:bg-red-800" style={{ width: '40%' }}></div>
+            <div
+              className="h-full border-r border-ink last:border-r-0"
+              style={{ width: '15%' }}
+            ></div>
+            <div
+              className="h-full border-r border-ink last:border-r-0"
+              style={{ width: '25%' }}
+            ></div>
+            <div
+              className="h-full border-r border-ink last:border-r-0"
+              style={{ width: '20%' }}
+            ></div>
+            <div
+              className="h-full border-r border-ink last:border-r-0"
+              style={{ width: '40%' }}
+            ></div>
           </div>
 
           <div

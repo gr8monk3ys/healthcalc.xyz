@@ -117,7 +117,7 @@ export default function CalorieDeficitUnderstanding() {
               and protein. Very low-calorie diets should only be undertaken under medical
               supervision.
             </p>
-            <div className="bg-yellow-50 dark:bg-yellow-900/20 p-4 rounded-lg mt-4">
+            <div className="mt-4 border-t-4 border-ink pt-2">
               <p className="text-sm text-yellow-800 dark:text-yellow-200">
                 <span className="font-medium">Important:</span> If your calculator results show a
                 daily calorie target below these minimums, consider:

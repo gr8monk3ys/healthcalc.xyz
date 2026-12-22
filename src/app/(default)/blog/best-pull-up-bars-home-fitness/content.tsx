@@ -98,9 +98,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Pull-Up Bars for Home Fitness in 2026
         </h1>
@@ -137,7 +135,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#iron-gym" className="text-accent hover:underline">
                 Iron Gym Total Upper Body Workout Bar
@@ -212,7 +210,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
         {/* More Guides */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-home-gym-equipment-beginners"
@@ -248,7 +246,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
             Pull-ups are the single best upper body exercise you can do with zero equipment beyond a
             bar. That is not an exaggeration. Here is why they deserve a spot in every program.
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Compound movement:</strong> Pull-ups hit your lats, rhomboids, traps, rear
               delts, biceps, forearms, and core all at once. No isolation machine comes close.
@@ -294,13 +292,8 @@ const BestPullUpBarsHomeFitnessPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Iron Gym Total Upper Body Workout Bar</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -318,7 +311,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
             do that. The pull-up function alone is worth the price.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>No screws or drilling required, installs in seconds</li>
             <li>Three grip positions: wide, narrow, neutral</li>
             <li>Heavy-duty steel construction, 300 lb weight capacity</li>
@@ -373,13 +366,8 @@ const BestPullUpBarsHomeFitnessPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">Garren Fitness Maximiza Pull Up Bar</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -398,7 +386,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
             in my bedroom door and one in the garage doorway. It takes two seconds to move the bar.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Screw-in mount system with three sets of mounts included</li>
             <li>Adjustable width fits doorframes 27 to 39 inches</li>
             <li>Heavy-duty steel with padded grips</li>
@@ -453,13 +441,8 @@ const BestPullUpBarsHomeFitnessPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">ALLY PEAKS Pull Up Bar</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -476,7 +459,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
             you do a decent wide-grip pull-up without your hands running into the door trim.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>1.7mm thickened steel construction</li>
             <li>440 lb weight capacity</li>
             <li>US patented locking mechanism</li>
@@ -533,13 +516,8 @@ const BestPullUpBarsHomeFitnessPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Mounted
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Mounted</span>
               <h3 className="text-xl font-semibold">Yes4All Wall Mounted Pull Up Bar</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -557,7 +535,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
             your hands without chalk.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Wall or ceiling mount with included hardware</li>
             <li>500 lb weight capacity</li>
             <li>Heavy-gauge steel construction with powder coat finish</li>
@@ -615,13 +593,8 @@ const BestPullUpBarsHomeFitnessPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Premium
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Premium</span>
               <h3 className="text-xl font-semibold">Sportsroyals Power Tower Dip Station</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -641,7 +614,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
             strict reps it was totally fine.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Multi-function: pull-ups, dips, knee raises, push-ups</li>
             <li>450 lb weight capacity</li>
             <li>Adjustable height with multiple settings</li>
@@ -700,7 +673,6 @@ const BestPullUpBarsHomeFitnessPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Type</th>
                 <th className="border p-3 text-center">Weight Capacity</th>
                 <th className="border p-3 text-center">Best For</th>
@@ -710,7 +682,6 @@ const BestPullUpBarsHomeFitnessPageContent = (
               <tr>
                 <td className="border p-3">Iron Gym Total Upper Body</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Doorway</td>
                 <td className="border p-3 text-center">300 lbs</td>
                 <td className="border p-3 text-center">Beginners</td>
@@ -718,7 +689,6 @@ const BestPullUpBarsHomeFitnessPageContent = (
               <tr className="bg-gray-50">
                 <td className="border p-3">Garren Fitness Maximiza</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Doorway (screw-in)</td>
                 <td className="border p-3 text-center">300 lbs</td>
                 <td className="border p-3 text-center">Stability</td>
@@ -726,7 +696,6 @@ const BestPullUpBarsHomeFitnessPageContent = (
               <tr>
                 <td className="border p-3">ALLY PEAKS Pull Up Bar</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Doorway</td>
                 <td className="border p-3 text-center">440 lbs</td>
                 <td className="border p-3 text-center">Heavy lifters</td>
@@ -734,7 +703,6 @@ const BestPullUpBarsHomeFitnessPageContent = (
               <tr className="bg-gray-50">
                 <td className="border p-3">Yes4All Wall Mounted</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Wall mount</td>
                 <td className="border p-3 text-center">500 lbs</td>
                 <td className="border p-3 text-center">Garage gyms</td>
@@ -742,7 +710,6 @@ const BestPullUpBarsHomeFitnessPageContent = (
               <tr>
                 <td className="border p-3">Sportsroyals Power Tower</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.6</td>
                 <td className="border p-3 text-center">Freestanding</td>
                 <td className="border p-3 text-center">450 lbs</td>
                 <td className="border p-3 text-center">Full station</td>
@@ -758,7 +725,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
             Can not do a pull-up yet? That is completely normal. Here is the progression I followed
             from zero to 12 strict reps.
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Dead hangs (weeks 1-2):</strong> Just hang from the bar for as long as you
               can. Start with 10-second holds and work up to 30 seconds. This builds grip strength
@@ -809,7 +776,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
 
         {/* Final Recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Just getting started:</strong> The <strong>Iron Gym</strong> is the answer. No
             fuss, no tools, works immediately. I started here and have zero regrets.

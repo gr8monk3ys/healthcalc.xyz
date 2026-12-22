@@ -376,60 +376,54 @@ function ReportPageClientContent(): React.JSX.Element {
            somewhere to send the reader fills that space with something worth
            reading instead of padding it out. */
         <div className="mb-4">
-          <div className="glass-panel rounded-xl p-6">
-            <h2 className="mb-2 text-lg font-semibold">No Saved Data Yet</h2>
-            <p className="mb-4 text-sm text-gray-600 dark:text-gray-300">
-              Save calculator results first, then return here to generate a printable report.
+          <div className="border-t-4 border-ink pt-3">
+            <h2 className="facts-title">No Saved Data Yet</h2>
+            <p className="mb-4 mt-2 max-w-2xl">
+              Every calculator has a Save button under its result. Save two or three and this page
+              turns them into one summary you can print.
             </p>
-            <Link href={localizePath('/saved-results')} className="ui-btn-primary inline-flex">
+            <Link href={localizePath('/saved-results')} className="ui-btn-primary">
               Go to Saved Results
             </Link>
           </div>
 
-          <div className="mt-8">
-            <h3 className="section-eyebrow mb-3">Start with a Popular Calculator</h3>
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div className="mt-12">
+            <h3 className="facts-title mb-3">Start with One of These</h3>
+            <ul className="facts-list">
               {REPORT_STARTER_CALCULATORS.map(calculator => (
-                <Link
-                  key={calculator.slug}
-                  href={localizePath(calculator.slug)}
-                  className="glass-panel block rounded-xl p-4 transition hover:-translate-y-0.5 hover:shadow-lg"
-                >
-                  <p className="text-sm font-medium">{calculator.name}</p>
-                  <p className="mt-1 text-xs opacity-60">{calculator.description}</p>
-                </Link>
+                <li key={calculator.slug}>
+                  <Link
+                    href={localizePath(calculator.slug)}
+                    className="facts-link facts-link--split"
+                  >
+                    <span className="font-extrabold">{calculator.name}</span>
+                    <span className="text-ink-2">{calculator.description}</span>
+                  </Link>
+                </li>
               ))}
-            </div>
-            <p className="mt-4 text-xs text-gray-500 dark:text-gray-400">
-              Every calculator has a Save button under its result. Save two or three and this page
-              turns them into a single printable summary.
-            </p>
+            </ul>
           </div>
         </div>
       ) : (
         <>
-          <div className="mb-6 grid gap-3 sm:grid-cols-3">
-            <div className="glass-panel rounded-xl p-4">
-              <p className="text-xs uppercase tracking-wide opacity-60">Total Entries</p>
-              <p className="text-2xl font-bold">{summary.totalEntries}</p>
-            </div>
-            <div className="glass-panel rounded-xl p-4">
-              <p className="text-xs uppercase tracking-wide opacity-60">Calculators Tracked</p>
-              <p className="text-2xl font-bold">{summary.calculatorsTracked}</p>
-            </div>
-            <div className="glass-panel rounded-xl p-4">
-              <p className="text-xs uppercase tracking-wide opacity-60">Generated</p>
-              <p className="text-sm font-semibold">{formatDate(summary.generatedAt)}</p>
-            </div>
-          </div>
+          <dl className="mb-12 max-w-md border-t-4 border-ink">
+            {[
+              ['Total entries', summary.totalEntries],
+              ['Calculators tracked', summary.calculatorsTracked],
+              ['Generated', formatDate(summary.generatedAt)],
+            ].map(([label, value]) => (
+              <div key={label} className="facts-row">
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
 
-          <div className="space-y-6">
+          <div className="space-y-12">
             {reportRowsBySection.map(section => (
-              <section key={section.id} className="glass-panel rounded-xl p-5">
-                <h2 className="text-xl font-semibold">{section.title}</h2>
-                <p className="mb-4 text-sm text-gray-600 dark:text-gray-300">
-                  {section.description}
-                </p>
+              <section key={section.id} className="border-t-[10px] border-ink pt-3">
+                <h2 className="facts-title">{section.title}</h2>
+                <p className="mb-3 mt-1 text-ink-2">{section.description}</p>
 
                 {section.rows.length === 0 ? (
                   <p className="text-sm text-gray-500 dark:text-gray-400">
@@ -439,7 +433,7 @@ function ReportPageClientContent(): React.JSX.Element {
                   <div className="overflow-x-auto">
                     <table className="w-full text-left text-sm">
                       <thead>
-                        <tr className="border-b border-slate-200/60 dark:border-slate-700/60">
+                        <tr className="border-b-4 border-ink">
                           <th className="py-2 pr-3">Metric</th>
                           <th className="py-2 pr-3">Latest</th>
                           <th className="py-2 pr-3">Trend</th>
@@ -452,9 +446,9 @@ function ReportPageClientContent(): React.JSX.Element {
                         {section.rows.map(row => (
                           <tr
                             key={row.calculatorSlug}
-                            className="border-b border-slate-100/60 align-top dark:border-slate-800/80"
+                            className="border-b border-ink align-top tabular-nums"
                           >
-                            <td className="py-2 pr-3 font-medium">{row.label}</td>
+                            <td className="py-2 pr-3 font-extrabold">{row.label}</td>
                             <td className="py-2 pr-3">
                               {formatValue(row.latestValue)}
                               {row.unit ? ` ${row.unit}` : ''}
@@ -462,12 +456,12 @@ function ReportPageClientContent(): React.JSX.Element {
                             <td className="py-2 pr-3">
                               {typeof row.trendDelta === 'number'
                                 ? `${row.trendDelta >= 0 ? '+' : ''}${formatValue(row.trendDelta)}`
-                                : '—'}
+                                : 'None yet'}
                             </td>
                             <td className="py-2 pr-3">
                               {typeof row.percentile === 'number'
                                 ? formatOrdinal(row.percentile)
-                                : '—'}
+                                : 'None yet'}
                             </td>
                             <td className="py-2 pr-3">{row.healthyRangeText}</td>
                             <td className="py-2">{formatDate(row.lastUpdated)}</td>

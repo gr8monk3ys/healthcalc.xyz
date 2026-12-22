@@ -483,8 +483,7 @@ export function SavedResultsList({ className = '' }: { className?: string }) {
                         href={localizePath(`/${result.calculatorType}`)}
                         className="text-accent text-sm font-medium hover:underline"
                       >
-                        {t('savedResults.list.goToCalculator')}{' '}
-                        <span aria-hidden="true">&rarr;</span>
+                        {t('savedResults.list.goToCalculator')}
                       </Link>
                     </div>
                   </div>

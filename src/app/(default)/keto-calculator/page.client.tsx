@@ -375,7 +375,7 @@ export default function KetoCalculator({ serverHeader }: { serverHeader?: React.
                 body composition, activity level, and goals. It ensures you get enough protein to
                 preserve muscle mass while keeping carbs low enough to maintain ketosis.
               </p>
-              <div className="bg-green-50 dark:bg-green-900/20 p-4 rounded-lg">
+              <div className="border-t-4 border-ink pt-2">
                 <h3 className="font-semibold text-green-800 dark:text-green-200 mb-2">
                   Choose Your Keto Type
                 </h3>

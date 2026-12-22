@@ -94,8 +94,6 @@ export default function MiniChart({
     ` L ${formatNumber(lastPoint.x, 1)} ${formatNumber(PADDING_TOP + chartH, 1)}` +
     ` L ${formatNumber(firstPoint.x, 1)} ${formatNumber(PADDING_TOP + chartH, 1)} Z`;
 
-  const gradientId = `mini-chart-grad-${color.replace(/[^a-zA-Z0-9]/g, '')}`;
-
   return (
     <div className={`relative ${className}`}>
       <svg
@@ -107,13 +105,6 @@ export default function MiniChart({
         aria-label="Progress chart showing values over time"
         className="select-none"
       >
-        <defs>
-          <linearGradient id={gradientId} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor={color} stopOpacity="0.3" />
-            <stop offset="100%" stopColor={color} stopOpacity="0.02" />
-          </linearGradient>
-        </defs>
-
         {/* Horizontal grid lines */}
         {[0, 0.25, 0.5, 0.75, 1].map(frac => {
           const gy = PADDING_TOP + chartH * (1 - frac);
@@ -132,7 +123,7 @@ export default function MiniChart({
         })}
 
         {/* Area fill */}
-        {showArea && points.length > 1 && <path d={areaPath} fill={`url(#${gradientId})`} />}
+        {showArea && points.length > 1 && <path d={areaPath} fill={color} fillOpacity={0.1} />}
 
         {/* Line */}
         {points.length > 1 && (

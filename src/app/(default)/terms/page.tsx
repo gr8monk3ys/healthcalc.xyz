@@ -9,10 +9,10 @@ export const metadata = {
 
 export default function TermsPage() {
   return (
-    <div className="mx-auto max-w-4xl">
-      <h1 className="mb-6 text-3xl font-bold">Terms of Service</h1>
+    <div className="facts-doc mx-auto max-w-[44rem]">
+      <h1 className="mb-6 text-4xl font-black md:text-5xl">Terms of Service</h1>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <p className="mb-4">
           <strong>Last Updated:</strong> February 6, 2026
         </p>
@@ -22,7 +22,7 @@ export default function TermsPage() {
         </p>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">Service Description</h2>
         <p>
           HealthCalc provides informational calculators and educational content related to fitness,
@@ -30,7 +30,7 @@ export default function TermsPage() {
         </p>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">Accounts and Saved Results</h2>
         <p className="mb-3">
           We offer account creation to save calculator results. Authentication is managed by
@@ -44,7 +44,7 @@ export default function TermsPage() {
         </p>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">Affiliate Links and Advertising</h2>
         <p className="mb-3">
           Some pages contain affiliate links to products and services. When you make a purchase
@@ -58,7 +58,7 @@ export default function TermsPage() {
         </p>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">Acceptable Use</h2>
         <ul className="list-disc space-y-2 pl-6">
           <li>Do not misuse, disrupt, or attempt unauthorized access to the service.</li>
@@ -67,7 +67,7 @@ export default function TermsPage() {
         </ul>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">No Medical Relationship</h2>
         <p>
           Use of HealthCalc does not create a doctor-patient relationship. Content and calculator
@@ -75,7 +75,7 @@ export default function TermsPage() {
         </p>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">Limitation of Liability</h2>
         <p>
           To the fullest extent permitted by law, HealthCalc and its operators are not liable for

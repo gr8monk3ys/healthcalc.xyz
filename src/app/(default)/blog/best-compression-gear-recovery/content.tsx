@@ -89,9 +89,7 @@ const BestCompressionGearRecoveryPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Compression Gear for Recovery in 2026
         </h1>
@@ -127,7 +125,7 @@ const BestCompressionGearRecoveryPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#2xu" className="text-accent hover:underline">
                 2XU MCS Run Compression Tights
@@ -202,7 +200,7 @@ const BestCompressionGearRecoveryPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-running-shoes-weight-loss"
@@ -266,7 +264,7 @@ const BestCompressionGearRecoveryPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">How I picked this compression gear</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Graduated compression required:</strong> All products measure at least 15 mmHg
               at the ankle or thigh.
@@ -295,13 +293,8 @@ const BestCompressionGearRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">2XU MCS Run Compression Tights</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -315,7 +308,7 @@ const BestCompressionGearRecoveryPageContent = (
             50+ washes, which is rare.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>20-25 mmHg graduated compression</li>
             <li>Muscle Containment Stamping (MCS) panels</li>
             <li>PWX compression fabric (72% nylon, 28% elastane)</li>
@@ -356,13 +349,8 @@ const BestCompressionGearRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Socks
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Socks</span>
               <h3 className="text-xl font-semibold">CEP Compression Socks</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -376,7 +364,7 @@ const BestCompressionGearRecoveryPageContent = (
             any calf sleeve I have tried.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>20-30 mmHg graduated compression (medical grade)</li>
             <li>German medi compression technology</li>
             <li>Seamless toe box for all-day wear</li>
@@ -417,13 +405,8 @@ const BestCompressionGearRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">Under Armour HeatGear Compression</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -437,7 +420,7 @@ const BestCompressionGearRecoveryPageContent = (
             point.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>10-15 mmHg mild compression</li>
             <li>HeatGear fabric (polyester/elastane blend)</li>
             <li>4-way stretch construction</li>
@@ -478,13 +461,8 @@ const BestCompressionGearRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Joint Support
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Joint Support</span>
               <h3 className="text-xl font-semibold">CW-X Stabilyx Tights</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -499,7 +477,7 @@ const BestCompressionGearRecoveryPageContent = (
             micro-injuries in the first place.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>15-20 mmHg graduated compression</li>
             <li>EXO-WEB support panels at knees and hips</li>
             <li>CoolMax fabric for moisture management</li>
@@ -541,13 +519,8 @@ const BestCompressionGearRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">CompressionZ Men’s Leggings</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -561,7 +534,7 @@ const BestCompressionGearRecoveryPageContent = (
             spending much, these are a solid entry point.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>12-15 mmHg mild to moderate compression</li>
             <li>Polyester/spandex blend (88/12 ratio)</li>
             <li>Flatlock seams</li>
@@ -650,7 +623,7 @@ const BestCompressionGearRecoveryPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">How to use compression gear properly</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Wear for 2-4 hours post-workout:</strong> Research shows the biggest recovery
               benefit happens in the 3 hours after hard training. Put compression gear on within 15
@@ -706,7 +679,7 @@ const BestCompressionGearRecoveryPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Serious recovery needs:</strong> <strong>2XU MCS Run Compression Tights</strong>{' '}
             are the gold standard with clinically proven muscle mapping technology.

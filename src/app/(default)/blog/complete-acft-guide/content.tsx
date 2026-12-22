@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const CompleteACFTGuidePageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Military Fitness
-      </span>
+      <span className="text-sm font-bold">Military Fitness</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         The Complete ACFT Guide: Scoring, Standards, and Strategy
       </h1>
@@ -88,7 +86,7 @@ const CompleteACFTGuidePageContent = (
         </p>
 
         <p className="font-semibold mt-4 mb-2">Execution:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>Step inside the hex bar. Feet roughly shoulder-width apart.</li>
           <li>
             Bend at the hips and knees, grip the handles, and stand up straight. That is rep one.
@@ -102,7 +100,7 @@ const CompleteACFTGuidePageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Form cues that matter:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>Drive through your heels. Not your toes.</li>
           <li>
             Keep your back flat. The graders are watching for excessive rounding. A rounded back on
@@ -163,7 +161,7 @@ const CompleteACFTGuidePageContent = (
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">230</td>
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">150</td>
             </tr>
-            <tr className="bg-green-50 dark:bg-green-900/20">
+            <tr className="border-t-4 border-ink pt-2">
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold">
                 60 (min pass)
               </td>
@@ -184,7 +182,7 @@ const CompleteACFTGuidePageContent = (
         </p>
 
         <p className="font-semibold mt-4 mb-2">Execution:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>Stand with your back to the throwing lane, feet shoulder-width apart.</li>
           <li>
             Hold the medicine ball at hip level. Dip into a squat, then explode upward and backward,
@@ -199,7 +197,7 @@ const CompleteACFTGuidePageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Form cues that matter:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>
             This is a legs-first movement. The power comes from your hips and quads, not your arms.
             Think of it as a backwards jump.
@@ -262,7 +260,7 @@ const CompleteACFTGuidePageContent = (
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">9.0</td>
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">5.8</td>
             </tr>
-            <tr className="bg-green-50 dark:bg-green-900/20">
+            <tr className="border-t-4 border-ink pt-2">
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold">
                 60 (min pass)
               </td>
@@ -285,7 +283,7 @@ const CompleteACFTGuidePageContent = (
         </p>
 
         <p className="font-semibold mt-4 mb-2">Execution:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>Start in the front-leaning rest (standard push-up position).</li>
           <li>
             Lower your body to the ground until your chest touches. Your entire body should contact
@@ -303,7 +301,7 @@ const CompleteACFTGuidePageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Form cues that matter:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>
             Keep your body rigid. Sagging hips or piking up will get reps no-counted. The grader is
             watching from the side.
@@ -368,7 +366,7 @@ const CompleteACFTGuidePageContent = (
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">35</td>
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">28</td>
             </tr>
-            <tr className="bg-green-50 dark:bg-green-900/20">
+            <tr className="border-t-4 border-ink pt-2">
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold">
                 60 (min pass)
               </td>
@@ -390,7 +388,7 @@ const CompleteACFTGuidePageContent = (
         </p>
 
         <p className="font-semibold mt-4 mb-2">The five shuttles (250 meters total):</p>
-        <ol className="list-decimal list-inside mt-2 space-y-2">
+        <ol className="list-decimal list-outside pl-5 mt-2 space-y-2">
           <li>
             <strong>Sprint:</strong> Sprint 25 meters, touch the line, sprint back.
           </li>
@@ -412,7 +410,7 @@ const CompleteACFTGuidePageContent = (
         </ol>
 
         <p className="font-semibold mt-4 mb-2">Form cues that matter:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>
             Transitions kill time. Practice picking up the sled handles and the kettlebells quickly.
             Every second of fumbling adds up.
@@ -479,7 +477,7 @@ const CompleteACFTGuidePageContent = (
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">2:00</td>
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">2:30</td>
             </tr>
-            <tr className="bg-green-50 dark:bg-green-900/20">
+            <tr className="border-t-4 border-ink pt-2">
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold">
                 60 (min pass)
               </td>
@@ -501,7 +499,7 @@ const CompleteACFTGuidePageContent = (
         </p>
 
         <p className="font-semibold mt-4 mb-2">Execution:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>
             Start on the ground, then rise into a forearm plank. Forearms flat, elbows directly
             under your shoulders.
@@ -515,7 +513,7 @@ const CompleteACFTGuidePageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Form cues that matter:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>
             Squeeze your glutes hard. This is the single best cue for maintaining plank form. It
             locks your pelvis into position and prevents hip sag.
@@ -575,7 +573,7 @@ const CompleteACFTGuidePageContent = (
               </td>
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">2:40</td>
             </tr>
-            <tr className="bg-green-50 dark:bg-green-900/20">
+            <tr className="border-t-4 border-ink pt-2">
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold">
                 60 (min pass)
               </td>
@@ -598,7 +596,7 @@ const CompleteACFTGuidePageContent = (
         </p>
 
         <p className="font-semibold mt-4 mb-2">Execution:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>
             Run on a measured course (usually a track, sometimes a road loop). The course must be
             certified or measured.
@@ -611,7 +609,7 @@ const CompleteACFTGuidePageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Strategy notes:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>
             Aim for even splits. If your target is 16:00, that means 2:00 per quarter mile, or
             roughly 8:00 per mile. Going out at 7:30 on your first mile and dying to a 9:00 second
@@ -675,7 +673,7 @@ const CompleteACFTGuidePageContent = (
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">16:00</td>
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">18:30</td>
             </tr>
-            <tr className="bg-green-50 dark:bg-green-900/20">
+            <tr className="border-t-4 border-ink pt-2">
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold">
                 60 (min pass)
               </td>
@@ -867,7 +865,7 @@ const CompleteACFTGuidePageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-lg font-semibold mb-3">The night before:</h3>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Eat a normal dinner. Nothing exotic. Not the time to try a new restaurant or experiment
             with pre-workout nutrition.
@@ -880,7 +878,7 @@ const CompleteACFTGuidePageContent = (
         </ul>
 
         <h3 className="text-lg font-semibold mt-4 mb-3">Morning of:</h3>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Eat 2-3 hours before the test starts. Something you have eaten before training sessions.
             Toast with peanut butter, a banana, oatmeal. Nothing heavy.
@@ -893,7 +891,7 @@ const CompleteACFTGuidePageContent = (
         </ul>
 
         <h3 className="text-lg font-semibold mt-4 mb-3">During the test:</h3>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Warm up before the deadlift. Bodyweight squats, hip hinges, a few sets with light
             weight. Your first attempt should not be the first time you touch the bar that day.

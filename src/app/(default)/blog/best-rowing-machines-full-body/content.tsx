@@ -85,9 +85,7 @@ const BestRowingMachinesFullBodyPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Rowing Machines for Full-Body Workouts in 2026
         </h1>
@@ -123,7 +121,7 @@ const BestRowingMachinesFullBodyPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#concept2" className="text-accent hover:underline">
                 Concept2 Model D Indoor Rowing Machine
@@ -194,7 +192,7 @@ const BestRowingMachinesFullBodyPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in a rowing machine</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Resistance type:</strong> Air resistance (Concept2) feels most natural and
               scales with your effort. Magnetic is quieter but has a fixed resistance curve. Water
@@ -226,13 +224,8 @@ const BestRowingMachinesFullBodyPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Concept2 Model D</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.9 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -244,7 +237,7 @@ const BestRowingMachinesFullBodyPageContent = (
             without issues. It is not cheap, but you will never need to replace it.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Air resistance flywheel adjustable with damper setting (1-10)</li>
             <li>PM5 performance monitor with Bluetooth and ANT+ connectivity</li>
             <li>500 lb weight capacity</li>
@@ -302,13 +295,8 @@ const BestRowingMachinesFullBodyPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">Sunny Health SF-RW5515</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -321,7 +309,7 @@ const BestRowingMachinesFullBodyPageContent = (
             job.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>8-level magnetic resistance (manual knob adjustment)</li>
             <li>Digital monitor: time, count, calories, total count, scan mode</li>
             <li>Folds vertically to 25 x 19 inches for storage</li>
@@ -378,13 +366,8 @@ const BestRowingMachinesFullBodyPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Ultra-Budget Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Ultra-Budget Pick</span>
               <h3 className="text-xl font-semibold">Stamina BodyTrac Glider 1050</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.1 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -397,7 +380,7 @@ const BestRowingMachinesFullBodyPageContent = (
             financial commitment, this is an option.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Hydraulic cylinder resistance with manual adjustment knobs</li>
             <li>Multi-function monitor: strokes, time, calories</li>
             <li>Compact size: 46 x 18 inches (footprint smaller than most rowers)</li>
@@ -450,13 +433,8 @@ const BestRowingMachinesFullBodyPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Premium Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Premium Pick</span>
               <h3 className="text-xl font-semibold">Hydrow Rower</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -470,7 +448,7 @@ const BestRowingMachinesFullBodyPageContent = (
             experience available.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Computer-controlled electromagnetic drag feels like water rowing</li>
             <li>22-inch HD touchscreen with front-facing speakers</li>
             <li>Live and on-demand classes with world-class athletes</li>
@@ -528,13 +506,8 @@ const BestRowingMachinesFullBodyPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">Fitness Reality 1000 Plus</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.2 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -547,7 +520,7 @@ const BestRowingMachinesFullBodyPageContent = (
             people. If you want a solid budget rower with more resistance options, this is the pick.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>14 levels of magnetic resistance (tension knob)</li>
             <li>LCD monitor: time, count, distance, calories, scan mode</li>
             <li>Extended steel rail for taller users</li>
@@ -605,7 +578,6 @@ const BestRowingMachinesFullBodyPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Resistance</th>
                 <th className="border p-3 text-center">Best for</th>
               </tr>
@@ -614,35 +586,30 @@ const BestRowingMachinesFullBodyPageContent = (
               <tr>
                 <td className="border p-3">Concept2 Model D</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.9</td>
                 <td className="border p-3 text-center">Air</td>
                 <td className="border p-3 text-center">Serious rowers</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Sunny Health SF-RW5515</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Magnetic (8)</td>
                 <td className="border p-3 text-center">Budget buyers</td>
               </tr>
               <tr>
                 <td className="border p-3">Stamina BodyTrac Glider</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.1</td>
                 <td className="border p-3 text-center">Hydraulic</td>
                 <td className="border p-3 text-center">Ultra-budget</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Hydrow Rower</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.7</td>
                 <td className="border p-3 text-center">Electromagnetic</td>
                 <td className="border p-3 text-center">Connected fitness</td>
               </tr>
               <tr>
                 <td className="border p-3">Fitness Reality 1000 Plus</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.2</td>
                 <td className="border p-3 text-center">Magnetic (14)</td>
                 <td className="border p-3 text-center">Best value</td>
               </tr>
@@ -653,7 +620,7 @@ const BestRowingMachinesFullBodyPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">How we tested these rowing machines</h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">I tested each machine over two months based on:</p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Stroke feel:</strong> Does the resistance feel smooth and natural throughout
               the full range of motion? Air resistance (Concept2) feels most like real rowing.
@@ -683,7 +650,7 @@ const BestRowingMachinesFullBodyPageContent = (
           Tips for getting the most out of your rowing machine
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Learn proper form first:</strong> Rowing is legs, then core, then arms on the
               drive. Reverse that on the return. Most people pull with their arms too early and miss
@@ -713,7 +680,7 @@ const BestRowingMachinesFullBodyPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best overall:</strong> The <strong>Concept2 Model D</strong> is the industry
             standard for good reason. It will outlast everything else on this list. If you can

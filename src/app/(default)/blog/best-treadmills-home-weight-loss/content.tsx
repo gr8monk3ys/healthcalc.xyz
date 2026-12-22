@@ -76,9 +76,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Treadmills for Home Weight Loss in 2026
         </h1>
@@ -114,7 +112,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#nordictrack" className="text-accent hover:underline">
                 NordicTrack Commercial 1750
@@ -180,7 +178,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-running-shoes-weight-loss"
@@ -250,7 +248,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in a treadmill</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Motor size:</strong> Continuous horsepower (CHP), not peak. 2.5 CHP minimum
               for walking, 3.0+ CHP for running. Lower numbers mean the motor strains and dies
@@ -288,13 +286,8 @@ const BestTreadmillsHomeWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">NordicTrack Commercial 1750</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -308,7 +301,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
             control over speed and incline.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>3.75 CHP DurX Commercial Plus motor</li>
             <li>22″ x 60″ running surface</li>
             <li>-3% to 15% incline/decline range</li>
@@ -352,13 +345,8 @@ const BestTreadmillsHomeWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Durability
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Durability</span>
               <h3 className="text-xl font-semibold">Sole F80</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -373,7 +361,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
             parts.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>3.5 CHP motor (rated for continuous use)</li>
             <li>22″ x 60″ running surface</li>
             <li>0-15% incline (no decline)</li>
@@ -417,13 +405,8 @@ const BestTreadmillsHomeWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Mid-Range
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Mid-Range</span>
               <h3 className="text-xl font-semibold">ProForm Pro 2000</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -437,7 +420,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
             functions perfectly in manual mode without a subscription.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>3.5 CHP Mach Z motor</li>
             <li>20″ x 60″ running surface</li>
             <li>-3% to 15% incline/decline</li>
@@ -481,13 +464,8 @@ const BestTreadmillsHomeWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">Horizon 7.0 AT</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -501,7 +479,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
             10-year motor warranty, which tells me they trust the build quality.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>3.0 CHP Johnson Drive System motor</li>
             <li>20″ x 60″ running surface</li>
             <li>0-15% incline (no decline)</li>
@@ -545,13 +523,8 @@ const BestTreadmillsHomeWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">Sunny Health SF-T4400</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9734;&#9734; 3.9 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -568,7 +541,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
             treadmill will do the job for a year or two. Then you can upgrade if you stick with it.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>2.2 HP peak motor (not continuous)</li>
             <li>16″ x 49″ running surface</li>
             <li>Manual 3-level incline</li>
@@ -692,7 +665,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Treadmill maintenance tips</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Vacuum under the treadmill weekly:</strong> Dust and debris get sucked into
               the motor compartment. Clean it out regularly to prevent overheating.
@@ -740,7 +713,7 @@ const BestTreadmillsHomeWeightLossPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best treadmill overall:</strong> <strong>NordicTrack Commercial 1750</strong> if
             you run regularly and want gym-quality equipment at home.

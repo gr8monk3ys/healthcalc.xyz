@@ -13,10 +13,10 @@ export const metadata = {
 
 export default function AboutPage() {
   return (
-    <div className="max-w-4xl mx-auto">
-      <h1 className="text-3xl font-bold mb-6">About HealthCalc</h1>
+    <div className="facts-doc mx-auto max-w-[44rem]">
+      <h1 className="mb-6 text-4xl font-black md:text-5xl">About HealthCalc</h1>
 
-      <div className="neumorph p-6 mb-8 rounded-lg">
+      <div className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-4">What We Do</h2>
         <p className="mb-4 text-gray-600 dark:text-gray-400">
           HealthCalc is a collection of {CALCULATOR_CATALOG.length} health and fitness calculators.
@@ -32,7 +32,7 @@ export default function AboutPage() {
         </p>
       </div>
 
-      <div className="neumorph p-6 mb-8 rounded-lg">
+      <div className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-4">How the Calculators Work</h2>
         <p className="mb-4 text-gray-600 dark:text-gray-400">
           Every calculator cites the specific formula it uses. Body fat estimation relies on the
@@ -54,7 +54,7 @@ export default function AboutPage() {
         </p>
       </div>
 
-      <div className="neumorph p-6 mb-8 rounded-lg">
+      <div className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-4">Who Writes the Content</h2>
         <p className="mb-4 text-gray-600 dark:text-gray-400">
           HealthCalc is written and maintained by the HealthCalc editorial team. Each calculator is
@@ -63,14 +63,14 @@ export default function AboutPage() {
         </p>
         <p className="text-gray-600 dark:text-gray-400">
           You can read more about our review process on the{' '}
-          <Link href="/about/editorial" className="text-accent hover:underline">
+          <Link href="/about/editorial" className="font-bold underline">
             editorial standards
           </Link>{' '}
           page.
         </p>
       </div>
 
-      <div className="neumorph p-6 mb-8 rounded-lg">
+      <div className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-4">Privacy</h2>
         <p className="text-gray-600 dark:text-gray-400">
           Your numbers stay in your browser. Calculations run client-side. We do not send your
@@ -80,50 +80,9 @@ export default function AboutPage() {
         </p>
       </div>
 
-      <div className="neumorph p-6 rounded-lg">
-        <h2 className="text-2xl font-semibold mb-4">Try a Calculator</h2>
-        <p className="mb-4 text-gray-600 dark:text-gray-400">
-          Here are some of the most-used ones:
-        </p>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <Link
-            href="/body-fat"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset transition"
-          >
-            <h3 className="font-semibold text-accent">Body Fat Calculator</h3>
-            <p className="text-sm text-gray-600 dark:text-gray-400">
-              Estimate body fat percentage using Navy, Jackson-Pollock, or BMI methods
-            </p>
-          </Link>
-          <Link
-            href="/bmi"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset transition"
-          >
-            <h3 className="font-semibold text-accent">BMI Calculator</h3>
-            <p className="text-sm text-gray-600 dark:text-gray-400">
-              Calculate your Body Mass Index with WHO and CDC classifications
-            </p>
-          </Link>
-          <Link
-            href="/tdee"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset transition"
-          >
-            <h3 className="font-semibold text-accent">TDEE Calculator</h3>
-            <p className="text-sm text-gray-600 dark:text-gray-400">
-              Find your Total Daily Energy Expenditure via Mifflin-St Jeor
-            </p>
-          </Link>
-          <Link
-            href="/calorie-deficit"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset transition"
-          >
-            <h3 className="font-semibold text-accent">Calorie Deficit Calculator</h3>
-            <p className="text-sm text-gray-600 dark:text-gray-400">
-              Set a daily calorie target based on your TDEE and weight goal
-            </p>
-          </Link>
-        </div>
-      </div>
+      <Link href="/calculators" className="ui-btn-primary">
+        See All Calculators
+      </Link>
     </div>
   );
 }

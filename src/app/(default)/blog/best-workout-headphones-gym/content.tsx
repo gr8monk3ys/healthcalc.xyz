@@ -96,9 +96,7 @@ const BestWorkoutHeadphonesGymPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Workout Headphones for the Gym in 2026
         </h1>
@@ -136,7 +134,7 @@ const BestWorkoutHeadphonesGymPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#beats" className="text-accent hover:underline">
                 Beats Fit Pro
@@ -204,7 +202,7 @@ const BestWorkoutHeadphonesGymPageContent = (
         {/* More Buying Guides */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-fitness-trackers-calorie-tracking"
@@ -268,7 +266,7 @@ const BestWorkoutHeadphonesGymPageContent = (
         {/* Selection Criteria */}
         <h2 className="text-2xl font-bold mt-8 mb-4">How I picked these headphones</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Sweat and water resistance:</strong> Everything here is at least IPX4. Most
               are IP68. I have worn all five in heavy sweat sessions.
@@ -300,13 +298,8 @@ const BestWorkoutHeadphonesGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Beats Fit Pro</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -331,7 +324,7 @@ const BestWorkoutHeadphonesGymPageContent = (
             gym feels unsafe.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Flexible, secure-fit wingtips</li>
             <li>Apple H1 chip (also works with Android)</li>
             <li>Active Noise Cancelling and Transparency mode</li>
@@ -377,13 +370,8 @@ const BestWorkoutHeadphonesGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Running
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Running</span>
               <h3 className="text-xl font-semibold">Jabra Elite 8 Active</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -414,7 +402,7 @@ const BestWorkoutHeadphonesGymPageContent = (
             to see how your sessions add up.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>IP68 dust and waterproof rating</li>
             <li>MIL-STD-810H military durability certification</li>
             <li>Jabra ShakeGrip friction coating for secure fit</li>
@@ -462,13 +450,8 @@ const BestWorkoutHeadphonesGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">JBL Reflect Aero</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -499,7 +482,7 @@ const BestWorkoutHeadphonesGymPageContent = (
             , spending less on earbuds frees up cash for better food or a gym membership.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>IP68 dust and waterproof</li>
             <li>Adaptive Noise Cancelling with Ambient Aware</li>
             <li>JBL Signature Sound with customizable EQ</li>
@@ -546,13 +529,8 @@ const BestWorkoutHeadphonesGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Bone Conduction
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Bone Conduction</span>
               <h3 className="text-xl font-semibold">Shokz OpenRun Pro</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -579,7 +557,7 @@ const BestWorkoutHeadphonesGymPageContent = (
             your music. I keep these strictly for outdoor training and use something else indoors.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Bone conduction technology (ears stay open)</li>
             <li>IP55 water and sweat resistant</li>
             <li>10 hours battery life</li>
@@ -631,13 +609,8 @@ const BestWorkoutHeadphonesGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best ANC
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best ANC</span>
               <h3 className="text-xl font-semibold">Sony WF-1000XM5</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -666,7 +639,7 @@ const BestWorkoutHeadphonesGymPageContent = (
             At this price, that is frustrating.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Industry-leading Active Noise Cancellation</li>
             <li>Sony Integrated Processor V2</li>
             <li>LDAC and DSEE Extreme for high-resolution audio</li>
@@ -775,7 +748,7 @@ const BestWorkoutHeadphonesGymPageContent = (
         {/* Tips for Choosing */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Tips for choosing workout headphones</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Match the headphone to the workout:</strong> Lifting and machines? Any earbud
               works. Running or HIIT? You need a secure sport fit like the Beats or Jabra. Outdoor
@@ -814,7 +787,7 @@ const BestWorkoutHeadphonesGymPageContent = (
 
         {/* Final Recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>General gym use:</strong> <strong>Beats Fit Pro</strong> are the safest pick.
             The wingtip fit works for every type of training and the ANC is good enough without

@@ -20,22 +20,20 @@ export default function RelatedCalculators({ currentSlug, title }: RelatedCalcul
   }
 
   return (
-    <div className="neumorph p-6 rounded-lg my-8">
-      <h2 className="text-2xl font-semibold mb-4 text-accent">{resolvedTitle}</h2>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+    <section>
+      <h2 className="facts-title mb-2">{resolvedTitle}</h2>
+      <ul className="facts-list">
         {calculators.map(calculator => (
-          <Link
-            key={calculator.slug}
-            href={localizePath(`/${calculator.slug}`)}
-            className="block p-4 rounded-lg bg-white hover:shadow-md transition-shadow dark:bg-gray-800"
-          >
-            <h3 className="font-semibold text-gray-900 mb-1 dark:text-gray-100">
-              {calculator.title}
-            </h3>
-            <p className="text-sm text-gray-600 dark:text-gray-400">{calculator.description}</p>
-          </Link>
+          <li key={calculator.slug}>
+            <Link href={localizePath(`/${calculator.slug}`)} className="facts-link">
+              <span className="min-w-0">
+                <span className="block font-bold">{calculator.title}</span>
+                <span className="block text-sm text-ink-2">{calculator.description}</span>
+              </span>
+            </Link>
+          </li>
         ))}
-      </div>
-    </div>
+      </ul>
+    </section>
   );
 }

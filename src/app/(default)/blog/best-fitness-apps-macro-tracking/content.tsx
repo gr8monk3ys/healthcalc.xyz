@@ -105,9 +105,7 @@ const BestFitnessAppsPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Fitness Apps for Tracking Macros and Calories in 2026
         </h1>
@@ -135,7 +133,7 @@ const BestFitnessAppsPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#myfitnesspal-premium" className="text-accent hover:underline">
                 Best Overall: MyFitnessPal Premium
@@ -189,7 +187,7 @@ const BestFitnessAppsPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/macro" className="text-accent hover:underline">
                 Macro Calculator
@@ -213,7 +211,7 @@ const BestFitnessAppsPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-kitchen-scales-portion-control"
@@ -239,7 +237,7 @@ const BestFitnessAppsPageContent = (
           <p className="mb-4">
             While calories determine weight loss/gain, macros determine body composition:
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Protein:</strong> Preserves muscle during weight loss (aim for 1.6-2.2g per kg
               body weight)
@@ -263,9 +261,7 @@ const BestFitnessAppsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Most Popular
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Most Popular</span>
               <h3 className="text-xl font-semibold">MyFitnessPal Premium</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -278,7 +274,7 @@ const BestFitnessAppsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>14+ million food database (largest available)</li>
             <li>Barcode scanner with 99%+ recognition rate</li>
             <li>Recipe importer and nutrition calculator</li>
@@ -317,9 +313,7 @@ const BestFitnessAppsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Most Accurate
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Most Accurate</span>
               <h3 className="text-xl font-semibold">Cronometer Gold</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
@@ -332,7 +326,7 @@ const BestFitnessAppsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Verified database from USDA and NCCDB</li>
             <li>82+ nutrient tracking (vitamins, minerals, amino acids)</li>
             <li>Custom biometrics tracking</li>
@@ -370,9 +364,7 @@ const BestFitnessAppsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Most Innovative
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Most Innovative</span>
               <h3 className="text-xl font-semibold">MacroFactor</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -389,7 +381,7 @@ const BestFitnessAppsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Adaptive TDEE algorithm that learns your metabolism</li>
             <li>Adherence-neutral coaching (no guilt for off days)</li>
             <li>Research-grade NCC database (26,500 verified foods)</li>
@@ -427,9 +419,7 @@ const BestFitnessAppsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Free
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Free</span>
               <h3 className="text-xl font-semibold">Lose It!</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Free / Budget</span>
@@ -442,7 +432,7 @@ const BestFitnessAppsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Snap It photo recognition for food logging</li>
             <li>Personalized calorie budget based on goals</li>
             <li>Community challenges for motivation</li>
@@ -522,7 +512,7 @@ const BestFitnessAppsPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">Tips for Successful Tracking</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Log before you eat:</strong> Pre-logging helps you make better decisions
             </li>

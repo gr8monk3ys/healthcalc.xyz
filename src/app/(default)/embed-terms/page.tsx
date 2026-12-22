@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function EmbedTermsPage() {
   return (
-    <div className="max-w-4xl mx-auto px-4 py-8">
+    <div className="facts-doc mx-auto max-w-[44rem]">
       <Breadcrumb
         customItems={[
           { name: 'Home', path: '/' },
@@ -19,7 +19,7 @@ export default function EmbedTermsPage() {
         ]}
       />
 
-      <h1 className="text-3xl font-bold mb-6">Embed Terms</h1>
+      <h1 className="mb-6 text-4xl font-black md:text-5xl">Embed Terms</h1>
 
       <div className="space-y-6 text-sm text-gray-600">
         <section>

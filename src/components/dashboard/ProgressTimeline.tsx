@@ -209,14 +209,14 @@ export default function ProgressTimeline({
             <span className="absolute left-0 top-2 h-2.5 w-2.5 rounded-full bg-accent" />
             <p className="text-sm font-semibold">{event.title}</p>
             <p className="text-xs text-gray-500 dark:text-gray-400">
-              {formatDate(event.date)} • {event.detail}
+              {formatDate(event.date)}, {event.detail}
             </p>
           </li>
         ))}
       </ol>
 
       <p className="mt-4 text-xs text-gray-500 dark:text-gray-400">
-        Tracking span: {computed.streak > 0 ? `${computed.streak} day streak` : 'No streak yet'} •{' '}
+        Tracking span: {computed.streak > 0 ? `${computed.streak} day streak` : 'No streak yet'},{' '}
         {computed.uniqueCalculatorCount} calculator types recorded.
       </p>
     </section>

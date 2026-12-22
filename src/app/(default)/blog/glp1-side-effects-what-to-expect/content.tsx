@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const GLP1SideEffectsWhatToExpectPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        GLP-1 &amp; Weight Loss
-      </span>
+      <span className="text-sm font-bold">GLP-1 &amp; Weight Loss</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         GLP-1 Side Effects: What Actually Happens and How to Manage Them
       </h1>
