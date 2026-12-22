@@ -117,12 +117,11 @@ const BestFitnessTrackersPageContent = (
           <h2 className="text-xl font-semibold mb-4">Quick Picks</h2>
           <ul className="space-y-2">
             <li>
-              <strong>Best Overall:</strong> Garmin Venu 4 - Most accurate calorie tracking with
-              nutrition features
+              <strong>Best Overall:</strong> Garmin Venu 4 - Calorie tracking with built-in
+              nutrition logging
             </li>
             <li>
-              <strong>Best Value:</strong> Fitbit Charge 6 - Excellent accuracy at a reasonable
-              price
+              <strong>Best Value:</strong> Fitbit Charge 6 - Solid features at a reasonable price
             </li>
             <li>
               <strong>Best for iPhone Users:</strong> Apple Watch Ultra 2 - Seamless iOS integration
@@ -282,9 +281,9 @@ const BestFitnessTrackersPageContent = (
           </div>
 
           <p className="mb-4">
-            The Garmin Venu 4 sets the standard for fitness tracking accuracy. What makes it stand
-            out for calorie tracking is its new nutrition tracking feature directly in Garmin
-            Connect, allowing you to log food and see your calorie balance in real-time.
+            The Garmin Venu 4 is the most complete tracker here. What makes it stand out for calorie
+            tracking is its new nutrition tracking feature directly in Garmin Connect, allowing you
+            to log food and see your calorie balance in real-time.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -314,8 +313,7 @@ const BestFitnessTrackersPageContent = (
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Most accurate calorie tracking, built-in food logging,
-              excellent battery, premium build quality
+              <strong>Pros:</strong> Built-in food logging, excellent battery, premium build quality
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Premium price, Garmin ecosystem can be complex for beginners
@@ -347,9 +345,9 @@ const BestFitnessTrackersPageContent = (
           </div>
 
           <p className="mb-4">
-            The Fitbit Charge 6 offers the best balance of accuracy, features, and price. Fitbit’s
-            calorie algorithms have been refined over years and integrate seamlessly with the
-            MyFitnessPal food database.
+            The Fitbit Charge 6 offers the best balance of features and price. Fitbit’s calorie
+            algorithms have been refined over years and integrate seamlessly with the MyFitnessPal
+            food database.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -528,9 +526,8 @@ const BestFitnessTrackersPageContent = (
           </div>
 
           <p className="mb-4">
-            Don’t let the price fool you - the Mi Band 9 offers surprisingly accurate step and
-            calorie tracking for a fraction of the cost. It’s perfect for those just starting their
-            fitness journey.
+            Don’t let the price fool you - the Mi Band 9 offers step and calorie tracking for a
+            fraction of the cost. It’s perfect for those just starting their fitness journey.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -555,7 +552,7 @@ const BestFitnessTrackersPageContent = (
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Incredible value, long battery, lightweight, accurate steps
+              <strong>Pros:</strong> Incredible value, long battery, lightweight
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Small display, basic app, no GPS
@@ -649,12 +646,12 @@ const BestFitnessTrackersPageContent = (
 
         <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
-            <strong>For accuracy obsessives:</strong> The <strong>Garmin Venu 4</strong> with its
+            <strong>For detailed tracking:</strong> The <strong>Garmin Venu 4</strong> with its
             nutrition tracking is the complete package
           </li>
           <li>
             <strong>For most people:</strong> The <strong>Fitbit Charge 6</strong> hits the sweet
-            spot of features, accuracy, and price
+            spot of features and price
           </li>
           <li>
             <strong>For iPhone users:</strong> The <strong>Apple Watch</strong> (any model)

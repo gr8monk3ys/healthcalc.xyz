@@ -155,12 +155,11 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
         </div>
 
         <p>
-          I have tried over thirty different pre-workout supplements in the past eight years. Most
-          of them are overpriced caffeine bombs with proprietary blends that hide weak dosing. The
-          ones worth buying do three things well: they give you energy without the jitters, they are
-          dosed at levels that actually work, and they do not make you feel like you are going to
-          die halfway through your second set. This is what separates the real ones from the
-          marketing.
+          Most pre-workout supplements are overpriced caffeine bombs with proprietary blends that
+          hide weak dosing. The ones worth buying do three things well: they give you energy without
+          the jitters, they are dosed at levels that actually work, and they do not make you feel
+          like you are going to die halfway through your second set. This is what separates the real
+          ones from the marketing.
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -282,8 +281,6 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
             tingles are real and some people hate them, but that tingling means blood flow is
             increasing. C4 has been around since 2011 and the formula has stayed consistent. You can
             find it at Walmart, Target, GNC, Amazon, and basically any store that sells supplements.
-            I keep a tub of this in my gym bag for days when I need a boost but do not want to
-            overthink it.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -406,9 +403,8 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
             proprietary blends. Every ingredient is listed with the exact dose and it is all backed
             by research. The citrulline malate is dosed at 8g, which is clinical levels. The
             beta-alanine is at 3.6g. The caffeine is 350mg, which is high but you can take half a
-            scoop if you are sensitive. This is the pre-workout I take when I want to break a
-            personal record. It costs more than C4 but the ingredient quality and dosing justify the
-            price.
+            scoop if you are sensitive. It costs more than C4 but the ingredient quality and dosing
+            justify the price.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -469,8 +465,8 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
             specifically chosen for muscle performance and power output. The 6g of citrulline malate
             and 4g of beta-alanine are both at effective doses. The 2.5g of betaine is proven to
             increase strength over time. The 180mg of caffeine is lower than Legion Pulse but that
-            is on purpose. Too much caffeine can hurt coordination during heavy lifts. I take this
-            before squat and deadlift days when I need strength, not just energy.
+            is on purpose. Too much caffeine can hurt coordination during heavy lifts. It suits
+            squat and deadlift days, when you need strength, not just energy.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -527,14 +523,12 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
           <p className="mb-4">
-            Ghost Legend tastes better than any other pre-workout on this list and it is not even
-            close. The Sour Patch Kids flavor tastes like you are drinking actual Sour Patch Kids.
-            The Warheads flavor will make your face pucker. Ghost has licensing deals with real
-            candy brands and they nailed the flavor profiles. But this is not just a novelty
-            product. The formula is solid with 4g of citrulline, 3.2g of beta-alanine, and 202mg of
-            caffeine. The dosing is not quite as high as Legion Pulse or Transparent Labs but it is
-            respectable. If taste is what decides whether you actually take your pre-workout, Ghost
-            wins every time.
+            Ghost Legend is the pick if flavor comes first. Ghost has licensing deals with real
+            candy brands, including Sour Patch Kids, Warheads, and Swedish Fish. But this is not
+            just a novelty product. The formula is solid with 4g of citrulline, 3.2g of
+            beta-alanine, and 202mg of caffeine. The dosing is not quite as high as Legion Pulse or
+            Transparent Labs but it is respectable. If taste is what decides whether you actually
+            take your pre-workout, Ghost wins every time.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -558,8 +552,8 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Best taste by far, licensed candy flavors, solid formula, fully
-              transparent label, great branding and packaging
+              <strong>Pros:</strong> Licensed candy flavors, solid formula, fully transparent label,
+              great branding and packaging
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Expensive, citrulline dose lower than clinical studies, limited

@@ -145,10 +145,9 @@ const BestMealPrepContainersPageContent = (
         </div>
 
         <p>
-          I’ve been meal prepping for years, and I can tell you right now: the container you choose
-          matters more than you think. A leaky lid ruins your lunch. A warped plastic container
-          makes your food taste weird. The wrong size throws off your portions, which throws off
-          your{' '}
+          The container you choose for meal prep matters more than you think. A leaky lid ruins your
+          lunch. A warped plastic container makes your food taste weird. The wrong size throws off
+          your portions, which throws off your{' '}
           <Link href="/calorie-deficit" className="text-accent hover:underline">
             calorie deficit
           </Link>
@@ -156,13 +155,12 @@ const BestMealPrepContainersPageContent = (
         </p>
 
         <p>
-          When I started tracking macros seriously with our{' '}
+          When you track macros seriously with our{' '}
           <Link href="/macro" className="text-accent hover:underline">
             Macro Calculator
           </Link>
-          , I realized that consistent portion sizes were half the battle. You can’t eyeball 6
-          ounces of chicken every single day and expect accuracy. That’s where good meal prep
-          containers come in.
+          , consistent portion sizes are half the battle. You can’t eyeball 6 ounces of chicken
+          every single day and expect accuracy. That’s where good meal prep containers come in.
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -206,7 +204,7 @@ const BestMealPrepContainersPageContent = (
           <p className="mb-4">
             Glass is the gold standard for meal prep if you care about food quality. No plastic
             taste, no staining, no warping. The Prep Naturals set gives you 5 containers (3
-            compartments each) with snap-lock lids that actually stay shut.
+            compartments each) with snap-lock lids.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -219,11 +217,10 @@ const BestMealPrepContainersPageContent = (
             <li>Lifetime warranty</li>
           </ul>
 
-          <h4 className="font-semibold mt-4 mb-2">Real-World Performance:</h4>
+          <h4 className="font-semibold mt-4 mb-2">What to know:</h4>
           <p>
-            I’ve had my set for 18 months. No broken containers (and I’m not gentle). The lids still
-            seal properly. Food reheats evenly. The compartments make it easy to hit your macros
-            without thinking too hard about it.
+            Glass reheats well and doesn’t warp or stain, and the lids snap shut to seal. The
+            compartments make it easy to hit your macros without thinking too hard about it.
           </p>
 
           <p className="mt-3">
@@ -285,10 +282,10 @@ const BestMealPrepContainersPageContent = (
             <li>15 containers in one pack</li>
           </ul>
 
-          <h4 className="font-semibold mt-4 mb-2">Real-World Performance:</h4>
+          <h4 className="font-semibold mt-4 mb-2">What to know:</h4>
           <p>
-            These won’t last forever. After 4-6 months of regular use, some lids start getting
-            loose. But at this price, who cares? Buy a new set.
+            These won’t last forever. Expect the lids to loosen with regular use. But at this price,
+            you can just buy a new set.
           </p>
 
           <p className="mt-3">
@@ -337,8 +334,7 @@ const BestMealPrepContainersPageContent = (
 
           <p className="mb-4">
             This is the sweet spot. Better quality than the budget options, way cheaper than glass.
-            The Fitpacker containers feel solid, stack well, and the lids have held up for me over 8
-            months of daily use.
+            The Fitpacker containers are sturdy and stack well.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -348,19 +344,18 @@ const BestMealPrepContainersPageContent = (
             <li>Reinforced snap-lock lids</li>
             <li>Microwave, dishwasher, and freezer safe</li>
             <li>28 oz total capacity per container</li>
-            <li>Comes with a meal prep guide (actually useful)</li>
+            <li>Comes with a meal prep guide </li>
           </ul>
 
-          <h4 className="font-semibold mt-4 mb-2">Real-World Performance:</h4>
+          <h4 className="font-semibold mt-4 mb-2">What to know:</h4>
           <p>
-            The difference between these and the Freshware containers is immediately obvious when
-            you hold them. Thicker plastic, tighter seals, better construction. They don’t feel
-            cheap.
+            Compared with the Freshware containers, you get thicker plastic, tighter seals, and
+            better construction.
           </p>
 
           <p className="mt-3">
-            I like the portion sizes here. The main compartment fits about 6 oz of protein, which is
-            perfect if you’re hitting{' '}
+            The portion sizes are the draw here. The main compartment fits about 6 oz of protein,
+            which is perfect if you’re hitting{' '}
             <Link href="/protein" className="text-accent hover:underline">
               0.8-1g of protein per pound
             </Link>
@@ -403,9 +398,9 @@ const BestMealPrepContainersPageContent = (
           </div>
 
           <p className="mb-4">
-            Bentgo makes the best-looking meal prep containers, period. The minimalist design with
-            the translucent colors actually makes me want to use them. And the 2-compartment layout
-            works better than 3 compartments if you like mixing your food.
+            Bentgo makes the best-looking meal prep containers, period. The design is minimalist
+            with translucent colors. And the 2-compartment layout works better than 3 compartments
+            if you like mixing your food.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -418,7 +413,7 @@ const BestMealPrepContainersPageContent = (
             <li>Removable divider if you want one big compartment</li>
           </ul>
 
-          <h4 className="font-semibold mt-4 mb-2">Real-World Performance:</h4>
+          <h4 className="font-semibold mt-4 mb-2">What to know:</h4>
           <p>
             The slim profile is the standout feature. These take up way less fridge space than
             chunky 3-compartment containers. If you have a small fridge or meal prep for multiple
@@ -471,8 +466,7 @@ const BestMealPrepContainersPageContent = (
 
           <p className="mb-4">
             If you’re prepping meals with sauces, dressings, or anything liquid, you need leak-proof
-            containers. Rubbermaid Brilliance has a 4-latch system that seals completely. I’ve never
-            had one leak, even upside down in my bag.
+            containers. Rubbermaid Brilliance has a 4-latch system that seals completely.{' '}
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -486,10 +480,10 @@ const BestMealPrepContainersPageContent = (
             <li>Lifetime warranty</li>
           </ul>
 
-          <h4 className="font-semibold mt-4 mb-2">Real-World Performance:</h4>
+          <h4 className="font-semibold mt-4 mb-2">What to know:</h4>
           <p>
-            The seal is genuinely impressive. I’ve done the shake test with soup. Nothing comes out.
-            The clarity of the plastic makes these feel premium without the weight of glass.
+            The seal is the reason to buy these. The clear plastic looks premium without the weight
+            of glass.
           </p>
 
           <p className="mt-3">
@@ -551,7 +545,7 @@ const BestMealPrepContainersPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">Portion Control Tips</h2>
 
         <p>
-          The whole point of meal prep is consistent portions. Here’s how I make it work without
+          The whole point of meal prep is consistent portions. Here’s how to make it work without
           weighing every single meal:
         </p>
 
@@ -658,15 +652,15 @@ const BestMealPrepContainersPageContent = (
         </ul>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <h3 className="text-xl font-semibold mb-3">My Honest Take</h3>
+          <h3 className="text-xl font-semibold mb-3">The Bottom Line</h3>
           <p>
-            I own all of these except the Bentgo. My daily rotation is Fitpacker for regular meals
-            and Rubbermaid Brilliance for anything with sauce. The glass containers stay at home for
-            storing leftovers or meals I’ll eat right away.
+            A good mix is Fitpacker for regular meals and Rubbermaid Brilliance for anything with
+            sauce. Glass containers are best kept at home for storing leftovers or meals you’ll eat
+            right away.
           </p>
           <p className="mt-3">
-            If I could only buy one set? Fitpacker. The mid-range price is reasonable, the quality
-            is solid, and 7 containers is enough for a work week of lunches or 3-4 days of lunch and
+            Only buying one set? Get Fitpacker. The mid-range price is reasonable, the quality is
+            solid, and 7 containers is enough for a work week of lunches or 3-4 days of lunch and
             dinner.
           </p>
           <p className="mt-3">

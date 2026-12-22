@@ -66,7 +66,7 @@ const BLOG_CATEGORIES: BlogCategory[] = [
     id: 'product-reviews',
     label: 'Product Reviews',
     description:
-      'Hands-on reviews of fitness trackers, scales, apps, and equipment for health tracking.',
+      'Buying guides for fitness trackers, scales, apps, and equipment for health tracking.',
     priority: 21,
     type: 'review',
   },

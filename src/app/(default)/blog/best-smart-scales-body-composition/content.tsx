@@ -117,7 +117,8 @@ const BestSmartScalesPageContent = (
           <h2 className="text-xl font-semibold mb-4">Quick Picks</h2>
           <ul className="space-y-2">
             <li>
-              <strong>Best Overall:</strong> Withings Body Smart - Most accurate with excellent app
+              <strong>Best Overall:</strong> Withings Body Smart - Detailed metrics with an
+              excellent app
             </li>
             <li>
               <strong>Best Budget:</strong> RENPHO Smart Scale - Incredible value with 13 metrics
@@ -193,8 +194,7 @@ const BestSmartScalesPageContent = (
 
         <p>
           In this comprehensive guide, we’ll review the best smart scales for body composition
-          tracking, comparing their accuracy, features, and value to help you make an informed
-          decision.
+          tracking, comparing their features and value to help you make an informed decision.
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -289,9 +289,8 @@ const BestSmartScalesPageContent = (
           </div>
 
           <p className="mb-4">
-            The Withings Body Smart represents the gold standard in consumer body composition
-            scales. With its medical-grade accuracy and comprehensive Health Mate app, it’s the top
-            choice for serious health trackers.
+            The Withings Body Smart is the most polished scale on this list. With its comprehensive
+            Health Mate app, it’s the top choice for serious health trackers.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -327,8 +326,8 @@ const BestSmartScalesPageContent = (
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Excellent accuracy, comprehensive metrics, no subscription for
-              core features, beautiful design
+              <strong>Pros:</strong> Comprehensive metrics, no subscription for core features,
+              beautiful design
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Premium price, some advanced features require Withings+
@@ -393,12 +392,11 @@ const BestSmartScalesPageContent = (
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Unbeatable price, good accuracy for the cost, excellent app
-              integration, huge user community
+              <strong>Pros:</strong> Unbeatable price, excellent app integration, huge user
+              community
             </p>
             <p className="text-sm mt-2">
-              <strong>Cons:</strong> Bluetooth only (need phone nearby), body fat accuracy slightly
-              lower than premium options
+              <strong>Cons:</strong> Bluetooth only (need phone nearby)
             </p>
           </div>
           <div className="mt-4">
@@ -646,8 +644,8 @@ const BestSmartScalesPageContent = (
 
         <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
-            <strong>Invest in accuracy:</strong> Get the <strong>Withings Body Smart</strong> if you
-            want the most reliable data and can afford the premium
+            <strong>Best data and app:</strong> Get the <strong>Withings Body Smart</strong> if you
+            want the best app and trend data and can afford the premium
           </li>
           <li>
             <strong>Best bang for buck:</strong> The <strong>RENPHO Smart Scale</strong> is an

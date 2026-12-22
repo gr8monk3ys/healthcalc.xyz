@@ -145,9 +145,8 @@ const BestFoamRollersRecoveryPageContent = (
         <p>
           Recovery is the part of fitness most people skip. You do the hard workout, then sit at a
           desk for eight hours, and wonder why your back is tight and your legs are sore for three
-          days. A foam roller costs less than one sports massage and you can use it every day. I
-          started foam rolling after every workout about two years ago and the difference in how I
-          feel the next morning is noticeable. It is not magic. It just helps. Use our{' '}
+          days. A foam roller costs less than one sports massage and you can use it every day. Foam
+          rolling is not magic. It just helps. Use our{' '}
           <Link href="/body-fat-burn" className="text-accent hover:underline">
             Body Fat Burn Calculator
           </Link>{' '}
@@ -239,8 +238,7 @@ const BestFoamRollersRecoveryPageContent = (
             surface has three different texture zones that mimic the feel of a massage therapist’s
             hands, fingers, and palms. The hollow core means it will not deform or flatten over time
             like solid foam rollers do. At 13 inches long, it is portable enough for a gym bag but
-            large enough for most rolling positions. I have had mine for three years and it looks
-            the same as the day I bought it.
+            large enough for most rolling positions.{' '}
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -291,11 +289,11 @@ const BestFoamRollersRecoveryPageContent = (
           </div>
           <p className="mb-4">
             This is a simple, solid, extra-firm foam roller. No textures. No hollow core. No
-            gimmicks. It is a 36-inch cylinder of molded polypropylene foam that will not lose its
-            shape after hundreds of uses. The extra length means you can lay on it lengthwise for
-            chest-opening stretches and thoracic spine work. At a budget price, it is a no-brainer
-            for a home gym. The firm density might be too much for complete beginners, but anyone
-            with some rolling experience will appreciate it.
+            gimmicks. It is a 36-inch cylinder of molded polypropylene foam that is made to hold its
+            shape. The extra length means you can lay on it lengthwise for chest-opening stretches
+            and thoracic spine work. At a budget price, it is a no-brainer for a home gym. The firm
+            density might be too much for complete beginners, but anyone with some rolling
+            experience will appreciate it.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -398,12 +396,12 @@ const BestFoamRollersRecoveryPageContent = (
           </div>
           <p className="mb-4">
             The TheraGun Mini is not a foam roller. It is a percussion massage gun small enough to
-            fit in a work bag. I include it here because it solves a different recovery problem:
-            targeted muscle knots that a foam roller cannot reach easily (upper traps, forearms,
-            feet). The 3rd gen model is 30% smaller and quieter than the previous version, charges
-            via USB-C, and lasts 180 minutes on a single charge. It is the most expensive item on
-            this list, but if you travel frequently and need recovery on the road, nothing else fits
-            in a carry-on as well.
+            fit in a work bag. It is here because it solves a different recovery problem: targeted
+            muscle knots that a foam roller cannot reach easily (upper traps, forearms, feet). The
+            3rd gen model is 30% smaller and quieter than the previous version, charges via USB-C,
+            and lasts 180 minutes on a single charge. It is the most expensive item on this list,
+            but if you travel frequently and need recovery on the road, nothing else fits in a
+            carry-on as well.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
