@@ -27,6 +27,6 @@ No environment variables are needed; the site runs without `.env`.
    A 500, or a sitemap with no `<loc>` entries, means `CALCULATOR_CATALOG` or the blog registry is broken; read `tmp/dev.log`.
 
 4. For a UI change, open `http://localhost:3130/<slug>` for the calculator you touched, submit the form and confirm a result renders.
-5. Stop it: `pkill -f '[n]ext dev -p 3130'` (the brackets stop pkill matching its own shell). `next dev` writes an untracked `AGENTS.md` at the repo root; delete it.
+5. Stop it: `pkill -f '[n]ext dev -p 3130'` (the brackets stop pkill matching its own shell). `next dev` appends a `nextjs-agent-rules` block to the tracked `AGENTS.md`; remove that block (keep the file) and any `tmp/dev.log` you made.
 
 This is a runtime check only. The code gate is `./scripts/verify` (`bun run check` with coverage); browser coverage is `bun run smoke`, which starts its own server and needs none running.
