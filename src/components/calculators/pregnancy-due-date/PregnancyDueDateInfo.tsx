@@ -9,7 +9,7 @@ export default function PregnancyDueDateInfo() {
         adds 40 weeks (280 days). If you know your conception date, an estimate of 38 weeks (266
         days) is often used.
       </p>
-      <ul className="list-disc list-inside text-gray-600 space-y-2">
+      <ul className="list-disc list-outside pl-5 text-gray-600 space-y-2">
         <li>Due dates are estimates and can vary by up to two weeks.</li>
         <li>Ultrasound measurements can refine timing.</li>
         <li>Always consult your healthcare provider for personalized guidance.</li>

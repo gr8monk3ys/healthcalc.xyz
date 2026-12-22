@@ -64,9 +64,7 @@ const HeartRateZonesExplainedPageContent = (
     <StructuredData data={jsonLd} />
 
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Training
-      </span>
+      <span className="text-sm font-bold">Training</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         Heart Rate Zones Explained: How to Train Smarter
       </h1>
@@ -158,7 +156,7 @@ const HeartRateZonesExplainedPageContent = (
         </p>
 
         <p className="font-semibold mt-4 mb-2">What it trains:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>Active recovery and blood flow to promote healing</li>
           <li>Fat oxidation at very low intensities</li>
           <li>Movement patterns and technique without fatigue</li>
@@ -184,7 +182,7 @@ const HeartRateZonesExplainedPageContent = (
         </p>
 
         <p className="font-semibold mt-4 mb-2">What it trains:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>Mitochondrial density (your cellular “engines” for aerobic energy)</li>
           <li>Capillary density (blood vessel networks in muscles)</li>
           <li>Fat oxidation capacity (using fat for fuel)</li>
@@ -213,7 +211,7 @@ const HeartRateZonesExplainedPageContent = (
         </p>
 
         <p className="font-semibold mt-4 mb-2">What it trains:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>Lactate clearance at moderate intensities</li>
           <li>Some aerobic capacity improvements</li>
           <li>Mental toughness for sustained discomfort</li>
@@ -247,7 +245,7 @@ const HeartRateZonesExplainedPageContent = (
         </p>
 
         <p className="font-semibold mt-4 mb-2">What it trains:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>Lactate threshold (the pace you can sustain at steady state)</li>
           <li>Buffering capacity (ability to tolerate acidosis)</li>
           <li>Aerobic power</li>
@@ -273,7 +271,7 @@ const HeartRateZonesExplainedPageContent = (
         </p>
 
         <p className="font-semibold mt-4 mb-2">What it trains:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>VO2 max (maximum oxygen uptake capacity)</li>
           <li>Anaerobic capacity</li>
           <li>Fast-twitch muscle fiber recruitment</li>
@@ -321,7 +319,7 @@ const HeartRateZonesExplainedPageContent = (
       <p>Here’s what the hype gets wrong:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>It’s not sufficient by itself.</strong> Elite endurance athletes do spend most
             of their training time in Zone 2, but they also do high-intensity work. A study of
@@ -391,14 +389,14 @@ const HeartRateZonesExplainedPageContent = (
       <p>The Karvonen method is slightly more complex but more personalized:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ol className="list-decimal list-inside space-y-2">
+        <ol className="list-decimal list-outside pl-5 space-y-2">
           <li>Calculate your heart rate reserve: Max HR minus Resting HR</li>
           <li>Multiply heart rate reserve by the target percentage</li>
           <li>Add your resting heart rate back to the result</li>
         </ol>
 
         <p className="mt-4 font-semibold">Example:</p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>Max HR: 180 bpm</li>
           <li>Resting HR: 60 bpm</li>
           <li>Heart Rate Reserve: 180 - 60 = 120 bpm</li>
@@ -441,7 +439,7 @@ const HeartRateZonesExplainedPageContent = (
       <p>The most common formulas are:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>220 minus age</strong>: The oldest and least accurate formula. Standard
             deviation of about 10-12 bpm.
@@ -473,7 +471,7 @@ const HeartRateZonesExplainedPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <p className="font-semibold mb-4">Max Heart Rate Test Protocol:</p>
-        <ol className="list-decimal list-inside space-y-3">
+        <ol className="list-decimal list-outside pl-5 space-y-3">
           <li>
             <strong>Warm up thoroughly</strong> for at least 15 minutes with gradually increasing
             intensity
@@ -534,7 +532,7 @@ const HeartRateZonesExplainedPageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>75-80% of training time</strong> in Zone 1-2 (easy, aerobic base building)
           </li>
@@ -559,20 +557,20 @@ const HeartRateZonesExplainedPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <p className="font-semibold mb-3">3 Days Per Week:</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>2 Zone 2 sessions (easy aerobic work)</li>
           <li>1 Zone 4-5 session (intervals or threshold work)</li>
         </ul>
 
         <p className="font-semibold mt-6 mb-3">5 Days Per Week:</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>3 Zone 2 sessions</li>
           <li>1 Zone 4 session (threshold work)</li>
           <li>1 Zone 5 session (VO2 max intervals)</li>
         </ul>
 
         <p className="font-semibold mt-6 mb-3">6-7 Days Per Week (Advanced):</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>4-5 Zone 1-2 sessions (with one long session)</li>
           <li>1 Zone 4 session</li>
           <li>1 Zone 5 session</li>
@@ -584,7 +582,7 @@ const HeartRateZonesExplainedPageContent = (
 
       <p>Signs you’re doing it correctly:</p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>Your easy days feel genuinely easy, almost frustratingly slow</li>
         <li>You finish most runs feeling like you could do more</li>
         <li>Your hard sessions are actually hard, requiring mental focus to complete</li>
@@ -594,7 +592,7 @@ const HeartRateZonesExplainedPageContent = (
 
       <p>Signs you’re training in the gray zone too much:</p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>Your easy days feel moderately challenging</li>
         <li>You’re always somewhat tired but never fully recovered</li>
         <li>Your hard sessions don’t feel much harder than your easy sessions</li>
@@ -688,7 +686,7 @@ const HeartRateZonesExplainedPageContent = (
       <p>Here’s what actually matters:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ol className="list-decimal list-inside space-y-3">
+        <ol className="list-decimal list-outside pl-5 space-y-3">
           <li>
             <strong>Test or estimate your max heart rate accurately.</strong> Formulas are starting
             points. Field testing is better.
@@ -739,7 +737,7 @@ const HeartRateZonesExplainedPageContent = (
         <p className="mb-4">
           Use our heart rate calculators to determine your target zones and optimize your training:
         </p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/heart-rate-zones" className="text-accent hover:underline">
               Heart Rate Zones Calculator

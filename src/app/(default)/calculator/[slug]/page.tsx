@@ -85,7 +85,7 @@ export default async function CalculatorDetailPage({ params }: CalculatorDetailP
 
           <div className="neumorph p-6 rounded-lg mb-6">
             <h2 className="text-xl font-semibold mb-4">Why Use This Calculator?</h2>
-            <ul className="list-disc list-inside space-y-2 text-gray-700">
+            <ul className="list-disc list-outside pl-5 space-y-2 text-gray-700">
               {(detail?.highlights || []).map(item => (
                 <li key={item}>{item}</li>
               ))}

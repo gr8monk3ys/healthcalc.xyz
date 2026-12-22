@@ -100,9 +100,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Blender Bottles and Shaker Cups in 2026
         </h1>
@@ -138,7 +136,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#blenderbottle-classic" className="text-accent hover:underline">
                 BlenderBottle Classic V2 28oz
@@ -216,7 +214,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
         {/* More Guides */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-protein-bars-on-the-go"
@@ -247,7 +245,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
         {/* Why Your Shaker Bottle Matters */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Why your shaker bottle actually matters</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Mixing quality:</strong> Clumpy protein shakes are undrinkable. A good mixing
               mechanism breaks down powder completely in 10-15 seconds of shaking.
@@ -278,13 +276,8 @@ const BestBlenderBottlesProteinShakesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall Value</span>
               <h3 className="text-xl font-semibold">BlenderBottle Classic V2 28oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -302,7 +295,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
             You could buy three of these for the price of one premium option and just rotate them.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>28oz capacity with measurement markings up to 20oz</li>
             <li>316 surgical-grade stainless steel BlenderBall wire whisk</li>
             <li>Screw-on lid with leak-proof seal</li>
@@ -349,13 +342,8 @@ const BestBlenderBottlesProteinShakesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Upgrade
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Upgrade</span>
               <h3 className="text-xl font-semibold">BlenderBottle Pro Series 28oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -375,7 +363,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
             opening in your bag. Worth the small price difference if you use a shaker daily.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>28oz capacity with rounded base for better mixing</li>
             <li>Odor-resistant technology in the plastic itself</li>
             <li>Same 316 surgical-grade stainless steel BlenderBall</li>
@@ -423,13 +411,8 @@ const BestBlenderBottlesProteinShakesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Most Innovative
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Most Innovative</span>
               <h3 className="text-xl font-semibold">Helimix 2.0 Vortex Blender 28oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -449,7 +432,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
             five more seconds of shaking compared to a BlenderBall.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>28oz capacity with internal helix vortex design</li>
             <li>No blending ball or whisk needed (zero loose parts)</li>
             <li>Made in the USA</li>
@@ -499,13 +482,8 @@ const BestBlenderBottlesProteinShakesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Insulated
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Insulated</span>
               <h3 className="text-xl font-semibold">Ice Shaker Insulated Stainless Steel 26oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -526,7 +504,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
             three times the cost of a BlenderBottle Classic. And it is heavier.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>26oz capacity with double-wall vacuum insulation</li>
             <li>Kitchen-grade stainless steel (no odor, no rust)</li>
             <li>Keeps drinks cold for 30+ hours</li>
@@ -575,13 +553,8 @@ const BestBlenderBottlesProteinShakesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Most Unique
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Most Unique</span>
               <h3 className="text-xl font-semibold">SHAKESPHERE Tumbler 24oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -602,7 +575,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
             bottom, which is surprisingly annoying when you are trying to set it down at the gym.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>24oz capacity in a patented capsule shape</li>
             <li>No blending ball, whisk, or internal parts needed</li>
             <li>Rounded interior with no corners for easy cleaning</li>
@@ -711,7 +684,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
           Tips for getting the most out of your shaker bottle
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Liquid first, powder second.</strong> Always add your water or milk before the
               protein powder. This prevents clumping at the bottom before you even start shaking.
@@ -749,7 +722,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
           After testing all five, here is how I would break it down based on what matters most to
           you:
         </p>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Tightest budget:</strong> <strong>BlenderBottle Classic V2.</strong> You are
             getting the most popular shaker in the world for the price of a fast food combo meal.

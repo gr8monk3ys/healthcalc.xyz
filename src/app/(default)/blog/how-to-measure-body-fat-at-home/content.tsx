@@ -129,7 +129,7 @@ const HowToMeasureBodyFatAtHomeContentContent = (
         the trend over time. The trend matters far more than any single measurement.
       </p>
 
-      <div className="neumorph-card rounded-xl p-6 my-8 bg-blue-50 dark:bg-blue-900/20">
+      <div className="my-8 border-t-4 border-ink pt-2">
         <h3 className="text-xl font-semibold mb-3 text-gray-900 dark:text-white">Key Takeaway</h3>
         <p className="text-gray-700 dark:text-gray-300">
           No home method will give you a perfect number. What matters is consistency. Pick one
@@ -197,7 +197,7 @@ const HowToMeasureBodyFatAtHomeContentContent = (
         </li>
       </ol>
 
-      <div className="neumorph-card rounded-xl p-6 my-8 bg-green-50 dark:bg-green-900/20">
+      <div className="my-8 border-t-4 border-ink pt-2">
         <h3 className="text-xl font-semibold mb-3 text-gray-900 dark:text-white">
           Tips for Accurate Tape Measurements
         </h3>
@@ -418,7 +418,7 @@ const HowToMeasureBodyFatAtHomeContentContent = (
         me readings that varied by 3 percent from morning to evening on the same day.
       </p>
 
-      <div className="neumorph-card rounded-xl p-6 my-8 bg-yellow-50 dark:bg-yellow-900/20">
+      <div className="my-8 border-t-4 border-ink pt-2">
         <h3 className="text-xl font-semibold mb-3 text-gray-900 dark:text-white">
           Making Smart Scales More Reliable
         </h3>
@@ -567,7 +567,7 @@ const HowToMeasureBodyFatAtHomeContentContent = (
         gives me both a convenient daily signal and a more accurate monthly benchmark.
       </p>
 
-      <div className="neumorph-card rounded-xl p-6 my-8 bg-blue-50 dark:bg-blue-900/20">
+      <div className="my-8 border-t-4 border-ink pt-2">
         <h3 className="text-xl font-semibold mb-3 text-gray-900 dark:text-white">
           Related Body Composition Tools
         </h3>

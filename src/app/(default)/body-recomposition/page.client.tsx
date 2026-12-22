@@ -362,9 +362,9 @@ export default function BodyRecompositionCalculator({
               experience, body composition, and goals. You’ll get specific recommendations for
               training days and rest days to optimize your body recomposition progress.
             </p>
-            <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg p-4 mt-4">
+            <div className="mt-4 border-t-4 border-ink pt-2">
               <h3 className="font-medium mb-2">Key Requirements for Success:</h3>
-              <ul className="list-disc list-inside space-y-1 text-sm">
+              <ul className="list-disc list-outside pl-5 space-y-1 text-sm">
                 <li>Consistent progressive resistance training 3-5x per week</li>
                 <li>High protein intake (1g per lb bodyweight) daily</li>
                 <li>Calorie cycling between training and rest days</li>

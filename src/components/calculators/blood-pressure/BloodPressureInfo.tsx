@@ -9,7 +9,7 @@ export default function BloodPressureInfo() {
         pressure when your heart beats; diastolic is the pressure when your heart rests between
         beats. Consistently high readings can increase health risks.
       </p>
-      <ul className="list-disc list-inside text-gray-600 space-y-2">
+      <ul className="list-disc list-outside pl-5 text-gray-600 space-y-2">
         <li>Measure after sitting quietly for 5 minutes.</li>
         <li>Avoid caffeine, exercise, and smoking 30 minutes before measuring.</li>
         <li>Take multiple readings and track trends over time.</li>

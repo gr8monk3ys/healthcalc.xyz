@@ -18,26 +18,14 @@ function formatValue(value: number, unit?: string): string {
   return unit ? `${formatted} ${unit}` : formatted;
 }
 
-function getHealthColor(value: number, metric: CalculatorMetricDef): string {
-  if (!metric.healthyRange) return 'text-[var(--accent)]';
-
+/** Where the value sits against the metric's healthy range, in words. */
+function getRangeNote(value: number, metric: CalculatorMetricDef): string | null {
+  if (!metric.healthyRange) return null;
   const { min, max } = metric.healthyRange;
-  if (value >= min && value <= max) return 'text-emerald-500';
-
-  const range = max - min;
-  const lowerBound = min - range * 0.2;
-  const upperBound = max + range * 0.2;
-  if (value >= lowerBound && value <= upperBound) return 'text-amber-500';
-
-  return 'text-red-500';
-}
-
-function getTrendColor(delta: number, higherIsBetter?: boolean): string {
-  if (higherIsBetter === undefined) return 'text-foreground opacity-60';
-  if (delta === 0) return 'text-foreground opacity-60';
-
-  const isPositiveChange = higherIsBetter ? delta > 0 : delta < 0;
-  return isPositiveChange ? 'text-emerald-500' : 'text-red-500';
+  const range = `${min} to ${max}`;
+  if (value < min) return `Below the healthy range, ${range}`;
+  if (value > max) return `Above the healthy range, ${range}`;
+  return `In the healthy range, ${range}`;
 }
 
 function formatDate(dateString: string): string {
@@ -53,35 +41,32 @@ export default function MetricCard({
 }: MetricCardProps): React.JSX.Element {
   if (latestValue === undefined) {
     return (
-      <Link
-        href={`/${calculatorSlug}`}
-        className="glass-panel rounded-xl p-4 transition hover:-translate-y-0.5 hover:shadow-lg block"
-      >
-        <p className="text-xs font-medium uppercase tracking-wide opacity-60">{metric.label}</p>
-        <p className="mt-2 text-sm text-foreground opacity-50">Not calculated yet</p>
-        <p className="mt-1 text-xs text-[var(--accent)] font-medium">Calculate now &rarr;</p>
+      <Link href={`/${calculatorSlug}`} className="group block border-t-4 border-ink pt-2">
+        <p className="font-extrabold">{metric.label}</p>
+        <p className="mt-2 text-sm">Not calculated yet</p>
+        <p className="mt-1 text-sm font-bold underline group-hover:bg-mark group-hover:text-[var(--on-mark)]">
+          Calculate now
+        </p>
       </Link>
     );
   }
 
   const delta = previousValue !== undefined ? latestValue - previousValue : undefined;
-  const colorClass = getHealthColor(latestValue, metric);
+  const rangeNote = getRangeNote(latestValue, metric);
 
   return (
-    <div className="glass-panel rounded-xl p-4">
-      <p className="text-xs font-medium uppercase tracking-wide opacity-60">{metric.label}</p>
-      <div className="mt-1 flex items-baseline gap-2">
-        <span className={`text-2xl font-bold ${colorClass}`}>
-          {formatValue(latestValue, metric.unit)}
-        </span>
-        {delta !== undefined && delta !== 0 && (
-          <span className={`text-sm font-medium ${getTrendColor(delta, metric.higherIsBetter)}`}>
-            {delta > 0 ? '↑' : '↓'}
-            {formatNumber(Math.abs(delta), 1)}
-          </span>
-        )}
-      </div>
-      {lastUpdated && <p className="mt-1 text-xs opacity-40">{formatDate(lastUpdated)}</p>}
+    <div className="border-t-4 border-ink pt-2">
+      <p className="font-extrabold">{metric.label}</p>
+      <p className="mt-1 text-3xl font-black tabular-nums tracking-tight">
+        {formatValue(latestValue, metric.unit)}
+      </p>
+      {rangeNote && <p className="mt-1 text-sm">{rangeNote}</p>}
+      <p className="mt-1 text-sm text-ink-2">
+        {delta !== undefined && delta !== 0
+          ? `${delta > 0 ? 'Up' : 'Down'} ${formatNumber(Math.abs(delta), 1)} since last time. `
+          : ''}
+        {lastUpdated ? formatDate(lastUpdated) : ''}
+      </p>
     </div>
   );
 }

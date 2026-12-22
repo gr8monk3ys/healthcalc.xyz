@@ -280,280 +280,281 @@ function renderGLP1CalculatorView({
       }}
       showResultsCapture={showResult}
     >
-      <div className="space-y-8">
-        <form
-          onSubmit={e => {
-            handleSubmit(e);
-            focusFirstInvalidField(e.currentTarget);
-          }}
-          className="neumorph p-6 rounded-lg space-y-6"
-        >
-          <h2 className="text-xl font-semibold mb-4">Calculate Your GLP-1 Nutrition Targets</h2>
+      <>
+        <div className="calc-form-long md:col-span-1">
+          <form
+            onSubmit={e => {
+              handleSubmit(e);
+              focusFirstInvalidField(e.currentTarget);
+            }}
+            className="neumorph p-6 rounded-lg space-y-6"
+          >
+            <h2 className="text-xl font-semibold mb-4">Calculate Your GLP-1 Nutrition Targets</h2>
 
-          {/* Weight Field */}
-          <div>
-            <label htmlFor="weight" className="block text-sm font-medium mb-1">
-              Body Weight
-              <span className="text-red-500 ml-1">*</span>
-            </label>
-            <div className="flex">
-              <input
-                aria-invalid={errors.weight ? true : undefined}
-                aria-describedby={errors.weight ? 'weight-error' : undefined}
-                name="weight"
-                autoComplete="off"
-                inputMode="decimal"
-                type="number"
-                id="weight"
-                value={weight.value}
-                onChange={e =>
-                  weight.setValue(e.target.value === '' ? '' : parseFloat(e.target.value))
-                }
-                className={`w-full p-3 neumorph-inset rounded-l-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                  errors.weight ? 'border border-red-500' : ''
-                }`}
-                placeholder={weight.placeholder}
-                step="0.1"
-                min="1"
-                max="600"
-              />
-              <button
-                type="button"
-                onClick={weight.toggle}
-                className="px-4 neumorph rounded-r-lg hover:shadow-neumorph-inset transition"
-                aria-label={`Toggle weight unit, currently ${weight.unit}`}
-              >
-                {weight.unit}
-              </button>
-            </div>
-            {errors.weight && (
-              <p id="weight-error" role="alert" className="text-red-500 text-sm mt-1">
-                {errors.weight}
-              </p>
-            )}
-          </div>
-
-          {/* Height Field */}
-          <div>
-            <label htmlFor="height" className="block text-sm font-medium mb-1">
-              Height
-              <span className="text-red-500 ml-1">*</span>
-            </label>
-            <div className="flex">
-              <input
-                aria-invalid={errors.height ? true : undefined}
-                aria-describedby={errors.height ? 'height-error' : undefined}
-                name="height"
-                autoComplete="off"
-                inputMode="decimal"
-                type="number"
-                id="height"
-                value={height.value}
-                onChange={e =>
-                  height.setValue(e.target.value === '' ? '' : parseFloat(e.target.value))
-                }
-                className={`w-full p-3 neumorph-inset rounded-l-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                  errors.height ? 'border border-red-500' : ''
-                }`}
-                placeholder={height.placeholder}
-                step="0.1"
-                min="1"
-                max="300"
-              />
-              <button
-                type="button"
-                onClick={height.toggle}
-                className="px-4 neumorph rounded-r-lg hover:shadow-neumorph-inset transition"
-                aria-label={`Toggle height unit, currently ${height.unit}`}
-              >
-                {height.unit}
-              </button>
-            </div>
-            {errors.height && (
-              <p id="height-error" role="alert" className="text-red-500 text-sm mt-1">
-                {errors.height}
-              </p>
-            )}
-          </div>
-
-          {/* Age Field */}
-          <div>
-            <label htmlFor="age" className="block text-sm font-medium mb-1">
-              Age
-              <span className="text-red-500 ml-1">*</span>
-            </label>
-            <input
-              aria-invalid={errors.age ? true : undefined}
-              aria-describedby={errors.age ? 'age-error' : undefined}
-              name="age"
-              autoComplete="off"
-              inputMode="decimal"
-              type="number"
-              id="age"
-              value={age}
-              onChange={e => setAge(e.target.value === '' ? '' : parseInt(e.target.value, 10))}
-              className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                errors.age ? 'border border-red-500' : ''
-              }`}
-              placeholder="e.g. 45 (18–100)…"
-              min="18"
-              max="100"
-            />
-            {errors.age && (
-              <p id="age-error" role="alert" className="text-red-500 text-sm mt-1">
-                {errors.age}
-              </p>
-            )}
-          </div>
-
-          {/* Gender Select */}
-          <div>
-            <label htmlFor="gender" className="block text-sm font-medium mb-1">
-              Biological Sex
-            </label>
-            <select
-              name="gender"
-              id="gender"
-              value={gender}
-              onChange={e => setGender(e.target.value as Gender)}
-              className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              <option value="male">Male</option>
-              <option value="female">Female</option>
-            </select>
-          </div>
-
-          {/* Medication Select */}
-          <div>
-            <label htmlFor="medication" className="block text-sm font-medium mb-1">
-              GLP-1 Medication
-            </label>
-            <select
-              name="medication"
-              id="medication"
-              value={medication}
-              onChange={e => setMedication(e.target.value as GLP1Medication)}
-              className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              {Object.entries(MEDICATION_LABELS).map(([value, label]) => (
-                <option key={value} value={value}>
-                  {label}
-                </option>
-              ))}
-            </select>
-          </div>
-
-          {/* Goal Select */}
-          <div>
-            <label htmlFor="goal" className="block text-sm font-medium mb-1">
-              Primary Goal
-            </label>
-            <select
-              name="goal"
-              id="goal"
-              value={goal}
-              onChange={e => setGoal(e.target.value as GLP1Goal)}
-              className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              {Object.entries(GOAL_LABELS).map(([value, label]) => (
-                <option key={value} value={value}>
-                  {label}
-                </option>
-              ))}
-            </select>
-          </div>
-
-          {/* Activity Level Select */}
-          <div>
-            <label htmlFor="activityLevel" className="block text-sm font-medium mb-1">
-              Activity Level
-            </label>
-            <select
-              name="activityLevel"
-              id="activityLevel"
-              value={activityLevel}
-              onChange={e => setActivityLevel(e.target.value as ActivityLevel)}
-              className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              {Object.entries(ACTIVITY_LABELS).map(([value, label]) => (
-                <option key={value} value={value}>
-                  {label}
-                </option>
-              ))}
-            </select>
-          </div>
-
-          {/* Buttons */}
-          <div className="flex gap-4">
-            <button
-              type="submit"
-              className="flex-1 neumorph px-6 py-3 rounded-lg hover:shadow-lg transition duration-200 font-medium"
-            >
-              Calculate Nutrition Targets
-            </button>
-            <button
-              type="button"
-              onClick={onReset}
-              className="flex-1 neumorph px-6 py-3 rounded-lg hover:shadow-lg transition duration-200 font-medium"
-            >
-              Reset
-            </button>
-          </div>
-        </form>
-
-        {calculationError && (
-          <div className="neumorph-inset rounded-lg border-red-500/40 p-4" role="alert">
-            <p className="text-red-600 dark:text-red-400">{calculationError}</p>
-          </div>
-        )}
-
-        {showResult && result && (
-          <div className="space-y-6">
-            <GLP1ResultDisplay result={result} medication={medication} goal={goal} />
-
-            <SaveResult
-              calculatorType="glp1-calculator"
-              calculatorName="GLP-1 Weight Loss Calculator"
-              data={{
-                adjustedCalories: result.adjustedCalories,
-                proteinRange: `${result.proteinMinGrams}-${result.proteinMaxGrams}g`,
-                fatGrams: result.fatGrams,
-                carbGrams: result.carbGrams,
-                hydrationLiters: result.hydrationLiters,
-                tdee: result.tdee,
-              }}
-            />
-
-            <div className="neumorph p-6 rounded-lg">
-              <h3 className="text-lg font-semibold mb-4">Understanding Your Results</h3>
-              <div className="space-y-3 text-sm">
-                <p>
-                  <strong>Adjusted Calories:</strong> Your baseline TDEE (Total Daily Energy
-                  Expenditure) reduced by the typical appetite suppression effect of your GLP-1
-                  medication. This represents what you are likely eating naturally while on the
-                  medication, and serves as a target to ensure adequate nutrition.
-                </p>
-                <p>
-                  <strong>Protein Target:</strong> The recommended protein range is based on
-                  published guidelines for GLP-1 therapy patients. Higher protein intake helps
-                  preserve lean muscle mass during weight loss. Aim to distribute protein evenly
-                  across meals (30-40g per meal).
-                </p>
-                <p>
-                  <strong>Hydration:</strong> GLP-1 medications commonly cause gastrointestinal side
-                  effects that increase fluid loss. Meeting your hydration target helps manage
-                  nausea, prevent constipation, and support kidney function.
-                </p>
-                <p>
-                  <strong>Expected Weight Loss:</strong> The range shown is based on clinical trial
-                  data for your medication. Individual results vary significantly based on dosage,
-                  adherence, diet quality, exercise habits, and genetic factors.
-                </p>
+            {/* Weight Field */}
+            <div>
+              <label htmlFor="weight" className="block text-sm font-medium mb-1">
+                Body Weight
+                <span className="text-red-500 ml-1">*</span>
+              </label>
+              <div className="flex">
+                <input
+                  aria-invalid={errors.weight ? true : undefined}
+                  aria-describedby={errors.weight ? 'weight-error' : undefined}
+                  name="weight"
+                  autoComplete="off"
+                  inputMode="decimal"
+                  type="number"
+                  id="weight"
+                  value={weight.value}
+                  onChange={e =>
+                    weight.setValue(e.target.value === '' ? '' : parseFloat(e.target.value))
+                  }
+                  className={`w-full p-3 neumorph-inset rounded-l-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                    errors.weight ? 'border border-red-500' : ''
+                  }`}
+                  placeholder={weight.placeholder}
+                  step="0.1"
+                  min="1"
+                  max="600"
+                />
+                <button
+                  type="button"
+                  onClick={weight.toggle}
+                  className="px-4 neumorph rounded-r-lg hover:shadow-neumorph-inset transition"
+                  aria-label={`Toggle weight unit, currently ${weight.unit}`}
+                >
+                  {weight.unit}
+                </button>
               </div>
+              {errors.weight && (
+                <p id="weight-error" role="alert" className="text-red-500 text-sm mt-1">
+                  {errors.weight}
+                </p>
+              )}
+            </div>
+
+            {/* Height Field */}
+            <div>
+              <label htmlFor="height" className="block text-sm font-medium mb-1">
+                Height
+                <span className="text-red-500 ml-1">*</span>
+              </label>
+              <div className="flex">
+                <input
+                  aria-invalid={errors.height ? true : undefined}
+                  aria-describedby={errors.height ? 'height-error' : undefined}
+                  name="height"
+                  autoComplete="off"
+                  inputMode="decimal"
+                  type="number"
+                  id="height"
+                  value={height.value}
+                  onChange={e =>
+                    height.setValue(e.target.value === '' ? '' : parseFloat(e.target.value))
+                  }
+                  className={`w-full p-3 neumorph-inset rounded-l-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                    errors.height ? 'border border-red-500' : ''
+                  }`}
+                  placeholder={height.placeholder}
+                  step="0.1"
+                  min="1"
+                  max="300"
+                />
+                <button
+                  type="button"
+                  onClick={height.toggle}
+                  className="px-4 neumorph rounded-r-lg hover:shadow-neumorph-inset transition"
+                  aria-label={`Toggle height unit, currently ${height.unit}`}
+                >
+                  {height.unit}
+                </button>
+              </div>
+              {errors.height && (
+                <p id="height-error" role="alert" className="text-red-500 text-sm mt-1">
+                  {errors.height}
+                </p>
+              )}
+            </div>
+
+            {/* Age Field */}
+            <div>
+              <label htmlFor="age" className="block text-sm font-medium mb-1">
+                Age
+                <span className="text-red-500 ml-1">*</span>
+              </label>
+              <input
+                aria-invalid={errors.age ? true : undefined}
+                aria-describedby={errors.age ? 'age-error' : undefined}
+                name="age"
+                autoComplete="off"
+                inputMode="decimal"
+                type="number"
+                id="age"
+                value={age}
+                onChange={e => setAge(e.target.value === '' ? '' : parseInt(e.target.value, 10))}
+                className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                  errors.age ? 'border border-red-500' : ''
+                }`}
+                placeholder="e.g. 45 (18–100)…"
+                min="18"
+                max="100"
+              />
+              {errors.age && (
+                <p id="age-error" role="alert" className="text-red-500 text-sm mt-1">
+                  {errors.age}
+                </p>
+              )}
+            </div>
+
+            {/* Gender Select */}
+            <div>
+              <label htmlFor="gender" className="block text-sm font-medium mb-1">
+                Biological Sex
+              </label>
+              <select
+                name="gender"
+                id="gender"
+                value={gender}
+                onChange={e => setGender(e.target.value as Gender)}
+                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+              </select>
+            </div>
+
+            {/* Medication Select */}
+            <div>
+              <label htmlFor="medication" className="block text-sm font-medium mb-1">
+                GLP-1 Medication
+              </label>
+              <select
+                name="medication"
+                id="medication"
+                value={medication}
+                onChange={e => setMedication(e.target.value as GLP1Medication)}
+                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                {Object.entries(MEDICATION_LABELS).map(([value, label]) => (
+                  <option key={value} value={value}>
+                    {label}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            {/* Goal Select */}
+            <div>
+              <label htmlFor="goal" className="block text-sm font-medium mb-1">
+                Primary Goal
+              </label>
+              <select
+                name="goal"
+                id="goal"
+                value={goal}
+                onChange={e => setGoal(e.target.value as GLP1Goal)}
+                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                {Object.entries(GOAL_LABELS).map(([value, label]) => (
+                  <option key={value} value={value}>
+                    {label}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            {/* Activity Level Select */}
+            <div>
+              <label htmlFor="activityLevel" className="block text-sm font-medium mb-1">
+                Activity Level
+              </label>
+              <select
+                name="activityLevel"
+                id="activityLevel"
+                value={activityLevel}
+                onChange={e => setActivityLevel(e.target.value as ActivityLevel)}
+                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                {Object.entries(ACTIVITY_LABELS).map(([value, label]) => (
+                  <option key={value} value={value}>
+                    {label}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            {/* Buttons */}
+            <div>
+              <button type="submit" className="ui-btn-primary w-full">
+                Calculate Nutrition Targets
+              </button>
+              <button
+                type="button"
+                onClick={onReset}
+                className="mt-1 block px-1 text-sm font-semibold underline decoration-[1.5px] underline-offset-[0.18em] hover:bg-mark hover:text-[var(--on-mark)]"
+              >
+                Reset
+              </button>
+            </div>
+          </form>
+
+          {calculationError && (
+            <div className="neumorph-inset rounded-lg border-red-500/40 p-4" role="alert">
+              <p className="text-red-600 dark:text-red-400">{calculationError}</p>
+            </div>
+          )}
+        </div>
+
+        <div className="calc-aside space-y-10 md:col-span-2">
+          {showResult && result && (
+            <>
+              <GLP1ResultDisplay result={result} medication={medication} goal={goal} />
+
+              <SaveResult
+                calculatorType="glp1-calculator"
+                calculatorName="GLP-1 Weight Loss Calculator"
+                data={{
+                  adjustedCalories: result.adjustedCalories,
+                  proteinRange: `${result.proteinMinGrams}-${result.proteinMaxGrams}g`,
+                  fatGrams: result.fatGrams,
+                  carbGrams: result.carbGrams,
+                  hydrationLiters: result.hydrationLiters,
+                  tdee: result.tdee,
+                }}
+              />
+            </>
+          )}
+
+          <div className="neumorph p-6 rounded-lg">
+            <h2>Understanding Your Results</h2>
+            <div className="space-y-3">
+              <p>
+                <strong>Adjusted Calories:</strong> Your baseline TDEE (Total Daily Energy
+                Expenditure) reduced by the typical appetite suppression effect of your GLP-1
+                medication. This represents what you are likely eating naturally while on the
+                medication, and serves as a target to ensure adequate nutrition.
+              </p>
+              <p>
+                <strong>Protein Target:</strong> The recommended protein range is based on published
+                guidelines for GLP-1 therapy patients. Higher protein intake helps preserve lean
+                muscle mass during weight loss. Aim to distribute protein evenly across meals
+                (30-40g per meal).
+              </p>
+              <p>
+                <strong>Hydration:</strong> GLP-1 medications commonly cause gastrointestinal side
+                effects that increase fluid loss. Meeting your hydration target helps manage nausea,
+                prevent constipation, and support kidney function.
+              </p>
+              <p>
+                <strong>Expected Weight Loss:</strong> The range shown is based on clinical trial
+                data for your medication. Individual results vary significantly based on dosage,
+                adherence, diet quality, exercise habits, and genetic factors.
+              </p>
             </div>
           </div>
-        )}
-      </div>
+        </div>
+      </>
     </CalculatorPageLayout>
   );
 }

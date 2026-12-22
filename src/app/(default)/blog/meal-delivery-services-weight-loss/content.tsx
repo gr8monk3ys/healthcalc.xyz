@@ -105,9 +105,7 @@ const MealDeliveryServicesPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Meal Delivery Services for Weight Loss in 2026
         </h1>
@@ -137,7 +135,7 @@ const MealDeliveryServicesPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#factor" className="text-accent hover:underline">
                 Best Overall: Factor
@@ -195,7 +193,7 @@ const MealDeliveryServicesPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/calorie-deficit" className="text-accent hover:underline">
                 Calorie Deficit Calculator
@@ -219,7 +217,7 @@ const MealDeliveryServicesPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-kitchen-scales-portion-control"
@@ -247,7 +245,7 @@ const MealDeliveryServicesPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">Why Meal Delivery Works for Weight Loss</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Portion Control:</strong> Pre-portioned meals eliminate the “just one more
               bite” trap
@@ -275,9 +273,7 @@ const MealDeliveryServicesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Editor’s Choice
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Editor’s Choice</span>
               <h3 className="text-xl font-semibold">Factor</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
@@ -290,7 +286,7 @@ const MealDeliveryServicesPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Calorie Smart meals: 550 calories or less</li>
             <li>Keto, high-protein, and vegan options available</li>
             <li>Ready in 2 minutes (microwave) or 7 minutes (oven)</li>
@@ -335,9 +331,7 @@ const MealDeliveryServicesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">HelloFresh</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -350,7 +344,7 @@ const MealDeliveryServicesPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Calorie Smart meals under 650 calories</li>
             <li>Pre-portioned ingredients prevent overeating</li>
             <li>Learn to cook healthy meals (skill building)</li>
@@ -389,9 +383,7 @@ const MealDeliveryServicesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Performance Focused
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Performance Focused</span>
               <h3 className="text-xl font-semibold">Trifecta Nutrition</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -404,7 +396,7 @@ const MealDeliveryServicesPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Macro-optimized meal plans</li>
             <li>100% organic, sustainably sourced ingredients</li>
             <li>Keto, Paleo, Vegan, and Classic options</li>
@@ -443,9 +435,7 @@ const MealDeliveryServicesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Budget Friendly
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Budget Friendly</span>
               <h3 className="text-xl font-semibold">MealPro</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -458,7 +448,7 @@ const MealDeliveryServicesPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Customizable macro ratios per meal</li>
             <li>A la carte ordering (no subscription required)</li>
             <li>Bulk ordering discounts</li>
@@ -493,7 +483,7 @@ const MealDeliveryServicesPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">Consider these factors when choosing:</p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Your calorie target:</strong> Use our{' '}
               <Link href="/calorie-deficit" className="text-accent hover:underline">
@@ -567,7 +557,7 @@ const MealDeliveryServicesPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final Recommendations</h2>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Maximum convenience:</strong> <strong>Factor</strong> - just heat and eat with
             guaranteed calories

@@ -65,9 +65,7 @@ const HowFastCanYouBuildMusclePageContent = (
     <StructuredData data={articleSchema} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Training
-        </span>
+        <span className="text-sm font-bold">Training</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           How Fast Can You Build Muscle? Realistic Expectations
         </h1>
@@ -188,7 +186,7 @@ const HowFastCanYouBuildMusclePageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-2">Why Beginners Gain Muscle Faster</h3>
-          <ul className="list-disc list-inside mt-4">
+          <ul className="list-disc list-outside pl-5 mt-4">
             <li>
               <strong>Neural adaptations happen quickly:</strong> Your nervous system learns to
               recruit muscle fibers more efficiently, allowing you to lift heavier weights faster
@@ -247,7 +245,7 @@ const HowFastCanYouBuildMusclePageContent = (
             challenge of training hard for months with minimal visible progress is real. Here’s what
             makes it difficult:
           </p>
-          <ul className="list-disc list-inside mt-4">
+          <ul className="list-disc list-outside pl-5 mt-4">
             <li>Progress is slow enough that motivation from visible results disappears</li>
             <li>
               You can no longer make progress by just “trying harder” or adding random exercises
@@ -292,7 +290,7 @@ const HowFastCanYouBuildMusclePageContent = (
             At this level, muscle building becomes more art than science. The general principles
             still apply, but the margin for error is razor thin:
           </p>
-          <ul className="list-disc list-inside mt-4">
+          <ul className="list-disc list-outside pl-5 mt-4">
             <li>You might need to gain 10-15 pounds of body weight to add 3 pounds of muscle</li>
             <li>A single bad week of sleep can kill weeks of potential progress</li>
             <li>
@@ -398,7 +396,7 @@ const HowFastCanYouBuildMusclePageContent = (
             muscle if your program sucks. Effective training has a few non-negotiable
             characteristics:
           </p>
-          <ul className="list-disc list-inside mt-4">
+          <ul className="list-disc list-outside pl-5 mt-4">
             <li>Progressive overload (more on this below)</li>
             <li>Sufficient volume (generally 10-20 hard sets per muscle group per week)</li>
             <li>Intensity close to failure (within 1-3 reps of failure on most sets)</li>
@@ -429,7 +427,7 @@ const HowFastCanYouBuildMusclePageContent = (
             There are several ways to progressively overload your muscles. Pick one or two and apply
             them consistently:
           </p>
-          <ul className="list-disc list-inside mt-4">
+          <ul className="list-disc list-outside pl-5 mt-4">
             <li>
               <strong>Add weight:</strong> If you benched 135 lbs for 8 reps last week, try 140 lbs
               for 8 reps this week
@@ -489,7 +487,7 @@ const HowFastCanYouBuildMusclePageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-4">The Transformation Photo Playbook</h3>
-          <ul className="list-disc list-inside space-y-4">
+          <ul className="list-disc list-outside pl-5 space-y-4">
             <li>
               <strong>The “before” photo is deliberately bad:</strong> Bad lighting, relaxed
               posture, no pump, sometimes after a large meal or during a period of intentional
@@ -550,7 +548,7 @@ const HowFastCanYouBuildMusclePageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-4">Effective Muscle Gain Tracking Methods</h3>
-          <ul className="list-disc list-inside space-y-4">
+          <ul className="list-disc list-outside pl-5 space-y-4">
             <li>
               <strong>Body measurements:</strong> Measure arms, chest, shoulders, thighs, and calves
               monthly. Increasing measurements with stable or decreasing waist circumference
@@ -653,7 +651,7 @@ const HowFastCanYouBuildMusclePageContent = (
             HealthCalc offers several calculators to help you set realistic targets and track
             progress:
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/lean-body-mass" className="text-accent hover:underline">
                 Lean Body Mass Calculator

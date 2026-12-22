@@ -152,9 +152,9 @@ const SubstanceImpactResultDisplay: React.FC<SubstanceImpactResultDisplayProps> 
                   className="flex gap-4 mb-4 last:mb-0"
                 >
                   <div className="flex flex-col items-center">
-                    <div className="w-3 h-3 rounded-full bg-green-500 flex-shrink-0 mt-1" />
+                    <div className="w-3 h-3 bg-ink flex-shrink-0 mt-1" />
                     {index < result.healthRecoveryTimeline.length - 1 && (
-                      <div className="w-0.5 flex-1 bg-green-200 mt-1" />
+                      <div className="w-0.5 flex-1 bg-ink mt-1" />
                     )}
                   </div>
                   <div className="pb-2">

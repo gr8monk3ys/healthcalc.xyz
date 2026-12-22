@@ -63,9 +63,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
     <StructuredData data={jsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Comparisons
-        </span>
+        <span className="text-sm font-bold">Comparisons</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Smart Scale vs Body Fat Calipers: Which Is More Accurate?
         </h1>
@@ -89,7 +87,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Jump to section</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#how-scales-work" className="text-accent hover:underline">
                 How smart scales measure body fat
@@ -202,7 +200,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-lg font-semibold mb-3">How BIA works in plain English</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>Small electrical current enters through one foot, exits through the other</li>
             <li>The scale measures resistance (impedance) to that current</li>
             <li>More resistance means more fat tissue (fat does not conduct well)</li>
@@ -232,7 +230,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-lg font-semibold mb-3">3-site method</h3>
           <p className="mb-3">Faster and easier. Good for regular self-testing.</p>
-          <ul className="list-disc list-inside space-y-1 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
             <li>
               <strong>Men:</strong> Chest, abdomen, thigh
             </li>
@@ -246,7 +244,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
             More accurate because it samples more of your body. Takes longer and is harder to do
             alone.
           </p>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>
               Chest, midaxillary (side of torso), tricep, subscapular (below shoulder blade),
               abdomen, suprailiac, thigh
@@ -279,7 +277,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-lg font-semibold mb-3">Smart scale accuracy (BIA)</h3>
-          <ul className="list-disc list-inside space-y-2 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-2 mb-4">
             <li>
               <strong>Typical error range:</strong> plus or minus 5-8% body fat
             </li>
@@ -299,7 +297,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
           </ul>
 
           <h3 className="text-lg font-semibold mb-3">Caliper accuracy (skinfold)</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Typical error range:</strong> plus or minus 3-4% body fat with a trained
               tester
@@ -356,7 +354,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-lg font-semibold mb-3">Consistency rankings</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Smart scales:</strong> High consistency. Same conditions produce nearly
               identical readings day after day.
@@ -401,7 +399,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-lg font-semibold mb-3">Major factors that throw off BIA readings</h3>
-          <ul className="list-disc list-inside space-y-3">
+          <ul className="list-disc list-outside pl-5 space-y-3">
             <li>
               <strong>Hydration level:</strong> This is the biggest one. Dehydrated? Your body fat
               reading goes up because there is less water to conduct the current. Overhydrated? It
@@ -454,7 +452,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-lg font-semibold mb-3">Technique-dependent factors</h3>
-          <ul className="list-disc list-inside space-y-3">
+          <ul className="list-disc list-outside pl-5 space-y-3">
             <li>
               <strong>Site location:</strong> Even half an inch off from the correct measurement
               site changes the reading. Marking the sites with a pen helps.
@@ -474,7 +472,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
           </ul>
 
           <h3 className="text-lg font-semibold mt-6 mb-3">Inherent limitations</h3>
-          <ul className="list-disc list-inside space-y-3">
+          <ul className="list-disc list-outside pl-5 space-y-3">
             <li>
               <strong>Subcutaneous vs visceral fat:</strong> Calipers only measure fat under the
               skin. They completely miss visceral fat (the fat around your organs). Two people with
@@ -567,9 +565,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Smart Scale Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Smart Scale Overall</span>
               <h4 className="text-xl font-semibold">Withings Body+ Smart Scale</h4>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
@@ -582,7 +578,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
             shows up in the Health Mate app automatically, even when my phone is in another room.
           </p>
 
-          <ul className="list-disc list-inside space-y-1 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
             <li>Wi-Fi and Bluetooth connectivity</li>
             <li>Tracks weight, body fat, water percentage, muscle mass, bone mass</li>
             <li>Syncs with Apple Health, Google Fit, and Fitbit</li>
@@ -616,9 +612,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget Scale
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget Scale</span>
               <h4 className="text-xl font-semibold">RENPHO Smart Scale</h4>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -631,7 +625,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
             Withings), but for the price difference? That is totally fine.
           </p>
 
-          <ul className="list-disc list-inside space-y-1 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
             <li>13 body measurements including body fat, BMI, muscle mass</li>
             <li>Bluetooth connectivity (need phone nearby to sync)</li>
             <li>Free RENPHO app with trend graphs</li>
@@ -667,7 +661,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
+              <span className="facts-mark mb-2 inline-block text-sm">
                 Best Caliper for Most People
               </span>
               <h4 className="text-xl font-semibold">Accu-Measure Body Fat Caliper</h4>
@@ -683,7 +677,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
             consistency is worth a lot for a beginner.
           </p>
 
-          <ul className="list-disc list-inside space-y-1 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
             <li>Designed for self-testing at a single site (suprailiac)</li>
             <li>Audible click indicates correct pressure</li>
             <li>Includes body fat interpretation chart</li>
@@ -717,9 +711,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Professional Grade
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Professional Grade</span>
               <h4 className="text-xl font-semibold">Lange Skinfold Caliper</h4>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -739,7 +731,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
             tool. If that is you, the Lange will not disappoint.
           </p>
 
-          <ul className="list-disc list-inside space-y-1 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
             <li>Metal construction with constant jaw pressure</li>
             <li>Reads to 0.5mm precision</li>
             <li>Industry standard in clinical and research settings</li>
@@ -858,7 +850,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-lg font-semibold mb-3">The ideal tracking setup</h3>
-          <ul className="list-disc list-inside space-y-3">
+          <ul className="list-disc list-outside pl-5 space-y-3">
             <li>
               <strong>Daily:</strong> Step on your smart scale every morning, same conditions.
               Record the number. Look at weekly averages, not daily readings.
@@ -940,7 +932,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">Related reading</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-smart-scales-body-composition"

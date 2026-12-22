@@ -13,14 +13,15 @@ vi.mock('next/navigation', () => ({
   },
 }));
 
-vi.mock('./postBodies', () => {
+vi.mock('./postBodies', async () => {
+  const { default: Link } = await import('next/link');
   function PostContent() {
     return (
       <article data-testid="post-content">
         <a href="https://www.amazon.com/dp/B0TEST?tag=test-20" rel="noopener noreferrer sponsored">
           Check price on Amazon
         </a>
-        <a href="/bmi">BMI calculator</a>
+        <Link href="/bmi">BMI calculator</Link>
       </article>
     );
   }

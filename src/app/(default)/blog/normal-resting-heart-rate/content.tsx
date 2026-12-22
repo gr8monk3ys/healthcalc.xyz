@@ -54,9 +54,7 @@ const SOURCES = {
 const NormalRestingHeartRatePageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Health &amp; Science
-      </span>
+      <span className="text-sm font-bold">Health &amp; Science</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         What is a normal resting heart rate? Where 60 to 100 comes from and what it misses
       </h1>

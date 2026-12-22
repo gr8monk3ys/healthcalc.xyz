@@ -90,9 +90,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Workout Gloves for Weightlifting in 2026
         </h1>
@@ -126,7 +124,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#harbinger" className="text-accent hover:underline">
                 Harbinger Pro WristWrap Gloves
@@ -199,7 +197,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in workout gloves</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Palm padding:</strong> Too much padding kills bar feel. Too little offers no
               protection. Look for 3-4mm gel or foam padding in high-contact zones.
@@ -230,7 +228,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
             There is a lot of opinion around hand protection. Here is my take after years of trying
             everything.
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Bare hands:</strong> Best bar feel, builds grip strength, but tears up your
               hands during high-volume work. Fine for low-rep strength training.
@@ -263,13 +261,8 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Harbinger Pro WristWrap Gloves</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -283,7 +276,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
             entirely or add flimsy straps that do nothing.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Leather palm with foam padding at pressure points</li>
             <li>Integrated 12-inch wrist wraps with hook-and-loop closure</li>
             <li>Pull tabs on fingers for easy removal</li>
@@ -338,13 +331,8 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">Fit Active Sports Ventilated Gloves</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -358,7 +346,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
             wrist wrap started to fray.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Full mesh back panel for maximum ventilation</li>
             <li>Microfiber and synthetic leather palm with silicone grip</li>
             <li>18-inch extended wrist wraps</li>
@@ -413,13 +401,8 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">RIMSports Gym Gloves</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -433,7 +416,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
             between gloves and bare hands.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Extra thick gel padding in palm and fingers</li>
             <li>Silicone grip pads for non-slip bar contact</li>
             <li>Double-stitched construction for durability</li>
@@ -489,13 +472,8 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Women
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Women</span>
               <h3 className="text-xl font-semibold">Trideer Padded Weight Lifting Gloves</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.2 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -509,7 +487,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
             these are solid.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Designed specifically for women’s hand proportions</li>
             <li>Lightweight padding in palm and fingers</li>
             <li>Microfiber and mesh construction for breathability</li>
@@ -563,13 +541,8 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for CrossFit
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for CrossFit</span>
               <h3 className="text-xl font-semibold">Bear Grips Crossfit 2-Finger Gloves</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -583,7 +556,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
             hand-tearing problem better than full gloves.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>2-finger design for maximum dexterity</li>
             <li>Double-layered leather palm for durability</li>
             <li>Secure Velcro wrist strap</li>
@@ -639,7 +612,6 @@ const BestWorkoutGlovesWeightliftingPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Style</th>
                 <th className="border p-3 text-center">Best for</th>
               </tr>
@@ -648,35 +620,30 @@ const BestWorkoutGlovesWeightliftingPageContent = (
               <tr>
                 <td className="border p-3">Harbinger Pro WristWrap</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Full glove</td>
                 <td className="border p-3 text-center">Overall best</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Fit Active Sports</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Full glove</td>
                 <td className="border p-3 text-center">Budget pick</td>
               </tr>
               <tr>
                 <td className="border p-3">RIMSports Gym Gloves</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Full glove</td>
                 <td className="border p-3 text-center">Best value</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Trideer Padded</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.2</td>
                 <td className="border p-3 text-center">Full glove</td>
                 <td className="border p-3 text-center">Women</td>
               </tr>
               <tr>
                 <td className="border p-3">Bear Grips Crossfit</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.5</td>
                 <td className="border p-3 text-center">2-finger</td>
                 <td className="border p-3 text-center">CrossFit</td>
               </tr>
@@ -687,7 +654,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">How we chose these gloves</h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">We tested each pair based on:</p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Durability:</strong> Gloves were used for at least 30 training sessions across
               different exercises to test stitching, padding wear, and material degradation.
@@ -713,7 +680,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Tips for using workout gloves</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Size up if between sizes:</strong> Most gym gloves run small. A tight glove
               cuts off circulation and creates more problems than it solves.
@@ -740,7 +707,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best overall:</strong> The <strong>Harbinger Pro WristWrap</strong> is the most
             well-rounded option. Durable leather, integrated wrist support, and proven reliability

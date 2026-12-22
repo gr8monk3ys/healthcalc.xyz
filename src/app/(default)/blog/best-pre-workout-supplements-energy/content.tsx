@@ -89,9 +89,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Pre-Workout Supplements for Energy in 2026
         </h1>
@@ -127,7 +125,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#c4-original" className="text-accent hover:underline">
                 C4 Original Pre-Workout
@@ -185,7 +183,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/heart-rate-zones" className="text-accent hover:underline">
                 Heart Rate Zones Calculator
@@ -209,7 +207,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-supplements-fitness-goals"
@@ -241,7 +239,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
           What to look for in a pre-workout supplement
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Caffeine dosing:</strong> 150-300mg is the sweet spot. Less than 100mg does
               nothing. More than 400mg is asking for anxiety and a crash.
@@ -272,13 +270,8 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">C4 Original Pre-Workout Powder</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -293,7 +286,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
             overthink it.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>150mg caffeine per serving</li>
             <li>1.6g Beta-Alanine (expect tingles)</li>
             <li>1g Creatine Nitrate</li>
@@ -339,13 +332,8 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Beginners
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Beginners</span>
               <h3 className="text-xl font-semibold">Optimum Nutrition Gold Standard Pre-Workout</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -359,7 +347,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
             neon colors. Just energy and focus without the chaos.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>175mg caffeine from natural sources</li>
             <li>3g Citrulline Malate for pump</li>
             <li>1.5g Beta-Alanine (less tingling than C4)</li>
@@ -407,13 +395,8 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Natural
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Natural</span>
               <h3 className="text-xl font-semibold">Legion Pulse Natural Pre-Workout</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -428,7 +411,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
             price.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>350mg naturally sourced caffeine (adjust serving if needed)</li>
             <li>8g Citrulline Malate (clinically effective dose)</li>
             <li>3.6g Beta-Alanine</li>
@@ -475,13 +458,8 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Strength
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Strength</span>
               <h3 className="text-xl font-semibold">Transparent Labs BULK Pre-Workout</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -495,7 +473,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
             before squat and deadlift days when I need strength, not just energy.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>180mg caffeine (balanced for heavy lifting)</li>
             <li>6g Citrulline Malate</li>
             <li>4g Beta-Alanine</li>
@@ -543,13 +521,8 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Tasting
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Tasting</span>
               <h3 className="text-xl font-semibold">Ghost Legend Pre-Workout</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.8 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -564,7 +537,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
             wins every time.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>202mg caffeine</li>
             <li>4g L-Citrulline</li>
             <li>3.2g Beta-Alanine</li>
@@ -666,7 +639,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">When to take pre-workout</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>30 minutes before training:</strong> This is the standard timing. Caffeine
               peaks in your bloodstream around 30-60 minutes after ingestion.
@@ -697,7 +670,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
             Pre-workout is not dangerous if used correctly but there are real side effects to be
             aware of.
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Beta-alanine tingles:</strong> This is harmless but feels like pins and
               needles on your skin. It means the ingredient is working.
@@ -726,7 +699,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best overall value:</strong> <strong>C4 Original</strong> is the safe choice
             that works for most people.

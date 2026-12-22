@@ -50,13 +50,13 @@ export default function TrendChart({
   }
 
   return (
-    <div className="glass-panel rounded-xl p-4">
+    <div className="border-t-4 border-ink pt-2">
       <div className="mb-2 flex items-baseline justify-between">
-        <h3 className="text-sm font-semibold">
+        <h3 className="text-lg font-extrabold">
           {metric.label}
           {metric.unit ? ` (${metric.unit})` : ''}
         </h3>
-        <span className="text-xs opacity-40">Updated {formatDate(latest.date)}</span>
+        <span className="text-sm text-ink-2">Updated {formatDate(latest.date)}</span>
       </div>
       <MiniChart data={dataPoints} height={120} showDots showArea />
     </div>

@@ -71,7 +71,7 @@ describe('FitnessAgePageClient', () => {
     expect(screen.getByText('Estimated Fitness Age')).toBeInTheDocument();
     expect(screen.getByText('Age Gap')).toBeInTheDocument();
     expect(screen.getByText('Confidence')).toBeInTheDocument();
-    expect(screen.getByText(/Aerobic capacity:/)).toBeInTheDocument();
+    expect(screen.getByText('Aerobic capacity')).toBeInTheDocument();
   });
 
   it('reset clears the inputs, the result and the errors', () => {

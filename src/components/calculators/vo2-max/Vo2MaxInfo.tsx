@@ -8,7 +8,7 @@ export default function Vo2MaxInfo() {
         VO2 max is the maximum amount of oxygen your body can use during exercise. The Rockport walk
         test estimates VO2 max using a 1-mile walk, heart rate, and basic body metrics.
       </p>
-      <ul className="list-disc list-inside text-gray-600 space-y-2">
+      <ul className="list-disc list-outside pl-5 text-gray-600 space-y-2">
         <li>Use a flat track and walk as fast as possible for the test.</li>
         <li>Measure heart rate immediately after finishing.</li>
         <li>Repeat every few months to track progress.</li>

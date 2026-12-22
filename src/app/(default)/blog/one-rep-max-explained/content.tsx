@@ -38,9 +38,7 @@ export const metadata: Metadata = {
 const OneRepMaxExplainedPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Training
-      </span>
+      <span className="text-sm font-bold">Training</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         One Rep Max Explained: Formulas, Accuracy, and How to Use It
       </h1>
@@ -137,7 +135,7 @@ const OneRepMaxExplainedPageContent = (
       <p>Same set, three answers. 100 kg for 5 reps:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>Epley</strong>: 100 x (1 + 5/30) = <strong>116.7 kg</strong>
           </li>
@@ -162,7 +160,7 @@ const OneRepMaxExplainedPageContent = (
       <p>Accuracy depends almost entirely on rep count:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>1-5 reps</strong>: Estimates are typically within a few percent of a tested max.
             This is the sweet spot.
@@ -195,7 +193,7 @@ const OneRepMaxExplainedPageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Strength (80-90% 1RM, 1-5 reps)</strong>: Neural adaptation and maximal force
             production. Long rests, low volume.
@@ -225,7 +223,7 @@ const OneRepMaxExplainedPageContent = (
         supervised 1RM attempt when:
       </p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>You are peaking for a powerlifting meet or a specific strength goal</li>
         <li>Your estimated max has not been re-checked in 3-6 months of consistent training</li>
         <li>You have the equipment, warm-up time, and (ideally) a spotter to do it safely</li>
@@ -276,7 +274,7 @@ const OneRepMaxExplainedPageContent = (
       <div className="neumorph p-6 rounded-lg mt-8">
         <h3 className="text-xl font-semibold mb-4">Tools to Help You Train Off Your 1RM</h3>
         <p className="mb-4">These calculators can help you put the concepts above into practice:</p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/one-rep-max" className="text-accent hover:underline">
               One Rep Max Calculator

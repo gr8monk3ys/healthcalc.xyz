@@ -91,7 +91,7 @@ export default function BodyFatBurnResult({ result, formData }: BodyFatBurnResul
 
       <div className="neumorph p-4 rounded-lg">
         <h3 className="text-lg font-semibold mb-2">Recommendations</h3>
-        <ul className="list-disc list-inside space-y-2 text-gray-700">
+        <ul className="list-disc list-outside pl-5 space-y-2 text-gray-700">
           <li>
             Aim for consistency with your {formData.frequency}x weekly{' '}
             {selectedActivity?.name.toLowerCase()} sessions

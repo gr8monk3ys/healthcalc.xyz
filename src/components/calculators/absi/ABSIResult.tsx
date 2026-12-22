@@ -43,11 +43,26 @@ const ABSIResultDisplay: React.FC<ABSIResultDisplayProps> = ({ result }) => {
 
         <div className="relative h-6 neumorph-inset rounded-full overflow-hidden mt-4">
           <div className="absolute inset-0 flex">
-            <div className="h-full bg-green-200" style={{ width: '20%' }}></div>
-            <div className="h-full bg-green-100" style={{ width: '15%' }}></div>
-            <div className="h-full bg-yellow-100" style={{ width: '30%' }}></div>
-            <div className="h-full bg-orange-100" style={{ width: '15%' }}></div>
-            <div className="h-full bg-red-100" style={{ width: '20%' }}></div>
+            <div
+              className="h-full border-r border-ink last:border-r-0"
+              style={{ width: '20%' }}
+            ></div>
+            <div
+              className="h-full border-r border-ink last:border-r-0"
+              style={{ width: '15%' }}
+            ></div>
+            <div
+              className="h-full border-r border-ink last:border-r-0"
+              style={{ width: '30%' }}
+            ></div>
+            <div
+              className="h-full border-r border-ink last:border-r-0"
+              style={{ width: '15%' }}
+            ></div>
+            <div
+              className="h-full border-r border-ink last:border-r-0"
+              style={{ width: '20%' }}
+            ></div>
           </div>
 
           <div

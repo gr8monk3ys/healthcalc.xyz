@@ -8,7 +8,7 @@ export default function RunningPaceInfo() {
         Pace helps you plan workouts, track progress, and set race goals. Convert between pace per
         mile and pace per kilometer to follow training plans worldwide.
       </p>
-      <ul className="list-disc list-inside text-gray-600 space-y-2">
+      <ul className="list-disc list-outside pl-5 text-gray-600 space-y-2">
         <li>Use pace to plan long runs, tempo runs, and intervals.</li>
         <li>Track your pace over time to see improvements.</li>
         <li>Adjust pace goals for heat, hills, or fatigue.</li>

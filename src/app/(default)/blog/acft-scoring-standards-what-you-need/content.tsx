@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const ACFTScoringStandardsPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Military Fitness
-      </span>
+      <span className="text-sm font-bold">Military Fitness</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         ACFT Scoring Standards 2026: Passing, Excelling, and Maxing Out
       </h1>
@@ -77,7 +75,7 @@ const ACFTScoringStandardsPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-lg font-semibold mb-3">Quick Math on Passing vs. Excelling</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>Bare minimum pass:</strong> 60 on each event = 360 total. This means you are
             right on the edge in every event. Zero margin for error.
@@ -160,7 +158,7 @@ const ACFTScoringStandardsPageContent = (
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">150</td>
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">Bronze</td>
             </tr>
-            <tr className="bg-green-50 dark:bg-green-900/20">
+            <tr className="border-t-4 border-ink pt-2">
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold">
                 60
               </td>
@@ -266,7 +264,7 @@ const ACFTScoringStandardsPageContent = (
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">5.8</td>
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">Bronze</td>
             </tr>
-            <tr className="bg-green-50 dark:bg-green-900/20">
+            <tr className="border-t-4 border-ink pt-2">
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold">
                 60
               </td>
@@ -356,7 +354,7 @@ const ACFTScoringStandardsPageContent = (
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">28</td>
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">Bronze</td>
             </tr>
-            <tr className="bg-green-50 dark:bg-green-900/20">
+            <tr className="border-t-4 border-ink pt-2">
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold">
                 60
               </td>
@@ -446,7 +444,7 @@ const ACFTScoringStandardsPageContent = (
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">2:30</td>
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">Bronze</td>
             </tr>
-            <tr className="bg-green-50 dark:bg-green-900/20">
+            <tr className="border-t-4 border-ink pt-2">
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold">
                 60
               </td>
@@ -531,7 +529,7 @@ const ACFTScoringStandardsPageContent = (
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">2:40</td>
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">Bronze</td>
             </tr>
-            <tr className="bg-green-50 dark:bg-green-900/20">
+            <tr className="border-t-4 border-ink pt-2">
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold">
                 60
               </td>
@@ -624,7 +622,7 @@ const ACFTScoringStandardsPageContent = (
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">18:30</td>
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2">Bronze</td>
             </tr>
-            <tr className="bg-green-50 dark:bg-green-900/20">
+            <tr className="border-t-4 border-ink pt-2">
               <td className="border border-gray-300 dark:border-gray-600 px-4 py-2 font-semibold">
                 60
               </td>
@@ -679,7 +677,7 @@ const ACFTScoringStandardsPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-lg font-semibold mb-3">Key Age Group Facts</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>17-21 and 22-26:</strong> These are the hardest brackets. The Army expects peak
             physical performance in this range. If you are in this group, your standards are the
@@ -804,7 +802,7 @@ const ACFTScoringStandardsPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-lg font-semibold mb-3">MOS Categories and Fitness Expectations</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>Combat Arms (11B, 11C, 12B, 13B, 19D, etc.):</strong> Unofficially expected to
             score Silver or above. The physical demands of the job align directly with the ACFT
@@ -1196,7 +1194,7 @@ const ACFTScoringStandardsPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-lg font-semibold mb-3">How ACFT Affects Promotions</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>For E-5 and E-6 promotions:</strong> ACFT scores are part of the
             semi-centralized promotion point calculation. A high ACFT score (500+) can give you a

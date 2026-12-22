@@ -25,7 +25,7 @@ const BodyRecompInfo: React.FC = () => {
               Calorie cycling alternates between higher calories on training days and lower calories
               on rest days to create the optimal environment for both muscle growth and fat loss:
             </p>
-            <ul className="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 ml-4">
+            <ul className="list-disc list-outside pl-5 space-y-1 text-gray-700 dark:text-gray-300 ml-4">
               <li>
                 <strong>Training Days:</strong> Eating at a small surplus (10-15% above maintenance)
                 provides energy for intense workouts and maximizes muscle protein synthesis in the
@@ -55,7 +55,7 @@ const BodyRecompInfo: React.FC = () => {
             <p className="text-gray-700 dark:text-gray-300 mb-2">
               Body recomposition works best for:
             </p>
-            <ul className="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 ml-4">
+            <ul className="list-disc list-outside pl-5 space-y-1 text-gray-700 dark:text-gray-300 ml-4">
               <li>
                 <strong>Beginners:</strong> Those with less than 1 year of consistent training have
                 the highest potential for simultaneous muscle gain and fat loss due to greater
@@ -81,7 +81,7 @@ const BodyRecompInfo: React.FC = () => {
             <p className="text-gray-700 dark:text-gray-300 mb-2">
               Successful body recomposition requires progressive resistance training:
             </p>
-            <ul className="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 ml-4">
+            <ul className="list-disc list-outside pl-5 space-y-1 text-gray-700 dark:text-gray-300 ml-4">
               <li>
                 Train 3-5 days per week with compound movements (squats, deadlifts, bench press)
               </li>
@@ -100,7 +100,7 @@ const BodyRecompInfo: React.FC = () => {
               Body recomposition is slower than aggressive cutting or bulking but produces more
               sustainable results:
             </p>
-            <ul className="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 ml-4">
+            <ul className="list-disc list-outside pl-5 space-y-1 text-gray-700 dark:text-gray-300 ml-4">
               <li>
                 <strong>Weeks 1-4:</strong> Strength improvements, better workout performance,
                 slight changes in how clothes fit
@@ -122,7 +122,7 @@ const BodyRecompInfo: React.FC = () => {
 
           <div>
             <h3 className="text-lg font-semibold mb-2">Common Mistakes to Avoid</h3>
-            <ul className="list-disc list-inside space-y-1 text-gray-700 dark:text-gray-300 ml-4">
+            <ul className="list-disc list-outside pl-5 space-y-1 text-gray-700 dark:text-gray-300 ml-4">
               <li>
                 Not tracking calories and macros accurately - estimation leads to poor results
               </li>
@@ -139,7 +139,7 @@ const BodyRecompInfo: React.FC = () => {
             </ul>
           </div>
 
-          <div className="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg p-4">
+          <div className="border-t-4 border-ink pt-2">
             <h3 className="font-medium mb-2 text-blue-900 dark:text-blue-100">
               Scientific Support
             </h3>

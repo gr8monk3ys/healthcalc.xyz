@@ -208,9 +208,11 @@ Two inks and two stocks, one highlighter, and four status colors that only ever 
 
 ## Layout
 
-The page is a centered container with a 1rem gutter. Calculator pages sit in a 56rem column under a sticky 4rem header; anchor jumps and focus scrolling clear it with 5rem of scroll padding.
+The page is a centered container with a 1rem gutter. Every page except the home page and articles sits in a 64rem column; running text caps at 44rem inside it. The column starts under a sticky 4rem header; anchor jumps and focus scrolling clear it with 5rem of scroll padding.
 
-A calculator opens with the title block on its 10px bar, then a three-column grid at 2rem gap: form in one column, result in two. Before a result exists the form leads alone at a 34rem measure and the explanatory prose follows below; when a result renders the form and result sit side by side. Between 768px and 1024px, and below, everything stacks.
+A calculator opens with the title block on its 10px bar, then two columns at a 3rem gap: the form in a fixed 21rem column on the left, and on the right the explanation, which the result joins from above when there is one. The form stays put while the right side scrolls, unless it is taller than the window. Below 1024px everything stacks. A calculator page never puts its form and result in one narrow column.
+
+Below the calculator come, in order: sharing, FAQ, related links in two columns of ruled lists, then the rest as closed rows.
 
 Index and home pages are stacked sections 4rem apart (6rem from 768px), each opened by a title on a 10px bar. Lists are ruled rows: a 4px bar above the first, a hairline under each, label left and count or figure right. Card grids use a 2rem column gap and each card opens with a 4px bar instead of a box.
 
@@ -257,9 +259,12 @@ The logo is this language in miniature: a yellow square holding an equals sign m
 
 ### Cards / Containers
 
-- **Panel:** paper fill, 1px ink outline, square, 1.5rem padding. A leading h2 or h3 becomes the panel title on a 10px bar.
+- **Panel:** paper fill, 1px ink outline, square, 1.5rem padding. Only two things on a page get one: the form you fill in and the result it prints. Everything else is a ruled section or list. A leading h2 or h3 becomes the panel title on a 10px bar.
 - **Row:** inside a panel, a hairline above, label left, figure right.
 - **Nested panel:** no box; a 4px bar on top and no side padding.
+- **Link list** (`facts-list`, `facts-link`): how any set of links is shown. A 4px bar on top, a hairline under each row, the whole row a link that fills yellow on hover. `facts-link--split` puts the name in a left column and its description on the right; on a phone they stack. No icon, no thumbnail, no arrow.
+- **Text page** (`facts-doc`): guides, policies and the about pages. Its panels lose their boxes and become sections under a 10px bar.
+- **Filter or tab** (`facts-toggle`): an outlined rectangle, filled yellow when `aria-pressed`.
 - **Calculator card:** no box. A 4px bar, a title that underlines on hover, a description, and a call to action that takes the yellow highlight on hover.
 - **Tables:** in panels and articles, a 4px bar under the head, hairlines under rows, left-aligned, no fills.
 
@@ -313,3 +318,4 @@ The home page's category index, drawn as a literal label: title on a 10px bar, a
 - **Don't** read the legacy class names as design intent. `neumorph` and `glass-panel` mean "panel" and nothing more; don't coin new names in that family.
 - **Don't** hardcode ink or paper hex values in components. The logo and text on yellow are the only fixed colors.
 - **Don't** move, resize or remove an ad slot.
+- **Don't** show a star rating, a "most popular" or "best seller" label, a partner logo or an audience number unless it comes from data the site has. A test fails on star ratings.

@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const OzempicVsWegovyVsMounjaroComparisonPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        GLP-1 &amp; Weight Loss
-      </span>
+      <span className="text-sm font-bold">GLP-1 &amp; Weight Loss</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         Ozempic vs Wegovy vs Mounjaro: An Honest Comparison
       </h1>
@@ -595,7 +593,7 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
         clear recommendations depending on your situation.
       </p>
 
-      <div className="neumorph-card rounded-xl p-6 my-8 bg-blue-50 dark:bg-blue-900/20">
+      <div className="my-8 border-t-4 border-ink pt-2">
         <h3 className="text-xl font-semibold mb-4 text-gray-900 dark:text-white">
           Which Medication Might Be Right for You
         </h3>

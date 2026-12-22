@@ -10,8 +10,8 @@ export const metadata = {
 
 export default function CalorieBasicsGuide() {
   return (
-    <div className="max-w-4xl mx-auto">
-      <h1 className="text-3xl font-bold mb-4">Calorie Basics</h1>
+    <div className="facts-doc mx-auto max-w-[44rem]">
+      <h1 className="mb-6 text-4xl font-black md:text-5xl">Calorie Basics</h1>
       <p className="text-gray-600 mb-6">
         A calorie is a unit of energy. Your body burns it around the clock, even while you sleep,
         and food is how it gets topped back up. Eat about as much as you burn over a few weeks and
@@ -20,7 +20,7 @@ export default function CalorieBasicsGuide() {
         give you a first guess. This guide shows how they arrive at it, where that guess tends to go
         wrong, and how to correct it with your own results.
       </p>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Where Your Daily Calories Go</h2>
         <p className="text-gray-600 mb-3">
           Total daily energy expenditure (TDEE) is the sum of a few parts:
@@ -47,7 +47,7 @@ export default function CalorieBasicsGuide() {
           calculators estimate it first and then scale it up for activity.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">How Calculators Estimate Maintenance</h2>
         <p className="text-gray-600 mb-3">
           Most of our calorie tools use the Mifflin-St Jeor equation for BMR. It dates from 1990,
@@ -73,7 +73,7 @@ export default function CalorieBasicsGuide() {
           plenty of real people sit a few hundred calories above or below it.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Sizing a Deficit or Surplus</h2>
         <p className="text-gray-600 mb-3">
           For fat loss, a moderate deficit of about 10 to 20 percent below maintenance is a common
@@ -95,7 +95,7 @@ export default function CalorieBasicsGuide() {
           faster than experienced lifters.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Adjusting From Real Results</h2>
         <p className="text-gray-600 mb-3">
           Your scale trend is better data than any equation. Weigh yourself under similar conditions
@@ -117,7 +117,7 @@ export default function CalorieBasicsGuide() {
           </li>
         </ul>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Common Mistakes</h2>
         <ul className="list-disc pl-5 space-y-2 text-gray-600 mb-3">
           <li>
@@ -138,7 +138,7 @@ export default function CalorieBasicsGuide() {
           </li>
         </ul>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">When to Talk to a Professional</h2>
         <p className="text-gray-600 mb-3">
           Speak with a doctor or registered dietitian before changing your intake if you are
@@ -150,33 +150,35 @@ export default function CalorieBasicsGuide() {
 
       <div className="neumorph p-6 rounded-lg">
         <h2 className="text-2xl font-semibold mb-4">Recommended Calculators</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <Link href="/calorie" className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset">
-            <h3 className="font-semibold text-accent">Calorie Calculator</h3>
-            <p className="text-sm text-gray-600">Daily calories for maintenance, loss, or gain.</p>
-          </Link>
-          <Link href="/tdee" className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset">
-            <h3 className="font-semibold text-accent">TDEE Calculator</h3>
-            <p className="text-sm text-gray-600">Estimate total daily energy expenditure.</p>
-          </Link>
-          <Link
-            href="/calorie-deficit"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Calorie Deficit Calculator</h3>
-            <p className="text-sm text-gray-600">Plan a safe deficit and timeline.</p>
-          </Link>
-          <Link
-            href="/weight-management"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Weight Management Calculator</h3>
-            <p className="text-sm text-gray-600">Set a target date and daily intake.</p>
-          </Link>
-        </div>
+        <ul className="facts-list border-t-0">
+          <li>
+            <Link href="/calorie" className="facts-link facts-link--split">
+              <span className="font-extrabold">Calorie Calculator</span>
+              <span className="text-ink-2">Daily calories for maintenance, loss, or gain.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/tdee" className="facts-link facts-link--split">
+              <span className="font-extrabold">TDEE Calculator</span>
+              <span className="text-ink-2">Estimate total daily energy expenditure.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/calorie-deficit" className="facts-link facts-link--split">
+              <span className="font-extrabold">Calorie Deficit Calculator</span>
+              <span className="text-ink-2">Plan a safe deficit and timeline.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/weight-management" className="facts-link facts-link--split">
+              <span className="font-extrabold">Weight Management Calculator</span>
+              <span className="text-ink-2">Set a target date and daily intake.</span>
+            </Link>
+          </li>
+        </ul>
       </div>
 
-      <div className="mt-12 border-t pt-8">
+      <div className="mt-10">
         <h2 className="text-xl font-semibold mb-4">References</h2>
         <ul className="space-y-3 text-sm text-gray-600">
           <li>

@@ -18,8 +18,8 @@ test.describe('Navigation', () => {
   test('/calculators page loads with calculator categories', async ({ page }) => {
     test.slow();
     await gotoPath(page, '/calculators');
-    await expect(page.getByRole('heading', { name: /Calculator Categories/i })).toBeVisible();
-    await expect(page.getByText('View calculators →').first()).toBeVisible();
+    await expect(page.getByRole('heading', { name: /All \d+ Calculators/ })).toBeVisible();
+    await expect(page.locator('main h2 a[href^="/calculators/"]').first()).toBeVisible();
   });
 
   test('/blog page loads with article sections', async ({ page }) => {
@@ -34,4 +34,11 @@ test.describe('Navigation', () => {
     await expect(page.getByRole('heading', { name: /BMI Calculator/i })).toBeVisible();
     await expect(page.getByRole('button', { name: 'Calculate', exact: true })).toBeVisible();
   });
+});
+
+test('an unknown URL shows the site’s own not-found page with status 404', async ({ page }) => {
+  const response = await page.goto('/no-such-page/at-all');
+  expect(response?.status()).toBe(404);
+  await expect(page.getByRole('heading', { name: 'Page Not Found' })).toBeVisible();
+  await expect(page.getByRole('banner')).toBeVisible();
 });

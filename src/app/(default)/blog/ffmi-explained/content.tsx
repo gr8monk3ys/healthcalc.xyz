@@ -40,9 +40,7 @@ export const metadata: Metadata = {
 const FFMIExplainedPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Body Composition
-      </span>
+      <span className="text-sm font-bold">Body Composition</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         FFMI Explained: Fat-Free Mass Index and the &ldquo;Natural Limit&rdquo;
       </h1>
@@ -133,7 +131,7 @@ const FFMIExplainedPageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>1.65 m</strong>: FFMI 23.9, adjusted <strong>24.8</strong>
           </li>
@@ -160,7 +158,7 @@ const FFMIExplainedPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">80 kg, 180 cm, 15% body fat</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>Fat-free mass: 80 &times; 0.85 = 68.0 kg</li>
           <li>FFMI: 68.0 / 1.80&sup2; = 21.0</li>
           <li>
@@ -171,7 +169,7 @@ const FFMIExplainedPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">The same 80 kg and 15%, at 170 cm</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>Fat-free mass: 68.0 kg</li>
           <li>FFMI: 68.0 / 1.70&sup2; = 23.5</li>
           <li>
@@ -190,7 +188,7 @@ const FFMIExplainedPageContent = (
           Compare two people at 180 cm. One weighs 80 kg at 15% body fat; the other weighs 90 kg at
           25% body fat.
         </p>
-        <ul className="list-disc list-inside space-y-2 mt-3">
+        <ul className="list-disc list-outside pl-5 space-y-2 mt-3">
           <li>
             <strong>80 kg, 15%</strong>: BMI 24.7, fat-free mass 68.0 kg, FFMI <strong>21.0</strong>
           </li>
@@ -209,7 +207,7 @@ const FFMIExplainedPageContent = (
       <p>Our calculator places the adjusted FFMI in these bands:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>Below 18</strong>: Below Average
           </li>
@@ -256,7 +254,7 @@ const FFMIExplainedPageContent = (
 
       <p>That is a useful finding, but it carries real limits:</p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>
           <strong>It is one sample of men.</strong> It says nothing direct about women, and a
           different group of lifters could produce a somewhat different ceiling.
@@ -281,7 +279,7 @@ const FFMIExplainedPageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             At <strong>10%</strong> body fat: fat-free mass 72.0 kg, FFMI <strong>22.2</strong>
           </li>
@@ -329,7 +327,7 @@ const FFMIExplainedPageContent = (
 
       <h2 className="text-2xl font-bold mt-8 mb-4">How to Use Your Result</h2>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>
           Track the trend over months with the same body fat method, not a single reading. Our guide
           to{' '}
@@ -368,7 +366,7 @@ const FFMIExplainedPageContent = (
 
       <div className="neumorph p-6 rounded-lg mt-8">
         <h3 className="text-xl font-semibold mb-4">Calculators Mentioned in This Guide</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/ffmi" className="text-accent hover:underline">
               FFMI Calculator

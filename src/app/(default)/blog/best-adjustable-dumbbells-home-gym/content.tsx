@@ -98,9 +98,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Adjustable Dumbbells for Your Home Gym in 2026
         </h1>
@@ -138,7 +136,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#bowflex" className="text-accent hover:underline">
                 Bowflex SelectTech 552 - Best Overall
@@ -221,7 +219,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         {/* More Guides Box */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-home-gym-equipment-beginners"
@@ -253,7 +251,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">Why adjustable dumbbells over a full rack</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Space:</strong> A full dumbbell rack from 5 to 50 lbs takes up roughly 4 feet
               of floor space. A single pair of adjustables fits on a 2-foot stand.
@@ -278,7 +276,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">What I looked for when testing</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Weight range:</strong> How low does it go (for lighter isolation work) and how
               high (so you do not outgrow it in six months)?
@@ -316,13 +314,8 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Bowflex SelectTech 552</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -343,7 +336,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Weight range: 5 to 52.5 lbs per dumbbell (pair included)</li>
             <li>2.5 lb increments up to 25 lbs, 5 lb increments after</li>
             <li>Replaces 15 sets of dumbbells</li>
@@ -405,13 +398,8 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Durability
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Durability</span>
               <h3 className="text-xl font-semibold">PowerBlock Elite EXP</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -434,7 +422,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Weight range: 5 to 50 lbs per dumbbell (Stage 1, pair included)</li>
             <li>Expandable to 70 lbs (Stage 2) and 90 lbs (Stage 3) with kits</li>
             <li>All-steel construction with magnetic selector pin</li>
@@ -496,13 +484,8 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Feel
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Feel</span>
               <h3 className="text-xl font-semibold">NordicTrack Select-A-Weight 55 lb</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -524,7 +507,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Weight range: 10 to 55 lbs per dumbbell (pair included)</li>
             <li>5 lb increments via smooth dial mechanism</li>
             <li>Compact design that changes shape with weight selection</li>
@@ -586,13 +569,8 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">FLYBIRD Adjustable Dumbbell Set (Pair)</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -615,7 +593,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Weight range: 5 to 25 lbs per dumbbell (pair included)</li>
             <li>Five weight options: 5, 10, 15, 20, 25 lbs</li>
             <li>Quick-turn handle adjustment system</li>
@@ -677,13 +655,8 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Starter
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Starter</span>
               <h3 className="text-xl font-semibold">Amazon Basics Neoprene Dumbbell Set</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -706,7 +679,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Three pairs of neoprene-coated dumbbells with stand</li>
             <li>Color-coded by weight for quick identification</li>
             <li>Soft neoprene coating protects floors and provides grip</li>
@@ -773,7 +746,6 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
                 <th className="border p-3 text-center">Price tier</th>
                 <th className="border p-3 text-center">Weight Range</th>
                 <th className="border p-3 text-center">Increments</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Best For</th>
               </tr>
             </thead>
@@ -783,7 +755,6 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
                 <td className="border p-3 text-center">Premium</td>
                 <td className="border p-3 text-center">5-52.5 lbs</td>
                 <td className="border p-3 text-center">2.5 / 5 lbs</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.7</td>
                 <td className="border p-3 text-center">Overall</td>
               </tr>
               <tr className="bg-gray-50">
@@ -791,7 +762,6 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
                 <td className="border p-3 text-center">Premium</td>
                 <td className="border p-3 text-center">5-50 lbs*</td>
                 <td className="border p-3 text-center">2.5 / 5 lbs</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.6</td>
                 <td className="border p-3 text-center">Durability</td>
               </tr>
               <tr>
@@ -799,7 +769,6 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
                 <td className="border p-3 text-center">Premium</td>
                 <td className="border p-3 text-center">10-55 lbs</td>
                 <td className="border p-3 text-center">5 lbs</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.6</td>
                 <td className="border p-3 text-center">Feel</td>
               </tr>
               <tr className="bg-gray-50">
@@ -807,7 +776,6 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
                 <td className="border p-3 text-center">Budget</td>
                 <td className="border p-3 text-center">5-25 lbs</td>
                 <td className="border p-3 text-center">5 lbs</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Budget</td>
               </tr>
               <tr>
@@ -815,7 +783,6 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
                 <td className="border p-3 text-center">Budget</td>
                 <td className="border p-3 text-center">2-5 lbs</td>
                 <td className="border p-3 text-center">Fixed</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Starter</td>
               </tr>
             </tbody>
@@ -832,7 +799,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         </h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Never drop them:</strong> This is the number one rule. Adjustable dumbbells
               have internal mechanisms that can break if you drop them from height. Set them down,
@@ -868,7 +835,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         {/* Final Recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best for most people:</strong> The <strong>Bowflex SelectTech 552</strong> hits
             the sweet spot of weight range, increment precision, and adjustment speed. It is the

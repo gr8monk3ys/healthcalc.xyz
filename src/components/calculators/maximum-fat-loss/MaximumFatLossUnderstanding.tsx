@@ -96,7 +96,7 @@ export default function MaximumFatLossUnderstanding() {
                 training damage
               </li>
             </ul>
-            <div className="bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg mt-4">
+            <div className="mt-4 border-t-4 border-ink pt-2">
               <p className="text-sm text-blue-800 dark:text-blue-200">
                 <span className="font-medium">Pro tip:</span> Spread protein evenly across 3-4 meals
                 for optimal muscle protein synthesis. Each meal should contain 25-40g of protein.
@@ -146,7 +146,7 @@ export default function MaximumFatLossUnderstanding() {
               <li>Strength is dropping significantly on key lifts</li>
               <li>You’re experiencing persistent fatigue or poor recovery</li>
             </ul>
-            <div className="bg-yellow-50 dark:bg-yellow-900/20 p-4 rounded-lg mt-4">
+            <div className="mt-4 border-t-4 border-ink pt-2">
               <p className="text-sm text-yellow-800 dark:text-yellow-200">
                 <span className="font-medium">Important:</span> As you get leaner, your maximum
                 deficit decreases. When you reach 10-12% body fat (males) or 18-20% (females),

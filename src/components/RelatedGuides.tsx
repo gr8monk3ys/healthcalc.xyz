@@ -37,23 +37,20 @@ export default function RelatedGuides({ title, className = '' }: RelatedGuidesPr
   const resolvedTitle = title ?? t('calculator.relatedGuides.title');
 
   return (
-    <section className={`my-8 ${className}`}>
-      <h2 className="mb-4 border-b-4 border-ink pb-1 text-2xl font-black">{resolvedTitle}</h2>
-      <div className="grid gap-4 sm:grid-cols-2">
+    <section className={className}>
+      <h2 className="facts-title mb-2">{resolvedTitle}</h2>
+      <ul className="facts-list">
         {RELATED_GUIDES.map(guide => (
-          <Link
-            key={guide.url}
-            href={localizePath(guide.url)}
-            className="neumorph p-4 rounded-lg hover:shadow-md transition-shadow"
-          >
-            <h3 className="text-lg font-semibold text-accent">{guide.title}</h3>
-            <p className="text-sm text-gray-600 mt-1">{guide.description}</p>
-            <span className="text-sm text-accent mt-3 inline-block">
-              {t('calculator.relatedGuides.explore')}
-            </span>
-          </Link>
+          <li key={guide.url}>
+            <Link href={localizePath(guide.url)} className="facts-link">
+              <span className="min-w-0">
+                <span className="block font-bold">{guide.title}</span>
+                <span className="block text-sm text-ink-2">{guide.description}</span>
+              </span>
+            </Link>
+          </li>
         ))}
-      </div>
+      </ul>
     </section>
   );
 }

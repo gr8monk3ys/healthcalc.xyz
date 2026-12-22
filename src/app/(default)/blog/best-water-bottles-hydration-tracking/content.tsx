@@ -113,9 +113,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Water Bottles for Hydration Tracking in 2026
         </h1>
@@ -153,7 +151,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#hidrate" className="text-accent hover:underline">
                 Best Smart Bottle: HidrateSpark PRO
@@ -234,7 +232,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         {/* More buying guides */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-fitness-trackers-calorie-tracking"
@@ -280,7 +278,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           which means you quit sooner and burn fewer calories.
         </p>
 
-        <ul className="list-disc list-inside my-4 space-y-2">
+        <ul className="list-disc list-outside pl-5 my-4 space-y-2">
           <li>
             <strong>Metabolism:</strong> Studies show drinking 500ml of water can temporarily boost
             metabolic rate by 24-30% for about an hour
@@ -312,13 +310,8 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Smart
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Smart</span>
               <h3 className="text-xl font-semibold">HidrateSpark PRO</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -345,7 +338,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>LED glow reminders (customizable colors and frequency)</li>
             <li>Bluetooth app tracks every sip automatically</li>
             <li>Syncs with Apple Health, Fitbit, and Garmin</li>
@@ -397,13 +390,8 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Classic
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Classic</span>
               <h3 className="text-xl font-semibold">Nalgene Sustain Wide Mouth 32oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.8 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -430,7 +418,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Clear ml and oz markings for manual tracking</li>
             <li>Tritan plastic, BPA/BPS-free</li>
             <li>Made from 50% certified recycled content</li>
@@ -479,13 +467,8 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Insulated
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Insulated</span>
               <h3 className="text-xl font-semibold">Hydro Flask Wide Mouth 32oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -511,7 +494,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>TempShield double-wall vacuum insulation</li>
             <li>Keeps drinks cold 24 hours, hot 12 hours</li>
             <li>18/8 pro-grade stainless steel</li>
@@ -560,13 +543,8 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Budget Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Budget Pick</span>
               <h3 className="text-xl font-semibold">Hydration Nation 32oz Time Marker Bottle</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -594,7 +572,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Printed time markers from 7 AM to 9 PM</li>
             <li>Volume markings in ounces</li>
             <li>BPA-free Tritan plastic</li>
@@ -643,13 +621,8 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Everyday
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Everyday</span>
               <h3 className="text-xl font-semibold">CamelBak Eddy+ 32oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -676,7 +649,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Bite valve for easy one-handed sipping</li>
             <li>Spill-proof when closed</li>
             <li>BPA/BPS/BPF-free Tritan Renew (50% recycled)</li>
@@ -839,7 +812,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           person you are:
         </p>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>If you want technology to keep you accountable:</strong> The{' '}
             <strong>HidrateSpark PRO</strong> is the real deal. The auto-tracking and glow reminders

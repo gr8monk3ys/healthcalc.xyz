@@ -8,7 +8,7 @@ import Card from '@/components/ui/Card';
 
 export default function WeightManagementInfo() {
   return (
-    <div className="space-y-6">
+    <div className="calc-aside space-y-10">
       <Card className="p-6">
         <h2 className="text-2xl font-bold mb-4">How It Works</h2>
         <p className="text-gray-700 dark:text-gray-300 mb-4">
@@ -26,20 +26,6 @@ export default function WeightManagementInfo() {
         <h3 className="text-lg font-semibold mb-3">What You’ll Get</h3>
         <ul className="space-y-3">
           <li className="flex items-start gap-3">
-            <svg
-              aria-hidden="true"
-              className="w-6 h-6 text-green-500 flex-shrink-0 mt-0.5"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M5 13l4 4L19 7"
-              />
-            </svg>
             <div>
               <div className="font-medium text-gray-900 dark:text-gray-100">
                 Daily Calorie Target
@@ -50,20 +36,6 @@ export default function WeightManagementInfo() {
             </div>
           </li>
           <li className="flex items-start gap-3">
-            <svg
-              aria-hidden="true"
-              className="w-6 h-6 text-green-500 flex-shrink-0 mt-0.5"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M5 13l4 4L19 7"
-              />
-            </svg>
             <div>
               <div className="font-medium text-gray-900 dark:text-gray-100">
                 Macronutrient Breakdown
@@ -74,20 +46,6 @@ export default function WeightManagementInfo() {
             </div>
           </li>
           <li className="flex items-start gap-3">
-            <svg
-              aria-hidden="true"
-              className="w-6 h-6 text-green-500 flex-shrink-0 mt-0.5"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M5 13l4 4L19 7"
-              />
-            </svg>
             <div>
               <div className="font-medium text-gray-900 dark:text-gray-100">
                 Weekly Projection Chart
@@ -98,20 +56,6 @@ export default function WeightManagementInfo() {
             </div>
           </li>
           <li className="flex items-start gap-3">
-            <svg
-              aria-hidden="true"
-              className="w-6 h-6 text-green-500 flex-shrink-0 mt-0.5"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M5 13l4 4L19 7"
-              />
-            </svg>
             <div>
               <div className="font-medium text-gray-900 dark:text-gray-100">
                 Lifestyle Recommendations
@@ -124,7 +68,7 @@ export default function WeightManagementInfo() {
         </ul>
       </Card>
 
-      <Card className="p-6 bg-blue-50 dark:bg-blue-900/20">
+      <Card className="border-t-4 border-ink pt-2">
         <h3 className="text-lg font-semibold mb-3 text-blue-900 dark:text-blue-100">
           Diet Type Options
         </h3>

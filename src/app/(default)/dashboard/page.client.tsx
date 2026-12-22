@@ -23,12 +23,10 @@ function DashboardPageClientContent(): React.JSX.Element {
   return (
     <div className="mx-auto max-w-5xl">
       <Breadcrumb />
-      <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+      <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-bold">Health Dashboard</h1>
-          <p className="text-gray-600 dark:text-gray-400">
-            Trends, milestones, and quick next actions based on your saved metrics.
-          </p>
+          <h1 className="text-4xl font-black md:text-6xl">Health Dashboard</h1>
+          <p className="mt-3 text-lg text-ink-2">How your saved numbers have changed.</p>
         </div>
 
         <div className="flex gap-2">
@@ -42,23 +40,13 @@ function DashboardPageClientContent(): React.JSX.Element {
       </div>
 
       {syncPromptPending && (
-        <div className="glass-panel mb-6 flex flex-col gap-3 rounded-xl p-4 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-sm text-foreground">
-            You have saved results from before signing in. Sync them to your account?
-          </p>
-          <div className="flex gap-2">
-            <button
-              type="button"
-              onClick={confirmSync}
-              className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-accent/30 transition hover:-translate-y-0.5"
-            >
+        <div className="mb-8 flex flex-col gap-3 border border-ink p-4 sm:flex-row sm:items-center sm:justify-between">
+          <p>You have saved results from before signing in. Sync them to your account?</p>
+          <div className="flex shrink-0 gap-2">
+            <button type="button" onClick={confirmSync} className="ui-btn-primary">
               Sync Now
             </button>
-            <button
-              type="button"
-              onClick={dismissSync}
-              className="elevated-pill rounded-lg px-4 py-2 text-sm font-semibold transition hover:-translate-y-0.5"
-            >
+            <button type="button" onClick={dismissSync} className="ui-btn-soft">
               Dismiss
             </button>
           </div>
@@ -66,16 +54,12 @@ function DashboardPageClientContent(): React.JSX.Element {
       )}
 
       {supabaseEnabled && !isAuthenticated && (
-        <div className="neumorph mb-6 rounded-lg p-6">
-          <h2 className="mb-2 text-xl font-semibold">Sign In to Sync Your Dashboard</h2>
-          <p className="mb-4 text-gray-700 dark:text-gray-300">
-            Save your trends to the cloud and keep your dashboard in sync across devices.
+        <div className="mb-10 border-t-4 border-ink pt-3">
+          <h2 className="facts-title">Sign In to Sync Your Dashboard</h2>
+          <p className="mb-4 mt-2 max-w-2xl">
+            Create an account to keep your trends and open them on any device.
           </p>
-          <button
-            type="button"
-            onClick={() => setAuthModalOpen(true)}
-            className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-accent/30 transition hover:-translate-y-0.5"
-          >
+          <button type="button" onClick={() => setAuthModalOpen(true)} className="ui-btn-primary">
             Sign In with Email
           </button>
           <AuthModal open={authModalOpen} onClose={() => setAuthModalOpen(false)} />
@@ -85,16 +69,14 @@ function DashboardPageClientContent(): React.JSX.Element {
       {showDashboard ? (
         <HealthDashboard />
       ) : (
-        <div className="neumorph rounded-lg p-6">
-          <h2 className="mb-2 text-xl font-semibold">No Dashboard Data Yet</h2>
-          <p className="mb-4 text-gray-700 dark:text-gray-300">
-            Use calculators and save results to unlock trend tracking and milestones.
+        <div className="border-t-4 border-ink pt-3">
+          <h2 className="facts-title">No Dashboard Data Yet</h2>
+          <p className="mb-4 mt-2 max-w-2xl">
+            Use a calculator and press Save. Your numbers show up here, and from the second save on
+            you can see the trend.
           </p>
-          <Link
-            href={localizePath('/calculators')}
-            className="text-accent font-medium hover:underline"
-          >
-            Browse Calculators <span aria-hidden="true">&rarr;</span>
+          <Link href={localizePath('/calculators')} className="ui-btn-primary">
+            Browse Calculators
           </Link>
         </div>
       )}

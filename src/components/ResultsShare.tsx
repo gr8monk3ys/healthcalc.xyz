@@ -189,14 +189,10 @@ export function ResultsShareBar({
 
   return (
     <section className={className} aria-label={t('calculator.resultsShare.title')}>
-      <div className="glass-panel flex flex-col gap-3 rounded-2xl px-5 py-4 md:flex-row md:items-center md:justify-between">
+      <div className="flex flex-col gap-4 border-t-4 border-ink pt-4 lg:flex-row lg:items-start lg:justify-between">
         <div>
-          <p className="text-sm font-semibold text-slate-900 dark:text-white">
-            {t('calculator.resultsShare.title')}
-          </p>
-          <p className="text-xs text-slate-600 dark:text-slate-300">
-            {t('calculator.resultsShare.description')}
-          </p>
+          <p className="font-black">{t('calculator.resultsShare.title')}</p>
+          <p className="text-sm text-ink-2">{t('calculator.resultsShare.description')}</p>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
@@ -259,14 +255,8 @@ export function ResultsShareBar({
         </div>
       </div>
 
-      <p className="mt-2 text-xs text-slate-500 dark:text-slate-400" role="status">
+      <p className="mt-2 text-sm text-ink-2" role="status">
         {shareStatus}
-      </p>
-      <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
-        {t('calculator.resultsShare.tipPrefix')}{' '}
-        <span className="font-mono break-all" translate="no">
-          {shareUrl}
-        </span>
       </p>
     </section>
   );

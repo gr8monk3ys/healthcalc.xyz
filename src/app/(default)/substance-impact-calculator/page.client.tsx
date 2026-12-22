@@ -387,396 +387,407 @@ function renderSubstanceImpactCalculatorView({
       }}
       showResultsCapture={showResult}
     >
-      <div className="space-y-8">
-        <form
-          onSubmit={e => {
-            handleSubmit(e);
-            focusFirstInvalidField(e.currentTarget);
-          }}
-          className="neumorph p-6 rounded-lg space-y-6"
-        >
-          <h2 className="text-xl font-semibold mb-4">Calculate Your Substance Impact</h2>
+      <>
+        <div className="calc-form-long md:col-span-1">
+          <form
+            onSubmit={e => {
+              handleSubmit(e);
+              focusFirstInvalidField(e.currentTarget);
+            }}
+            className="neumorph p-6 rounded-lg space-y-6"
+          >
+            <h2 className="text-xl font-semibold mb-4">Calculate Your Substance Impact</h2>
 
-          {/* Mode Selector Tabs */}
-          <div>
-            <p className="block text-sm font-medium mb-2">What would you like to assess?</p>
-            <div className="flex gap-2">
-              {MODE_OPTIONS.map(option => (
-                <button
-                  key={option.value}
-                  type="button"
-                  onClick={() => setMode(option.value)}
-                  className={`flex-1 px-4 py-2 rounded-lg font-medium text-sm transition duration-200 ${
-                    mode === option.value
-                      ? 'neumorph-inset text-accent'
-                      : 'neumorph hover:shadow-lg'
+            {/* Mode Selector Tabs */}
+            <div>
+              <p className="block text-sm font-medium mb-2">What would you like to assess?</p>
+              <div className="flex gap-2">
+                {MODE_OPTIONS.map(option => (
+                  <button
+                    key={option.value}
+                    type="button"
+                    onClick={() => setMode(option.value)}
+                    className={`flex-1 px-4 py-2 rounded-lg font-medium text-sm transition duration-200 ${
+                      mode === option.value
+                        ? 'neumorph-inset text-accent'
+                        : 'neumorph hover:shadow-lg'
+                    }`}
+                    aria-pressed={mode === option.value}
+                  >
+                    {option.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* Common Fields */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label htmlFor="age" className="block text-sm font-medium mb-1">
+                  Age
+                </label>
+                <input
+                  aria-invalid={errors.age ? true : undefined}
+                  aria-describedby={errors.age ? 'age-error' : undefined}
+                  name="age"
+                  autoComplete="off"
+                  inputMode="decimal"
+                  type="number"
+                  id="age"
+                  value={age}
+                  onChange={e => setAge(e.target.value === '' ? '' : parseInt(e.target.value, 10))}
+                  className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                    errors.age ? 'border border-red-500' : ''
                   }`}
-                  aria-pressed={mode === option.value}
+                  placeholder="e.g. 45…"
+                  min="1"
+                  max="120"
+                />
+                {errors.age && (
+                  <p id="age-error" role="alert" className="text-red-500 text-sm mt-1">
+                    {errors.age}
+                  </p>
+                )}
+              </div>
+
+              <div>
+                <label htmlFor="gender" className="block text-sm font-medium mb-1">
+                  Gender
+                </label>
+                <select
+                  name="gender"
+                  id="gender"
+                  value={gender}
+                  onChange={e => setGender(e.target.value as 'male' | 'female')}
+                  className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                 >
-                  {option.label}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {/* Common Fields */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div>
-              <label htmlFor="age" className="block text-sm font-medium mb-1">
-                Age
-              </label>
-              <input
-                aria-invalid={errors.age ? true : undefined}
-                aria-describedby={errors.age ? 'age-error' : undefined}
-                name="age"
-                autoComplete="off"
-                inputMode="decimal"
-                type="number"
-                id="age"
-                value={age}
-                onChange={e => setAge(e.target.value === '' ? '' : parseInt(e.target.value, 10))}
-                className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                  errors.age ? 'border border-red-500' : ''
-                }`}
-                placeholder="e.g. 45…"
-                min="1"
-                max="120"
-              />
-              {errors.age && (
-                <p id="age-error" role="alert" className="text-red-500 text-sm mt-1">
-                  {errors.age}
-                </p>
-              )}
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                </select>
+              </div>
             </div>
 
+            {/* Alcohol Section */}
+            {showAlcohol && (
+              <div className="neumorph-inset p-4 rounded-lg space-y-4">
+                <h3 className="font-medium text-lg">Alcohol Consumption</h3>
+
+                <div>
+                  <label htmlFor="alcoholType" className="block text-sm font-medium mb-1">
+                    Alcohol Type
+                  </label>
+                  <select
+                    name="alcoholType"
+                    id="alcoholType"
+                    value={alcoholType}
+                    onChange={e => setAlcoholType(e.target.value as AlcoholType)}
+                    className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  >
+                    {Object.entries(ALCOHOL_TYPE_LABELS).map(([value, label]) => (
+                      <option key={value} value={value}>
+                        {label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  <div>
+                    <label htmlFor="drinksPerWeek" className="block text-sm font-medium mb-1">
+                      Drinks Per Week
+                    </label>
+                    <input
+                      aria-invalid={errors.drinksPerWeek ? true : undefined}
+                      aria-describedby={errors.drinksPerWeek ? 'drinksPerWeek-error' : undefined}
+                      name="drinksPerWeek"
+                      autoComplete="off"
+                      inputMode="decimal"
+                      type="number"
+                      id="drinksPerWeek"
+                      value={drinksPerWeek}
+                      onChange={e =>
+                        setDrinksPerWeek(e.target.value === '' ? '' : parseFloat(e.target.value))
+                      }
+                      className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                        errors.drinksPerWeek ? 'border border-red-500' : ''
+                      }`}
+                      placeholder="e.g. 7…"
+                      min="0"
+                      step="1"
+                    />
+                    {errors.drinksPerWeek && (
+                      <p
+                        id="drinksPerWeek-error"
+                        role="alert"
+                        className="text-red-500 text-sm mt-1"
+                      >
+                        {errors.drinksPerWeek}
+                      </p>
+                    )}
+                  </div>
+
+                  <div>
+                    <label htmlFor="yearsOfDrinking" className="block text-sm font-medium mb-1">
+                      Years of Drinking
+                    </label>
+                    <input
+                      aria-invalid={errors.yearsOfDrinking ? true : undefined}
+                      aria-describedby={
+                        errors.yearsOfDrinking ? 'yearsOfDrinking-error' : undefined
+                      }
+                      name="yearsOfDrinking"
+                      autoComplete="off"
+                      inputMode="decimal"
+                      type="number"
+                      id="yearsOfDrinking"
+                      value={yearsOfDrinking}
+                      onChange={e =>
+                        setYearsOfDrinking(e.target.value === '' ? '' : parseFloat(e.target.value))
+                      }
+                      className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                        errors.yearsOfDrinking ? 'border border-red-500' : ''
+                      }`}
+                      placeholder="e.g. 10…"
+                      min="0"
+                      step="1"
+                    />
+                    {errors.yearsOfDrinking && (
+                      <p
+                        id="yearsOfDrinking-error"
+                        role="alert"
+                        className="text-red-500 text-sm mt-1"
+                      >
+                        {errors.yearsOfDrinking}
+                      </p>
+                    )}
+                  </div>
+
+                  <div>
+                    <label htmlFor="avgDrinkCost" className="block text-sm font-medium mb-1">
+                      Avg. Drink Cost ($)
+                    </label>
+                    <input
+                      aria-invalid={errors.avgDrinkCost ? true : undefined}
+                      aria-describedby={errors.avgDrinkCost ? 'avgDrinkCost-error' : undefined}
+                      name="avgDrinkCost"
+                      autoComplete="off"
+                      inputMode="decimal"
+                      type="number"
+                      id="avgDrinkCost"
+                      value={avgDrinkCost}
+                      onChange={e =>
+                        setAvgDrinkCost(e.target.value === '' ? '' : parseFloat(e.target.value))
+                      }
+                      className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                        errors.avgDrinkCost ? 'border border-red-500' : ''
+                      }`}
+                      placeholder="e.g. 8…"
+                      min="0"
+                      step="0.5"
+                    />
+                    {errors.avgDrinkCost && (
+                      <p id="avgDrinkCost-error" role="alert" className="text-red-500 text-sm mt-1">
+                        {errors.avgDrinkCost}
+                      </p>
+                    )}
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {/* Smoking Section */}
+            {showSmoking && (
+              <div className="neumorph-inset p-4 rounded-lg space-y-4">
+                <h3 className="font-medium text-lg">Smoking / Tobacco Use</h3>
+
+                <div>
+                  <label htmlFor="smokingType" className="block text-sm font-medium mb-1">
+                    Smoking Type
+                  </label>
+                  <select
+                    name="smokingType"
+                    id="smokingType"
+                    value={smokingType}
+                    onChange={e => setSmokingType(e.target.value as SmokingType)}
+                    className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  >
+                    {Object.entries(SMOKING_TYPE_LABELS).map(([value, label]) => (
+                      <option key={value} value={value}>
+                        {label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  <div>
+                    <label htmlFor="perDay" className="block text-sm font-medium mb-1">
+                      Amount Per Day
+                    </label>
+                    <input
+                      aria-invalid={errors.perDay ? true : undefined}
+                      aria-describedby={errors.perDay ? 'perDay-error' : undefined}
+                      name="perDay"
+                      autoComplete="off"
+                      inputMode="decimal"
+                      type="number"
+                      id="perDay"
+                      value={perDay}
+                      onChange={e =>
+                        setPerDay(e.target.value === '' ? '' : parseFloat(e.target.value))
+                      }
+                      className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                        errors.perDay ? 'border border-red-500' : ''
+                      }`}
+                      placeholder="e.g. 10…"
+                      min="0"
+                      step="1"
+                    />
+                    {errors.perDay && (
+                      <p id="perDay-error" role="alert" className="text-red-500 text-sm mt-1">
+                        {errors.perDay}
+                      </p>
+                    )}
+                  </div>
+
+                  <div>
+                    <label htmlFor="yearsOfSmoking" className="block text-sm font-medium mb-1">
+                      Years of Smoking
+                    </label>
+                    <input
+                      aria-invalid={errors.yearsOfSmoking ? true : undefined}
+                      aria-describedby={errors.yearsOfSmoking ? 'yearsOfSmoking-error' : undefined}
+                      name="yearsOfSmoking"
+                      autoComplete="off"
+                      inputMode="decimal"
+                      type="number"
+                      id="yearsOfSmoking"
+                      value={yearsOfSmoking}
+                      onChange={e =>
+                        setYearsOfSmoking(e.target.value === '' ? '' : parseFloat(e.target.value))
+                      }
+                      className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                        errors.yearsOfSmoking ? 'border border-red-500' : ''
+                      }`}
+                      placeholder="e.g. 15…"
+                      min="0"
+                      step="1"
+                    />
+                    {errors.yearsOfSmoking && (
+                      <p
+                        id="yearsOfSmoking-error"
+                        role="alert"
+                        className="text-red-500 text-sm mt-1"
+                      >
+                        {errors.yearsOfSmoking}
+                      </p>
+                    )}
+                  </div>
+
+                  <div>
+                    <label htmlFor="costPerPack" className="block text-sm font-medium mb-1">
+                      Cost Per Pack/Pod ($)
+                    </label>
+                    <input
+                      aria-invalid={errors.costPerPack ? true : undefined}
+                      aria-describedby={errors.costPerPack ? 'costPerPack-error' : undefined}
+                      name="costPerPack"
+                      autoComplete="off"
+                      inputMode="decimal"
+                      type="number"
+                      id="costPerPack"
+                      value={costPerPack}
+                      onChange={e =>
+                        setCostPerPack(e.target.value === '' ? '' : parseFloat(e.target.value))
+                      }
+                      className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                        errors.costPerPack ? 'border border-red-500' : ''
+                      }`}
+                      placeholder="e.g. 8…"
+                      min="0"
+                      step="0.5"
+                    />
+                    {errors.costPerPack && (
+                      <p id="costPerPack-error" role="alert" className="text-red-500 text-sm mt-1">
+                        {errors.costPerPack}
+                      </p>
+                    )}
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {/* Buttons */}
             <div>
-              <label htmlFor="gender" className="block text-sm font-medium mb-1">
-                Gender
-              </label>
-              <select
-                name="gender"
-                id="gender"
-                value={gender}
-                onChange={e => setGender(e.target.value as 'male' | 'female')}
-                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              <button type="submit" className="ui-btn-primary w-full">
+                Calculate Impact
+              </button>
+              <button
+                type="button"
+                onClick={onReset}
+                className="mt-1 block px-1 text-sm font-semibold underline decoration-[1.5px] underline-offset-[0.18em] hover:bg-mark hover:text-[var(--on-mark)]"
               >
-                <option value="male">Male</option>
-                <option value="female">Female</option>
-              </select>
+                Reset
+              </button>
             </div>
-          </div>
+          </form>
 
-          {/* Alcohol Section */}
-          {showAlcohol && (
-            <div className="neumorph-inset p-4 rounded-lg space-y-4">
-              <h3 className="font-medium text-lg">Alcohol Consumption</h3>
-
-              <div>
-                <label htmlFor="alcoholType" className="block text-sm font-medium mb-1">
-                  Alcohol Type
-                </label>
-                <select
-                  name="alcoholType"
-                  id="alcoholType"
-                  value={alcoholType}
-                  onChange={e => setAlcoholType(e.target.value as AlcoholType)}
-                  className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-                >
-                  {Object.entries(ALCOHOL_TYPE_LABELS).map(([value, label]) => (
-                    <option key={value} value={value}>
-                      {label}
-                    </option>
-                  ))}
-                </select>
-              </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                <div>
-                  <label htmlFor="drinksPerWeek" className="block text-sm font-medium mb-1">
-                    Drinks Per Week
-                  </label>
-                  <input
-                    aria-invalid={errors.drinksPerWeek ? true : undefined}
-                    aria-describedby={errors.drinksPerWeek ? 'drinksPerWeek-error' : undefined}
-                    name="drinksPerWeek"
-                    autoComplete="off"
-                    inputMode="decimal"
-                    type="number"
-                    id="drinksPerWeek"
-                    value={drinksPerWeek}
-                    onChange={e =>
-                      setDrinksPerWeek(e.target.value === '' ? '' : parseFloat(e.target.value))
-                    }
-                    className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                      errors.drinksPerWeek ? 'border border-red-500' : ''
-                    }`}
-                    placeholder="e.g. 7…"
-                    min="0"
-                    step="1"
-                  />
-                  {errors.drinksPerWeek && (
-                    <p id="drinksPerWeek-error" role="alert" className="text-red-500 text-sm mt-1">
-                      {errors.drinksPerWeek}
-                    </p>
-                  )}
-                </div>
-
-                <div>
-                  <label htmlFor="yearsOfDrinking" className="block text-sm font-medium mb-1">
-                    Years of Drinking
-                  </label>
-                  <input
-                    aria-invalid={errors.yearsOfDrinking ? true : undefined}
-                    aria-describedby={errors.yearsOfDrinking ? 'yearsOfDrinking-error' : undefined}
-                    name="yearsOfDrinking"
-                    autoComplete="off"
-                    inputMode="decimal"
-                    type="number"
-                    id="yearsOfDrinking"
-                    value={yearsOfDrinking}
-                    onChange={e =>
-                      setYearsOfDrinking(e.target.value === '' ? '' : parseFloat(e.target.value))
-                    }
-                    className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                      errors.yearsOfDrinking ? 'border border-red-500' : ''
-                    }`}
-                    placeholder="e.g. 10…"
-                    min="0"
-                    step="1"
-                  />
-                  {errors.yearsOfDrinking && (
-                    <p
-                      id="yearsOfDrinking-error"
-                      role="alert"
-                      className="text-red-500 text-sm mt-1"
-                    >
-                      {errors.yearsOfDrinking}
-                    </p>
-                  )}
-                </div>
-
-                <div>
-                  <label htmlFor="avgDrinkCost" className="block text-sm font-medium mb-1">
-                    Avg. Drink Cost ($)
-                  </label>
-                  <input
-                    aria-invalid={errors.avgDrinkCost ? true : undefined}
-                    aria-describedby={errors.avgDrinkCost ? 'avgDrinkCost-error' : undefined}
-                    name="avgDrinkCost"
-                    autoComplete="off"
-                    inputMode="decimal"
-                    type="number"
-                    id="avgDrinkCost"
-                    value={avgDrinkCost}
-                    onChange={e =>
-                      setAvgDrinkCost(e.target.value === '' ? '' : parseFloat(e.target.value))
-                    }
-                    className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                      errors.avgDrinkCost ? 'border border-red-500' : ''
-                    }`}
-                    placeholder="e.g. 8…"
-                    min="0"
-                    step="0.5"
-                  />
-                  {errors.avgDrinkCost && (
-                    <p id="avgDrinkCost-error" role="alert" className="text-red-500 text-sm mt-1">
-                      {errors.avgDrinkCost}
-                    </p>
-                  )}
-                </div>
-              </div>
+          {calculationError && (
+            <div className="neumorph-inset rounded-lg border-red-500/40 p-4" role="alert">
+              <p className="text-red-600 dark:text-red-400">{calculationError}</p>
             </div>
           )}
+        </div>
 
-          {/* Smoking Section */}
-          {showSmoking && (
-            <div className="neumorph-inset p-4 rounded-lg space-y-4">
-              <h3 className="font-medium text-lg">Smoking / Tobacco Use</h3>
+        <div className="calc-aside space-y-10 md:col-span-2">
+          {showResult && result && (
+            <>
+              <SubstanceImpactResultDisplay result={result} />
 
-              <div>
-                <label htmlFor="smokingType" className="block text-sm font-medium mb-1">
-                  Smoking Type
-                </label>
-                <select
-                  name="smokingType"
-                  id="smokingType"
-                  value={smokingType}
-                  onChange={e => setSmokingType(e.target.value as SmokingType)}
-                  className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-                >
-                  {Object.entries(SMOKING_TYPE_LABELS).map(([value, label]) => (
-                    <option key={value} value={value}>
-                      {label}
-                    </option>
-                  ))}
-                </select>
-              </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                <div>
-                  <label htmlFor="perDay" className="block text-sm font-medium mb-1">
-                    Amount Per Day
-                  </label>
-                  <input
-                    aria-invalid={errors.perDay ? true : undefined}
-                    aria-describedby={errors.perDay ? 'perDay-error' : undefined}
-                    name="perDay"
-                    autoComplete="off"
-                    inputMode="decimal"
-                    type="number"
-                    id="perDay"
-                    value={perDay}
-                    onChange={e =>
-                      setPerDay(e.target.value === '' ? '' : parseFloat(e.target.value))
-                    }
-                    className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                      errors.perDay ? 'border border-red-500' : ''
-                    }`}
-                    placeholder="e.g. 10…"
-                    min="0"
-                    step="1"
-                  />
-                  {errors.perDay && (
-                    <p id="perDay-error" role="alert" className="text-red-500 text-sm mt-1">
-                      {errors.perDay}
-                    </p>
-                  )}
-                </div>
-
-                <div>
-                  <label htmlFor="yearsOfSmoking" className="block text-sm font-medium mb-1">
-                    Years of Smoking
-                  </label>
-                  <input
-                    aria-invalid={errors.yearsOfSmoking ? true : undefined}
-                    aria-describedby={errors.yearsOfSmoking ? 'yearsOfSmoking-error' : undefined}
-                    name="yearsOfSmoking"
-                    autoComplete="off"
-                    inputMode="decimal"
-                    type="number"
-                    id="yearsOfSmoking"
-                    value={yearsOfSmoking}
-                    onChange={e =>
-                      setYearsOfSmoking(e.target.value === '' ? '' : parseFloat(e.target.value))
-                    }
-                    className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                      errors.yearsOfSmoking ? 'border border-red-500' : ''
-                    }`}
-                    placeholder="e.g. 15…"
-                    min="0"
-                    step="1"
-                  />
-                  {errors.yearsOfSmoking && (
-                    <p id="yearsOfSmoking-error" role="alert" className="text-red-500 text-sm mt-1">
-                      {errors.yearsOfSmoking}
-                    </p>
-                  )}
-                </div>
-
-                <div>
-                  <label htmlFor="costPerPack" className="block text-sm font-medium mb-1">
-                    Cost Per Pack/Pod ($)
-                  </label>
-                  <input
-                    aria-invalid={errors.costPerPack ? true : undefined}
-                    aria-describedby={errors.costPerPack ? 'costPerPack-error' : undefined}
-                    name="costPerPack"
-                    autoComplete="off"
-                    inputMode="decimal"
-                    type="number"
-                    id="costPerPack"
-                    value={costPerPack}
-                    onChange={e =>
-                      setCostPerPack(e.target.value === '' ? '' : parseFloat(e.target.value))
-                    }
-                    className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                      errors.costPerPack ? 'border border-red-500' : ''
-                    }`}
-                    placeholder="e.g. 8…"
-                    min="0"
-                    step="0.5"
-                  />
-                  {errors.costPerPack && (
-                    <p id="costPerPack-error" role="alert" className="text-red-500 text-sm mt-1">
-                      {errors.costPerPack}
-                    </p>
-                  )}
-                </div>
-              </div>
-            </div>
+              <SaveResult
+                calculatorType="substance-impact-calculator"
+                calculatorName="Alcohol & Smoking Impact Calculator"
+                data={{
+                  totalLifespanImpact: result.totalLifespanImpact,
+                  totalFinancialCostPerYear: result.totalFinancialCostPerYear,
+                  totalLifetimeCost: result.totalLifetimeCost,
+                  alcoholCaloriesPerYear: result.alcoholCaloriesPerYear,
+                  smokingLifespanImpactYears: result.smokingLifespanImpactYears,
+                }}
+              />
+            </>
           )}
 
-          {/* Buttons */}
-          <div className="flex gap-4">
-            <button
-              type="submit"
-              className="flex-1 neumorph px-6 py-3 rounded-lg hover:shadow-lg transition duration-200 font-medium"
-            >
-              Calculate Impact
-            </button>
-            <button
-              type="button"
-              onClick={onReset}
-              className="flex-1 neumorph px-6 py-3 rounded-lg hover:shadow-lg transition duration-200 font-medium"
-            >
-              Reset
-            </button>
-          </div>
-        </form>
-
-        {calculationError && (
-          <div className="neumorph-inset rounded-lg border-red-500/40 p-4" role="alert">
-            <p className="text-red-600 dark:text-red-400">{calculationError}</p>
-          </div>
-        )}
-
-        {showResult && result && (
-          <div className="space-y-6">
-            <SubstanceImpactResultDisplay result={result} />
-
-            <SaveResult
-              calculatorType="substance-impact-calculator"
-              calculatorName="Alcohol & Smoking Impact Calculator"
-              data={{
-                totalLifespanImpact: result.totalLifespanImpact,
-                totalFinancialCostPerYear: result.totalFinancialCostPerYear,
-                totalLifetimeCost: result.totalLifetimeCost,
-                alcoholCaloriesPerYear: result.alcoholCaloriesPerYear,
-                smokingLifespanImpactYears: result.smokingLifespanImpactYears,
-              }}
-            />
-
-            <div className="neumorph p-6 rounded-lg">
-              <h3 className="text-lg font-semibold mb-4">Understanding Your Results</h3>
-              <div className="space-y-3 text-sm">
-                <p>
-                  <strong>Lifespan Impact:</strong> Estimated years gained or lost based on
-                  epidemiological studies. Heavy alcohol use (15+ drinks/week) and smoking both
-                  significantly reduce life expectancy. These are population averages and individual
-                  outcomes vary based on genetics, overall health, and other lifestyle factors.
-                </p>
-                <p>
-                  <strong>Financial Cost:</strong> Projected spending based on your current
-                  consumption rate. Lifetime cost assumes continued use at the same rate through an
-                  average life expectancy of 80 years. Actual costs may differ due to price changes
-                  and consumption pattern shifts.
-                </p>
-                <p>
-                  <strong>Recovery Timeline:</strong> Based on CDC and WHO data showing the
-                  progressive health benefits of quitting. The body begins recovering almost
-                  immediately after cessation, with major milestones at 1 year, 5 years, and 10-15
-                  years.
-                </p>
-                <p>
-                  <strong>Calories from Alcohol:</strong> Alcohol contains 7 calories per gram.
-                  These “empty calories” contribute to weight gain without providing nutritional
-                  value. The fat equivalent is calculated at 3,500 calories per pound.
-                </p>
-              </div>
+          <div className="neumorph p-6 rounded-lg">
+            <h2>Understanding Your Results</h2>
+            <div className="space-y-3">
+              <p>
+                <strong>Lifespan Impact:</strong> Estimated years gained or lost based on
+                epidemiological studies. Heavy alcohol use (15+ drinks/week) and smoking both
+                significantly reduce life expectancy. These are population averages and individual
+                outcomes vary based on genetics, overall health, and other lifestyle factors.
+              </p>
+              <p>
+                <strong>Financial Cost:</strong> Projected spending based on your current
+                consumption rate. Lifetime cost assumes continued use at the same rate through an
+                average life expectancy of 80 years. Actual costs may differ due to price changes
+                and consumption pattern shifts.
+              </p>
+              <p>
+                <strong>Recovery Timeline:</strong> Based on CDC and WHO data showing the
+                progressive health benefits of quitting. The body begins recovering almost
+                immediately after cessation, with major milestones at 1 year, 5 years, and 10-15
+                years.
+              </p>
+              <p>
+                <strong>Calories from Alcohol:</strong> Alcohol contains 7 calories per gram. These
+                “empty calories” contribute to weight gain without providing nutritional value. The
+                fat equivalent is calculated at 3,500 calories per pound.
+              </p>
             </div>
           </div>
-        )}
-      </div>
+        </div>
+      </>
     </CalculatorPageLayout>
   );
 }

@@ -33,10 +33,7 @@ const OneRepMaxResultDisplay: React.FC<OneRepMaxResultDisplayProps> = ({ result 
 
         {/* 1RM Visual Gauge */}
         <div className="relative h-4 neumorph-inset rounded-full overflow-hidden mt-4">
-          <div
-            className="absolute h-full bg-gradient-to-r from-green-400 via-yellow-400 to-red-500 rounded-full"
-            style={{ width: '100%' }}
-          />
+          <div className="absolute h-full bg-ink rounded-full" style={{ width: '100%' }} />
         </div>
         <div className="flex justify-between text-xs mt-1 text-gray-500 dark:text-gray-400">
           <span>Light</span>
@@ -136,7 +133,7 @@ const OneRepMaxResultDisplay: React.FC<OneRepMaxResultDisplayProps> = ({ result 
       </div>
 
       {/* Important Note */}
-      <div className="mt-6 p-4 bg-yellow-50 border border-yellow-200 rounded-lg dark:bg-yellow-900/20 dark:border-yellow-700">
+      <div className="mt-6 border-t-4 border-ink pt-2">
         <h4 className="font-medium text-yellow-800 mb-2 dark:text-yellow-200">Important Note</h4>
         <p className="text-sm text-yellow-700 dark:text-yellow-300">
           1RM calculations are estimates based on submaximal performance. Actual 1RM may vary based

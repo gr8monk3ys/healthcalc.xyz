@@ -113,9 +113,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Heart Rate Monitors for Training in 2026
         </h1>
@@ -150,7 +148,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#polar-h10" className="text-accent hover:underline">
                 Best Overall: Polar H10
@@ -240,7 +238,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-fitness-trackers-calorie-tracking"
@@ -345,13 +343,8 @@ const BestHeartRateMonitorsTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Polar H10 Chest Strap</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -380,7 +373,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Dual Bluetooth plus ANT+ plus 5 kHz connectivity</li>
             <li>Two simultaneous Bluetooth connections</li>
             <li>Built-in memory for one training session</li>
@@ -433,13 +426,8 @@ const BestHeartRateMonitorsTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Runners
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Runners</span>
               <h3 className="text-xl font-semibold">Garmin HRM-Pro Plus</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -475,7 +463,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>
               Running dynamics: cadence, ground contact time, vertical oscillation, stride length
             </li>
@@ -529,13 +517,8 @@ const BestHeartRateMonitorsTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for CrossFit
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for CrossFit</span>
               <h3 className="text-xl font-semibold">Wahoo TICKR X</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -565,7 +548,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Built-in accelerometer for motion tracking and rep counting</li>
             <li>ANT+ and Bluetooth simultaneous transmission</li>
             <li>50 hours of onboard workout memory</li>
@@ -617,13 +600,8 @@ const BestHeartRateMonitorsTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Budget Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Budget Pick</span>
               <h3 className="text-xl font-semibold">COOSPO H808S Chest Strap</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -651,7 +629,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Bluetooth and ANT+ dual mode</li>
             <li>IP67 waterproof rating</li>
             <li>300-hour battery life (CR2032)</li>
@@ -702,13 +680,8 @@ const BestHeartRateMonitorsTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Armband
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Armband</span>
               <h3 className="text-xl font-semibold">Polar Verity Sense</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -743,7 +716,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Optical heart rate sensor with 10 LEDs</li>
             <li>Wearable on forearm, upper arm, or swimming goggles</li>
             <li>Bluetooth, ANT+, and 5 kHz connectivity</li>
@@ -921,7 +894,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
           decision.
         </p>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>For most athletes:</strong> The <strong>Polar H10</strong> is the best heart
             rate monitor you can buy. The accuracy is unmatched, the dual Bluetooth is genuinely

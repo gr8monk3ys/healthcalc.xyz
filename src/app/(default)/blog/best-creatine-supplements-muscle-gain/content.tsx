@@ -98,9 +98,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Creatine Supplements for Muscle Gain in 2026
         </h1>
@@ -136,7 +134,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#optimum-nutrition" className="text-accent hover:underline">
                 Best Overall: Optimum Nutrition Micronized Creatine
@@ -206,7 +204,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/one-rep-max" className="text-accent hover:underline">
                 One Rep Max Calculator
@@ -236,7 +234,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-pre-workout-supplements-energy"
@@ -284,7 +282,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">What creatine will NOT do</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               It will not make you bigger overnight. The initial 2-4 pounds of weight gain is water.
               Your muscles hold more water when saturated with creatine. This is normal and actually
@@ -343,15 +341,10 @@ const BestCreatineSupplementsMuscleGainPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">
                 Optimum Nutrition Micronized Creatine Monohydrate Powder
               </h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -371,7 +364,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
             gives it the edge for me.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Pure creatine monohydrate, unflavored</li>
             <li>Micronized for better mixing</li>
             <li>5g per serving, 60 servings per container</li>
@@ -420,13 +413,8 @@ const BestCreatineSupplementsMuscleGainPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">BulkSupplements Creatine Monohydrate Powder</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -446,7 +434,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
             else comes close.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Pure creatine monohydrate, unflavored</li>
             <li>1kg bag (200 servings at 5g)</li>
             <li>Lab tested with certificates of analysis</li>
@@ -491,13 +479,8 @@ const BestCreatineSupplementsMuscleGainPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Premium
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Premium</span>
               <h3 className="text-xl font-semibold">Thorne Creatine</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -517,7 +500,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
             level where a positive test would end their career.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Creapure brand creatine monohydrate (made in Germany)</li>
             <li>NSF Certified for Sport</li>
             <li>Informed Sport approved</li>
@@ -564,13 +547,8 @@ const BestCreatineSupplementsMuscleGainPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Hardgainers
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Hardgainers</span>
               <h3 className="text-xl font-semibold">MuscleTech Cell-Tech Creatine</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -590,7 +568,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
             getting into. This is basically creatine plus a small carb drink.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>5g creatine monohydrate per serving</li>
             <li>Added carbohydrates for insulin response</li>
             <li>Alpha-lipoic acid for enhanced absorption</li>
@@ -641,13 +619,8 @@ const BestCreatineSupplementsMuscleGainPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Formula
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Formula</span>
               <h3 className="text-xl font-semibold">Transparent Labs Creatine HMB</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -669,7 +642,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
             plain creatine monohydrate instead.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>5g Creatine Monohydrate per serving</li>
             <li>1.5g HMB for muscle preservation</li>
             <li>2000 IU Vitamin D3</li>
@@ -838,7 +811,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
           day. Creatine monohydrate is creatine monohydrate. The molecule does not care about
           branding.
         </p>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>For most people:</strong> <strong>Optimum Nutrition</strong> is the safe,
             reliable choice that mixes well and is available everywhere.
