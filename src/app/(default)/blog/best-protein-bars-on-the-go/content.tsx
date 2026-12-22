@@ -334,12 +334,11 @@ const BestProteinBarsOnTheGoPageContent = (
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
           <p className="mb-4">
-            Barebells bars taste like they should not have 20g of protein in them. The Cookies and
-            Cream flavor is legitimately good enough to eat as dessert, and the texture is closer to
-            a candy bar than anything else on this list. They have no added sugar and the ingredient
-            list is cleaner than most. The catch? They are more expensive per bar than Quest and
-            slightly higher in calories. If taste is what decides whether you actually eat the bar
-            or let it expire in your desk, Barebells wins.
+            Barebells bars are made to eat like a dessert, with 20g of protein and flavors like
+            Cookies and Cream. The texture is closer to a candy bar than anything else on this list.
+            They have no added sugar and the ingredient list is cleaner than most. The catch? They
+            are more expensive per bar than Quest and slightly higher in calories. If taste is what
+            decides whether you actually eat the bar or let it expire in your desk, Barebells wins.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -360,8 +359,8 @@ const BestProteinBarsOnTheGoPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Best taste on this list by a wide margin, no added sugar,
-              satisfying candy-bar texture, looks and feels premium
+              <strong>Pros:</strong> Dessert-style flavors, no added sugar, satisfying candy-bar
+              texture, looks and feels premium
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Most expensive per bar, slightly higher calories than Quest,
@@ -455,9 +454,8 @@ const BestProteinBarsOnTheGoPageContent = (
           <p className="mb-4">
             ONE bars are the sleeper pick on this list. They get less hype than Quest or Barebells
             but the flavors are wild in a good way. Birthday Cake, Maple Glazed Doughnut, Peanut
-            Butter Pie. Each one tastes like what it says on the wrapper. The macros are solid too:
-            20g protein and only 1g sugar per bar. The texture is softer than Quest, closer to a
-            nougat. They are also the cheapest option here.
+            Butter Pie. The macros are solid too: 20g protein and only 1g sugar per bar. The texture
+            is softer than Quest, closer to a nougat. They are also the cheapest option here.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">

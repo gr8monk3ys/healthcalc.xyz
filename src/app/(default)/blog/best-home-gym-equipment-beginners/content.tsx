@@ -276,8 +276,8 @@ const BestHomeGymEquipmentPageContent = (
 
         <p>
           In this guide, we’ll review six essential pieces of home gym equipment that cover every
-          major movement pattern - pushing, pulling, hinging, squatting, and cardio. Each pick was
-          chosen for its quality, beginner-friendliness, and value for money.
+          major movement pattern - pushing, pulling, hinging, squatting, and cardio. The focus is on
+          beginner-friendly gear that is good value for money.
         </p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Why Build a Home Gym?</h2>
@@ -815,38 +815,33 @@ const BestHomeGymEquipmentPageContent = (
           </table>
         </div>
 
-        {/* How We Chose */}
-        <h2 className="text-2xl font-bold mt-8 mb-4">How We Chose These Products</h2>
+        {/* What to look for */}
+        <h2 className="text-2xl font-bold mt-8 mb-4">What to Look for in Beginner Equipment</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <p className="mb-4">
-            Our selection methodology ensures every recommendation earns its place:
-          </p>
+          <p className="mb-4">Use these criteria for anything you add to your home gym:</p>
           <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
-              <strong>Movement Coverage:</strong> We chose equipment that covers all fundamental
-              movement patterns - push, pull, hinge, squat, and cardio - so beginners get a complete
+              <strong>Movement Coverage:</strong> Pick equipment that covers all fundamental
+              movement patterns - push, pull, hinge, squat, and cardio - so you get a complete
               training foundation
             </li>
             <li>
-              <strong>Beginner Friendliness:</strong> Every item has a low learning curve and can be
-              used safely without a spotter or specialized knowledge
+              <strong>Beginner Friendliness:</strong> Look for a low learning curve and equipment
+              you can use safely without a spotter or specialized knowledge
             </li>
-            <li>
-              <strong>User Reviews:</strong> All products maintain 4.4+ star ratings across
-              thousands of verified reviews on Amazon
-            </li>
+
             <li>
               <strong>Space Efficiency:</strong> All six items can fit in a closet or small corner
               of a room - no dedicated gym space required
             </li>
             <li>
-              <strong>Value:</strong> We prioritized products where the cost-to-benefit ratio is
+              <strong>Value:</strong> Prioritize products where the cost-to-benefit ratio is
               highest, from the budget resistance bands to the space-saving Bowflex dumbbells
             </li>
             <li>
-              <strong>Longevity:</strong> These are durable products that will last years with
-              normal use, not cheap gear you’ll replace in months
+              <strong>Longevity:</strong> Buy durable products that will last years with normal use,
+              not cheap gear you’ll replace in months
             </li>
           </ul>
         </div>

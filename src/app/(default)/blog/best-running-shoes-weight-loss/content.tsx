@@ -141,11 +141,9 @@ const BestRunningShoesWeightLossPageContent = (
         </div>
 
         <p>
-          I put off running for years because my knees hurt after every attempt. Turns out the
-          problem was not running itself but the flat $40 sneakers I was wearing. The right running
-          shoe does not make you faster or burn more calories on its own, but it keeps you
-          injury-free long enough to actually build a habit. That matters more than any shoe
-          technology when your goal is weight loss. Use our{' '}
+          The right running shoe does not make you faster or burn more calories on its own, but it
+          keeps you injury-free long enough to actually build a habit. That matters more than any
+          shoe technology when your goal is weight loss. Use our{' '}
           <Link href="/body-fat-burn" className="text-accent hover:underline">
             Body Fat Burn Calculator
           </Link>{' '}
@@ -231,9 +229,9 @@ const BestRunningShoesWeightLossPageContent = (
             your knees on the couch.
           </p>
           <p>
-            I am not going to tell you which shoe is “best.” Feet are different. I will tell you
-            what each shoe does well, what it does poorly, and who it suits based on body weight,
-            gait, and running surface. If you are starting a{' '}
+            There is no single “best” shoe, because feet are different. This guide covers what each
+            shoe does well, what it does poorly, and who it suits based on body weight, gait, and
+            running surface. If you are starting a{' '}
             <Link href="/calorie-deficit" className="text-accent hover:underline">
               calorie deficit
             </Link>{' '}
@@ -241,7 +239,7 @@ const BestRunningShoesWeightLossPageContent = (
           </p>
         </div>
 
-        <h2 className="text-2xl font-bold mt-8 mb-4">How I picked these shoes</h2>
+        <h2 className="text-2xl font-bold mt-8 mb-4">What to look for</h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
@@ -249,12 +247,11 @@ const BestRunningShoesWeightLossPageContent = (
               shoe here has at least moderate cushioning.
             </li>
             <li>
-              <strong>Durability:</strong> Cheap shoes break down after 200 miles. These all last
-              400-500 miles.
+              <strong>Durability:</strong> Cheap shoes break down after 200 miles. Look for 400-500
+              miles of life.
             </li>
             <li>
-              <strong>Weight range:</strong> I chose shoes that perform well for runners from 150 to
-              250+ pounds.
+              <strong>Weight range:</strong> This list covers runners from 150 to 250+ pounds.
             </li>
             <li>
               <strong>Daily-trainer pricing:</strong> No carbon-plated race day shoes. These are
@@ -283,9 +280,9 @@ const BestRunningShoesWeightLossPageContent = (
             The Ghost is the best-selling running shoe in America for a reason. It works for almost
             everybody. The DNA LOFT v2 midsole is soft enough for comfort but firm enough that you
             do not feel like you are running on a mattress. The 12mm heel-to-toe drop feels natural
-            if you are transitioning from walking shoes or casual sneakers. I recommend this shoe to
-            anyone who asks “what running shoe should I get?” without knowing their pronation type,
-            because it handles neutral gaits without issue and mild overpronation without complaint.
+            if you are transitioning from walking shoes or casual sneakers. It is the safe answer to
+            “what running shoe should I get?” if you do not know your pronation type, because it
+            handles neutral gaits without issue and mild overpronation without complaint.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -304,7 +301,7 @@ const BestRunningShoesWeightLossPageContent = (
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
               <strong>Pros:</strong> Works for most foot types, smooth heel-to-toe transition, good
-              durability (450+ miles), comfortable from the first run
+              durability
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Not the lightest at 9.6 oz, some runners find it too soft for
@@ -338,11 +335,10 @@ const BestRunningShoesWeightLossPageContent = (
           <p className="mb-4">
             The Clifton is why HOKA became a household name. The compression-molded EVA midsole
             looks absurdly thick, but the shoe weighs only 8.9 oz for men. That ratio of cushion to
-            weight is what makes it special. Heavier runners love it because the thick midsole
-            absorbs more impact than any other shoe at this price. The rocker geometry helps your
-            foot roll forward naturally, which reduces stress on your Achilles tendon. If you have
-            had shin splints or knee pain from running, try this shoe before you give up on running
-            entirely.
+            weight is what makes it special. It suits heavier runners because the thick midsole
+            absorbs more impact. The rocker geometry helps your foot roll forward naturally, which
+            reduces stress on your Achilles tendon. If you have had shin splints or knee pain from
+            running, try this shoe before you give up on running entirely.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -364,8 +360,8 @@ const BestRunningShoesWeightLossPageContent = (
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Low 5mm drop feels unusual if you are used to traditional
-              shoes, outsole wears faster than competitors (350-400 miles), the platform height can
-              feel unstable on trails
+              shoes, outsole wears faster than competitors, the platform height can feel unstable on
+              trails
             </p>
           </div>
           <div className="mt-4">
@@ -475,7 +471,7 @@ const BestRunningShoesWeightLossPageContent = (
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
               <strong>Pros:</strong> Excellent stability without feeling rigid, soft cushioning,
-              durable outsole (500+ miles), good for heavier runners
+              durable outsole, good for heavier runners
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Heavy at 10.9 oz, not great for speed work, priced on the
@@ -511,8 +507,8 @@ const BestRunningShoesWeightLossPageContent = (
             midsole is plush on landing but returns more energy than you would expect from something
             this soft. The Hypoknit upper adapts to your foot shape better than any engineered mesh
             on this list. Where the HOKA Clifton is pure cushion and the Nike Pegasus is pure
-            versatility, the 1080 splits the difference. It is the shoe I would buy if I could only
-            own one pair. The v13 updated the outsole with more rubber coverage, which fixed the
+            versatility, the 1080 splits the difference. If you only want to own one pair, this is
+            the one. The v13 updated the outsole with more rubber coverage, which fixed the
             durability issue the v12 had.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -673,7 +669,7 @@ const BestRunningShoesWeightLossPageContent = (
         <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>New to running:</strong> <strong>Brooks Ghost 16</strong> works for almost
-            everyone and feels good from the first run.
+            everyone.
           </li>
           <li>
             <strong>Joint pain or heavier weight:</strong> <strong>HOKA Clifton 9</strong> has the

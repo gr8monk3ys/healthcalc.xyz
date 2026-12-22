@@ -281,8 +281,8 @@ const BestBodyTapeMeasuresCompositionPageContent = (
             The MyoTape has been the go-to body tape for personal trainers and fitness enthusiasts
             for years, and it has not changed much because it does not need to. You wrap it around
             yourself, push the button, and the tape self-tensions to a consistent level. Then you
-            read the measurement. That is it. No app, no Bluetooth, no batteries. It just works. I
-            have used one for over two years and it still retracts smoothly.
+            read the measurement. That is it. No app, no Bluetooth, no batteries. It just
+            works.{' '}
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
@@ -404,9 +404,8 @@ const BestBodyTapeMeasuresCompositionPageContent = (
           <p className="mb-4">
             This is the older, slightly cheaper version of the RENPHO smart tape. It does most of
             what the Bluetooth model does for a little less. The app integration works the same way,
-            and it still syncs with Apple Health and Google Fit. The main difference is the build
-            quality feels a bit less premium. If you want smart tracking on a budget, this gets the
-            job done.
+            and it still syncs with Apple Health and Google Fit. The main difference is slightly
+            lower build quality. If you want smart tracking on a budget, this gets the job done.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
