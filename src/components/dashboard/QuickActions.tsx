@@ -38,7 +38,7 @@ export default function QuickActions({ savedResults }: QuickActionsProps): React
   if (savedResults.length === 0) {
     return (
       <div>
-        <h3 className="mb-3 text-lg font-semibold">Get Started with a Guided Workflow</h3>
+        <h3 className="facts-title mb-3">Get Started with a Guided Workflow</h3>
         <ChainSelector chains={CALCULATOR_CHAINS} />
       </div>
     );
@@ -46,40 +46,33 @@ export default function QuickActions({ savedResults }: QuickActionsProps): React
 
   return (
     <div>
-      <h3 className="mb-3 text-sm font-semibold uppercase tracking-wide opacity-60">Try Next</h3>
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-        {suggestions.map(calc => (
-          <Link
-            key={calc.slug}
-            href={`/${calc.slug}`}
-            className="glass-panel rounded-xl p-3 text-center transition hover:-translate-y-0.5 hover:shadow-lg"
-          >
-            <p className="text-sm font-medium">{calc.title.replace(' Calculator', '')}</p>
-            <p className="mt-1 text-xs text-[var(--accent)]">Try it &rarr;</p>
-          </Link>
+      <h3 className="facts-title mb-3">Try Next</h3>
+      <ul className="facts-list">
+        {[
+          ...suggestions.map(calc => ({
+            href: `/${calc.slug}`,
+            title: calc.title,
+            description: calc.description,
+          })),
+          {
+            href: '/fitness-age',
+            title: 'Fitness Age Quiz',
+            description: 'Combine your saved metrics into one age-style score.',
+          },
+          {
+            href: '/report',
+            title: 'Printable Health Report',
+            description: 'A summary you can save as a PDF for a clinician or coach.',
+          },
+        ].map(item => (
+          <li key={item.href}>
+            <Link href={item.href} className="facts-link facts-link--split">
+              <span className="font-extrabold">{item.title}</span>
+              <span className="text-ink-2">{item.description}</span>
+            </Link>
+          </li>
         ))}
-      </div>
-
-      <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
-        <Link
-          href="/fitness-age"
-          className="glass-panel rounded-xl p-4 transition hover:-translate-y-0.5 hover:shadow-lg"
-        >
-          <p className="text-sm font-semibold">Fitness Age Quiz</p>
-          <p className="mt-1 text-xs text-gray-600 dark:text-gray-300">
-            Combine your saved metrics into one age-style score.
-          </p>
-        </Link>
-        <Link
-          href="/report"
-          className="glass-panel rounded-xl p-4 transition hover:-translate-y-0.5 hover:shadow-lg"
-        >
-          <p className="text-sm font-semibold">Printable Health Report</p>
-          <p className="mt-1 text-xs text-gray-600 dark:text-gray-300">
-            Generate a PDF-ready summary for a clinician or coach.
-          </p>
-        </Link>
-      </div>
+      </ul>
     </div>
   );
 }

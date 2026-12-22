@@ -113,9 +113,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Heart Rate Monitors for Training in 2026
         </h1>
@@ -138,7 +136,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
               counting
             </li>
             <li>
-              <strong>Best Budget:</strong> COOSPO H808S - Reliable accuracy at a fraction of the
+              <strong>Best Budget:</strong> COOSPO H808S - Chest strap accuracy at a fraction of the
               price
             </li>
             <li>
@@ -150,7 +148,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#polar-h10" className="text-accent hover:underline">
                 Best Overall: Polar H10
@@ -190,10 +188,9 @@ const BestHeartRateMonitorsTrainingPageContent = (
         </div>
 
         <p>
-          I spent the last two years training with wrist-based optical heart rate sensors. They
-          worked fine for easy runs. But the moment I started doing intervals or lifting heavy, the
-          numbers fell apart. Mid-sprint, my watch would show 120 bpm when I was clearly above 170.
-          That is when I switched to a chest strap, and the difference was immediate.
+          Wrist-based optical heart rate sensors work fine for easy runs. But once you start doing
+          intervals or lifting heavy, the numbers can fall apart and lag well behind your real heart
+          rate. That is when it makes sense to switch to a chest strap.
         </p>
 
         <p className="mt-4">
@@ -209,9 +206,8 @@ const BestHeartRateMonitorsTrainingPageContent = (
           <Link href="/target-heart-rate" className="text-accent hover:underline">
             target heart rate
           </Link>{' '}
-          calculations, the sensor you wear matters more than the app you use. I tested all five of
-          these monitors over the past several months during running, cycling, swimming, and gym
-          sessions. Here is what I found.
+          calculations, the sensor you wear matters more than the app you use. This guide compares
+          five monitors for running, cycling, swimming, and gym sessions.
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -240,7 +236,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-fitness-trackers-calorie-tracking"
@@ -275,14 +271,14 @@ const BestHeartRateMonitorsTrainingPageContent = (
         </p>
 
         <p className="mt-4">
-          I run a lot of polarized training, which means roughly 80% of my sessions need to stay in
-          Zone 1 or Zone 2. Without a reliable heart rate reading, that split is impossible to
-          maintain. When I paired a chest strap with our{' '}
+          Take polarized training, where roughly 80% of your sessions need to stay in Zone 1 or Zone
+          2. Without a reliable heart rate reading, that split is impossible to maintain. Pair a
+          chest strap with our{' '}
           <Link href="/heart-rate-zones" className="text-accent hover:underline">
             Heart Rate Zones Calculator
-          </Link>
-          , I could actually see and respect those boundaries during a run. My recovery improved. My
-          hard sessions got harder because I was not fatigued from going too fast on easy days.
+          </Link>{' '}
+          and you can see and respect those boundaries during a run. That way you are not fatigued
+          on hard days from going too fast on easy ones.
         </p>
 
         <p className="mt-4">
@@ -309,7 +305,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
           ECG. This is why it is the most accurate option. Lag is minimal. Even during HIIT,
           burpees, or rowing, a good chest strap tracks the rapid changes in heart rate that optical
           sensors miss. The downside: you have to wear a strap around your ribcage, which some
-          people find annoying. I got used to it after about a week.
+          people find annoying.{' '}
         </p>
 
         <h3 className="text-xl font-semibold mt-6 mb-3">Optical Armband</h3>
@@ -332,7 +328,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
         </p>
 
         <p className="mt-4">
-          <strong>My recommendation:</strong> If you train with intensity and care about zone
+          <strong>The short version:</strong> If you train with intensity and care about zone
           accuracy, get a chest strap. If you hate chest straps but still want good data, an armband
           is the compromise. Use your wrist sensor only when convenience matters more than
           precision.
@@ -345,42 +341,32 @@ const BestHeartRateMonitorsTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Polar H10 Chest Strap</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
 
           <p className="mb-4">
-            I have worn the Polar H10 through a marathon training cycle, two half-Ironmans, and
-            hundreds of gym sessions. It is the monitor I reach for by default. The accuracy is
-            essentially medical-grade. In a side-by-side comparison with a Garmin chest strap, the
-            H10 matched beat-for-beat, but the H10 had slightly faster response during sprint
-            intervals.
+            The Polar H10 is the default choice for most athletes. It is an ECG-based chest strap,
+            so it keeps up with the rapid heart rate changes of sprint intervals that optical
+            sensors miss.
           </p>
 
           <p className="mb-4">
             What sets the H10 apart is the dual Bluetooth connection. You can connect it to your
             watch and your phone at the same time, or to your watch and a Peloton bike. No need to
             unpair and re-pair between devices. It also has 5 kHz transmission for Polar gym
-            equipment, which I never use, but that is there if your gym has Polar-compatible
-            machines.
+            equipment, which is there if your gym has Polar-compatible machines.
           </p>
 
           <p className="mb-4">
             The onboard memory stores one training session, which means you can swim without your
-            phone and sync the data afterward. I tested this during open-water swims and it worked
-            perfectly. Battery life is rated at 400 hours, and after eight months of near-daily use,
-            I have not replaced the battery yet.
+            phone and sync the data afterward. Battery life is rated at 400 hours.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Dual Bluetooth plus ANT+ plus 5 kHz connectivity</li>
             <li>Two simultaneous Bluetooth connections</li>
             <li>Built-in memory for one training session</li>
@@ -406,7 +392,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Best-in-class accuracy, dual Bluetooth connections, built-in
+              <strong>Pros:</strong> Chest strap accuracy, dual Bluetooth connections, built-in
               memory for swimming, long battery life, comfortable strap
             </p>
             <p className="text-sm mt-2">
@@ -433,31 +419,24 @@ const BestHeartRateMonitorsTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Runners
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Runners</span>
               <h3 className="text-xl font-semibold">Garmin HRM-Pro Plus</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
 
           <p className="mb-4">
-            The HRM-Pro Plus is the monitor I recommend to runners who are already in the Garmin
-            ecosystem. What makes it different from the Polar H10 is running dynamics: ground
-            contact time, vertical oscillation, stride length, and ground contact time balance. If
-            you are a runner who geeks out on form data, this is the only chest strap that gives you
-            those metrics.
+            The HRM-Pro Plus is the monitor for runners who are already in the Garmin ecosystem.
+            What makes it different from the Polar H10 is running dynamics: ground contact time,
+            vertical oscillation, stride length, and ground contact time balance. If you are a
+            runner who geeks out on form data, this is the only chest strap that gives you those
+            metrics.
           </p>
 
           <p className="mb-4">
-            I wore the HRM-Pro Plus for a 12-week marathon block alongside the Polar H10. Heart rate
-            accuracy was nearly identical between the two. Where the Garmin pulls ahead is in the
-            running dynamics data. I was able to identify that my ground contact time balance was
-            shifting left on long runs, which helped me correct a hip imbalance before it became an
-            injury.
+            Both straps measure heart rate the same way. Where the Garmin pulls ahead is in the
+            running dynamics data. Ground contact time balance, for example, can show whether you
+            are favoring one side on long runs.
           </p>
 
           <p className="mb-4">
@@ -468,14 +447,14 @@ const BestHeartRateMonitorsTrainingPageContent = (
           </p>
 
           <p className="mb-4">
-            The price is the main drawback. It costs noticeably more than the Polar H10, and the
-            heart rate accuracy is essentially the same. You are paying for running dynamics and the
-            tighter Garmin integration. If you do not care about those things, save the money and
-            get the H10.
+            The price is the main drawback. It costs noticeably more than the Polar H10, and both
+            read your heart rate the same way. You are paying for running dynamics and the tighter
+            Garmin integration. If you do not care about those things, save the money and get the
+            H10.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>
               Running dynamics: cadence, ground contact time, vertical oscillation, stride length
             </li>
@@ -529,13 +508,8 @@ const BestHeartRateMonitorsTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for CrossFit
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for CrossFit</span>
               <h3 className="text-xl font-semibold">Wahoo TICKR X</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -543,29 +517,26 @@ const BestHeartRateMonitorsTrainingPageContent = (
           <p className="mb-4">
             The Wahoo TICKR X has a built-in accelerometer, which is a big deal for gym-based
             training. It can count reps, track running cadence, and detect the type of movement you
-            are doing. For CrossFit and circuit training, this is genuinely useful. I used it during
-            a month of CrossFit classes and it tracked rep counts with about 85% accuracy on
-            movements like wall balls, pull-ups, and kettlebell swings.
+            are doing. For CrossFit and circuit training, this is useful, as long as you treat the
+            rep count as a rough guide on complex movements.
           </p>
 
           <p className="mb-4">
-            Heart rate accuracy is very close to the Polar H10, though I noticed the TICKR X was
-            occasionally 2-3 bpm slower to respond during very fast interval transitions. In
-            practice, this difference is negligible. Where the TICKR X falls behind is the strap
-            comfort. The rubber pods that make contact with your skin are a bit stiffer than the
-            Polar strap, and after about 90 minutes they can start to chafe if you are sweating
-            heavily.
+            Like the Polar H10, it is an ECG-based chest strap, so it avoids the lag of optical
+            sensors. Where the TICKR X falls behind is the strap comfort. The rubber pods that make
+            contact with your skin are stiffer than the Polar strap, which can cause chafing in
+            long, sweaty sessions.
           </p>
 
           <p className="mb-4">
             The Wahoo app is clean and straightforward. It broadcasts over both ANT+ and Bluetooth
             simultaneously, so it works with everything: Zwift, Peloton, Garmin, Apple Watch via
-            third-party apps, Strava. Setup takes about 30 seconds. The internal memory can store up
-            to 50 hours of workout data, which is far more than the H10.
+            third-party apps, Strava. The internal memory can store up to 50 hours of workout data,
+            which is far more than the H10.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Built-in accelerometer for motion tracking and rep counting</li>
             <li>ANT+ and Bluetooth simultaneous transmission</li>
             <li>50 hours of onboard workout memory</li>
@@ -617,41 +588,33 @@ const BestHeartRateMonitorsTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Budget Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Budget Pick</span>
               <h3 className="text-xl font-semibold">COOSPO H808S Chest Strap</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
 
           <p className="mb-4">
-            I bought the COOSPO H808S as a backup strap, expecting it to be noticeably worse than my
-            Polar H10. I was wrong. In a direct comparison over 20 workouts, the H808S tracked
-            within 1-2 bpm of the H10 during steady-state efforts and within 3-4 bpm during hard
-            intervals. For a strap that costs less than half the price, that is remarkable.
+            The COOSPO H808S costs less than half the price of the Polar H10 and is still a chest
+            strap, the most accurate way to measure heart rate during exercise. If the choice is
+            between this and a wrist sensor for hard training, get this.
           </p>
 
           <p className="mb-4">
             The build quality tells you where the money was saved. The strap material is thinner and
-            less plush than the Polar. The sensor pod feels lighter and a bit more plasticky. The
-            electrodes on the back are smaller. None of this affects accuracy in a meaningful way,
-            but the strap started showing wear around the edges after about four months of regular
-            use. I expect the Polar strap to last much longer.
+            less plush than the Polar. The sensor pod is lighter and more plasticky. The electrodes
+            on the back are smaller. Expect the Polar strap to last longer.
           </p>
 
           <p className="mb-4">
-            Connectivity is solid. It broadcasts over both Bluetooth and ANT+, and I had no issues
-            pairing it with Garmin watches, Zwift, and the Wahoo app. Battery life is rated at 300
-            hours. The COOSPO app is functional but bare-bones. Honestly, I never use it. I just
-            pair the strap with whatever device or app I am using that day.
+            Connectivity is solid. It broadcasts over both Bluetooth and ANT+, and it works with
+            Garmin watches, Zwift, and the Wahoo app. Battery life is rated at 300 hours. The COOSPO
+            app is functional but bare-bones. You can skip it and pair the strap with whatever
+            device or app you already use.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Bluetooth and ANT+ dual mode</li>
             <li>IP67 waterproof rating</li>
             <li>300-hour battery life (CR2032)</li>
@@ -674,8 +637,8 @@ const BestHeartRateMonitorsTrainingPageContent = (
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Excellent accuracy for the price, works with all major apps and
-              devices, long battery life, easy setup
+              <strong>Pros:</strong> Chest strap accuracy for the price, works with all major apps
+              and devices, long battery life, easy setup
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Strap durability is noticeably lower than Polar or Garmin, no
@@ -702,38 +665,30 @@ const BestHeartRateMonitorsTrainingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Armband
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Armband</span>
               <h3 className="text-xl font-semibold">Polar Verity Sense</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
 
           <p className="mb-4">
             If you truly cannot stand wearing a chest strap, the Polar Verity Sense is the best
-            alternative I have tested. It is an optical sensor that clips into an armband and sits
-            on your forearm or upper arm. You can also clip it to swimming goggles for pool
-            sessions. The versatility is the main draw here.
+            alternative on this list. It is an optical sensor that clips into an armband and sits on
+            your forearm or upper arm. You can also clip it to swimming goggles for pool sessions.
+            The versatility is the main draw here.
           </p>
 
           <p className="mb-4">
-            I wore the Verity Sense on my left forearm for four weeks of mixed training. During
-            steady-state running and cycling, it tracked within 2-3 bpm of my Polar H10 chest strap.
-            During intervals, the gap widened to 4-6 bpm, and there was a noticeable 3-5 second lag
-            when my heart rate changed quickly. That lag is the nature of optical sensing, not a
-            flaw specific to this product.
+            For steady-state running and cycling, an armband like this is nearly as good as a chest
+            strap. During intervals, expect a wider gap and a noticeable lag when your heart rate
+            changes quickly. That lag is the nature of optical sensing, not a flaw specific to this
+            product.
           </p>
 
           <p className="mb-4">
-            Where the Verity Sense surprised me was during weight training. Because it sits on the
+            The Verity Sense has one real advantage during weight training. Because it sits on the
             forearm, it does not get affected by barbell pressure against your chest the way a strap
-            does. During bench press and front squats, the Verity Sense actually gave me more
-            consistent readings than my H10, which would sometimes spike or drop when the bar
-            compressed the strap.
+            can during bench press and front squats.
           </p>
 
           <p className="mb-4">
@@ -743,7 +698,7 @@ const BestHeartRateMonitorsTrainingPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Optical heart rate sensor with 10 LEDs</li>
             <li>Wearable on forearm, upper arm, or swimming goggles</li>
             <li>Bluetooth, ANT+, and 5 kHz connectivity</li>
@@ -774,9 +729,9 @@ const BestHeartRateMonitorsTrainingPageContent = (
               versatile placement options, good swimming support, rechargeable battery
             </p>
             <p className="text-sm mt-2">
-              <strong>Cons:</strong> Less accurate than chest straps during fast intervals, 3-5
-              second lag on rapid HR changes, 20-hour battery means more frequent charging, more
-              expensive than similarly-priced chest straps that are more accurate
+              <strong>Cons:</strong> Less accurate than chest straps during fast intervals, lag on
+              rapid HR changes, 20-hour battery means more frequent charging, more expensive than
+              similarly-priced chest straps that are more accurate
             </p>
           </div>
           <div className="mt-4">
@@ -801,7 +756,6 @@ const BestHeartRateMonitorsTrainingPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Type</th>
                 <th className="border p-3 text-center">Connectivity</th>
                 <th className="border p-3 text-center">Best For</th>
@@ -811,7 +765,6 @@ const BestHeartRateMonitorsTrainingPageContent = (
               <tr>
                 <td className="border p-3">Polar H10</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">4.7/5</td>
                 <td className="border p-3 text-center">Chest Strap</td>
                 <td className="border p-3 text-center">BLE + ANT+ + 5 kHz</td>
                 <td className="border p-3 text-center">Overall accuracy</td>
@@ -819,7 +772,6 @@ const BestHeartRateMonitorsTrainingPageContent = (
               <tr className="bg-gray-50">
                 <td className="border p-3">Garmin HRM-Pro Plus</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">4.5/5</td>
                 <td className="border p-3 text-center">Chest Strap</td>
                 <td className="border p-3 text-center">BLE + ANT+</td>
                 <td className="border p-3 text-center">Runners (dynamics)</td>
@@ -827,7 +779,6 @@ const BestHeartRateMonitorsTrainingPageContent = (
               <tr>
                 <td className="border p-3">Wahoo TICKR X</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">4.4/5</td>
                 <td className="border p-3 text-center">Chest Strap</td>
                 <td className="border p-3 text-center">BLE + ANT+</td>
                 <td className="border p-3 text-center">CrossFit / Gym</td>
@@ -835,7 +786,6 @@ const BestHeartRateMonitorsTrainingPageContent = (
               <tr className="bg-gray-50">
                 <td className="border p-3">COOSPO H808S</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">4.3/5</td>
                 <td className="border p-3 text-center">Chest Strap</td>
                 <td className="border p-3 text-center">BLE + ANT+</td>
                 <td className="border p-3 text-center">Budget buyers</td>
@@ -843,7 +793,6 @@ const BestHeartRateMonitorsTrainingPageContent = (
               <tr>
                 <td className="border p-3">Polar Verity Sense</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">4.5/5</td>
                 <td className="border p-3 text-center">Optical Armband</td>
                 <td className="border p-3 text-center">BLE + ANT+ + 5 kHz</td>
                 <td className="border p-3 text-center">Chest strap haters</td>
@@ -887,10 +836,9 @@ const BestHeartRateMonitorsTrainingPageContent = (
         <h3 className="text-xl font-semibold mt-6 mb-3">3. Respect Zone 2</h3>
         <p>
           The majority of your training should be in Zone 2. This feels easy. Uncomfortably easy.
-          You should be able to hold a full conversation. I spent a year ignoring this advice and
-          running most of my easy runs in Zone 3. When I finally dropped my easy pace and stayed in
-          Zone 2, my race times improved within two months. An accurate heart rate monitor makes the
-          difference between guessing and knowing where you are.
+          You should be able to hold a full conversation. A common mistake is running easy runs in
+          Zone 3. An accurate heart rate monitor makes the difference between guessing and knowing
+          where you are.
         </p>
 
         <h3 className="text-xl font-semibold mt-6 mb-3">
@@ -899,8 +847,8 @@ const BestHeartRateMonitorsTrainingPageContent = (
         <p>
           This is a small thing that makes a big difference. Wet the electrode pads on the back of
           your strap before putting it on. Tap water, saliva, electrode gel, whatever works. A dry
-          strap will give erratic readings for the first 5-10 minutes until you start sweating. I
-          keep a small spray bottle in my gym bag.
+          strap will give erratic readings for the first 5-10 minutes until you start sweating. A
+          small spray bottle in your gym bag makes this easy.
         </p>
 
         <h3 className="text-xl font-semibold mt-6 mb-3">5. Track resting heart rate over time</h3>
@@ -916,17 +864,13 @@ const BestHeartRateMonitorsTrainingPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final Recommendations</h2>
 
-        <p>
-          After testing all five of these monitors extensively, here is how I would break down the
-          decision.
-        </p>
+        <p>Here is how the decision breaks down.</p>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>For most athletes:</strong> The <strong>Polar H10</strong> is the best heart
-            rate monitor you can buy. The accuracy is unmatched, the dual Bluetooth is genuinely
-            useful, and the swimming memory is a nice bonus. It is fairly priced for something that
-            will last years.
+            rate monitor you can buy. You get chest strap accuracy and dual Bluetooth, and the
+            swimming memory is a nice bonus. It is fairly priced for something that will last years.
           </li>
           <li>
             <strong>For serious runners in the Garmin ecosystem:</strong> The{' '}
@@ -935,14 +879,12 @@ const BestHeartRateMonitorsTrainingPageContent = (
           </li>
           <li>
             <strong>For gym and CrossFit athletes:</strong> The <strong>Wahoo TICKR X</strong> gives
-            you motion tracking and rep counting that no other chest strap offers. The heart rate
-            accuracy is close to the H10.
+            you motion tracking and rep counting that no other chest strap offers.{' '}
           </li>
           <li>
             <strong>For budget-conscious buyers:</strong> The <strong>COOSPO H808S</strong> is the
-            best deal in heart rate monitoring. Accuracy is surprisingly close to straps costing two
-            to three times as much. If the strap wears out in a year, buy another one and you are
-            still ahead financially.
+            best deal in heart rate monitoring. If the strap wears out in a year, buy another one
+            and you are still ahead financially.
           </li>
           <li>
             <strong>For chest strap avoiders:</strong> The <strong>Polar Verity Sense</strong> is

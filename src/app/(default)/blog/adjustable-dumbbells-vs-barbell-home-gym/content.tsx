@@ -64,9 +64,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
     <StructuredData data={jsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Comparisons
-        </span>
+        <span className="text-sm font-bold">Comparisons</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Adjustable Dumbbells vs Barbell for Home Gym: Which Should You Buy First?
         </h1>
@@ -93,7 +91,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Jump to section</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#goals" className="text-accent hover:underline">
                 The real question: what are your goals?
@@ -229,7 +227,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-lg font-semibold mb-3">Adjustable dumbbells</h3>
-          <ul className="list-disc list-inside space-y-2 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-2 mb-4">
             <li>
               <strong>Footprint:</strong> About 2 ft x 2 ft with a small stand. That is the corner
               of a bedroom or a section of a closet.
@@ -249,7 +247,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           </ul>
 
           <h3 className="text-lg font-semibold mb-3 mt-6">Barbell setup</h3>
-          <ul className="list-disc list-inside space-y-2 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-2 mb-4">
             <li>
               <strong>Footprint:</strong> At minimum 8 ft x 4 ft for the bar, rack, and plate
               storage. Realistically closer to 10 ft x 6 ft when you account for loading and
@@ -276,7 +274,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
             else.
           </p>
 
-          <div className="mt-4 p-3 bg-blue-50 rounded-lg">
+          <div className="mt-4 border-t-4 border-ink pt-2">
             <p className="text-sm font-semibold">Space verdict:</p>
             <p className="text-sm mt-2">
               Adjustable dumbbells need roughly 4 square feet of storage and 36 square feet of
@@ -292,7 +290,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-lg font-semibold mb-3">Adjustable dumbbells</h3>
-          <ul className="list-disc list-inside space-y-1 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
             <li>
               <strong>Dumbbells:</strong> a mid-range purchase for a quality pair (Bowflex
               SelectTech 552, PowerBlock Elite)
@@ -307,7 +305,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           </ul>
 
           <h3 className="text-lg font-semibold mb-3 mt-6">Barbell setup</h3>
-          <ul className="list-disc list-inside space-y-1 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
             <li>
               <strong>Bar and plates:</strong> A budget set (CAP Barbell 300-lb Olympic Set) at the
               low end, up to $800+ for quality plates and a decent bar separately
@@ -340,7 +338,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
             cost of a functional barbell station is roughly double what dumbbells cost.
           </p>
 
-          <div className="mt-4 p-3 bg-green-50 rounded-lg">
+          <div className="mt-4 border-t-4 border-ink pt-2">
             <p className="text-sm font-semibold">Cost verdict:</p>
             <p className="text-sm mt-2">
               Dumbbells save you $400 to $800 compared to a complete barbell setup. If budget is
@@ -355,7 +353,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-lg font-semibold mb-3">What dumbbells do better</h3>
-          <ul className="list-disc list-inside space-y-2 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-2 mb-4">
             <li>
               <strong>Isolation exercises:</strong> Lateral raises, front raises, concentration
               curls, tricep kickbacks, chest flyes. These are awkward or impossible with a barbell.
@@ -378,7 +376,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           </ul>
 
           <h3 className="text-lg font-semibold mb-3 mt-6">What barbells do better</h3>
-          <ul className="list-disc list-inside space-y-2 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-2 mb-4">
             <li>
               <strong>Heavy compound lifts:</strong> Squats, deadlifts, barbell rows, overhead
               press, bench press. The barbell lets you move more total weight, which drives strength
@@ -447,7 +445,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
             work. They are just less straightforward than slapping another 2.5-lb plate on the bar.
           </p>
 
-          <div className="mt-4 p-3 bg-blue-50 rounded-lg">
+          <div className="mt-4 border-t-4 border-ink pt-2">
             <p className="text-sm font-semibold">Overload verdict:</p>
             <p className="text-sm mt-2">
               Barbells make progressive overload simpler and more precise. Dumbbells require more
@@ -520,13 +518,8 @@ const AdjustableDumbbellsVsBarbellContentContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall Dumbbells
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall Dumbbells</span>
               <h4 className="text-lg font-semibold">Bowflex SelectTech 552</h4>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.7 out of 5
-              </p>
             </div>
           </div>
 
@@ -572,13 +565,8 @@ const AdjustableDumbbellsVsBarbellContentContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Most Durable Dumbbells
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Most Durable Dumbbells</span>
               <h4 className="text-lg font-semibold">PowerBlock Elite</h4>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
           </div>
 
@@ -625,13 +613,8 @@ const AdjustableDumbbellsVsBarbellContentContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value Barbell Set
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value Barbell Set</span>
               <h4 className="text-lg font-semibold">CAP Barbell 300-lb Olympic Set</h4>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
           </div>
 
@@ -680,13 +663,8 @@ const AdjustableDumbbellsVsBarbellContentContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Quality Plates
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Quality Plates</span>
               <h4 className="text-lg font-semibold">REP Fitness Iron Plates</h4>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.8 out of 5
-              </p>
             </div>
           </div>
 
@@ -773,7 +751,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
             as you progress from dumbbells to barbell work.
           </p>
 
-          <div className="mt-4 p-3 bg-green-50 rounded-lg">
+          <div className="mt-4 border-t-4 border-ink pt-2">
             <p className="text-sm font-semibold">My honest recommendation:</p>
             <p className="text-sm mt-2">
               Bowflex SelectTech 552 + an adjustable bench. That is your starting point. Train for 6
@@ -872,7 +850,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           <p className="mb-4">
             I said dumbbells first for most people. But there are real exceptions.
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>You already have gym experience</strong> and your main lifts (squat, bench,
               deadlift) are the core of your program. You know you need a barbell because you have
@@ -899,7 +877,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
         {/* Related Blogs */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Related buying guides</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-adjustable-dumbbells-home-gym"

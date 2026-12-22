@@ -24,7 +24,7 @@ export default function BodyFatBurnUnderstanding() {
       <div className="neumorph p-5 rounded-lg">
         <h3 className="text-xl font-semibold mb-3">The Science Behind the Calculator</h3>
         <p className="mb-4">This calculator uses several established scientific principles:</p>
-        <ul className="list-disc list-inside space-y-3 mb-4">
+        <ul className="list-disc list-outside pl-5 space-y-3 mb-4">
           <li>
             <strong>Mifflin-St Jeor Formula:</strong> Used to calculate your Resting Energy
             Expenditure (REE), which is the number of calories your body burns at rest. This formula
@@ -50,7 +50,7 @@ export default function BodyFatBurnUnderstanding() {
       <div className="neumorph p-5 rounded-lg">
         <h3 className="text-xl font-semibold mb-3">How to Use the Results</h3>
         <p className="mb-4">The calculator provides several key pieces of information:</p>
-        <ul className="list-disc list-inside space-y-3 mb-4">
+        <ul className="list-disc list-outside pl-5 space-y-3 mb-4">
           <li>
             <strong>Energy Expenditure:</strong> Your resting energy expenditure and the calories
             burned during your selected activity.
@@ -65,7 +65,7 @@ export default function BodyFatBurnUnderstanding() {
           </li>
         </ul>
         <p className="mb-4">For optimal results, consider these recommendations:</p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             Use this calculator as one tool in your weight management strategy, not as the sole
             approach.
@@ -86,7 +86,7 @@ export default function BodyFatBurnUnderstanding() {
           For a comprehensive approach to weight management, consider using these related
           calculators:
         </p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/tdee" className="text-accent hover:underline">
               TDEE Calculator
@@ -116,7 +116,7 @@ export default function BodyFatBurnUnderstanding() {
 
       <div className="neumorph p-5 rounded-lg">
         <h3 className="text-xl font-semibold mb-3">References</h3>
-        <ul className="list-disc list-inside space-y-2 text-sm text-gray-600">
+        <ul className="list-disc list-outside pl-5 space-y-2 text-sm text-gray-600">
           <li>
             Ainsworth BE, et al. 2011 Compendium of Physical Activities: a second update of codes
             and MET values. Medicine & Science in Sports & Exercise. 2011;43(8):1575-1581.

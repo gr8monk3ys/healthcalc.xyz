@@ -32,27 +32,27 @@ export default function FAQSection({
   if (faqs.length === 0) return null;
 
   return (
-    <div className={`neumorph p-6 rounded-lg my-8 ${className}`}>
-      <h2 className="text-2xl font-bold mb-6">{title}</h2>
+    <section className={`mt-14 ${className}`}>
+      <h2 className="facts-title mb-2">{title}</h2>
 
-      <div className="space-y-4">
+      <div className="facts-faq border-t-4 border-ink">
         {faqs.map((faq, index) => (
           <div
             key={`${faq.question}-${typeof faq.answer === 'string' ? faq.answer.slice(0, 24) : 'faq'}`}
-            className="border-b border-gray-200 pb-4 last:border-0 last:pb-0"
+            className="border-b border-ink"
           >
             <button
               type="button"
               onClick={() => toggleFAQ(index)}
-              className="flex justify-between items-center w-full text-left font-medium py-2 hover:text-accent"
+              className="facts-link w-full items-center text-left font-bold"
               aria-expanded={openIndex === index}
               aria-controls={`faq-answer-${index}`}
             >
-              <span className="pr-8">{faq.question}</span>
+              <span>{faq.question}</span>
               <svg
                 aria-hidden="true"
                 xmlns="http://www.w3.org/2000/svg"
-                className={`h-5 w-5 transition-transform ${
+                className={`h-5 w-5 shrink-0 transition-transform ${
                   openIndex === index ? 'transform rotate-180' : ''
                 }`}
                 fill="none"
@@ -70,16 +70,12 @@ export default function FAQSection({
 
             {/* hidden (not just visually collapsed) when closed: out of the tab
                 order and the accessibility tree, and never clipped when open. */}
-            <div
-              id={`faq-answer-${index}`}
-              hidden={openIndex !== index}
-              className="mt-2 animate-fade-in"
-            >
-              <div className="prose prose-sm max-w-none text-gray-600">{faq.answer}</div>
+            <div id={`faq-answer-${index}`} hidden={openIndex !== index} className="pt-1 pb-5">
+              <p className="max-w-[44rem]">{faq.answer}</p>
             </div>
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 }

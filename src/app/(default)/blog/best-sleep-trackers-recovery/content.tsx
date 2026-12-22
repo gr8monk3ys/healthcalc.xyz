@@ -113,9 +113,7 @@ const BestSleepTrackersRecoveryPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Sleep Trackers for Recovery in 2026
         </h1>
@@ -127,7 +125,7 @@ const BestSleepTrackersRecoveryPageContent = (
           <h2 className="text-xl font-semibold mb-4">Quick Picks</h2>
           <ul className="space-y-2">
             <li>
-              <strong>Best Overall:</strong> Oura Ring Gen 3 - Most accurate sleep staging with zero
+              <strong>Best Overall:</strong> Oura Ring Gen 3 - Detailed sleep staging with zero
               screen distraction
             </li>
             <li>
@@ -143,15 +141,15 @@ const BestSleepTrackersRecoveryPageContent = (
               full sleep coach
             </li>
             <li>
-              <strong>Best Budget:</strong> Amazfit GTR 4 - 14 day battery with surprisingly
-              detailed sleep data
+              <strong>Best Budget:</strong> Amazfit GTR 4 - 14 day battery with sleep staging and
+              HRV
             </li>
           </ul>
         </div>
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#oura-ring-gen-3" className="text-accent hover:underline">
                 Best Overall: Oura Ring Gen 3
@@ -191,10 +189,8 @@ const BestSleepTrackersRecoveryPageContent = (
         </div>
 
         <p>
-          I have been obsessed with sleep data for about three years now. It started when I noticed
-          that my gym performance tanked on days after I felt like I slept fine but my tracker said
-          otherwise. The numbers told a different story than my feelings did. That gap between
-          perceived and actual sleep quality is exactly why these devices exist.
+          Waking up feeling fine does not always mean you slept well. That gap between perceived and
+          actual sleep quality is exactly why these devices exist.
         </p>
 
         <p className="mt-4">
@@ -206,9 +202,8 @@ const BestSleepTrackersRecoveryPageContent = (
           <Link href="/resting-heart-rate" className="text-accent hover:underline">
             resting heart rate
           </Link>{' '}
-          as a proxy for recovery, a dedicated sleep tracker gives you the full picture. I tested
-          all five of these devices over the past six months, wearing two at a time to compare
-          readings. Here is what I found, and where each one falls short.
+          as a proxy for recovery, a dedicated sleep tracker gives you the full picture. This guide
+          compares five of them, including where each one falls short.
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -232,7 +227,7 @@ const BestSleepTrackersRecoveryPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-fitness-trackers-calorie-tracking"
@@ -276,7 +271,7 @@ const BestSleepTrackersRecoveryPageContent = (
         <p className="mt-4">
           REM sleep is where cognitive recovery and memory consolidation happen. Dreams occur here.
           REM dominates the second half of the night, so cutting your sleep short by an hour
-          disproportionately robs you of REM. This is why I think our{' '}
+          disproportionately robs you of REM. This is why our{' '}
           <Link href="/sleep" className="text-accent hover:underline">
             Sleep Calculator
           </Link>{' '}
@@ -298,8 +293,7 @@ const BestSleepTrackersRecoveryPageContent = (
           Every tracker on this list measures HRV during sleep, but they report it differently. Oura
           gives you the raw millisecond value. Whoop turns it into a recovery percentage. Garmin
           folds it into Body Battery. The raw number matters less than the trend over time. If your
-          HRV drops 15 to 20% below your seven-day average, that is a signal to take it easy. I have
-          found this more reliable than how I feel when the alarm goes off.
+          HRV drops 15 to 20% below your seven-day average, that is a signal to take it easy.{' '}
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -321,48 +315,39 @@ const BestSleepTrackersRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Oura Ring Gen 3</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
 
           <p className="mb-4">
-            The Oura Ring is the sleep tracker I reach for most. There is something about wearing a
-            ring instead of a watch that makes sleep tracking feel natural. You forget it is there.
-            No screen lighting up at 2am, no bulk on your wrist, no charging every other day. Just a
-            ring that quietly collects data all night.
+            The Oura Ring is the one to get if sleep is your main concern. A ring is easier to
+            forget about at night than a watch. No screen lighting up at 2am, no bulk on your wrist,
+            no charging every other day. Just a ring that quietly collects data all night.
           </p>
 
           <p className="mb-4">
-            In my side-by-side testing, the Oura Ring was the most consistent at detecting sleep
-            onset and wake times. It picked up on brief awakenings that my Fitbit missed. Its
-            temperature tracking is genuinely useful too. I noticed my skin temperature would rise
-            0.5 to 1 degree the night before I came down with a cold, two days before I felt any
-            symptoms. That early warning alone has been worth it.
+            Its temperature tracking is useful too. A rise in skin temperature overnight can be an
+            early sign that you are getting sick, before you feel any symptoms.
           </p>
 
           <p className="mb-4">
             The Oura app presents three scores each morning: Sleep, Readiness, and Activity. The
-            Readiness score is the one I pay attention to most. It factors in HRV, resting heart
-            rate, body temperature, and sleep quality into a single number. When my Readiness drops
-            below 70, I know to scale back my training. Simple and actionable.
+            Readiness score is the one to watch. It factors in HRV, resting heart rate, body
+            temperature, and sleep quality into a single number. When your Readiness drops, scale
+            back your training. Simple and actionable.
           </p>
 
           <p className="mb-4">
             The downside is the subscription. You pay for the hardware up front, but the full
             feature set requires a monthly membership. Without it, you lose detailed sleep staging,
-            long-term trends, and some readiness insights. I think that is frustrating for a device
-            at this price.
+            long-term trends, and some readiness insights. That is frustrating for a device at this
+            price.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Sleep stages (light, deep, REM) with timing data</li>
             <li>Skin temperature trending</li>
             <li>HRV measured throughout the night</li>
@@ -386,9 +371,8 @@ const BestSleepTrackersRecoveryPageContent = (
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Best sleep detection accuracy in testing, no screen to disturb
-              sleep, excellent battery life, temperature trending catches illness early, comfortable
-              to sleep in
+              <strong>Pros:</strong> Detailed sleep data, no screen to disturb sleep, excellent
+              battery life, temperature trending, comfortable to sleep in
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Requires a monthly subscription for full features, no display
@@ -415,13 +399,8 @@ const BestSleepTrackersRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Athletes
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Athletes</span>
               <h3 className="text-xl font-semibold">Whoop 4.0 Band</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Subscription</span>
           </div>
@@ -429,37 +408,32 @@ const BestSleepTrackersRecoveryPageContent = (
           <p className="mb-4">
             Whoop takes a fundamentally different approach. There is no screen. There is no one-time
             purchase price. You pay a subscription and get the hardware included. That business
-            model bothers some people, and I understand why. But if you are a serious athlete who
-            trains five or six days a week, the data Whoop provides is genuinely useful for managing
-            training load and recovery.
+            model bothers some people. But if you are a serious athlete who trains five or six days
+            a week, the data Whoop provides is genuinely useful for managing training load and
+            recovery.
           </p>
 
           <p className="mb-4">
-            The Recovery score each morning is the feature that keeps me coming back. It combines
-            HRV, resting heart rate, respiratory rate, and sleep performance into a single
-            percentage. Green means you are recovered and ready to push hard. Yellow means moderate.
-            Red means rest. I have been using this for a full training cycle and my injury rate has
-            dropped compared to when I trained by feel alone.
+            The Recovery score each morning is the main draw. It combines HRV, resting heart rate,
+            respiratory rate, and sleep performance into a single percentage. Green means you are
+            recovered and ready to push hard. Yellow means moderate. Red means rest.{' '}
           </p>
 
           <p className="mb-4">
             The Journal feature is underrated. You log behaviors like caffeine intake, alcohol, late
             meals, supplements, and screen time before bed. After a few weeks, Whoop shows you which
-            behaviors correlate with better or worse recovery for your body specifically. I
-            discovered that eating within two hours of bed dropped my HRV by about 12% on average.
-            That was worth knowing.
+            behaviors correlate with better or worse recovery for your body specifically. You might
+            learn that late meals lower your HRV, for example.
           </p>
 
           <p className="mb-4">
-            Sleep tracking accuracy was good but not quite at the Oura level in my testing. Whoop
-            occasionally over-counted deep sleep by 10 to 15 minutes and was slightly less accurate
-            at detecting brief awakenings. The strain tracking during the day, though, is where
-            Whoop really shines. It connects your daytime effort to your nighttime recovery in a way
-            that none of the other devices here do as well.
+            The strain tracking during the day is where Whoop really shines. It connects your
+            daytime effort to your nighttime recovery in a way that none of the other devices here
+            do as well.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Daily Recovery score (0-100%)</li>
             <li>Strain tracking throughout the day</li>
             <li>Sleep staging with sleep performance score</li>
@@ -489,8 +463,7 @@ const BestSleepTrackersRecoveryPageContent = (
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Subscription only model with no option to buy outright, no
-              screen means you need your phone, sleep stage accuracy slightly behind Oura, the
-              annual cost adds up fast
+              screen means you need your phone, the annual cost adds up fast
             </p>
           </div>
           <div className="mt-4">
@@ -512,13 +485,8 @@ const BestSleepTrackersRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Smartwatch
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Smartwatch</span>
               <h3 className="text-xl font-semibold">Fitbit Sense 2</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -542,19 +510,17 @@ const BestSleepTrackersRecoveryPageContent = (
             The EDA sensor is what separates the Sense 2 from cheaper Fitbits. It measures
             electrodermal activity, basically tiny changes in your skin’s electrical conductivity
             that correlate with stress responses. It runs passively throughout the day and flags
-            when your body is showing signs of stress. I found it moderately useful. It correctly
-            identified high-stress days, but it also triggered sometimes during nothing stressful at
-            all. Interesting data, but I would not base decisions on it.
+            when your body is showing signs of stress. Treat it as interesting data, not something
+            to base decisions on.
           </p>
 
           <p className="mb-4">
-            Battery life is about 6 days in my experience, which is enough that you do not have to
-            think about charging constantly. Sleep stage accuracy was on par with Whoop and slightly
-            behind Oura in my testing.
+            Battery life is about 6 days, which is enough that you do not have to think about
+            charging constantly.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Sleep Profile with Sleep Animal classification</li>
             <li>Sleep Score with detailed stage breakdown</li>
             <li>EDA sensor for stress management</li>
@@ -584,8 +550,7 @@ const BestSleepTrackersRecoveryPageContent = (
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Bulkier to sleep in than Oura or Whoop, some features locked
-              behind Fitbit Premium subscription, EDA readings can be inconsistent, sleep staging
-              slightly less accurate than Oura
+              behind Fitbit Premium subscription, EDA readings can be inconsistent
             </p>
           </div>
           <div className="mt-4">
@@ -607,13 +572,8 @@ const BestSleepTrackersRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best All-Around
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best All-Around</span>
               <h3 className="text-xl font-semibold">Garmin Venu 3</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -627,19 +587,17 @@ const BestSleepTrackersRecoveryPageContent = (
           </p>
 
           <p className="mb-4">
-            The Body Battery feature is Garmin’s version of a recovery score, and after using it for
-            several months, I think it is one of the best implementations. It starts at 100 when you
-            are fully charged and drains throughout the day based on activity, stress, and heart
-            rate. Sleep recharges it. It is intuitive in a way that raw HRV numbers are not. When my
-            Body Battery is below 25 at bedtime, I know I pushed too hard that day.
+            The Body Battery feature is Garmin’s version of a recovery score, and it is one of the
+            best implementations. It starts at 100 when you are fully charged and drains throughout
+            the day based on activity, stress, and heart rate. Sleep recharges it. It is intuitive
+            in a way that raw HRV numbers are not. A very low number at bedtime means you pushed
+            hard that day.
           </p>
 
           <p className="mb-4">
             The Sleep Coach gives you a recommended bedtime window and sleep duration based on your
-            recent activity and recovery needs. I found it surprisingly accurate. On days after hard
-            workouts, it recommended an earlier bedtime and longer sleep, which matched how I felt.
-            The sleep staging data was competitive with Fitbit in my testing, though not quite as
-            detailed as Oura.
+            recent activity and recovery needs. After a hard workout, for example, it can recommend
+            an earlier bedtime and longer sleep.
           </p>
 
           <p className="mb-4">
@@ -650,7 +608,7 @@ const BestSleepTrackersRecoveryPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Body Battery energy monitoring</li>
             <li>Nap detection and tracking</li>
             <li>Sleep Coach with personalized recommendations</li>
@@ -676,12 +634,11 @@ const BestSleepTrackersRecoveryPageContent = (
             <p className="text-sm">
               <strong>Pros:</strong> No subscription needed for any feature, Body Battery is
               intuitive and actionable, nap detection is unique, excellent battery life, full
-              smartwatch functionality, Sleep Coach is accurate
+              smartwatch functionality, Sleep Coach included
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Most expensive option, Garmin Connect app has a steep learning
-              curve, bulkier than dedicated sleep trackers, sleep stage accuracy is good but not
-              best in class
+              curve, bulkier than dedicated sleep trackers
             </p>
           </div>
           <div className="mt-4">
@@ -703,51 +660,40 @@ const BestSleepTrackersRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Budget Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Budget Pick</span>
               <h3 className="text-xl font-semibold">Amazfit GTR 4</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
 
           <p className="mb-4">
-            I expected the Amazfit GTR 4 to be a significant step down from the premium options. It
-            was not. For a budget price, you get sleep staging, HRV monitoring, SpO2 tracking, and a
-            sleep quality score that is roughly in the right ballpark. Is it as accurate as the Oura
-            Ring? No. But it is in the same neighborhood, and that is impressive for a watch that
-            costs half as much as most competitors.
+            For a budget price, you get sleep staging, HRV monitoring, SpO2 tracking, and a sleep
+            quality score. That is impressive for a watch that costs half as much as most
+            competitors.
           </p>
 
           <p className="mb-4">
             The 14-day battery life is the real standout. Every other device on this list needs
-            charging at least weekly, and some need it every five days. With the GTR 4, I charged it
-            on the first and fifteenth of the month and that was it. For sleep tracking, this
-            matters more than you might think. A dead tracker is a useless tracker, and the
-            convenience of rarely charging means you actually wear it every night.
+            charging at least weekly, and some need it every five days. With the GTR 4, you charge
+            it about twice a month. For sleep tracking, this matters more than you might think. A
+            dead tracker is a useless tracker, and the convenience of rarely charging means you
+            actually wear it every night.
           </p>
 
           <p className="mb-4">
             The Zepp app is functional but not pretty. It shows your sleep stages, gives you a
             quality score, and tracks trends over time. It lacks the polish of Oura or Fitbit. The
             insights are more generic. But the data is there if you know what to look for. The
-            AMOLED display is bright and responsive. It feels like a much more expensive watch on
-            the wrist.
+            AMOLED display is bright and responsive.{' '}
           </p>
 
           <p className="mb-4">
-            Where it falls short is in the nuance of sleep detection. The GTR 4 was the least
-            accurate of the five at detecting brief awakenings. It would sometimes count restless
-            periods as light sleep, inflating my total sleep time by 15 to 30 minutes. Over a week
-            the trend was still directionally correct, but night-to-night accuracy was the weakest
-            here.
+            Where it falls short is in the nuance of sleep detection. Treat the nightly sleep stages
+            as approximate, and pay attention to the trend over a week.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Sleep quality score with stage breakdown</li>
             <li>14-day battery life</li>
             <li>Zepp OS with smart notifications</li>
@@ -776,9 +722,8 @@ const BestSleepTrackersRecoveryPageContent = (
               Android
             </p>
             <p className="text-sm mt-2">
-              <strong>Cons:</strong> Least accurate at detecting brief awakenings, Zepp app lacks
-              polish, sleep insights are more generic than competitors, sleep staging is approximate
-              rather than precise
+              <strong>Cons:</strong> Zepp app lacks polish, sleep insights are more generic than
+              competitors, sleep staging is approximate rather than precise
             </p>
           </div>
           <div className="mt-4">
@@ -816,7 +761,7 @@ const BestSleepTrackersRecoveryPageContent = (
                 <td className="border p-3 text-center">7 days</td>
                 <td className="border p-3 text-center">Ring</td>
                 <td className="border p-3 text-center">Yes</td>
-                <td className="border p-3 text-center">Sleep accuracy</td>
+                <td className="border p-3 text-center">Sleep data</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Whoop 4.0</td>
@@ -856,17 +801,14 @@ const BestSleepTrackersRecoveryPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final Recommendations</h2>
 
-        <p>
-          After wearing all five of these trackers through dozens of nights each, here is how I
-          would break down the decision.
-        </p>
+        <p>Here is how the decision breaks down.</p>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>For the best sleep data possible:</strong> The <strong>Oura Ring Gen 3</strong>{' '}
-            is the most accurate sleep tracker I have tested. If sleep is your primary concern and
-            you do not need a screen or daytime fitness features, get the ring. Just budget for the
-            subscription.
+            gives you the most detailed sleep data on this list without the bulk of a watch. If
+            sleep is your primary concern and you do not need a screen or daytime fitness features,
+            get the ring. Just budget for the subscription.
           </li>
           <li>
             <strong>For serious athletes:</strong> The <strong>Whoop 4.0</strong> connects your
@@ -907,7 +849,7 @@ const BestSleepTrackersRecoveryPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/sleep" className="text-accent hover:underline">
                 Sleep Calculator

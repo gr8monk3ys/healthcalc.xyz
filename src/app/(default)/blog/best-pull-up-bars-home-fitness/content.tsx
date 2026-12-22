@@ -98,9 +98,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Pull-Up Bars for Home Fitness in 2026
         </h1>
@@ -137,7 +135,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#iron-gym" className="text-accent hover:underline">
                 Iron Gym Total Upper Body Workout Bar
@@ -168,10 +166,8 @@ const BestPullUpBarsHomeFitnessPageContent = (
 
         {/* Intro */}
         <p>
-          I could not do a single pull-up when I started training at home. Not one. I would hang
-          from my doorway bar, try to pull myself up, and nothing happened. That was three years
-          ago. Now I can knock out sets of 12 with a 25-pound plate hanging from a belt. The pull-up
-          bar I bought on a tight budget made that possible. If you have been running your numbers
+          Not being able to do a single pull-up is a completely normal place to start, and an
+          inexpensive bar at home is enough to change it. If you have been running your numbers
           through our{' '}
           <Link href="/body-fat" className="text-accent hover:underline">
             Body Fat Calculator
@@ -182,9 +178,8 @@ const BestPullUpBarsHomeFitnessPageContent = (
 
         <p>
           The problem is that Amazon has about a thousand pull-up bars and most of them look
-          identical. Some are great. Some will fall off your doorframe. I have owned three different
-          types over the past few years and tested several at friends’ houses, so here is what I
-          actually recommend.
+          identical. Some are great. Some will fall off your doorframe. This guide compares five of
+          them, from a no-screw doorway bar to a full power tower.
         </p>
 
         {/* Toolkit */}
@@ -212,7 +207,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
         {/* More Guides */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-home-gym-equipment-beginners"
@@ -248,7 +243,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
             Pull-ups are the single best upper body exercise you can do with zero equipment beyond a
             bar. That is not an exaggeration. Here is why they deserve a spot in every program.
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Compound movement:</strong> Pull-ups hit your lats, rhomboids, traps, rear
               delts, biceps, forearms, and core all at once. No isolation machine comes close.
@@ -294,31 +289,24 @@ const BestPullUpBarsHomeFitnessPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Iron Gym Total Upper Body Workout Bar</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
           <p className="mb-4">
-            This is the pull-up bar that started it all for me. I mounted it in my bedroom doorway
-            in about 30 seconds and did my first embarrassing attempt at a pull-up that same
-            evening. No drilling, no screws, no damage to the frame. It hooks over the door molding
-            and uses your body weight to lock itself in place. Three years later, the same bar is
-            still there and I have zero complaints.
+            This is the simplest way to start doing pull-ups at home. No drilling, no screws, no
+            damage to the frame. It hooks over the door molding and uses your body weight to lock
+            itself in place.{' '}
           </p>
           <p className="mb-4">
             The Iron Gym gives you three grip positions: wide for standard pull-ups, narrow for
             chin-ups, and neutral (palms facing each other) for a shoulder-friendly variation. You
-            can also flip it on the ground and use it for push-ups and dips, though I honestly never
-            do that. The pull-up function alone is worth the price.
+            can also flip it on the ground and use it for push-ups and dips, though those are
+            extras. The pull-up function alone is worth the price.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>No screws or drilling required, installs in seconds</li>
             <li>Three grip positions: wide, narrow, neutral</li>
             <li>Heavy-duty steel construction, 300 lb weight capacity</li>
@@ -329,8 +317,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
           <h4 className="font-semibold mt-4 mb-2">Who it is best for:</h4>
           <p>
             Beginners who want zero installation hassle. Renters who cannot drill into walls. Anyone
-            who wants to start doing pull-ups today without overthinking it. This is the bar I
-            recommend to friends who ask me what to buy. It just works.
+            who wants to start doing pull-ups today without overthinking it.{' '}
           </p>
           <h4 className="font-semibold mt-4 mb-2">Calculator relevance:</h4>
           <p>
@@ -373,13 +360,8 @@ const BestPullUpBarsHomeFitnessPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">Garren Fitness Maximiza Pull Up Bar</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -387,18 +369,15 @@ const BestPullUpBarsHomeFitnessPageContent = (
             The Garren Fitness Maximiza takes a different approach than the Iron Gym. Instead of
             hooking over the doorframe, it uses screw-in mounts that you attach to both sides of the
             door. The bar then sits on those mounts and locks into place. Yes, you need a
-            screwdriver. Yes, you are putting small holes in your trim. But the trade-off is that
-            this thing feels absolutely locked in. Zero wobble. Zero sliding. It gave me confidence
-            to do explosive pull-ups and kipping reps that I would not attempt on a pressure-mount
-            bar.
+            screwdriver. Yes, you are putting small holes in your trim. But the trade-off is a bar
+            that stays put better than anything held in place by pressure alone.
           </p>
           <p className="mb-4">
             It comes with three sets of door mounts, which means you can set it up in three
-            different doorways around your house and just carry the bar between them. I have one set
-            in my bedroom door and one in the garage doorway. It takes two seconds to move the bar.
+            different doorways around your house and just carry the bar between them.{' '}
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Screw-in mount system with three sets of mounts included</li>
             <li>Adjustable width fits doorframes 27 to 39 inches</li>
             <li>Heavy-duty steel with padded grips</li>
@@ -453,30 +432,23 @@ const BestPullUpBarsHomeFitnessPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">ALLY PEAKS Pull Up Bar</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
           <p className="mb-4">
             For a little more than the Iron Gym, the ALLY PEAKS bar gives you a much beefier build.
             The steel is 1.7mm thick instead of the usual 1.2mm on budget bars, and the weight
-            capacity jumps to 440 lbs. That is not just marketing. You can feel the difference when
-            you grab it. No flex, no creaking. It holds a US patent on the locking mechanism, which
-            uses an inner and outer bar system that tightens as you add weight. I tried this one at
-            a buddy’s apartment and was impressed by how solid it felt compared to my Iron Gym.
+            capacity jumps to 440 lbs. It holds a US patent on the locking mechanism, which uses an
+            inner and outer bar system that tightens as you add weight.{' '}
           </p>
           <p className="mb-4">
             It also has wider grip options than most doorway bars at this price. The angled ends let
             you do a decent wide-grip pull-up without your hands running into the door trim.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>1.7mm thickened steel construction</li>
             <li>440 lb weight capacity</li>
             <li>US patented locking mechanism</li>
@@ -506,8 +478,8 @@ const BestPullUpBarsHomeFitnessPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Thickened steel feels premium, 440 lb capacity, patented lock
-              is very secure, good grip variety for the price
+              <strong>Pros:</strong> Thickened steel, 440 lb capacity, patented lock is very secure,
+              good grip variety for the price
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Slightly bulkier than the Iron Gym, foam grips are a bit firm
@@ -533,13 +505,8 @@ const BestPullUpBarsHomeFitnessPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Mounted
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Mounted</span>
               <h3 className="text-xl font-semibold">Yes4All Wall Mounted Pull Up Bar</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -547,8 +514,8 @@ const BestPullUpBarsHomeFitnessPageContent = (
             Doorway bars are convenient, but they come with limitations. You cannot do a full swing,
             the height is fixed, and you always worry about the trim. A wall-mounted bar solves all
             of those problems. The Yes4All mounts directly into wall studs with heavy lag bolts and
-            holds up to 500 lbs. Once it is up, it is not going anywhere. I installed one in my
-            garage after I outgrew the doorway bar phase and the difference is night and day.
+            holds up to 500 lbs. Once it is up, it is not going anywhere. It is the natural next
+            step once you outgrow a doorway bar.
           </p>
           <p className="mb-4">
             You get to pick your mounting height, which matters more than you think. Mounting it
@@ -557,7 +524,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
             your hands without chalk.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Wall or ceiling mount with included hardware</li>
             <li>500 lb weight capacity</li>
             <li>Heavy-gauge steel construction with powder coat finish</li>
@@ -615,13 +582,8 @@ const BestPullUpBarsHomeFitnessPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Premium
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Premium</span>
               <h3 className="text-xl font-semibold">Sportsroyals Power Tower Dip Station</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -633,15 +595,12 @@ const BestPullUpBarsHomeFitnessPageContent = (
             for years.
           </p>
           <p className="mb-4">
-            I trained on a friend’s Sportsroyals tower for a month when I was between apartments.
-            The pull-up bar itself is wide and comfortable. The dip handles are at a good angle for
-            chest dips. And the vertical knee raise station with arm pads is genuinely useful for
-            core work. The whole thing is stable enough that I never felt like it would tip, even
-            during aggressive dip sets. It did wobble slightly during kipping pull-ups, but for
-            strict reps it was totally fine.
+            The dip handles and the vertical knee raise station with arm pads are what set it apart
+            from a plain bar, and both are useful for chest and core work. Stick to strict reps,
+            since a freestanding tower can wobble during kipping pull-ups.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Multi-function: pull-ups, dips, knee raises, push-ups</li>
             <li>450 lb weight capacity</li>
             <li>Adjustable height with multiple settings</li>
@@ -676,8 +635,8 @@ const BestPullUpBarsHomeFitnessPageContent = (
               capacity, no drilling or wall mounting, adjustable height
             </p>
             <p className="text-sm mt-2">
-              <strong>Cons:</strong> Takes up floor space, heavier to move (about 45 lbs), 45-minute
-              assembly, slight wobble during dynamic movements
+              <strong>Cons:</strong> Takes up floor space, heavier to move (about 45 lbs), assembly
+              required, not suited to kipping
             </p>
           </div>
           <div className="mt-4">
@@ -700,7 +659,6 @@ const BestPullUpBarsHomeFitnessPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Type</th>
                 <th className="border p-3 text-center">Weight Capacity</th>
                 <th className="border p-3 text-center">Best For</th>
@@ -710,7 +668,6 @@ const BestPullUpBarsHomeFitnessPageContent = (
               <tr>
                 <td className="border p-3">Iron Gym Total Upper Body</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Doorway</td>
                 <td className="border p-3 text-center">300 lbs</td>
                 <td className="border p-3 text-center">Beginners</td>
@@ -718,7 +675,6 @@ const BestPullUpBarsHomeFitnessPageContent = (
               <tr className="bg-gray-50">
                 <td className="border p-3">Garren Fitness Maximiza</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Doorway (screw-in)</td>
                 <td className="border p-3 text-center">300 lbs</td>
                 <td className="border p-3 text-center">Stability</td>
@@ -726,7 +682,6 @@ const BestPullUpBarsHomeFitnessPageContent = (
               <tr>
                 <td className="border p-3">ALLY PEAKS Pull Up Bar</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Doorway</td>
                 <td className="border p-3 text-center">440 lbs</td>
                 <td className="border p-3 text-center">Heavy lifters</td>
@@ -734,7 +689,6 @@ const BestPullUpBarsHomeFitnessPageContent = (
               <tr className="bg-gray-50">
                 <td className="border p-3">Yes4All Wall Mounted</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Wall mount</td>
                 <td className="border p-3 text-center">500 lbs</td>
                 <td className="border p-3 text-center">Garage gyms</td>
@@ -742,7 +696,6 @@ const BestPullUpBarsHomeFitnessPageContent = (
               <tr>
                 <td className="border p-3">Sportsroyals Power Tower</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.6</td>
                 <td className="border p-3 text-center">Freestanding</td>
                 <td className="border p-3 text-center">450 lbs</td>
                 <td className="border p-3 text-center">Full station</td>
@@ -755,10 +708,10 @@ const BestPullUpBarsHomeFitnessPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">Pull-up progression tips</h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">
-            Can not do a pull-up yet? That is completely normal. Here is the progression I followed
-            from zero to 12 strict reps.
+            Can not do a pull-up yet? That is completely normal. Here is a progression to take you
+            from zero to your first strict reps and beyond.
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Dead hangs (weeks 1-2):</strong> Just hang from the bar for as long as you
               can. Start with 10-second holds and work up to 30 seconds. This builds grip strength
@@ -797,22 +750,21 @@ const BestPullUpBarsHomeFitnessPageContent = (
             </li>
           </ul>
           <p className="mt-4">
-            One thing that helped me more than anything: I reduced my body fat. Pulling up a lighter
-            body is easier. It sounds obvious, but running my numbers through the{' '}
+            Reducing your body fat helps too. Pulling up a lighter body is easier. It sounds
+            obvious, but running your numbers through the{' '}
             <Link href="/calorie-deficit" className="text-accent hover:underline">
               Calorie Deficit Calculator
             </Link>{' '}
-            and eating at a small deficit while training pull-ups accelerated my progress
-            significantly.
+            and eating at a small deficit while training pull-ups can speed up your progress.
           </p>
         </div>
 
         {/* Final Recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Just getting started:</strong> The <strong>Iron Gym</strong> is the answer. No
-            fuss, no tools, works immediately. I started here and have zero regrets.
+            fuss, no tools, works immediately.{' '}
           </li>
           <li>
             <strong>Want maximum stability in a doorway:</strong> The{' '}
@@ -837,10 +789,10 @@ const BestPullUpBarsHomeFitnessPageContent = (
         </ul>
 
         <p>
-          Honestly, any of these bars will work. The one that matters is the one you actually use. I
-          have seen people agonize over which pull-up bar to buy for weeks and then never do a
-          single pull-up. Pick one, mount it, and start hanging from it today. Your back and arms
-          will thank you in a month.
+          Honestly, any of these bars will work. The one that matters is the one you actually use.
+          It is easy to agonize over which pull-up bar to buy for weeks and then never do a single
+          pull-up. Pick one, mount it, and start hanging from it today. Your back and arms will
+          thank you in a month.
         </p>
 
         <p className="mt-4">

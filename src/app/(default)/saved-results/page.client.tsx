@@ -30,21 +30,17 @@ function SavedResultsPageContent(): React.JSX.Element {
     : isAuthenticated;
 
   return (
-    <div className="mx-auto max-w-4xl">
-      <h1 className="mb-2 text-3xl font-bold">{t('savedResults.page.title')}</h1>
-      <p className="mb-6 text-gray-600">{t('savedResults.page.subtitle')}</p>
+    <div className="mx-auto max-w-5xl">
+      <h1 className="text-4xl font-black md:text-6xl">{t('savedResults.page.title')}</h1>
+      <p className="mb-8 mt-3 max-w-2xl text-lg text-ink-2">{t('savedResults.page.subtitle')}</p>
 
       {/* Tab toggle */}
-      <div className="mb-6 flex gap-1 rounded-lg bg-[var(--glass-fill,rgba(255,255,255,0.08))] p-1">
+      <div className="mb-8 flex">
         <button
           type="button"
           onClick={() => setActiveTab('dashboard')}
           aria-pressed={activeTab === 'dashboard'}
-          className={`flex-1 rounded-md px-4 py-2 text-sm font-medium transition-colors ${
-            activeTab === 'dashboard'
-              ? 'bg-[var(--accent)] text-white shadow-sm'
-              : 'text-foreground opacity-60 hover:opacity-100'
-          }`}
+          className="facts-toggle flex-1 sm:flex-none sm:px-8"
         >
           Dashboard
         </button>
@@ -52,11 +48,7 @@ function SavedResultsPageContent(): React.JSX.Element {
           type="button"
           onClick={() => setActiveTab('all-results')}
           aria-pressed={activeTab === 'all-results'}
-          className={`flex-1 rounded-md px-4 py-2 text-sm font-medium transition-colors ${
-            activeTab === 'all-results'
-              ? 'bg-[var(--accent)] text-white shadow-sm'
-              : 'text-foreground opacity-60 hover:opacity-100'
-          }`}
+          className="facts-toggle flex-1 border-l-0 sm:flex-none sm:px-8"
         >
           All Results
         </button>
@@ -64,23 +56,13 @@ function SavedResultsPageContent(): React.JSX.Element {
 
       {/* Sync prompt banner */}
       {syncPromptPending && (
-        <div className="glass-panel mb-6 flex flex-col gap-3 rounded-xl p-4 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-sm text-foreground">
-            You have saved results from before signing in. Sync them to your account?
-          </p>
-          <div className="flex gap-2">
-            <button
-              type="button"
-              onClick={confirmSync}
-              className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-accent/30 transition hover:-translate-y-0.5"
-            >
+        <div className="mb-8 flex flex-col gap-3 border border-ink p-4 sm:flex-row sm:items-center sm:justify-between">
+          <p>You have saved results from before signing in. Sync them to your account?</p>
+          <div className="flex shrink-0 gap-2">
+            <button type="button" onClick={confirmSync} className="ui-btn-primary">
               Sync Now
             </button>
-            <button
-              type="button"
-              onClick={dismissSync}
-              className="elevated-pill rounded-lg px-4 py-2 text-sm font-semibold transition hover:-translate-y-0.5"
-            >
+            <button type="button" onClick={dismissSync} className="ui-btn-soft">
               Dismiss
             </button>
           </div>
@@ -89,17 +71,12 @@ function SavedResultsPageContent(): React.JSX.Element {
 
       {/* Sign-in prompt for Supabase-enabled but unauthenticated users */}
       {supabaseEnabled && !isAuthenticated && (
-        <div className="neumorph mb-6 rounded-lg p-6">
-          <h2 className="mb-2 text-xl font-semibold">Sign In to Sync Your Results</h2>
-          <p className="mb-4 text-gray-700 dark:text-gray-300">
-            Create an account to save your calculator results to the cloud. Access them from any
-            device, any time.
+        <div className="mb-10 border-t-4 border-ink pt-3">
+          <h2 className="facts-title">Sign In to Sync Your Results</h2>
+          <p className="mb-4 mt-2 max-w-2xl">
+            Create an account to keep your saved results and open them on any device.
           </p>
-          <button
-            type="button"
-            onClick={() => setAuthModalOpen(true)}
-            className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-accent/30 transition hover:-translate-y-0.5"
-          >
+          <button type="button" onClick={() => setAuthModalOpen(true)} className="ui-btn-primary">
             Sign In with Email
           </button>
           <AuthModal open={authModalOpen} onClose={() => setAuthModalOpen(false)} />
@@ -117,18 +94,16 @@ function SavedResultsPageContent(): React.JSX.Element {
           {showResults ? (
             <SavedResultsList />
           ) : !supabaseEnabled ? (
-            <div className="neumorph rounded-lg p-6">
-              <h2 className="mb-2 text-xl font-semibold">
-                {t('savedResults.page.signedOut.title')}
-              </h2>
-              <p className="mb-4 text-gray-700">{t('savedResults.page.signedOut.body')}</p>
-              <Link href={localizePath('/')} className="text-accent font-medium hover:underline">
-                {t('savedResults.page.signedOut.cta')} <span aria-hidden="true">&rarr;</span>
+            <div className="border-t-4 border-ink pt-3">
+              <h2 className="facts-title mb-2">{t('savedResults.page.signedOut.title')}</h2>
+              <p className="mb-4 max-w-2xl">{t('savedResults.page.signedOut.body')}</p>
+              <Link href={localizePath('/')} className="ui-btn-primary">
+                {t('savedResults.page.signedOut.cta')}
               </Link>
             </div>
           ) : (
-            <div className="neumorph rounded-lg p-6">
-              <p className="text-gray-600 dark:text-gray-400">
+            <div className="border-t-4 border-ink pt-3">
+              <p className="max-w-2xl">
                 No saved results yet. Use any calculator and save your results to see them here.
               </p>
             </div>

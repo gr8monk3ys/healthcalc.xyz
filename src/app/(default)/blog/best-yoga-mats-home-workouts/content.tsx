@@ -91,9 +91,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Yoga Mats for Home Workouts in 2026
         </h1>
@@ -129,7 +127,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#manduka-pro" className="text-accent hover:underline">
                 Manduka PRO Yoga Mat
@@ -159,11 +157,10 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         </div>
 
         <p>
-          I have practiced yoga on everything from a hotel towel to a $200 mat. The difference
-          between a bad mat and a good one is not subtle. A slippery surface makes you focus on not
-          falling instead of your breath. A thin mat makes your knees ache during lunges. A mat that
-          smells like a tire factory for two weeks is just unpleasant to roll out. So yeah, the mat
-          matters. If you have used our{' '}
+          The difference between a bad mat and a good one is not subtle. A slippery surface makes
+          you focus on not falling instead of your breath. A thin mat makes your knees ache during
+          lunges. A mat that smells like a tire factory for two weeks is just unpleasant to roll
+          out. So yeah, the mat matters. If you have used our{' '}
           <Link href="/body-fat-burn" className="text-accent hover:underline">
             Body Fat Burn Calculator
           </Link>{' '}
@@ -172,9 +169,8 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         </p>
 
         <p className="mt-4">
-          I tested five popular yoga mats across different price points, from budget to premium,
-          over several weeks of daily home practice. Hot yoga, vinyasa flow, slow stretching, core
-          work. Here is what I found.
+          This guide compares five popular yoga mats across different price points, from budget to
+          premium.
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -200,7 +196,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-resistance-bands-strength-training"
@@ -230,10 +226,10 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         <p>
           A yoga mat is the only piece of equipment you need for a home yoga practice. That is it.
           No bench, no rack, no cables. Just you and the mat. But because it is the only thing
-          between you and the floor, getting it wrong is noticeable immediately. I have slipped in
-          downward dog on a cheap PVC mat, bruised my knees through a 3mm travel mat, and peeled a
-          mat that started disintegrating after four months. All of these problems are avoidable if
-          you spend five minutes researching before buying.
+          between you and the floor, getting it wrong is noticeable immediately. A cheap PVC mat can
+          leave you slipping in downward dog, a 3mm travel mat can bruise your knees, and a badly
+          made mat can start to peel and disintegrate. All of these problems are avoidable if you
+          spend five minutes researching before buying.
         </p>
 
         <p className="mt-4">
@@ -247,7 +243,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in a yoga mat</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Thickness:</strong> Standard is 4-5mm. Thicker (6-10mm) mats are better for
               sensitive joints but can reduce stability in balance poses. Thinner (1-3mm) travel
@@ -285,33 +281,26 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Premium Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Premium Pick</span>
               <h3 className="text-xl font-semibold">Manduka PRO Yoga Mat</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
           <p className="mb-4">
-            The Manduka PRO is the mat I see in every serious yoga studio. There is a reason for
-            that. It is absurdly dense. At 6mm thick with a closed-cell construction, it provides
-            cushioning without feeling squishy or unstable. I have used mine for over a year and
-            there is no visible wear. No peeling, no compression marks, no flaking. The surface
-            actually improves with use, getting grippier as the factory finish wears off. That
-            break-in period is the biggest complaint people have, and it is legitimate. Fresh out of
-            the box, the PRO feels slippery. You need to scrub it with coarse salt or practice on it
-            for a couple of weeks before the grip really kicks in.
+            The Manduka PRO is absurdly dense. At 6mm thick with a closed-cell construction, it
+            provides cushioning without feeling squishy or unstable. The surface actually improves
+            with use, getting grippier as the factory finish wears off. That break-in period is the
+            biggest complaint people have, and it is legitimate. Fresh out of the box, the PRO feels
+            slippery. You need to scrub it with coarse salt or practice on it for a couple of weeks
+            before the grip really kicks in.
           </p>
           <p className="mb-4">
-            It weighs about 7.5 lbs, which is heavy. I would not want to carry this to class across
-            town. But for home use, the weight is actually a benefit because the mat stays put on
-            the floor. It does not slide around on hardwood or bunch up during transitions.
+            It weighs about 7.5 lbs, which is heavy. That is a lot to carry to class across town.
+            But for home use, the weight is actually a benefit because the mat stays put on the
+            floor. It does not slide around on hardwood or bunch up during transitions.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>6mm thick, ultra-dense cushioning</li>
             <li>Closed-cell surface that blocks sweat absorption</li>
             <li>71 inches long, fits taller practitioners</li>
@@ -366,32 +355,27 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Alignment
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Alignment</span>
               <h3 className="text-xl font-semibold">Liforme Original Yoga Mat</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
           <p className="mb-4">
             The Liforme is the most expensive mat on this list, and the one feature that justifies
             the price is the alignment system. There are lines etched into the mat surface that show
-            you exactly where to place your hands and feet. It sounds gimmicky. It is not. When I
-            first used it, I realized my warrior II stance had been about four inches too narrow for
-            months. The lines are subtle enough that they do not look distracting, but clear enough
-            that you can glance down and immediately correct your positioning.
+            you exactly where to place your hands and feet. It sounds gimmicky, but it gives you a
+            fixed reference for poses like warrior II, where it is easy to stand too narrow without
+            noticing. The lines are subtle enough that they do not look distracting, but clear
+            enough that you can glance down and immediately correct your positioning.
           </p>
           <p className="mb-4">
             The grip is outstanding from day one, no break-in needed. Liforme calls it “GripForMe”
             technology, which is just their name for a polyurethane top layer that gets grippier
-            when wet. Hot yoga, sweaty vinyasa, it handles all of it. The mat is 4.2mm thick, which
-            is thinner than the Manduka but still comfortable for kneeling poses.
+            when wet. That makes it a good match for hot yoga and sweaty vinyasa. The mat is 4.2mm
+            thick, which is thinner than the Manduka but still comfortable for kneeling poses.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Patented AlignForMe alignment marker system</li>
             <li>GripForMe surface that improves grip when damp</li>
             <li>4.2mm natural rubber base with polyurethane top</li>
@@ -421,13 +405,13 @@ const BestYogaMatsHomeWorkoutsPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Alignment lines are genuinely useful, best-in-class wet grip,
-              no break-in period, eco-friendly materials, wider and longer than standard
+              <strong>Pros:</strong> Built-in alignment lines, best-in-class wet grip, no break-in
+              period, eco-friendly materials, wider and longer than standard
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Most expensive mat here, surface can absorb stains over time,
-              natural rubber base has a noticeable smell for the first week, 4.2mm may not be thick
-              enough for very sensitive knees
+              natural rubber base smells when new, 4.2mm may not be thick enough for very sensitive
+              knees
             </p>
           </div>
           <div className="mt-4">
@@ -449,21 +433,16 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Budget Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Budget Pick</span>
               <h3 className="text-xl font-semibold">Gaiam Essentials Thick Yoga Mat</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
           <p className="mb-4">
-            The budget-priced Gaiam Essentials is the mat I recommend to anyone who says “I want to
-            try yoga but I am not sure I will stick with it.” It is 10mm thick, which is double the
-            standard thickness, and that extra padding is immediately noticeable. Kneeling poses
-            feel comfortable. Lying on your back does not press your spine into the floor. If joint
+            The budget-priced Gaiam Essentials is the mat for anyone who says “I want to try yoga
+            but I am not sure I will stick with it.” It is 10mm thick, which is double the standard
+            thickness, and that extra padding is immediately noticeable. Kneeling poses feel
+            comfortable. Lying on your back does not press your spine into the floor. If joint
             comfort is your priority and you are mostly doing gentle or restorative yoga, this
             thickness is a real advantage.
           </p>
@@ -475,7 +454,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
             your house.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>10mm (2/5 inch) extra-thick padding</li>
             <li>72 inches long by 24 inches wide</li>
             <li>Includes easy-cinch carrying strap</li>
@@ -532,13 +511,8 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Eco-Friendly Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Eco-Friendly Pick</span>
               <h3 className="text-xl font-semibold">Jade Harmony Yoga Mat</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -546,20 +520,18 @@ const BestYogaMatsHomeWorkoutsPageContent = (
             Jade is a company that plants a tree for every mat sold. That is a real commitment, not
             a marketing gimmick, and they have planted over 2.5 million trees. But the mat itself
             needs to stand on its own merits, and it does. The Harmony is made from natural rubber
-            tapped from rubber trees, with no PVC, no EVA, and no synthetic rubber. It has some of
-            the best dry grip I have tested. Your hands stick to it in a way that feels almost
-            tacky, which is great for holding poses.
+            tapped from rubber trees, with no PVC, no EVA, and no synthetic rubber. Dry grip is its
+            strong point. The surface feels almost tacky, which is great for holding poses.
           </p>
           <p className="mb-4">
-            Natural rubber does have a distinct smell when new. It faded for me after about a week
-            of airing out, but some people are more sensitive to it. The mat is also open-cell,
-            meaning it absorbs moisture rather than repelling it. This works in its favor for
-            moderate sweating because the surface stays grippy. But for heavy hot yoga sessions, it
-            can get saturated and take a while to dry. At 3/16 inches (about 4.7mm), the thickness
-            is right in the standard range.
+            Natural rubber does have a distinct smell when new. Airing it out helps, but some people
+            are more sensitive to it. The mat is also open-cell, meaning it absorbs moisture rather
+            than repelling it. This works in its favor for moderate sweating because the surface
+            stays grippy. But for heavy hot yoga sessions, it can get saturated and take a while to
+            dry. At 3/16 inches (about 4.7mm), the thickness is right in the standard range.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>100% natural rubber, no PVC or synthetic materials</li>
             <li>3/16 inch (4.7mm) standard thickness</li>
             <li>Open-cell construction for strong grip</li>
@@ -569,10 +541,10 @@ const BestYogaMatsHomeWorkoutsPageContent = (
           </ul>
           <h4 className="font-semibold mt-4 mb-2">Who it is best for:</h4>
           <p>
-            Environmentally conscious practitioners who want a high-performing natural mat. The grip
-            is among the best of any mat I have used, making it excellent for vinyasa and power yoga
-            where your hands need to stay planted. Not the best choice if you have a latex allergy,
-            since it is natural rubber.
+            Environmentally conscious practitioners who want a high-performing natural mat. The
+            strong dry grip makes it excellent for vinyasa and power yoga where your hands need to
+            stay planted. Not the best choice if you have a latex allergy, since it is natural
+            rubber.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Calculator relevance:</h4>
           <p>
@@ -617,13 +589,8 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Amazon Best Seller
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Amazon Best Seller</span>
               <h3 className="text-xl font-semibold">BalanceFrom GoYoga All-Purpose Yoga Mat</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -634,15 +601,14 @@ const BestYogaMatsHomeWorkoutsPageContent = (
             cushioning is adequate for most floor exercises, and it comes in a huge range of colors.
           </p>
           <p className="mb-4">
-            I want to be honest about what you get at this price though. The foam material
-            compresses over time. After a few months of regular use, you will notice thin spots
-            where your feet land in downward dog. The surface gets slippery when wet, so it is not a
-            mat for hot yoga or particularly sweaty sessions. And the edges can start curling if you
-            do not store it flat. None of these are deal-breakers at this price, but they are worth
-            knowing.
+            Be clear about what you get at this price, though. The foam material compresses over
+            time. With regular use, expect thin spots where your feet land in downward dog. The
+            surface gets slippery when wet, so it is not a mat for hot yoga or particularly sweaty
+            sessions. And the edges can start curling if you do not store it flat. None of these are
+            deal-breakers at this price, but they are worth knowing.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>1/4 inch (6mm) thickness, good balance of comfort and stability</li>
             <li>71 inches long by 24 inches wide</li>
             <li>Double-sided non-slip surfaces</li>
@@ -702,7 +668,6 @@ const BestYogaMatsHomeWorkoutsPageContent = (
                 <th className="border p-3 text-center">Price tier</th>
                 <th className="border p-3 text-center">Thickness</th>
                 <th className="border p-3 text-center">Material</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Best for</th>
               </tr>
             </thead>
@@ -712,7 +677,6 @@ const BestYogaMatsHomeWorkoutsPageContent = (
                 <td className="border p-3 text-center">Premium</td>
                 <td className="border p-3 text-center">6mm</td>
                 <td className="border p-3 text-center">PVC (closed-cell)</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Durability</td>
               </tr>
               <tr className="bg-gray-50">
@@ -720,7 +684,6 @@ const BestYogaMatsHomeWorkoutsPageContent = (
                 <td className="border p-3 text-center">Premium</td>
                 <td className="border p-3 text-center">4.2mm</td>
                 <td className="border p-3 text-center">PU + Natural Rubber</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.6</td>
                 <td className="border p-3 text-center">Alignment</td>
               </tr>
               <tr>
@@ -728,7 +691,6 @@ const BestYogaMatsHomeWorkoutsPageContent = (
                 <td className="border p-3 text-center">Budget</td>
                 <td className="border p-3 text-center">10mm</td>
                 <td className="border p-3 text-center">NBR Foam</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Joint comfort</td>
               </tr>
               <tr className="bg-gray-50">
@@ -736,7 +698,6 @@ const BestYogaMatsHomeWorkoutsPageContent = (
                 <td className="border p-3 text-center">Mid-range</td>
                 <td className="border p-3 text-center">4.7mm</td>
                 <td className="border p-3 text-center">Natural Rubber</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Eco-friendly</td>
               </tr>
               <tr>
@@ -744,7 +705,6 @@ const BestYogaMatsHomeWorkoutsPageContent = (
                 <td className="border p-3 text-center">Budget</td>
                 <td className="border p-3 text-center">6mm</td>
                 <td className="border p-3 text-center">NBR Foam</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Budget</td>
               </tr>
             </tbody>
@@ -755,7 +715,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
           Tips for getting the most out of your yoga mat
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Break in new mats:</strong> PVC mats like the Manduka PRO need a break-in
               period. Sprinkle coarse sea salt on the surface, let it sit overnight, then wipe it
@@ -789,12 +749,11 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
-            <strong>If budget is not a concern:</strong> The <strong>Manduka PRO</strong> is the mat
-            I keep coming back to. The lifetime warranty means you buy it once. The dense cushioning
-            and closed-cell surface work for every yoga style except maybe hot yoga, where the
-            Liforme wins.
+            <strong>If budget is not a concern:</strong> The <strong>Manduka PRO</strong> is the
+            pick. The lifetime warranty means you buy it once. The dense cushioning and closed-cell
+            surface work for every yoga style except maybe hot yoga, where the Liforme wins.
           </li>
           <li>
             <strong>If you want the best grip:</strong> The <strong>Liforme Original</strong> has no

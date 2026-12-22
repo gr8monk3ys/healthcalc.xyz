@@ -41,9 +41,7 @@ export const metadata: Metadata = {
 const IdealBodyWeightFormulasPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Health &amp; Science
-      </span>
+      <span className="text-sm font-bold">Health &amp; Science</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         Ideal Body Weight Formulas Explained: Devine, Hamwi, Robinson, and Miller
       </h1>
@@ -164,7 +162,7 @@ const IdealBodyWeightFormulasPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">Man, 180 cm (about 5 ft 10.9 in)</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>Devine</strong>: 50 + 2.3 &times; 10.87 = <strong>75.0 kg</strong>
           </li>
@@ -185,7 +183,7 @@ const IdealBodyWeightFormulasPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">Woman, 165 cm (about 5 ft 5 in)</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>Devine</strong>: 45.5 + 2.3 &times; 4.96 = <strong>56.9 kg</strong>
           </li>
@@ -243,7 +241,7 @@ const IdealBodyWeightFormulasPageContent = (
       <h2 className="text-2xl font-bold mt-8 mb-4">What IBW Leaves Out</h2>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Muscle mass</strong>: Two people of the same height and sex get the same IBW
             whether they carry a lot of muscle or very little. A muscular person can sit well above
@@ -292,7 +290,7 @@ const IdealBodyWeightFormulasPageContent = (
 
       <h2 className="text-2xl font-bold mt-8 mb-4">How to Use Your Result</h2>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>Read the range across all four formulas, not the single highest or lowest number</li>
         <li>Pair it with a body composition measure such as body fat or lean body mass</li>
         <li>Check a waist-based measure for a view of fat distribution</li>
@@ -313,7 +311,7 @@ const IdealBodyWeightFormulasPageContent = (
 
       <div className="neumorph p-6 rounded-lg mt-8">
         <h3 className="text-xl font-semibold mb-4">Calculators Mentioned in This Guide</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/ideal-weight" className="text-accent hover:underline">
               Ideal Weight Calculator

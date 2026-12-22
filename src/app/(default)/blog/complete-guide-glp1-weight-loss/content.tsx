@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const CompleteGuideGLP1WeightLossPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        GLP-1 &amp; Weight Loss
-      </span>
+      <span className="text-sm font-bold">GLP-1 &amp; Weight Loss</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         GLP-1 Medications for Weight Loss: What the Research Actually Shows
       </h1>
@@ -92,7 +90,7 @@ const CompleteGuideGLP1WeightLossPageContent = (
         about what to eat next, goes quiet. That is a neurological effect, not a psychological one.
       </p>
 
-      <div className="neumorph-card rounded-xl p-6 my-8 bg-blue-50 dark:bg-blue-900/20">
+      <div className="my-8 border-t-4 border-ink pt-2">
         <h3 className="text-xl font-semibold mb-3 text-gray-900 dark:text-white">
           Estimate Your Targets
         </h3>
@@ -322,7 +320,7 @@ const CompleteGuideGLP1WeightLossPageContent = (
         found partial maintenance of weight loss, but the data is still preliminary.
       </p>
 
-      <div className="neumorph-card rounded-xl p-6 my-8 bg-yellow-50 dark:bg-yellow-900/20">
+      <div className="my-8 border-t-4 border-ink pt-2">
         <h3 className="text-xl font-semibold mb-3 text-gray-900 dark:text-white">
           Plan for the Long Term
         </h3>

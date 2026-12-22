@@ -20,13 +20,7 @@ const CaffeineResultDisplay: React.FC<CaffeineResultDisplayProps> = ({ result })
 
         <div className="relative h-6 neumorph-inset rounded-full overflow-hidden mb-1">
           <div
-            className={`h-full ${
-              result.isOverLimit
-                ? 'bg-gradient-to-r from-orange-400 to-red-500'
-                : result.percentOfLimit > 80
-                  ? 'bg-gradient-to-r from-yellow-400 to-orange-400'
-                  : 'bg-gradient-to-r from-green-400 to-blue-400'
-            }`}
+            className="h-full bg-ink"
             style={{ width: `${Math.min(result.percentOfLimit, 100)}%` }}
           ></div>
         </div>
@@ -39,25 +33,9 @@ const CaffeineResultDisplay: React.FC<CaffeineResultDisplayProps> = ({ result })
 
       <div className="mb-6">
         <h3 className="font-medium mb-2">Intake Status</h3>
-        <div
-          className={`neumorph-inset p-4 rounded-lg ${
-            result.isOverLimit
-              ? 'border-red-500/40'
-              : result.percentOfLimit > 80
-                ? 'border-orange-500/40'
-                : 'border-green-500/40'
-          }`}
-        >
+        <div className="neumorph-inset p-4">
           <p className="font-medium text-lg mb-1">{result.percentOfLimit}% of Safe Daily Limit</p>
-          <p
-            className={`text-sm ${
-              result.isOverLimit
-                ? 'text-red-600'
-                : result.percentOfLimit > 80
-                  ? 'text-orange-600'
-                  : 'text-green-600'
-            }`}
-          >
+          <p className={result.isOverLimit ? 'font-bold' : undefined}>
             {result.isOverLimit
               ? 'Above safe limit'
               : result.percentOfLimit > 80

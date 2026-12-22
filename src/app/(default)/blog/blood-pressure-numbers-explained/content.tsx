@@ -39,9 +39,7 @@ export const metadata: Metadata = {
 const BloodPressureNumbersExplainedPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Health Vitals
-      </span>
+      <span className="text-sm font-bold">Health Vitals</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         Blood Pressure Numbers Explained: What Your Reading Means
       </h1>
@@ -100,7 +98,7 @@ const BloodPressureNumbersExplainedPageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Systolic (top number)</strong>: the peak pressure in your arteries when the
             heart contracts and pushes blood out.
@@ -181,7 +179,7 @@ const BloodPressureNumbersExplainedPageContent = (
       <p>These are the categories our calculator returns for a few common readings:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>119/79</strong>: Normal - both numbers are under their limits.
           </li>
@@ -221,7 +219,7 @@ const BloodPressureNumbersExplainedPageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>US (2017 ACC/AHA)</strong>: hypertension from 130/80, with an
             &ldquo;elevated&rdquo; band of 120-129 systolic below it.
@@ -259,7 +257,7 @@ const BloodPressureNumbersExplainedPageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ol className="list-decimal list-inside space-y-2">
+        <ol className="list-decimal list-outside pl-5 space-y-2">
           <li>Avoid caffeine, exercise, and smoking for at least 30 minutes beforehand</li>
           <li>Empty your bladder, then sit quietly for 5 minutes</li>
           <li>Sit with your back supported, feet flat on the floor, and legs uncrossed</li>
@@ -289,7 +287,7 @@ const BloodPressureNumbersExplainedPageContent = (
       <p>Clinic and home readings don&rsquo;t always agree, and the mismatch has names:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>White coat hypertension</strong>: high in the clinic, normal at home. Nerves or
             the rush to get to the appointment can push readings up.
@@ -325,7 +323,7 @@ const BloodPressureNumbersExplainedPageContent = (
         first. The measures with the best evidence are:
       </p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>
           Losing excess weight, if you are carrying it (our{' '}
           <Link href="/bmi" className="text-accent hover:underline">

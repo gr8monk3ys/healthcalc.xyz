@@ -22,10 +22,9 @@ function WorkflowStartCard({ chainId }: { chainId: string }) {
   }
 
   return (
-    <div className="mb-8 rounded-2xl border border-accent/25 bg-accent/5 p-5">
-      <p className="text-xs font-semibold uppercase tracking-wide text-accent">Workflow ready</p>
-      <h2 className="mt-2 text-xl font-semibold">{chain.name}</h2>
-      <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">{chain.description}</p>
+    <div className="mb-10 border border-ink p-5">
+      <h2 className="facts-title">{chain.name}</h2>
+      <p className="mt-2">{chain.description}</p>
       <Link
         className="ui-btn-primary mt-4"
         href={`/${firstStep.slug}`}
@@ -57,10 +56,10 @@ export default function ChainsPageClient({
   }, [initialChainId, router, startChain]);
 
   return (
-    <div className="mx-auto max-w-4xl">
+    <div className="mx-auto max-w-5xl">
       <Breadcrumb />
-      <h1 className="mb-2 text-3xl font-bold">Guided Health Workflows</h1>
-      <p className="mb-8 text-gray-600 dark:text-gray-400">
+      <h1 className="text-4xl font-black md:text-6xl">Guided Health Workflows</h1>
+      <p className="mb-8 mt-3 max-w-2xl text-lg text-ink-2">
         Follow a step-by-step workflow to get a complete health assessment. Enter your details once
         and they carry forward to each calculator automatically.
       </p>
@@ -69,12 +68,14 @@ export default function ChainsPageClient({
 
       <ChainSelector chains={CALCULATOR_CHAINS} headingLevel={2} />
 
-      <div className="mt-12 glass-panel rounded-xl p-6">
-        <h2 className="text-lg font-semibold mb-2">How It Works</h2>
-        <ol className="list-decimal list-inside space-y-2 text-sm text-gray-600 dark:text-gray-400">
-          <li>Choose a workflow that matches your goal</li>
-          <li>Complete each calculator in sequence — your inputs carry forward automatically</li>
-          <li>View your results on the Health Dashboard when you finish</li>
+      <div className="mt-14 max-w-[44rem]">
+        <h2 className="facts-title mb-3 border-t-4 border-ink pt-3">How It Works</h2>
+        <ol className="list-decimal space-y-2 pl-5">
+          <li>Choose a workflow that matches your goal.</li>
+          <li>
+            Go through each calculator in order. What you enter in one is filled in for the next.
+          </li>
+          <li>See all the results together on your Health Dashboard when you finish.</li>
         </ol>
       </div>
     </div>

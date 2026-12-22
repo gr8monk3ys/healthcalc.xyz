@@ -97,14 +97,12 @@ const MeasuringBodyFatPageContent = (
       ]}
     />
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Measurement Methods
-      </span>
+      <span className="text-sm font-bold">Measurement Methods</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         The Pros and Cons of Different Body Fat Measurement Methods
       </h1>
       <p className="text-gray-500 italic">
-        Published: January 5, 2026 • Updated: October 1, 2026 • 12 min read
+        Published: January 5, 2026 • Updated: October 1, 2026, 12 min read
       </p>
     </div>
 
@@ -164,7 +162,7 @@ const MeasuringBodyFatPageContent = (
 
       <p>A few reasons body fat percentage is worth tracking:</p>
 
-      <ul className="list-disc list-inside space-y-3 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-3 my-4">
         <li>
           <strong>Health assessment</strong>: Excess body fat, particularly visceral fat around
           organs, is associated with increased risk of heart disease, type 2 diabetes, and other
@@ -208,7 +206,7 @@ const MeasuringBodyFatPageContent = (
         </p>
 
         <h4 className="font-semibold mt-4 mb-2">Pros:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Considered the most accurate method available outside of research settings (±1-2% error)
           </li>
@@ -218,7 +216,7 @@ const MeasuringBodyFatPageContent = (
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">Cons:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Expensive ($50-150 per scan)</li>
           <li>
             Limited availability (typically found in hospitals, universities, or specialized
@@ -249,14 +247,14 @@ const MeasuringBodyFatPageContent = (
         </p>
 
         <h4 className="font-semibold mt-4 mb-2">Pros:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Highly accurate when performed correctly (±1.5-2.5% error)</li>
           <li>Long-established method with extensive research validation</li>
           <li>No radiation exposure</li>
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">Cons:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Requires specialized equipment and facilities</li>
           <li>Time-consuming and somewhat uncomfortable procedure</li>
           <li>Requires complete exhalation underwater, which can be difficult for some people</li>
@@ -284,7 +282,7 @@ const MeasuringBodyFatPageContent = (
         </p>
 
         <h4 className="font-semibold mt-4 mb-2">Pros:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Comparable accuracy to hydrostatic weighing (±2-3% error)</li>
           <li>More comfortable and convenient than underwater weighing</li>
           <li>Quick procedure (about 5-10 minutes)</li>
@@ -292,7 +290,7 @@ const MeasuringBodyFatPageContent = (
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">Cons:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Limited availability (typically found in research facilities, universities, and some
             high-end fitness centers)
@@ -326,7 +324,7 @@ const MeasuringBodyFatPageContent = (
         </p>
 
         <h4 className="font-semibold mt-4 mb-2">Pros:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Widely available in various forms (scales, handheld devices, professional equipment)
           </li>
@@ -336,7 +334,7 @@ const MeasuringBodyFatPageContent = (
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">Cons:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Significantly affected by hydration status</li>
           <li>
             Results can vary based on recent food intake, exercise, alcohol consumption, and
@@ -354,7 +352,7 @@ const MeasuringBodyFatPageContent = (
         </p>
 
         <h4 className="font-semibold mt-4 mb-2">Types of BIA Devices:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             <strong>Scales</strong>: Measure impedance through the lower body
           </li>
@@ -378,7 +376,7 @@ const MeasuringBodyFatPageContent = (
         </p>
 
         <h4 className="font-semibold mt-4 mb-2">Pros:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Relatively inexpensive (quality calipers $20-50, professional assessment $15-50)</li>
           <li>Portable and doesn’t require electricity</li>
           <li>Can be reasonably accurate when performed by a skilled practitioner</li>
@@ -386,7 +384,7 @@ const MeasuringBodyFatPageContent = (
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">Cons:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Highly dependent on the skill of the person taking measurements</li>
           <li>Difficult to perform accurately on oneself</li>
           <li>Less accurate for very lean or obese individuals</li>
@@ -402,7 +400,7 @@ const MeasuringBodyFatPageContent = (
         </p>
 
         <h4 className="font-semibold mt-4 mb-2">Common Measurement Sites:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             <strong>3-site protocol</strong>: Chest, abdomen, and thigh for men; triceps,
             suprailiac, and thigh for women
@@ -432,7 +430,7 @@ const MeasuringBodyFatPageContent = (
         </p>
 
         <h4 className="font-semibold mt-4 mb-2">Pros:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Requires only a tape measure</li>
           <li>Easy to perform at home</li>
           <li>Non-invasive and comfortable</li>
@@ -441,7 +439,7 @@ const MeasuringBodyFatPageContent = (
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">Cons:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Less accurate for individuals with atypical fat distribution</li>
           <li>Doesn’t account for differences in muscle mass</li>
           <li>Requires precise measurement technique</li>
@@ -469,14 +467,14 @@ const MeasuringBodyFatPageContent = (
         </p>
 
         <h4 className="font-semibold mt-4 mb-2">Pros:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Requires no equipment</li>
           <li>Free and always available</li>
           <li>Can provide a general range estimate</li>
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">Cons:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Highly subjective and imprecise</li>
           <li>Affected by muscle mass, fat distribution, and other factors</li>
           <li>Difficult to detect small changes</li>
@@ -503,7 +501,7 @@ const MeasuringBodyFatPageContent = (
         </p>
 
         <h4 className="font-semibold mt-4 mb-2">Pros:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Non-invasive and quick</li>
           <li>Provides comprehensive body measurements</li>
           <li>Can track changes in body shape over time</li>
@@ -511,7 +509,7 @@ const MeasuringBodyFatPageContent = (
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">Cons:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Still relatively limited availability</li>
           <li>Accuracy varies widely between systems</li>
           <li>More expensive than simple methods ($50-150 per scan)</li>
@@ -535,7 +533,7 @@ const MeasuringBodyFatPageContent = (
         </p>
 
         <h4 className="font-semibold mt-4 mb-2">Pros:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Highly accessible to anyone with a smartphone</li>
           <li>Generally inexpensive or free</li>
           <li>Convenient and quick</li>
@@ -543,7 +541,7 @@ const MeasuringBodyFatPageContent = (
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">Cons:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Limited scientific validation</li>
           <li>Highly variable accuracy</li>
           <li>Affected by lighting, clothing, camera angle, and other factors</li>
@@ -645,7 +643,7 @@ const MeasuringBodyFatPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">Factors to Consider</h3>
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Purpose</strong>: Are you tracking changes over time, or do you need a precise
             absolute measurement? For tracking trends, consistency of method is more important than
@@ -740,7 +738,7 @@ const MeasuringBodyFatPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">General Guidelines</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             Measure at the same time of day (preferably morning, after using the bathroom and before
             eating)
@@ -759,7 +757,7 @@ const MeasuringBodyFatPageContent = (
         <h3 className="text-xl font-semibold mb-3">Method-Specific Tips</h3>
 
         <h4 className="font-semibold mt-4 mb-2">For BIA Measurements:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Avoid alcohol for 24 hours before measuring</li>
           <li>Avoid caffeine for 4 hours before measuring</li>
           <li>Ensure normal hydration (not dehydrated or over-hydrated)</li>
@@ -769,7 +767,7 @@ const MeasuringBodyFatPageContent = (
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">For Navy Method Measurements:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Use a flexible but non-stretching tape measure</li>
           <li>Measure waist at the narrowest point (or at the navel if no obvious narrowing)</li>
           <li>Measure neck just below the larynx (Adam’s apple)</li>
@@ -779,7 +777,7 @@ const MeasuringBodyFatPageContent = (
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">For Skinfold Measurements:</h4>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Use quality calipers with consistent tension</li>
           <li>Take measurements on the right side of the body</li>
           <li>Pinch the skin about 1 cm above the measurement site</li>
@@ -852,7 +850,7 @@ const MeasuringBodyFatPageContent = (
 
       <p>No method is perfect. The right choice depends on what you need from the measurement:</p>
 
-      <ul className="list-disc list-inside space-y-3 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-3 my-4">
         <li>
           <strong>For most people</strong>, the Navy Method is the most practical option: it is
           free, requires no special equipment, and its accuracy is within a few percent of lab
@@ -886,7 +884,7 @@ const MeasuringBodyFatPageContent = (
       <div className="neumorph p-6 rounded-lg mt-8">
         <h3 className="text-xl font-semibold mb-4">Tools to Help You Measure and Track Body Fat</h3>
         <p className="mb-4">These calculators can help you estimate and track body composition:</p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/body-fat" className="text-accent hover:underline">
               Body Fat Calculator

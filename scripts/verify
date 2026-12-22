@@ -5,6 +5,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+python3 scripts/agent_ratchet.py
 bun install --frozen-lockfile
 bun run format:check
 bun run lint

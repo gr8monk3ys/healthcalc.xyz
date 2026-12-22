@@ -30,6 +30,8 @@ interface SearchProps {
   shouldAutoFocus?: boolean;
   onSearch?: (query: string, results: SearchResult[]) => void;
   initialQuery?: string; // Initial query value
+  /** Off where the page lists the results itself, so nothing covers them. */
+  showDropdown?: boolean;
 }
 
 const NO_RESULTS: SearchResult[] = [];
@@ -46,6 +48,7 @@ export default function Search({
   shouldAutoFocus = false,
   onSearch,
   initialQuery = '',
+  showDropdown = true,
 }: SearchProps) {
   const router = useRouter();
   const { locale, localizePath } = useLocale();
@@ -164,7 +167,7 @@ export default function Search({
       onInputFocus={handleInputFocus}
       strings={strings}
       isLoading={isLoading}
-      showResults={showResults}
+      showResults={showDropdown && showResults}
       results={results}
       onResultClick={closeResults}
       localizePath={localizePath}

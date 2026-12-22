@@ -37,25 +37,18 @@ export default function ChainContinueButton({
   }
 
   return (
-    <div className="my-6 animate-fade-in">
+    <div className="my-6">
       <Link
         href={href}
         onClick={handleContinue}
-        className="glass-panel block w-full rounded-xl p-4 text-left ring-2 ring-[var(--accent)] ring-opacity-40 transition hover:-translate-y-0.5 hover:shadow-lg"
+        className="block bg-ink p-5 text-[var(--paper)] hover:bg-mark hover:text-[var(--on-mark)]"
       >
-        <div className="flex items-center justify-between">
-          <div>
-            <p className="text-sm font-semibold text-[var(--accent)]">
-              {isLastStep ? 'View Your Results Dashboard' : `Continue to ${nextStep?.label}`}
-            </p>
-            <p className="mt-0.5 text-xs opacity-60">
-              {isLastStep ? 'All steps complete — see your health overview' : nextStep?.description}
-            </p>
-          </div>
-          <span className="text-lg text-[var(--accent)]" aria-hidden="true">
-            &rarr;
-          </span>
-        </div>
+        <span className="block text-xl font-black">
+          {isLastStep ? 'View Your Results Dashboard' : `Continue to ${nextStep?.label}`}
+        </span>
+        <span className="mt-1 block">
+          {isLastStep ? 'All steps complete. See your health overview.' : nextStep?.description}
+        </span>
       </Link>
     </div>
   );

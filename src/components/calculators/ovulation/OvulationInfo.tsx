@@ -8,7 +8,7 @@ export default function OvulationInfo() {
         Ovulation typically occurs about 14 days before your next period. This calculator uses your
         average cycle length to estimate ovulation and your fertile window.
       </p>
-      <ul className="list-disc list-inside text-gray-600 space-y-2">
+      <ul className="list-disc list-outside pl-5 text-gray-600 space-y-2">
         <li>The fertile window usually spans 5 days before ovulation and the day of ovulation.</li>
         <li>Cycle lengths vary, so track multiple cycles for accuracy.</li>
         <li>Consult your healthcare provider if your cycles are irregular.</li>

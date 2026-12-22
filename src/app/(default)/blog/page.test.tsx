@@ -53,14 +53,9 @@ describe('Blog Page', () => {
     expect(
       screen.getByRole('heading', { name: 'Looking for Our Calculators?' })
     ).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /Body Fat Calculator/i })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: 'View All Calculators' })).toHaveAttribute(
       'href',
-      '/body-fat'
-    );
-    expect(screen.getByRole('link', { name: /TDEE Calculator/i })).toHaveAttribute('href', '/tdee');
-    expect(screen.getByRole('link', { name: 'View all calculators →' })).toHaveAttribute(
-      'href',
-      '/'
+      '/calculators'
     );
   });
 });

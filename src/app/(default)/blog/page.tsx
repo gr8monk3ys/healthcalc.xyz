@@ -30,79 +30,31 @@ export const metadata: Metadata = {
 
 export default function BlogPage() {
   return (
-    <div className="max-w-4xl mx-auto">
-      <div className="flex items-center justify-between mb-2">
-        <h1 className="text-3xl md:text-4xl font-bold">Health & Fitness Blog</h1>
+    <div className="mx-auto max-w-5xl">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+        <h1 className="text-4xl font-black md:text-6xl">Health & Fitness Blog</h1>
         <Link
           href="/feed.xml"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1.5 text-sm text-accent hover:underline"
+          className="text-sm font-bold underline"
           title="Subscribe via RSS"
         >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24"
-            fill="currentColor"
-            className="w-4 h-4"
-            aria-hidden="true"
-          >
-            <path d="M3.429 16.571a3.429 3.429 0 1 1 0 6.858 3.429 3.429 0 0 1 0-6.858zM0 23.429h3.429C3.429 14.929 9.071 9.286 17.571 9.286V5.857C7.143 5.857 0 13 0 23.429zM0 23.429h3.429c0-5.714 4.571-10.286 10.285-10.286V9.714C6.857 9.714 0 16.571 0 23.429z" />
-          </svg>
           RSS Feed
         </Link>
       </div>
-      <p className="text-gray-600 mb-8">
+      <p className="mb-8 mt-3 max-w-2xl text-lg text-ink-2">
         Explore evidence-based articles on weight management, body composition, nutrition, and
         fitness to help you make informed decisions about your health.
       </p>
       <BlogIndexClient posts={BLOG_POSTS} />
 
-      <div className="mt-12 neumorph p-6 rounded-lg">
-        <h2 className="text-xl font-bold mb-4">Looking for Our Calculators?</h2>
-        <p className="mb-4">
-          Our health and fitness calculators can help you track and plan your fitness journey with
-          precision.
-        </p>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <Link
-            href="/body-fat"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset transition"
-          >
-            <h3 className="font-semibold">Body Fat Calculator</h3>
-            <p className="text-sm text-gray-600">
-              Calculate your body fat percentage using various methods
-            </p>
-          </Link>
-          <Link
-            href="/body-fat-burn"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset transition"
-          >
-            <h3 className="font-semibold">Body Fat Burn Calculator</h3>
-            <p className="text-sm text-gray-600">
-              Calculate calories burned during activities and weight loss timeline
-            </p>
-          </Link>
-          <Link
-            href="/tdee"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset transition"
-          >
-            <h3 className="font-semibold">TDEE Calculator</h3>
-            <p className="text-sm text-gray-600">Calculate your Total Daily Energy Expenditure</p>
-          </Link>
-          <Link
-            href="/calorie-deficit"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset transition"
-          >
-            <h3 className="font-semibold">Calorie Deficit Calculator</h3>
-            <p className="text-sm text-gray-600">Discover how long to reach your goal weight</p>
-          </Link>
-        </div>
-        <div className="mt-4">
-          <Link href="/" className="text-accent hover:underline">
-            View all calculators →
-          </Link>
-        </div>
+      <div className="mt-14 border-t-4 border-ink pt-3">
+        <h2 className="facts-title">Looking for Our Calculators?</h2>
+        <p className="mb-4 mt-2">Most articles have one that does the math for you.</p>
+        <Link href="/calculators" className="ui-btn-primary">
+          View All Calculators
+        </Link>
       </div>
     </div>
   );

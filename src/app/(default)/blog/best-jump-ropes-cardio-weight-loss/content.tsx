@@ -88,9 +88,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Jump Ropes for Cardio and Weight Loss in 2026
         </h1>
@@ -126,7 +124,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#crossrope" className="text-accent hover:underline">
                 Crossrope Get Lean Set
@@ -156,12 +154,11 @@ const BestJumpRopesCardioWeightLossPageContent = (
         </div>
 
         <p>
-          I started jumping rope about two years ago because I was bored with treadmill cardio. I
-          figured it would be easy since I did it as a kid. It was not easy. I tripped on every
-          third rotation, whipped myself in the shins, and quit after five minutes. But once I got
-          past the learning curve, and once I stopped using a $4 rope from the dollar store, jumping
-          rope became the best cardio workout in my routine. A 150-pound person burns roughly 750
-          calories per hour jumping rope at a moderate pace. You can check your own number with our{' '}
+          Jumping rope is harder than you remember from childhood. Expect to trip a lot at first,
+          and a $4 rope from the dollar store only makes it worse. Get past the learning curve and
+          it is one of the most efficient cardio workouts you can do. A 150-pound person burns
+          roughly 750 calories per hour jumping rope at a moderate pace. You can check your own
+          number with our{' '}
           <Link href="/body-fat-burn" className="text-accent hover:underline">
             Body Fat Burn Calculator
           </Link>
@@ -172,8 +169,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
         <p className="mt-4">
           The rope you pick matters more than you think. A cheap rope tangles, rotates unevenly, and
           slows you down. A good rope spins consistently so you can find a rhythm and actually keep
-          going for 10, 15, 20 minutes straight. I have tested over a dozen ropes in the past year.
-          These five are the ones I kept coming back to.
+          going for 10, 15, 20 minutes straight. This guide compares five of them.
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -199,7 +195,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-running-shoes-weight-loss"
@@ -238,12 +234,10 @@ const BestJumpRopesCardioWeightLossPageContent = (
             to see how jump rope sessions fit into your overall energy balance.
           </p>
           <p className="mb-4">
-            What I like about jumping rope versus other cardio is the efficiency. You are working
-            your calves, shoulders, forearms, and core all at the same time. It is not just a leg
-            exercise. After a 20-minute session my shoulders are more tired than my legs, honestly.
-            And because it requires coordination, your brain stays engaged in a way that does not
-            happen on an elliptical. I never zone out while jumping rope. I zone out plenty on the
-            treadmill.
+            The advantage of jumping rope over other cardio is efficiency. You are working your
+            calves, shoulders, forearms, and core all at the same time. It is not just a leg
+            exercise. And because it requires coordination, your brain stays engaged in a way that
+            does not happen on an elliptical or a treadmill.
           </p>
           <p>
             Jump rope also fits well into a{' '}
@@ -257,9 +251,9 @@ const BestJumpRopesCardioWeightLossPageContent = (
           </p>
         </div>
 
-        <h2 className="text-2xl font-bold mt-8 mb-4">How I picked these ropes</h2>
+        <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in a jump rope</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Rotation quality:</strong> The rope needs to spin smoothly and consistently.
               Cheap bushings create uneven rotation that trips you up. All five ropes here use ball
@@ -280,8 +274,8 @@ const BestJumpRopesCardioWeightLossPageContent = (
               armpits when you stand on the center of the rope.
             </li>
             <li>
-              <strong>Price-to-quality ratio:</strong> I included options from budget to premium.
-              The most expensive rope is not always the best one for your goals.
+              <strong>Price-to-quality ratio:</strong> These five run from budget to premium. The
+              most expensive rope is not always the best one for your goals.
             </li>
           </ul>
         </div>
@@ -293,13 +287,8 @@ const BestJumpRopesCardioWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Crossrope Get Lean Set</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -308,27 +297,22 @@ const BestJumpRopesCardioWeightLossPageContent = (
             clip into the handles. You get two weighted ropes in the Get Lean Set, a 1/4 lb rope and
             a 1/2 lb rope, and you can swap between them in seconds. The weight is in the rope
             itself, not the handles, which means the rope maintains a consistent arc while you
-            swing. This makes it surprisingly easy to learn on, even though it is a weighted rope. I
-            was skeptical of the weight-in-the-rope concept before I tried it. After using it for a
-            few weeks, I understood why Crossrope has such a devoted following.
+            swing. This makes it easier to learn on, even though it is a weighted rope.{' '}
           </p>
           <p className="mb-4">
             The 1/4 lb rope is great for longer cardio sessions and finding your rhythm. Switch to
-            the 1/2 lb rope when you want more of an upper body and core workout. My forearms are on
-            fire after 10 minutes with the heavier rope. The Slim Handles are comfortable and
-            well-balanced, with a fast clip system that actually works. I have tried other
-            interchangeable rope systems and most of them feel clunky. This one does not.
+            the 1/2 lb rope when you want more of an upper body and core workout. The Slim Handles
+            use a fast clip system, so changing ropes does not interrupt the workout.
           </p>
           <p className="mb-4">
             The downside is the price. For two ropes and a pair of handles, it costs significantly
-            more than everything else on this list. But the build quality is noticeably better. The
-            ropes have a coated cable that spins true and the handles feel like they will last a
-            decade. If you are serious about making jump rope a regular part of your fitness
-            routine, this is the set I recommend. If you are just curious about whether you will
-            enjoy jumping rope, start with the DEGOL below and upgrade later.
+            more than everything else on this list. What you get for it is better build quality and
+            a coated cable. If you are serious about making jump rope a regular part of your fitness
+            routine, this is the set to get. If you are just curious about whether you will enjoy
+            jumping rope, start with the DEGOL below and upgrade later.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Interchangeable rope system with Slim Handles</li>
             <li>Includes 1/4 lb and 1/2 lb weighted ropes</li>
             <li>Weight is in the rope, not the handles</li>
@@ -345,9 +329,9 @@ const BestJumpRopesCardioWeightLossPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Two weighted ropes in one set, interchangeable system works
-              smoothly, weighted rope makes learning easier (the rope holds its arc), excellent
-              build quality, strong community and app with workouts
+              <strong>Pros:</strong> Two weighted ropes in one set, interchangeable ropes, weighted
+              rope makes learning easier (the rope holds its arc), excellent build quality, strong
+              community and app with workouts
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Most expensive option, the ropes are not as fast as dedicated
@@ -374,40 +358,33 @@ const BestJumpRopesCardioWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Speed
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Speed</span>
               <h3 className="text-xl font-semibold">WOD Nation Speed Jump Rope</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
           <p className="mb-4">
-            This is the rope that taught me double-unders. The WOD Nation comes with two cables, a
-            thin 2.2mm speed cable and a thicker 3.3mm training cable. Start with the thicker cable
-            to learn the timing, then switch to the thin one when you are ready for maximum speed.
-            The alloy steel handles are lightweight and the ball bearing system spins fast enough
-            for competitive CrossFit workouts. For the price, the value here is absurd.
+            This is the rope to learn double-unders on. The WOD Nation comes with two cables, a thin
+            2.2mm speed cable and a thicker 3.3mm training cable. Start with the thicker cable to
+            learn the timing, then switch to the thin one when you are ready for maximum speed. The
+            alloy steel handles are lightweight and the ball bearing system spins fast enough for
+            competitive CrossFit workouts. For the price, the value here is absurd.
           </p>
           <p className="mb-4">
-            I have been using the WOD Nation for about eight months now and the cables show no signs
-            of fraying. The adjustment system is straightforward: you thread the cable through the
-            handle, set your length, and tighten a set screw. It holds. I have seen some complaints
-            about the set screw loosening over time, but I put a small piece of electrical tape over
-            mine and have not had the issue.
+            The adjustment system is straightforward: you thread the cable through the handle, set
+            your length, and tighten a set screw. The set screw can loosen over time, and a small
+            piece of electrical tape over it helps.
           </p>
           <p className="mb-4">
             Where this rope falls short is comfort during long sessions. The handles are bare metal,
-            and after 15-20 minutes your palms get sweaty and the grip starts to slip. I wrap mine
-            with tennis overgrip tape, which solves the problem for about $3. The thin speed cable
-            also has almost no feedback. You cannot feel where the rope is in its rotation the way
-            you can with a weighted rope like the Crossrope. That makes it harder for beginners to
-            time their jumps. But once you have the rhythm down, this rope flies.
+            so the grip can slip once your palms get sweaty. Wrap them with tennis overgrip tape to
+            solve the problem for about $3. The thin speed cable also has almost no feedback. You
+            cannot feel where the rope is in its rotation the way you can with a weighted rope like
+            the Crossrope. That makes it harder for beginners to time their jumps. But once you have
+            the rhythm down, this rope flies.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Dual cable system: 2.2mm speed cable and 3.3mm training cable</li>
             <li>Alloy steel handles with ball bearing swivel</li>
             <li>11-foot cables, adjustable to any height</li>
@@ -423,8 +400,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
               <strong>Pros:</strong> Two cables included for the price of one rope, extremely fast
-              rotation, lightweight handles, cable durability is excellent for the price, easy to
-              travel with
+              rotation, lightweight handles, easy to travel with
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Metal handles get slippery with sweat, thin speed cable is hard
@@ -451,31 +427,23 @@ const BestJumpRopesCardioWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for CrossFit
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for CrossFit</span>
               <h3 className="text-xl font-semibold">Rogue SR-2S Speed Rope 3.0</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
           <p className="mb-4">
             Rogue makes gym equipment the way it should be made: overbuilt and no-nonsense. The
-            SR-2S is their short-handle speed rope, and it is the rope I see most often on the floor
-            of CrossFit boxes. The handles are CNC machined from aircraft-grade aluminum, which
-            sounds like marketing speak until you hold them. They weigh almost nothing and the
-            knurled grip texture keeps them planted in your hands even when you are drenched in
-            sweat. No tape needed. No foam needed. Just metal that works.
+            SR-2S is their short-handle speed rope. The handles are CNC machined from aircraft-grade
+            aluminum. They weigh almost nothing, and the knurled texture gives you grip when your
+            hands are sweaty, with no tape or foam needed.
           </p>
           <p className="mb-4">
             The 3.0 version updated the bearing system to use high-speed oil instead of grease, and
             the new lightweight aluminum head replaced the older steel one. The result is a rope
             that rotates faster and more smoothly than the 2.0. The 3/32-inch coated speed cable
             cuts through the air with very little drag. For double-unders and triple-unders, this is
-            as good as it gets. I hit my first set of 50 unbroken double-unders with this rope after
-            struggling to string 20 together on other ropes.
+            as good as it gets.{' '}
           </p>
           <p className="mb-4">
             The tradeoff is price and versatility. For a single speed rope with one cable, it costs
@@ -487,7 +455,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
             difference.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>CNC machined aircraft-grade aluminum handles (5.25 inches)</li>
             <li>Precision ball bearing system with high-speed oil</li>
             <li>3/32-inch coated speed cable, adjustable length</li>
@@ -504,9 +472,9 @@ const BestJumpRopesCardioWeightLossPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Best build quality on this list, knurled aluminum grip never
-              slips, extremely fast and smooth rotation, made in the USA, replacement cables are
-              cheap and easy to swap
+              <strong>Pros:</strong> Best build quality on this list, knurled aluminum grip,
+              extremely fast and smooth rotation, made in the USA, replacement cables are cheap and
+              easy to swap
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Expensive for a single-cable rope, not beginner-friendly at
@@ -533,18 +501,13 @@ const BestJumpRopesCardioWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">DEGOL Skipping Rope</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
           <p className="mb-4">
-            This is the cheapest rope on this list. And it is genuinely good. The DEGOL has ball
+            This is the cheapest rope on this list. It covers the basics well. The DEGOL has ball
             bearings in the handles, which is something you usually do not find at this price point.
             The 6-inch memory foam handles are thick and comfortable, good for people with larger
             hands or anyone who finds thin metal handles uncomfortable. The 9-foot PVC-coated steel
@@ -553,11 +516,9 @@ const BestJumpRopesCardioWeightLossPageContent = (
             buy.
           </p>
           <p className="mb-4">
-            I bought the DEGOL as a beater rope to keep in my car for travel workouts. It has been
-            tossed in gym bags, left in a hot trunk, and used on parking lot asphalt for over six
-            months. It still works fine. The cable has not frayed. The bearings still spin. The foam
-            handles are a little compressed from being gripped thousands of times, but they are
-            still comfortable. For a budget rope, that kind of durability is impressive.
+            It also makes a good beater rope: cheap enough to keep in your car or toss in a gym bag
+            for travel workouts. The foam handles will compress over time, but the PVC-coated steel
+            cable holds up better on rough surfaces than the rubber or cotton on other cheap ropes.
           </p>
           <p className="mb-4">
             Where the DEGOL falls short compared to the more expensive ropes is rotation speed and
@@ -568,7 +529,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
             burning calories, and getting a solid workout, it does exactly what it needs to do.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Ball bearing rotation system</li>
             <li>6-inch memory foam handles for comfort</li>
             <li>9-foot PVC-coated steel cable, adjustable</li>
@@ -588,8 +549,8 @@ const BestJumpRopesCardioWeightLossPageContent = (
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
               <strong>Pros:</strong> Incredible value, comfortable foam handles, ball bearings at
-              this price point, durable for the cost, adjustable length, beginner-friendly weight
-              and rotation speed
+              this price point, coated steel cable, adjustable length, beginner-friendly weight and
+              rotation speed
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Bearings are not as smooth as premium ropes, too slow for
@@ -616,13 +577,8 @@ const BestJumpRopesCardioWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Boxers
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Boxers</span>
               <h3 className="text-xl font-semibold">Buddy Lee Aero Speed 2.0</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -638,10 +594,8 @@ const BestJumpRopesCardioWeightLossPageContent = (
           <p className="mb-4">
             The 2.0 version added a Sonic Rocket Speed swivel bearing system that improved the
             rotation over the original model. The handles are contoured plastic with a comfortable
-            grip that does not slip. What I noticed most about this rope is how natural it feels for
-            rhythm-based jumping. When I use the Rogue or WOD Nation, I am focused on speed and
-            technique. When I use the Buddy Lee, I am focused on moving my feet and finding a flow.
-            It sounds like a small difference but it changes the entire workout.
+            grip. The Rogue and WOD Nation are built for speed and technique. The Buddy Lee is
+            better for rhythm-based jumping, where the point is moving your feet and finding a flow.
           </p>
           <p className="mb-4">
             The honest downside: this rope is not as fast as the Rogue or WOD Nation for pure speed
@@ -652,7 +606,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
             has a character that other ropes do not.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Sonic Rocket Speed swivel bearing system (upgraded in 2.0)</li>
             <li>PVC cable with slight weight for feedback</li>
             <li>Contoured aerodynamic handles</li>
@@ -699,7 +653,6 @@ const BestJumpRopesCardioWeightLossPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Type</th>
                 <th className="border p-3 text-center">Best for</th>
               </tr>
@@ -708,35 +661,30 @@ const BestJumpRopesCardioWeightLossPageContent = (
               <tr>
                 <td className="border p-3">Crossrope Get Lean Set</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">4.6/5</td>
                 <td className="border p-3 text-center">Weighted</td>
                 <td className="border p-3 text-center">Overall fitness</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">WOD Nation Speed</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">4.4/5</td>
                 <td className="border p-3 text-center">Speed</td>
                 <td className="border p-3 text-center">Double-unders</td>
               </tr>
               <tr>
                 <td className="border p-3">Rogue SR-2S 3.0</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">4.7/5</td>
                 <td className="border p-3 text-center">Speed</td>
                 <td className="border p-3 text-center">CrossFit</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">DEGOL Skipping Rope</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">4.3/5</td>
                 <td className="border p-3 text-center">General</td>
                 <td className="border p-3 text-center">Beginners/Budget</td>
               </tr>
               <tr>
                 <td className="border p-3">Buddy Lee Aero Speed 2.0</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">4.5/5</td>
                 <td className="border p-3 text-center">Rhythm/Speed</td>
                 <td className="border p-3 text-center">Boxing footwork</td>
               </tr>
@@ -746,7 +694,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Jump rope tips for beginners</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Size your rope correctly:</strong> Stand on the center of the rope with one
               foot. The handles should reach your armpits. Too long and you will trip; too short and
@@ -754,8 +702,8 @@ const BestJumpRopesCardioWeightLossPageContent = (
             </li>
             <li>
               <strong>Jump on the right surface:</strong> A rubber gym mat or wooden floor is ideal.
-              Concrete works but wears cables faster. Grass is too soft and catches the rope. I keep
-              a cheap rubber mat in my garage specifically for jump rope sessions.
+              Concrete works but wears cables faster. Grass is too soft and catches the rope. A
+              cheap rubber mat in the garage is enough.
             </li>
             <li>
               <strong>Keep your elbows close:</strong> Your upper arms should stay close to your
@@ -800,16 +748,15 @@ const BestJumpRopesCardioWeightLossPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Serious about jump rope cardio:</strong> <strong>Crossrope Get Lean Set</strong>{' '}
             gives you two weighted ropes and a system that grows with you. The weight in the rope
             makes it the best option for calorie-burning workouts.
           </li>
           <li>
-            <strong>Want speed and value:</strong> <strong>WOD Nation</strong> is the rope I
-            recommend most often because it performs well above its price. Two cables included. Just
-            add grip tape to the handles.
+            <strong>Want speed and value:</strong> <strong>WOD Nation</strong> is the best mix of
+            speed and price on this list. Two cables included. Just add grip tape to the handles.
           </li>
           <li>
             <strong>CrossFit competition:</strong> <strong>Rogue SR-2S</strong> if double-unders are

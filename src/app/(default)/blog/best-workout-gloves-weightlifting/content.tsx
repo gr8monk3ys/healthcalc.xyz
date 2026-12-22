@@ -90,9 +90,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Workout Gloves for Weightlifting in 2026
         </h1>
@@ -126,7 +124,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#harbinger" className="text-accent hover:underline">
                 Harbinger Pro WristWrap Gloves
@@ -156,9 +154,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         </div>
 
         <p>
-          I never wore gloves for the first three years I lifted weights. My hands were rough,
-          callused, and I wore that like a badge. Then I tore a callus doing deadlifts and spent two
-          weeks unable to grip a bar without tape. That changed my mind fast. Workout gloves are not
+          A torn callus can leave you unable to grip a bar without tape. Workout gloves are not
           about keeping your hands soft. They are about maintaining consistent grip through
           high-volume training without destroying your hands in the process. If you are tracking
           your progress with our{' '}
@@ -191,15 +187,15 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         </div>
 
         <p>
-          The gym glove market is saturated with cheap knockoffs that fall apart after a month. I
-          tested five pairs across different price points and lifting styles to find the ones that
-          actually hold up. Here is what matters when picking workout gloves.
+          The gym glove market is saturated with cheap knockoffs that fall apart after a month. This
+          guide compares five pairs across different price points and lifting styles. Here is what
+          matters when picking workout gloves.
         </p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in workout gloves</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Palm padding:</strong> Too much padding kills bar feel. Too little offers no
               protection. Look for 3-4mm gel or foam padding in high-contact zones.
@@ -227,10 +223,9 @@ const BestWorkoutGlovesWeightliftingPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">
-            There is a lot of opinion around hand protection. Here is my take after years of trying
-            everything.
+            There is a lot of opinion around hand protection. Here is how the options compare.
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Bare hands:</strong> Best bar feel, builds grip strength, but tears up your
               hands during high-volume work. Fine for low-rep strength training.
@@ -250,9 +245,8 @@ const BestWorkoutGlovesWeightliftingPageContent = (
             </li>
           </ul>
           <p className="mt-4">
-            I use gloves for high-rep accessory work and bare hands for heavy compound lifts. That
-            combination works for me. Pick what fits your training style and forget what other
-            people think.
+            A sensible mix is gloves for high-rep accessory work and bare hands for heavy compound
+            lifts. Pick what fits your training style and forget what other people think.
           </p>
         </div>
 
@@ -263,13 +257,8 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Harbinger Pro WristWrap Gloves</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -277,13 +266,12 @@ const BestWorkoutGlovesWeightliftingPageContent = (
             Harbinger has been making gym gloves since before most current lifters were born. The
             Pro WristWrap model is their flagship, and it shows. You get leather palms with foam
             padding in the right places, integrated 12-inch wrist wraps for support during presses
-            and pulls, and a pull-tab system that makes getting them on and off fast. I have been
-            using the same pair for eight months of 4-5 day per week training, and they still look
-            fine. The wrist wraps are the real standout here. Most gloves skip wrist support
-            entirely or add flimsy straps that do nothing.
+            and pulls, and a pull-tab system that makes getting them on and off fast. The wrist
+            wraps are the real standout here. Most gloves skip wrist support entirely or add flimsy
+            straps that do nothing.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Leather palm with foam padding at pressure points</li>
             <li>Integrated 12-inch wrist wraps with hook-and-loop closure</li>
             <li>Pull tabs on fingers for easy removal</li>
@@ -311,8 +299,8 @@ const BestWorkoutGlovesWeightliftingPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Durable leather construction, wrist wraps actually work, pull
-              tabs make removal easy, trusted brand with decades of reputation
+              <strong>Pros:</strong> Durable leather construction, integrated wrist wraps, pull tabs
+              make removal easy, trusted brand with decades of reputation
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Leather takes time to break in, slightly bulkier than
@@ -338,27 +326,21 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">Fit Active Sports Ventilated Gloves</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
           <p className="mb-4">
-            These are the cheapest gloves on the list that I would actually recommend. Fit Active
-            Sports prioritized breathability here, with full mesh backs and ventilated palms that
-            let air flow through during high-rep sets. The padding is thinner than the Harbinger
-            gloves, which some people prefer for better bar feel. They include 18-inch wrist wraps,
-            longer than most competitors. Durability is fine for the price, but do not expect these
-            to last two years. I got about five months of regular use before the stitching on the
-            wrist wrap started to fray.
+            These are the gloves to get on a tight budget. Fit Active Sports prioritized
+            breathability here, with full mesh backs and ventilated palms that let air flow through
+            during high-rep sets. The padding is thinner than the Harbinger gloves, which some
+            people prefer for better bar feel. They include 18-inch wrist wraps, longer than most
+            competitors. Durability is fine for the price, but do not expect these to last two
+            years. The stitching is the weak point.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Full mesh back panel for maximum ventilation</li>
             <li>Microfiber and synthetic leather palm with silicone grip</li>
             <li>18-inch extended wrist wraps</li>
@@ -367,10 +349,10 @@ const BestWorkoutGlovesWeightliftingPageContent = (
           </ul>
           <h4 className="font-semibold mt-4 mb-2">Who it is best for:</h4>
           <p>
-            Budget-conscious lifters who sweat a lot during training. The ventilation is genuinely
-            better than most gloves at double the price. Also good for beginners who want to try
-            gloves without paying for premium options. If you lift in a hot gym or do circuit
-            training, these stay cooler than leather gloves.
+            Budget-conscious lifters who sweat a lot during training. The ventilation is the main
+            reason to buy these. Also good for beginners who want to try gloves without paying for
+            premium options. If you lift in a hot gym or do circuit training, these stay cooler than
+            leather gloves.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Calculator relevance:</h4>
           <p>
@@ -390,8 +372,8 @@ const BestWorkoutGlovesWeightliftingPageContent = (
               for the price, silicone grip works well
             </p>
             <p className="text-sm mt-2">
-              <strong>Cons:</strong> Durability is average, stitching fails before material wears
-              out, thinner padding is not for everyone
+              <strong>Cons:</strong> Durability is average, stitching is the weak point, thinner
+              padding is not for everyone
             </p>
           </div>
           <div className="mt-4">
@@ -413,13 +395,8 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">RIMSports Gym Gloves</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -428,12 +405,12 @@ const BestWorkoutGlovesWeightliftingPageContent = (
             them stand out is the combination of features you get for the price. They have thicker
             gel padding than the Fit Active gloves, double-stitched seams for better durability,
             silicone grip pads on the palms, and adjustable wrist wraps. The fit runs true to size,
-            which is rare in this category. Most brands run small. I like these for general gym work
-            where you are mixing compound lifts with accessory movements and do not want to swap
-            between gloves and bare hands.
+            which is rare in this category. Most brands run small. These gloves suit general gym
+            work where you are mixing compound lifts with accessory movements and do not want to
+            swap between gloves and bare hands.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Extra thick gel padding in palm and fingers</li>
             <li>Silicone grip pads for non-slip bar contact</li>
             <li>Double-stitched construction for durability</li>
@@ -489,13 +466,8 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Women
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Women</span>
               <h3 className="text-xl font-semibold">Trideer Padded Weight Lifting Gloves</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.2 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -509,7 +481,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
             these are solid.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Designed specifically for women’s hand proportions</li>
             <li>Lightweight padding in palm and fingers</li>
             <li>Microfiber and mesh construction for breathability</li>
@@ -536,8 +508,8 @@ const BestWorkoutGlovesWeightliftingPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Actually fits smaller hands properly, lightweight and
-              comfortable, breathable construction, cheap enough to replace often
+              <strong>Pros:</strong> Sized for smaller hands, lightweight and comfortable,
+              breathable construction, cheap enough to replace often
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Lighter padding is not enough for heavy deadlifts, durability
@@ -563,13 +535,8 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for CrossFit
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for CrossFit</span>
               <h3 className="text-xl font-semibold">Bear Grips Crossfit 2-Finger Gloves</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -583,7 +550,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
             hand-tearing problem better than full gloves.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>2-finger design for maximum dexterity</li>
             <li>Double-layered leather palm for durability</li>
             <li>Secure Velcro wrist strap</li>
@@ -639,7 +606,6 @@ const BestWorkoutGlovesWeightliftingPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Style</th>
                 <th className="border p-3 text-center">Best for</th>
               </tr>
@@ -648,35 +614,30 @@ const BestWorkoutGlovesWeightliftingPageContent = (
               <tr>
                 <td className="border p-3">Harbinger Pro WristWrap</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Full glove</td>
                 <td className="border p-3 text-center">Overall best</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Fit Active Sports</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Full glove</td>
                 <td className="border p-3 text-center">Budget pick</td>
               </tr>
               <tr>
                 <td className="border p-3">RIMSports Gym Gloves</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Full glove</td>
                 <td className="border p-3 text-center">Best value</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Trideer Padded</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.2</td>
                 <td className="border p-3 text-center">Full glove</td>
                 <td className="border p-3 text-center">Women</td>
               </tr>
               <tr>
                 <td className="border p-3">Bear Grips Crossfit</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.5</td>
                 <td className="border p-3 text-center">2-finger</td>
                 <td className="border p-3 text-center">CrossFit</td>
               </tr>
@@ -684,26 +645,23 @@ const BestWorkoutGlovesWeightliftingPageContent = (
           </table>
         </div>
 
-        <h2 className="text-2xl font-bold mt-8 mb-4">How we chose these gloves</h2>
+        <h2 className="text-2xl font-bold mt-8 mb-4">How to compare workout gloves</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <p className="mb-4">We tested each pair based on:</p>
-          <ul className="list-disc list-inside space-y-2">
+          <p className="mb-4">Judge each pair on these points:</p>
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
-              <strong>Durability:</strong> Gloves were used for at least 30 training sessions across
-              different exercises to test stitching, padding wear, and material degradation.
+              <strong>Durability:</strong> Look at the stitching, the padding, and the palm
+              material, since those wear out first.
             </li>
             <li>
-              <strong>Grip performance:</strong> We tested on knurled barbells, smooth dumbbells,
-              and cable handles to see how grip pads and palm texture performed.
+              <strong>Grip performance:</strong> Grip pads and palm texture need to hold on knurled
+              barbells, smooth dumbbells, and cable handles.
             </li>
             <li>
               <strong>Comfort:</strong> Gloves that bunch up, cut off circulation, or cause hot
               spots during sets are deal-breakers.
             </li>
-            <li>
-              <strong>User reviews:</strong> All products maintain 4.2+ stars across thousands of
-              verified Amazon reviews.
-            </li>
+
             <li>
               <strong>Value:</strong> Price matters, but only in context. A budget pair that lasts
               three months costs more long-term than a pricier pair that lasts a year.
@@ -713,7 +671,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Tips for using workout gloves</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Size up if between sizes:</strong> Most gym gloves run small. A tight glove
               cuts off circulation and creates more problems than it solves.
@@ -740,11 +698,11 @@ const BestWorkoutGlovesWeightliftingPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best overall:</strong> The <strong>Harbinger Pro WristWrap</strong> is the most
-            well-rounded option. Durable leather, integrated wrist support, and proven reliability
-            make it worth the price.
+            well-rounded option. Durable leather and integrated wrist support make it worth the
+            price.
           </li>
           <li>
             <strong>Best for most people:</strong> If you want solid protection without spending

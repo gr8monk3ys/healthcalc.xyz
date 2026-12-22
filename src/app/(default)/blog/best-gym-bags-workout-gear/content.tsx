@@ -113,9 +113,7 @@ const BestGymBagsWorkoutGearPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Gym Bags for Workout Gear in 2026
         </h1>
@@ -153,7 +151,7 @@ const BestGymBagsWorkoutGearPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#adidas" className="text-accent hover:underline">
                 Best Overall: Adidas Defender IV Duffel
@@ -194,19 +192,16 @@ const BestGymBagsWorkoutGearPageContent = (
 
         {/* Intro */}
         <p>
-          I went through three cheap gym bags in a single year before I finally accepted that not
-          all duffels are created equal. The first one lost its zipper after two months. The second
-          had a shoulder strap that snapped mid-commute, sending my shoes and shaker bottle rolling
-          across a parking lot. The third one just started smelling so bad that no amount of Febreze
-          could save it. Your gym bag carries everything you need to train. It gets tossed in car
-          trunks, shoved into lockers, and filled with sweaty clothes on a daily basis. Spending a
-          little more on the right one pays for itself fast.
+          Not all duffels are created equal. On cheap gym bags the zippers fail, the shoulder straps
+          snap, and eventually no amount of Febreze will fix the smell. Your gym bag carries
+          everything you need to train. It gets tossed in car trunks, shoved into lockers, and
+          filled with sweaty clothes on a daily basis. Spending a little more on the right one pays
+          for itself fast.
         </p>
 
         <p className="mt-4">
-          I have been testing five bags across different price points for the last several months,
-          hauling them to the gym, the office, weekend trips, and back again. If you are tracking
-          your workouts with our{' '}
+          This guide compares five bags across different price points. If you are tracking your
+          workouts with our{' '}
           <Link href="/calories-burned" className="text-accent hover:underline">
             Calories Burned Calculator
           </Link>{' '}
@@ -235,7 +230,7 @@ const BestGymBagsWorkoutGearPageContent = (
         {/* More buying guides */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-workout-gloves-weightlifting"
@@ -267,7 +262,7 @@ const BestGymBagsWorkoutGearPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in a gym bag</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Separate shoe compartment:</strong> This is the single most important feature.
               Your sweaty shoes should never sit on top of your clean clothes. A ventilated shoe
@@ -304,7 +299,7 @@ const BestGymBagsWorkoutGearPageContent = (
             can see everything inside, fits easily in a locker, and gives you room to pack without
             playing Tetris. But it is not the only option.
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Duffel bags:</strong> Best for people who drive to the gym or have a short
               commute. Wide opening gives easy access. Sits flat in a locker. Most popular choice
@@ -322,7 +317,7 @@ const BestGymBagsWorkoutGearPageContent = (
             </li>
           </ul>
           <p className="mt-4">
-            I focused on duffel bags for this roundup because they work for the widest range of gym
+            This roundup focuses on duffel bags because they work for the widest range of gym
             routines. Every bag here has a shoulder strap for hands-free carry too.
           </p>
         </div>
@@ -335,13 +330,8 @@ const BestGymBagsWorkoutGearPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Adidas Defender IV Duffel Bag</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -350,20 +340,19 @@ const BestGymBagsWorkoutGearPageContent = (
             The Defender IV is one of those products that just works without making a fuss about it.
             Adidas has been making this bag for years, iterating quietly with each version. The
             result is something that handles daily gym use without any single feature feeling like
-            an afterthought. I have been using the medium size for four months of five-day-a-week
-            training and it shows almost no wear.
+            an afterthought.{' '}
           </p>
 
           <p className="mb-4">
             The base is water-resistant, which matters more than people realize. Locker room floors
             are disgusting. Setting your bag on a wet bench or damp tile is a daily reality, and the
-            Defender handles it without soaking through. The shoe compartment on the end panel keeps
-            your sneakers isolated from everything else, and the zippered side pocket fits a phone,
-            keys, and wallet without digging through the main compartment.
+            Defender is built for it. The shoe compartment on the end panel keeps your sneakers
+            isolated from everything else, and the zippered side pocket fits a phone, keys, and
+            wallet without digging through the main compartment.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Water-resistant base material</li>
             <li>Dedicated zippered shoe compartment</li>
             <li>Available in small (32L), medium (37L), and large (56L)</li>
@@ -416,13 +405,8 @@ const BestGymBagsWorkoutGearPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Durability
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Durability</span>
               <h3 className="text-xl font-semibold">Under Armour Undeniable 5.0 Duffle Bag</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -430,22 +414,20 @@ const BestGymBagsWorkoutGearPageContent = (
           <p className="mb-4">
             Under Armour built this bag like they expected it to be dragged across gravel. The UA
             Storm technology is a DWR (durable water repellent) finish that causes water to bead and
-            roll off the surface instead of soaking in. I left it sitting in rain outside my car for
-            twenty minutes by accident and the contents inside were completely dry. The bottom panel
-            is a different, thicker material with abrasion resistance that handles being dropped on
-            concrete without scuffing.
+            roll off the surface instead of soaking in. The bottom panel is a different, thicker
+            material with abrasion resistance for being dropped on concrete.
           </p>
 
           <p className="mb-4">
             The main compartment is generous and the D-ring zipper pulls are easy to grab with one
             hand. There is a large vented pocket on one end for shoes or laundry, and the padded top
             grab handle feels secure even when the bag is heavy. The adjustable HeatGear shoulder
-            strap has enough padding to make carrying comfortable across a parking lot. My only real
-            gripe is that the large UA logo is a bit much for my taste, but that is purely cosmetic.
+            strap has enough padding to make carrying comfortable across a parking lot. The large UA
+            logo may be a bit much for some tastes, but that is purely cosmetic.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>UA Storm technology with DWR water-repellent finish</li>
             <li>Abrasion-resistant bottom panel</li>
             <li>Large vented shoe and laundry pocket</li>
@@ -479,7 +461,7 @@ const BestGymBagsWorkoutGearPageContent = (
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> UA Storm finish genuinely repels water, bottom panel is nearly
+              <strong>Pros:</strong> UA Storm finish repels water, bottom panel is nearly
               indestructible, vented pocket keeps shoes isolated, comfortable shoulder strap for
               longer carries
             </p>
@@ -509,23 +491,17 @@ const BestGymBagsWorkoutGearPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">Nike Brasilia 9.5 Training Duffel Bag</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
 
           <p className="mb-4">
             The Brasilia gives you more bag per dollar than anything else on this list. The 41-liter
-            capacity is surprisingly roomy for the price point. I could fit running shoes, a full
-            change of clothes including a towel, my shaker bottle, lifting belt, and still have room
-            for a hoodie. Nike uses 600D polyester that feels sturdy without being stiff, and the
-            main zipper has held up well through months of daily use.
+            capacity is roomy for the price point, with space for running shoes, a full change of
+            clothes including a towel, a shaker bottle, and a lifting belt. Nike uses sturdy 600D
+            polyester.
           </p>
 
           <p className="mb-4">
@@ -537,7 +513,7 @@ const BestGymBagsWorkoutGearPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>41-liter capacity in the medium size</li>
             <li>Ventilated separate shoe pocket</li>
             <li>600D polyester construction</li>
@@ -600,37 +576,30 @@ const BestGymBagsWorkoutGearPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Premium
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Premium</span>
               <h3 className="text-xl font-semibold">King Kong CORE Gym Bag</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
 
           <p className="mb-4">
-            I will be upfront: this is a lot of money for a gym bag. But after using the King Kong
-            CORE for several months, I understand why people pay for it. This bag is built from
-            1000-denier nylon, which is the same material used in military-grade gear and high-end
-            backpacks. Pick it up and the difference in construction quality is obvious immediately.
-            Every seam is reinforced. Every zipper is heavy-duty YKK. The base is fully waterproof,
-            not just water-resistant.
+            This is a lot of money for a gym bag, and what you are paying for is the construction.
+            This bag is built from 1000-denier nylon, which is the same material used in
+            military-grade gear and high-end backpacks. Every seam is reinforced. Every zipper is
+            heavy-duty YKK. The base is fully waterproof, not just water-resistant.
           </p>
 
           <p className="mb-4">
             The internal organization is where the CORE really separates itself from cheaper
             options. There are dedicated compartments for shoes, wet gear, and valuables. The main
             opening is wide enough to see everything inside at a glance. And the lifetime warranty
-            means King Kong will repair or replace the bag if anything fails. I have read reviews
-            from people using the same King Kong bag for five or six years of daily training. At
-            that point, the cost per use drops well below cheaper bags that need replacing annually.
+            means King Kong will repair or replace the bag if anything fails. If you train daily and
+            keep it for years, the cost per use drops well below cheaper bags that need replacing
+            annually.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>1000-denier nylon construction</li>
             <li>Fully waterproof base panel</li>
             <li>Dedicated shoe, wet gear, and valuables compartments</li>
@@ -664,8 +633,7 @@ const BestGymBagsWorkoutGearPageContent = (
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
               <strong>Pros:</strong> Military-grade 1000D nylon is incredibly durable, waterproof
-              base actually keeps things dry, excellent internal organization, lifetime warranty
-              means you buy it once
+              base, excellent internal organization, lifetime warranty means you buy it once
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> A serious investment for a gym bag, heavier than budget
@@ -694,13 +662,8 @@ const BestGymBagsWorkoutGearPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Compact
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Compact</span>
               <h3 className="text-xl font-semibold">Vooray Burner Gym Duffel</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -713,16 +676,16 @@ const BestGymBagsWorkoutGearPageContent = (
           </p>
 
           <p className="mb-4">
-            What I like about the Burner is that Vooray did not sacrifice organization despite the
-            smaller footprint. There is a separate shoe and laundry pocket at the bottom that keeps
-            dirty items away from clean clothes. A front zip pocket handles your phone and keys. The
-            main compartment fits a change of clothes, a water bottle, and a towel without needing
-            to force the zipper closed. It also comes in way more patterns and colors than any other
-            bag here, which matters if you care about how your gear looks.
+            Vooray did not sacrifice organization despite the smaller footprint. There is a separate
+            shoe and laundry pocket at the bottom that keeps dirty items away from clean clothes. A
+            front zip pocket handles your phone and keys. The main compartment fits a change of
+            clothes, a water bottle, and a towel without needing to force the zipper closed. It also
+            comes in way more patterns and colors than any other bag here, which matters if you care
+            about how your gear looks.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Separate ventilated shoe and laundry compartment</li>
             <li>Lightweight construction at under 1 pound</li>
             <li>Front zippered valuables pocket</li>
@@ -786,7 +749,6 @@ const BestGymBagsWorkoutGearPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Material</th>
                 <th className="border p-3 text-center">Best For</th>
               </tr>
@@ -795,35 +757,30 @@ const BestGymBagsWorkoutGearPageContent = (
               <tr>
                 <td className="border p-3">Adidas Defender IV</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Polyester</td>
                 <td className="border p-3 text-center">Overall best</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">UA Undeniable 5.0</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.6</td>
                 <td className="border p-3 text-center">Polyester + DWR</td>
                 <td className="border p-3 text-center">Durability</td>
               </tr>
               <tr>
                 <td className="border p-3">Nike Brasilia 9.5</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">600D Polyester</td>
                 <td className="border p-3 text-center">Value</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">King Kong CORE</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.7</td>
                 <td className="border p-3 text-center">1000D Nylon</td>
                 <td className="border p-3 text-center">Premium</td>
               </tr>
               <tr>
                 <td className="border p-3">Vooray Burner</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Polyester</td>
                 <td className="border p-3 text-center">Compact</td>
               </tr>
@@ -841,7 +798,7 @@ const BestGymBagsWorkoutGearPageContent = (
           <p className="mb-4">
             Even if your bag does not have a dedicated shoe pocket, use a plastic bag or shoe sack.
             Shoes touching your clean clothes is how gym bags start smelling bad. Every bag on this
-            list has some form of shoe separation, which is one reason I picked them.
+            list has some form of shoe separation.
           </p>
 
           <h3 className="font-semibold mb-2">2. Air it out after every session</h3>
@@ -853,7 +810,7 @@ const BestGymBagsWorkoutGearPageContent = (
 
           <h3 className="font-semibold mb-2">3. Pack the night before</h3>
           <p className="mb-4">
-            I have skipped workouts because I forgot to pack socks or a lock. It sounds ridiculous,
+            A forgotten pair of socks or a lock is enough to skip a workout. It sounds ridiculous,
             but small friction adds up. Packing your bag the night before removes one excuse from
             your morning routine.
           </p>
@@ -876,16 +833,13 @@ const BestGymBagsWorkoutGearPageContent = (
         {/* Final Recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final Recommendations</h2>
 
-        <p>
-          After months of daily testing, here is how I would break it down based on what matters
-          most to you:
-        </p>
+        <p>Here is how the five break down based on what matters most to you:</p>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>If you want the best all-around option:</strong> The{' '}
             <strong>Adidas Defender IV</strong> nails the balance between price, durability, and
-            organization. It is the bag I reach for most often.
+            organization.{' '}
           </li>
           <li>
             <strong>If durability is your top priority:</strong> The{' '}

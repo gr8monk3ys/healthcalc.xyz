@@ -5,13 +5,11 @@ import AdBlock from '@/components/AdBlock';
 const Vo2MaxLongevityBiomarkerPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Training
-      </span>
+      <span className="text-sm font-bold">Training</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         VO2 Max Explained: The Longevity Biomarker Everyone Is Suddenly Tracking
       </h1>
-      <p className="text-gray-500 italic">Published: February 20, 2026 • 12 min read</p>
+      <p className="text-gray-500 italic">Published: February 20, 2026, 12 min read</p>
     </div>
 
     <div className="prose prose-lg max-w-none">
@@ -188,7 +186,7 @@ const Vo2MaxLongevityBiomarkerPageContent = (
       <h2 className="text-2xl font-bold mt-8 mb-4">What Actually Moves the Number</h2>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-4">
+        <ul className="list-disc list-outside pl-5 space-y-4">
           <li>
             <strong>Aerobic base volume ("Zone 2"):</strong> Extended, easy-effort training at an
             intensity you could sustain while holding a conversation. This builds mitochondrial
@@ -269,7 +267,7 @@ const Vo2MaxLongevityBiomarkerPageContent = (
           Estimate your fitness, set correct training intensities, and see how it fits your broader
           health picture:
         </p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/vo2-max" className="text-accent hover:underline">
               VO2 Max Calculator

@@ -98,9 +98,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Creatine Supplements for Muscle Gain in 2026
         </h1>
@@ -136,7 +134,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#optimum-nutrition" className="text-accent hover:underline">
                 Best Overall: Optimum Nutrition Micronized Creatine
@@ -167,19 +165,16 @@ const BestCreatineSupplementsMuscleGainPageContent = (
 
         <p>
           Creatine is the most studied sports supplement in history. That is not marketing. It is
-          just true. I have taken creatine on and off for over ten years now, and the difference
-          between being on it and off it is noticeable within a couple weeks. Not in a dramatic,
-          before-and-after-photo way. More like suddenly your last two reps feel possible instead of
-          impossible.
+          just true. The effect is modest, not a dramatic before-and-after photo: a little more
+          strength and an extra rep or two on hard sets.
         </p>
 
         <p>
-          But here is the thing that drives me crazy about the creatine market. It is all the same
-          molecule. Creatine monohydrate is creatine monohydrate. Yet somehow there are hundreds of
-          products at wildly different prices, with fancy labels promising 10x absorption or some
-          other nonsense. Most of it is just marketing. I will tell you which five products are
-          actually worth buying, and more importantly, I will be honest about why the expensive ones
-          rarely justify the price jump.
+          But here is the frustrating thing about the creatine market. It is all the same molecule.
+          Creatine monohydrate is creatine monohydrate. Yet somehow there are hundreds of products
+          at wildly different prices, with fancy labels promising 10x absorption or some other
+          nonsense. Most of it is just marketing. This guide covers five products and why the
+          expensive ones rarely justify the price jump.
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -206,7 +201,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/one-rep-max" className="text-accent hover:underline">
                 One Rep Max Calculator
@@ -236,7 +231,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-pre-workout-supplements-energy"
@@ -284,7 +279,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">What creatine will NOT do</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               It will not make you bigger overnight. The initial 2-4 pounds of weight gain is water.
               Your muscles hold more water when saturated with creatine. This is normal and actually
@@ -295,7 +290,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
               you. Fix your training first.
             </li>
             <li>
-              It is not a steroid. I still hear people say this and it is absurd. Creatine is found
+              It is not a steroid. People still say this and it is absurd. Creatine is found
               naturally in red meat and fish. Your body already makes about 1g per day on its own.
             </li>
             <li>
@@ -317,10 +312,10 @@ const BestCreatineSupplementsMuscleGainPageContent = (
           <p className="mb-4">
             Take 20g per day split into four 5g doses for 5-7 days. This saturates your muscles in
             about a week. The downside is that some people get bloating and stomach discomfort from
-            this much creatine at once. I personally skip loading phases because the bloating annoys
-            me and I am not in a rush.
+            this much creatine at once. If bloating bothers you and you are not in a rush, skip the
+            loading phase.
           </p>
-          <h3 className="font-semibold mb-2">Maintenance only (my recommendation)</h3>
+          <h3 className="font-semibold mb-2">Maintenance only (recommended)</h3>
           <p className="mb-4">
             Take 3-5g per day every day. It takes about 3-4 weeks to fully saturate your muscles
             this way. No bloating, no stomach issues, and you end up at the same level as loading.
@@ -343,15 +338,10 @@ const BestCreatineSupplementsMuscleGainPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">
                 Optimum Nutrition Micronized Creatine Monohydrate Powder
               </h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -364,14 +354,13 @@ const BestCreatineSupplementsMuscleGainPageContent = (
             being the absolute cheapest option out there.
           </p>
           <p className="mb-4">
-            I have used this exact product for years. It dissolves well enough, never causes stomach
-            issues, and the brand has a long track record of quality control. Is it different from
-            cheaper creatine monohydrate? Honestly, probably not in any meaningful way. But the
-            consistency of the product and the convenience of finding it in basically any store
-            gives it the edge for me.
+            The brand has a long track record of quality control. Is it different from cheaper
+            creatine monohydrate? Honestly, probably not in any meaningful way. But the consistency
+            of the product and the convenience of finding it in basically any store give it the
+            edge.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Pure creatine monohydrate, unflavored</li>
             <li>Micronized for better mixing</li>
             <li>5g per serving, 60 servings per container</li>
@@ -420,13 +409,8 @@ const BestCreatineSupplementsMuscleGainPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">BulkSupplements Creatine Monohydrate Powder</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -441,12 +425,11 @@ const BestCreatineSupplementsMuscleGainPageContent = (
           <p className="mb-4">
             The product is lab tested for purity and they publish certificates of analysis. It is
             not micronized, so it does not dissolve as smoothly as Optimum Nutrition. You will get
-            some grittiness at the bottom of your glass. I solve this by mixing it into a smoothie
-            or protein shake where the texture does not matter. For pure cost efficiency, nothing
-            else comes close.
+            some grittiness at the bottom of your glass. Mix it into a smoothie or protein shake,
+            where the texture does not matter. For pure cost efficiency, nothing else comes close.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Pure creatine monohydrate, unflavored</li>
             <li>1kg bag (200 servings at 5g)</li>
             <li>Lab tested with certificates of analysis</li>
@@ -491,13 +474,8 @@ const BestCreatineSupplementsMuscleGainPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Premium
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Premium</span>
               <h3 className="text-xl font-semibold">Thorne Creatine</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -513,11 +491,11 @@ const BestCreatineSupplementsMuscleGainPageContent = (
             no. The creatine molecule is the same. But if you compete in a drug-tested sport, or if
             you have had a bad experience with a contaminated supplement before, or if you just
             sleep better knowing your product went through the most rigorous third-party testing
-            available, then the premium makes sense. I recommend Thorne to anyone who competes at a
+            available, then the premium makes sense. Thorne is the pick for anyone who competes at a
             level where a positive test would end their career.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Creapure brand creatine monohydrate (made in Germany)</li>
             <li>NSF Certified for Sport</li>
             <li>Informed Sport approved</li>
@@ -564,13 +542,8 @@ const BestCreatineSupplementsMuscleGainPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Hardgainers
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Hardgainers</span>
               <h3 className="text-xl font-semibold">MuscleTech Cell-Tech Creatine</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -582,15 +555,15 @@ const BestCreatineSupplementsMuscleGainPageContent = (
             market. MuscleTech has been selling Cell-Tech since the early 2000s.
           </p>
           <p className="mb-4">
-            I have mixed feelings about this one. The added carbs and calories make it a terrible
-            choice if you are trying to lose weight or stay lean. But if you are a genuine
-            hardgainer who struggles to put on any size and you are already eating in a surplus, the
-            extra carbs are actually helpful. The fruit punch flavor is decent too, which is nice
-            when you are tired of choking down unflavored powder in water. Just know what you are
-            getting into. This is basically creatine plus a small carb drink.
+            This one is a mixed bag. The added carbs and calories make it a terrible choice if you
+            are trying to lose weight or stay lean. But if you are a genuine hardgainer who
+            struggles to put on any size and you are already eating in a surplus, the extra carbs
+            are actually helpful. It also comes in fruit punch flavor, which is nice when you are
+            tired of choking down unflavored powder in water. Just know what you are getting into.
+            This is basically creatine plus a small carb drink.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>5g creatine monohydrate per serving</li>
             <li>Added carbohydrates for insulin response</li>
             <li>Alpha-lipoic acid for enhanced absorption</li>
@@ -613,8 +586,8 @@ const BestCreatineSupplementsMuscleGainPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Good for bulking phases, flavored options taste decent, added
-              carbs help with creatine uptake, long track record on the market
+              <strong>Pros:</strong> Good for bulking phases, flavored options, added carbs help
+              with creatine uptake, long track record on the market
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> High in sugar and calories, bad choice for cutting or
@@ -641,13 +614,8 @@ const BestCreatineSupplementsMuscleGainPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Formula
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Formula</span>
               <h3 className="text-xl font-semibold">Transparent Labs Creatine HMB</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -663,13 +631,13 @@ const BestCreatineSupplementsMuscleGainPageContent = (
             Is the combination worth the premium price? That depends. If you would be buying
             creatine, HMB, and Vitamin D separately anyway, bundling them saves you money and
             hassle. If you just want creatine and nothing else, you are paying a premium for
-            ingredients you may not need. I think this product makes the most sense for intermediate
-            to advanced lifters during a cut, when preserving muscle mass matters most. The HMB
-            could provide a small but real benefit in that context. During a bulk, I would just buy
-            plain creatine monohydrate instead.
+            ingredients you may not need. This product makes the most sense for intermediate to
+            advanced lifters during a cut, when preserving muscle mass matters most. The HMB could
+            provide a small but real benefit in that context. During a bulk, just buy plain creatine
+            monohydrate instead.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>5g Creatine Monohydrate per serving</li>
             <li>1.5g HMB for muscle preservation</li>
             <li>2000 IU Vitamin D3</li>
@@ -817,9 +785,9 @@ const BestCreatineSupplementsMuscleGainPageContent = (
           <p className="mb-4">
             The research on creatine in adolescents is limited compared to adults, but nothing
             suggests it is harmful. The American College of Sports Medicine and the International
-            Society of Sports Nutrition both consider it safe for healthy individuals. That said, I
-            would recommend any teenager talk to a doctor first and focus on proper training and
-            nutrition before adding any supplement.
+            Society of Sports Nutrition both consider it safe for healthy individuals. That said,
+            any teenager should talk to a doctor first and focus on proper training and nutrition
+            before adding any supplement.
           </p>
           <h3 className="font-semibold mb-2">Does creatine cause hair loss?</h3>
           <p>
@@ -827,18 +795,18 @@ const BestCreatineSupplementsMuscleGainPageContent = (
             DHT is linked to male pattern baldness. That study has never been replicated and had
             serious methodological problems. The vast majority of evidence does not support a
             connection between creatine and hair loss. But if you are genetically predisposed to
-            balding and worried about it, I understand the hesitation. It is just not supported by
-            the current body of research.
+            balding and worried about it, the hesitation is understandable. It is just not supported
+            by the current body of research.
           </p>
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
         <p>
-          My honest take: most people should buy Optimum Nutrition or BulkSupplements and call it a
-          day. Creatine monohydrate is creatine monohydrate. The molecule does not care about
+          The short version: most people should buy Optimum Nutrition or BulkSupplements and call it
+          a day. Creatine monohydrate is creatine monohydrate. The molecule does not care about
           branding.
         </p>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>For most people:</strong> <strong>Optimum Nutrition</strong> is the safe,
             reliable choice that mixes well and is available everywhere.

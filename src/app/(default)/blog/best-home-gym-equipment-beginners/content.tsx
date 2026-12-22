@@ -121,9 +121,7 @@ const BestHomeGymEquipmentPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Home Gym Equipment for Beginners in 2026
         </h1>
@@ -163,7 +161,7 @@ const BestHomeGymEquipmentPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#fit-simplify-resistance-bands" className="text-accent hover:underline">
                 Best Resistance Bands: Fit Simplify Resistance Bands Set
@@ -232,7 +230,7 @@ const BestHomeGymEquipmentPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/one-rep-max" className="text-accent hover:underline">
                 One Rep Max Calculator
@@ -256,7 +254,7 @@ const BestHomeGymEquipmentPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-fitness-trackers-calorie-tracking"
@@ -278,14 +276,14 @@ const BestHomeGymEquipmentPageContent = (
 
         <p>
           In this guide, we’ll review six essential pieces of home gym equipment that cover every
-          major movement pattern - pushing, pulling, hinging, squatting, and cardio. Each pick was
-          chosen for its quality, beginner-friendliness, and value for money.
+          major movement pattern - pushing, pulling, hinging, squatting, and cardio. The focus is on
+          beginner-friendly gear that is good value for money.
         </p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Why Build a Home Gym?</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Convenience:</strong> No commute, no waiting for machines - work out on your
               schedule
@@ -317,13 +315,8 @@ const BestHomeGymEquipmentPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Entry Point
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Entry Point</span>
               <h3 className="text-xl font-semibold">Fit Simplify Resistance Bands Set</h3>
-              <div className="text-yellow-500 mt-1" aria-label="4.5 out of 5 stars">
-                ★★★★☆ <span className="text-sm text-gray-500 ml-1">4.5/5</span>
-              </div>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -336,7 +329,7 @@ const BestHomeGymEquipmentPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Five resistance levels: extra light, light, medium, heavy, extra heavy</li>
             <li>Made from natural latex with high durability</li>
             <li>Includes carrying bag, instruction guide, and e-book</li>
@@ -396,13 +389,8 @@ const BestHomeGymEquipmentPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Premium Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Premium Pick</span>
               <h3 className="text-xl font-semibold">Manduka PRO Yoga Mat</h3>
-              <div className="text-yellow-500 mt-1" aria-label="4.8 out of 5 stars">
-                ★★★★★ <span className="text-sm text-gray-500 ml-1">4.8/5</span>
-              </div>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -416,7 +404,7 @@ const BestHomeGymEquipmentPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>6mm thick, high-density cushioning for joint protection</li>
             <li>71 inches long and 26 inches wide for full coverage</li>
             <li>Closed-cell surface prevents sweat absorption and bacteria</li>
@@ -474,13 +462,8 @@ const BestHomeGymEquipmentPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Editor’s Choice
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Editor’s Choice</span>
               <h3 className="text-xl font-semibold">Bowflex SelectTech 552 Adjustable Dumbbells</h3>
-              <div className="text-yellow-500 mt-1" aria-label="4.7 out of 5 stars">
-                ★★★★★ <span className="text-sm text-gray-500 ml-1">4.7/5</span>
-              </div>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -494,7 +477,7 @@ const BestHomeGymEquipmentPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Weight range: 5 to 52.5 lbs per dumbbell (pair included)</li>
             <li>2.5 lb increments up to the first 25 lbs for fine-tuned progression</li>
             <li>Replaces 15 sets of dumbbells, saving massive floor space</li>
@@ -555,13 +538,8 @@ const BestHomeGymEquipmentPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">Iron Age Pull Up Bar</h3>
-              <div className="text-yellow-500 mt-1" aria-label="4.5 out of 5 stars">
-                ★★★★☆ <span className="text-sm text-gray-500 ml-1">4.5/5</span>
-              </div>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -575,7 +553,7 @@ const BestHomeGymEquipmentPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>No screws, no drilling - installs in seconds with leverage mount</li>
             <li>Fits doorframes 26 to 36 inches wide</li>
             <li>300 lb weight capacity</li>
@@ -633,13 +611,8 @@ const BestHomeGymEquipmentPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Budget Friendly
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Budget Friendly</span>
               <h3 className="text-xl font-semibold">Amazon Basics Cast Iron Kettlebell</h3>
-              <div className="text-yellow-500 mt-1" aria-label="4.7 out of 5 stars">
-                ★★★★★ <span className="text-sm text-gray-500 ml-1">4.7/5</span>
-              </div>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -654,7 +627,7 @@ const BestHomeGymEquipmentPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Solid cast iron construction with painted finish</li>
             <li>
               Available in sizes from 10 to 60 lbs (we recommend 20-25 lbs for beginner men, 15-20
@@ -718,13 +691,8 @@ const BestHomeGymEquipmentPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Cardio
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Cardio</span>
               <h3 className="text-xl font-semibold">Crossrope Get Lean Jump Rope Set</h3>
-              <div className="text-yellow-500 mt-1" aria-label="4.4 out of 5 stars">
-                ★★★★☆ <span className="text-sm text-gray-500 ml-1">4.4/5</span>
-              </div>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -739,7 +707,7 @@ const BestHomeGymEquipmentPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Two weighted ropes: 1/4 lb (speed) and 1/2 lb (power)</li>
             <li>Fast-clip connection system for instant rope swapping</li>
             <li>Slim, ergonomic handles with ball-bearing mechanism</li>
@@ -802,7 +770,6 @@ const BestHomeGymEquipmentPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Equipment</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Primary Use</th>
                 <th className="border p-3 text-center">Best For</th>
               </tr>
@@ -811,42 +778,36 @@ const BestHomeGymEquipmentPageContent = (
               <tr>
                 <td className="border p-3">Fit Simplify Resistance Bands</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">★★★★☆</td>
                 <td className="border p-3 text-center">Strength / Rehab</td>
                 <td className="border p-3 text-center">Absolute beginners</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Manduka PRO Yoga Mat</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">★★★★★</td>
                 <td className="border p-3 text-center">Floor work / Yoga</td>
                 <td className="border p-3 text-center">Yoga & bodyweight</td>
               </tr>
               <tr>
                 <td className="border p-3">Bowflex SelectTech 552</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">★★★★★</td>
                 <td className="border p-3 text-center">Strength training</td>
                 <td className="border p-3 text-center">Serious lifters</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Iron Age Pull Up Bar</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">★★★★☆</td>
                 <td className="border p-3 text-center">Upper body / Back</td>
                 <td className="border p-3 text-center">Back strength</td>
               </tr>
               <tr>
                 <td className="border p-3">Amazon Basics Kettlebell</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">★★★★★</td>
                 <td className="border p-3 text-center">Strength + Cardio</td>
                 <td className="border p-3 text-center">All-in-one training</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Crossrope Get Lean Set</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">★★★★☆</td>
                 <td className="border p-3 text-center">Cardio / HIIT</td>
                 <td className="border p-3 text-center">Efficient cardio</td>
               </tr>
@@ -854,38 +815,33 @@ const BestHomeGymEquipmentPageContent = (
           </table>
         </div>
 
-        {/* How We Chose */}
-        <h2 className="text-2xl font-bold mt-8 mb-4">How We Chose These Products</h2>
+        {/* What to look for */}
+        <h2 className="text-2xl font-bold mt-8 mb-4">What to Look for in Beginner Equipment</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <p className="mb-4">
-            Our selection methodology ensures every recommendation earns its place:
-          </p>
-          <ul className="list-disc list-inside space-y-2">
+          <p className="mb-4">Use these criteria for anything you add to your home gym:</p>
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
-              <strong>Movement Coverage:</strong> We chose equipment that covers all fundamental
-              movement patterns - push, pull, hinge, squat, and cardio - so beginners get a complete
+              <strong>Movement Coverage:</strong> Pick equipment that covers all fundamental
+              movement patterns - push, pull, hinge, squat, and cardio - so you get a complete
               training foundation
             </li>
             <li>
-              <strong>Beginner Friendliness:</strong> Every item has a low learning curve and can be
-              used safely without a spotter or specialized knowledge
+              <strong>Beginner Friendliness:</strong> Look for a low learning curve and equipment
+              you can use safely without a spotter or specialized knowledge
             </li>
-            <li>
-              <strong>User Reviews:</strong> All products maintain 4.4+ star ratings across
-              thousands of verified reviews on Amazon
-            </li>
+
             <li>
               <strong>Space Efficiency:</strong> All six items can fit in a closet or small corner
               of a room - no dedicated gym space required
             </li>
             <li>
-              <strong>Value:</strong> We prioritized products where the cost-to-benefit ratio is
+              <strong>Value:</strong> Prioritize products where the cost-to-benefit ratio is
               highest, from the budget resistance bands to the space-saving Bowflex dumbbells
             </li>
             <li>
-              <strong>Longevity:</strong> These are durable products that will last years with
-              normal use, not cheap gear you’ll replace in months
+              <strong>Longevity:</strong> Buy durable products that will last years with normal use,
+              not cheap gear you’ll replace in months
             </li>
           </ul>
         </div>
@@ -919,7 +875,7 @@ const BestHomeGymEquipmentPageContent = (
         {/* Final Recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final Recommendations</h2>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>On a tight budget:</strong> Start with{' '}
             <strong>resistance bands and a kettlebell</strong> - two budget picks for a full-body

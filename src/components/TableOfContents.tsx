@@ -99,21 +99,19 @@ export default function TableOfContents({
   }
 
   return (
-    <div className={`glass-panel rounded-3xl p-7 md:p-8 my-6 ${className}`}>
-      <h2 className="text-xl font-bold mb-4">{title}</h2>
+    <div className={`my-8 border-y-4 border-ink py-4 ${className}`}>
+      <h2 className="mb-2 text-xl font-black">{title}</h2>
 
       <nav aria-label="Table of contents">
-        <ul className="space-y-2">
+        <ul>
           {tocItems
             .filter(item => item.level <= maxLevel)
             .map(item => (
               <li key={item.id} className={`${item.level > 2 ? 'ml-4' : ''}`}>
                 <a
                   href={`#${item.id}`}
-                  className={`block py-1 hover:text-accent transition-colors ${
-                    activeId === item.id
-                      ? 'text-accent font-medium'
-                      : 'text-slate-600 dark:text-slate-300'
+                  className={`block py-1 hover:underline ${
+                    activeId === item.id ? 'font-bold underline' : ''
                   }`}
                   onClick={() => {
                     document.getElementById(item.id)?.scrollIntoView({

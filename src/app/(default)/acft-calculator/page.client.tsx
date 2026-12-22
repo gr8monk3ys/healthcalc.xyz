@@ -364,414 +364,419 @@ function renderACFTCalculatorView({
       }}
       showResultsCapture={showResult}
     >
-      <div className="space-y-8">
-        <form
-          onSubmit={e => {
-            handleSubmit(e);
-            focusFirstInvalidField(e.currentTarget);
-          }}
-          className="neumorph p-6 rounded-lg space-y-6"
-        >
-          <h2 className="text-xl font-semibold mb-4">Calculate Your ACFT Score</h2>
+      <>
+        <div className="calc-form-long md:col-span-1">
+          <form
+            onSubmit={e => {
+              handleSubmit(e);
+              focusFirstInvalidField(e.currentTarget);
+            }}
+            className="neumorph p-6 rounded-lg space-y-6"
+          >
+            <h2 className="text-xl font-semibold mb-4">Calculate Your ACFT Score</h2>
 
-          {/* Gender */}
-          <div>
-            <label htmlFor="gender" className="block text-sm font-medium mb-1">
-              Gender
-            </label>
-            <select
-              name="gender"
-              id="gender"
-              value={gender}
-              onChange={e => setGender(e.target.value as 'male' | 'female')}
-              className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              <option value="male">Male</option>
-              <option value="female">Female</option>
-            </select>
-          </div>
+            {/* Gender */}
+            <div>
+              <label htmlFor="gender" className="block text-sm font-medium mb-1">
+                Gender
+              </label>
+              <select
+                name="gender"
+                id="gender"
+                value={gender}
+                onChange={e => setGender(e.target.value as 'male' | 'female')}
+                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+              </select>
+            </div>
 
-          {/* Age Group */}
-          <div>
-            <label htmlFor="ageGroup" className="block text-sm font-medium mb-1">
-              Age Group
-            </label>
-            <select
-              name="ageGroup"
-              id="ageGroup"
-              value={ageGroup}
-              onChange={e => setAgeGroup(e.target.value as ACFTAgeGroup)}
-              className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              {(Object.entries(AGE_GROUP_LABELS) as [ACFTAgeGroup, string][]).map(
-                ([value, label]) => (
-                  <option key={value} value={value}>
-                    {label}
-                  </option>
-                )
+            {/* Age Group */}
+            <div>
+              <label htmlFor="ageGroup" className="block text-sm font-medium mb-1">
+                Age Group
+              </label>
+              <select
+                name="ageGroup"
+                id="ageGroup"
+                value={ageGroup}
+                onChange={e => setAgeGroup(e.target.value as ACFTAgeGroup)}
+                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                {(Object.entries(AGE_GROUP_LABELS) as [ACFTAgeGroup, string][]).map(
+                  ([value, label]) => (
+                    <option key={value} value={value}>
+                      {label}
+                    </option>
+                  )
+                )}
+              </select>
+            </div>
+
+            {/* 3 Repetition Maximum Deadlift */}
+            <div>
+              <label htmlFor="deadliftWeight" className="block text-sm font-medium mb-1">
+                {EVENT_NAMES.deadlift} (lbs)
+              </label>
+              <input
+                aria-invalid={errors.deadliftWeight ? true : undefined}
+                aria-describedby={errors.deadliftWeight ? 'deadliftWeight-error' : undefined}
+                name="deadliftWeight"
+                autoComplete="off"
+                inputMode="decimal"
+                type="number"
+                id="deadliftWeight"
+                value={deadliftWeight}
+                onChange={e =>
+                  setDeadliftWeight(e.target.value === '' ? '' : parseFloat(e.target.value))
+                }
+                className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                  errors.deadliftWeight ? 'border border-red-500' : ''
+                }`}
+                placeholder="e.g. 200 (lbs)…"
+                min="0"
+                max="600"
+                step="5"
+              />
+              {errors.deadliftWeight && (
+                <p id="deadliftWeight-error" role="alert" className="text-red-500 text-sm mt-1">
+                  {errors.deadliftWeight}
+                </p>
               )}
-            </select>
-          </div>
-
-          {/* 3 Repetition Maximum Deadlift */}
-          <div>
-            <label htmlFor="deadliftWeight" className="block text-sm font-medium mb-1">
-              {EVENT_NAMES.deadlift} (lbs)
-            </label>
-            <input
-              aria-invalid={errors.deadliftWeight ? true : undefined}
-              aria-describedby={errors.deadliftWeight ? 'deadliftWeight-error' : undefined}
-              name="deadliftWeight"
-              autoComplete="off"
-              inputMode="decimal"
-              type="number"
-              id="deadliftWeight"
-              value={deadliftWeight}
-              onChange={e =>
-                setDeadliftWeight(e.target.value === '' ? '' : parseFloat(e.target.value))
-              }
-              className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                errors.deadliftWeight ? 'border border-red-500' : ''
-              }`}
-              placeholder="e.g. 200 (lbs)…"
-              min="0"
-              max="600"
-              step="5"
-            />
-            {errors.deadliftWeight && (
-              <p id="deadliftWeight-error" role="alert" className="text-red-500 text-sm mt-1">
-                {errors.deadliftWeight}
-              </p>
-            )}
-          </div>
-
-          {/* Standing Power Throw */}
-          <div>
-            <label htmlFor="standingPowerThrow" className="block text-sm font-medium mb-1">
-              {EVENT_NAMES.standingPowerThrow} (meters)
-            </label>
-            <input
-              aria-invalid={errors.standingPowerThrow ? true : undefined}
-              aria-describedby={errors.standingPowerThrow ? 'standingPowerThrow-error' : undefined}
-              name="standingPowerThrow"
-              autoComplete="off"
-              inputMode="decimal"
-              type="number"
-              id="standingPowerThrow"
-              value={standingPowerThrow}
-              onChange={e =>
-                setStandingPowerThrow(e.target.value === '' ? '' : parseFloat(e.target.value))
-              }
-              className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                errors.standingPowerThrow ? 'border border-red-500' : ''
-              }`}
-              placeholder="e.g. 9.5 (meters)…"
-              min="0"
-              max="15"
-              step="0.1"
-            />
-            {errors.standingPowerThrow && (
-              <p id="standingPowerThrow-error" role="alert" className="text-red-500 text-sm mt-1">
-                {errors.standingPowerThrow}
-              </p>
-            )}
-          </div>
-
-          {/* Hand Release Push-Ups */}
-          <div>
-            <label htmlFor="handReleasePushups" className="block text-sm font-medium mb-1">
-              {EVENT_NAMES.handReleasePushups} (reps)
-            </label>
-            <input
-              aria-invalid={errors.handReleasePushups ? true : undefined}
-              aria-describedby={errors.handReleasePushups ? 'handReleasePushups-error' : undefined}
-              name="handReleasePushups"
-              autoComplete="off"
-              inputMode="decimal"
-              type="number"
-              id="handReleasePushups"
-              value={handReleasePushups}
-              onChange={e =>
-                setHandReleasePushups(e.target.value === '' ? '' : parseInt(e.target.value, 10))
-              }
-              className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                errors.handReleasePushups ? 'border border-red-500' : ''
-              }`}
-              placeholder="e.g. 30…"
-              min="0"
-              max="100"
-              step="1"
-            />
-            {errors.handReleasePushups && (
-              <p id="handReleasePushups-error" role="alert" className="text-red-500 text-sm mt-1">
-                {errors.handReleasePushups}
-              </p>
-            )}
-          </div>
-
-          {/* Sprint-Drag-Carry */}
-          <fieldset>
-            <legend className="block text-sm font-medium mb-1">
-              {EVENT_NAMES.sprintDragCarry} (time)
-            </legend>
-            <div className="flex gap-3">
-              <div className="flex-1">
-                <label htmlFor="sdcMinutes" className="block text-xs text-gray-600 mb-1">
-                  Minutes
-                </label>
-                <input
-                  aria-invalid={errors.sprintDragCarry ? true : undefined}
-                  aria-describedby={errors.sprintDragCarry ? 'sprintDragCarry-error' : undefined}
-                  name="sdcMinutes"
-                  autoComplete="off"
-                  inputMode="decimal"
-                  type="number"
-                  id="sdcMinutes"
-                  value={sdcMinutes}
-                  onChange={e =>
-                    setSdcMinutes(e.target.value === '' ? '' : parseInt(e.target.value, 10))
-                  }
-                  className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                    errors.sprintDragCarry ? 'border border-red-500' : ''
-                  }`}
-                  placeholder="e.g. 2…"
-                  min="0"
-                  max="10"
-                  step="1"
-                />
-              </div>
-              <div className="flex items-end pb-3 text-lg font-medium">:</div>
-              <div className="flex-1">
-                <label htmlFor="sdcSeconds" className="block text-xs text-gray-600 mb-1">
-                  Seconds
-                </label>
-                <input
-                  aria-invalid={errors.sprintDragCarry ? true : undefined}
-                  aria-describedby={errors.sprintDragCarry ? 'sprintDragCarry-error' : undefined}
-                  name="sdcSeconds"
-                  autoComplete="off"
-                  inputMode="decimal"
-                  type="number"
-                  id="sdcSeconds"
-                  value={sdcSeconds}
-                  onChange={e =>
-                    setSdcSeconds(e.target.value === '' ? '' : parseInt(e.target.value, 10))
-                  }
-                  className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                    errors.sprintDragCarry ? 'border border-red-500' : ''
-                  }`}
-                  placeholder="e.g. 30…"
-                  min="0"
-                  max="59"
-                  step="1"
-                />
-              </div>
             </div>
-            {errors.sprintDragCarry && (
-              <p id="sprintDragCarry-error" role="alert" className="text-red-500 text-sm mt-1">
-                {errors.sprintDragCarry}
-              </p>
-            )}
-          </fieldset>
 
-          {/* Plank */}
-          <fieldset>
-            <legend className="block text-sm font-medium mb-1">{EVENT_NAMES.plank} (time)</legend>
-            <div className="flex gap-3">
-              <div className="flex-1">
-                <label htmlFor="plankMinutes" className="block text-xs text-gray-600 mb-1">
-                  Minutes
-                </label>
-                <input
-                  aria-invalid={errors.plank ? true : undefined}
-                  aria-describedby={errors.plank ? 'plank-error' : undefined}
-                  name="plankMinutes"
-                  autoComplete="off"
-                  inputMode="decimal"
-                  type="number"
-                  id="plankMinutes"
-                  value={plankMinutes}
-                  onChange={e =>
-                    setPlankMinutes(e.target.value === '' ? '' : parseInt(e.target.value, 10))
-                  }
-                  className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                    errors.plank ? 'border border-red-500' : ''
-                  }`}
-                  placeholder="e.g. 2…"
-                  min="0"
-                  max="10"
-                  step="1"
-                />
-              </div>
-              <div className="flex items-end pb-3 text-lg font-medium">:</div>
-              <div className="flex-1">
-                <label htmlFor="plankSeconds" className="block text-xs text-gray-600 mb-1">
-                  Seconds
-                </label>
-                <input
-                  aria-invalid={errors.plank ? true : undefined}
-                  aria-describedby={errors.plank ? 'plank-error' : undefined}
-                  name="plankSeconds"
-                  autoComplete="off"
-                  inputMode="decimal"
-                  type="number"
-                  id="plankSeconds"
-                  value={plankSeconds}
-                  onChange={e =>
-                    setPlankSeconds(e.target.value === '' ? '' : parseInt(e.target.value, 10))
-                  }
-                  className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                    errors.plank ? 'border border-red-500' : ''
-                  }`}
-                  placeholder="e.g. 30…"
-                  min="0"
-                  max="59"
-                  step="1"
-                />
-              </div>
+            {/* Standing Power Throw */}
+            <div>
+              <label htmlFor="standingPowerThrow" className="block text-sm font-medium mb-1">
+                {EVENT_NAMES.standingPowerThrow} (meters)
+              </label>
+              <input
+                aria-invalid={errors.standingPowerThrow ? true : undefined}
+                aria-describedby={
+                  errors.standingPowerThrow ? 'standingPowerThrow-error' : undefined
+                }
+                name="standingPowerThrow"
+                autoComplete="off"
+                inputMode="decimal"
+                type="number"
+                id="standingPowerThrow"
+                value={standingPowerThrow}
+                onChange={e =>
+                  setStandingPowerThrow(e.target.value === '' ? '' : parseFloat(e.target.value))
+                }
+                className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                  errors.standingPowerThrow ? 'border border-red-500' : ''
+                }`}
+                placeholder="e.g. 9.5 (meters)…"
+                min="0"
+                max="15"
+                step="0.1"
+              />
+              {errors.standingPowerThrow && (
+                <p id="standingPowerThrow-error" role="alert" className="text-red-500 text-sm mt-1">
+                  {errors.standingPowerThrow}
+                </p>
+              )}
             </div>
-            {errors.plank && (
-              <p id="plank-error" role="alert" className="text-red-500 text-sm mt-1">
-                {errors.plank}
-              </p>
-            )}
-          </fieldset>
 
-          {/* Two-Mile Run */}
-          <fieldset>
-            <legend className="block text-sm font-medium mb-1">
-              {EVENT_NAMES.twoMileRun} (time)
-            </legend>
-            <div className="flex gap-3">
-              <div className="flex-1">
-                <label htmlFor="tmrMinutes" className="block text-xs text-gray-600 mb-1">
-                  Minutes
-                </label>
-                <input
-                  aria-invalid={errors.twoMileRun ? true : undefined}
-                  aria-describedby={errors.twoMileRun ? 'twoMileRun-error' : undefined}
-                  name="tmrMinutes"
-                  autoComplete="off"
-                  inputMode="decimal"
-                  type="number"
-                  id="tmrMinutes"
-                  value={tmrMinutes}
-                  onChange={e =>
-                    setTmrMinutes(e.target.value === '' ? '' : parseInt(e.target.value, 10))
-                  }
-                  className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                    errors.twoMileRun ? 'border border-red-500' : ''
-                  }`}
-                  placeholder="e.g. 2…"
-                  min="0"
-                  max="40"
-                  step="1"
-                />
-              </div>
-              <div className="flex items-end pb-3 text-lg font-medium">:</div>
-              <div className="flex-1">
-                <label htmlFor="tmrSeconds" className="block text-xs text-gray-600 mb-1">
-                  Seconds
-                </label>
-                <input
-                  aria-invalid={errors.twoMileRun ? true : undefined}
-                  aria-describedby={errors.twoMileRun ? 'twoMileRun-error' : undefined}
-                  name="tmrSeconds"
-                  autoComplete="off"
-                  inputMode="decimal"
-                  type="number"
-                  id="tmrSeconds"
-                  value={tmrSeconds}
-                  onChange={e =>
-                    setTmrSeconds(e.target.value === '' ? '' : parseInt(e.target.value, 10))
-                  }
-                  className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                    errors.twoMileRun ? 'border border-red-500' : ''
-                  }`}
-                  placeholder="e.g. 30…"
-                  min="0"
-                  max="59"
-                  step="1"
-                />
-              </div>
+            {/* Hand Release Push-Ups */}
+            <div>
+              <label htmlFor="handReleasePushups" className="block text-sm font-medium mb-1">
+                {EVENT_NAMES.handReleasePushups} (reps)
+              </label>
+              <input
+                aria-invalid={errors.handReleasePushups ? true : undefined}
+                aria-describedby={
+                  errors.handReleasePushups ? 'handReleasePushups-error' : undefined
+                }
+                name="handReleasePushups"
+                autoComplete="off"
+                inputMode="decimal"
+                type="number"
+                id="handReleasePushups"
+                value={handReleasePushups}
+                onChange={e =>
+                  setHandReleasePushups(e.target.value === '' ? '' : parseInt(e.target.value, 10))
+                }
+                className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                  errors.handReleasePushups ? 'border border-red-500' : ''
+                }`}
+                placeholder="e.g. 30…"
+                min="0"
+                max="100"
+                step="1"
+              />
+              {errors.handReleasePushups && (
+                <p id="handReleasePushups-error" role="alert" className="text-red-500 text-sm mt-1">
+                  {errors.handReleasePushups}
+                </p>
+              )}
             </div>
-            {errors.twoMileRun && (
-              <p id="twoMileRun-error" role="alert" className="text-red-500 text-sm mt-1">
-                {errors.twoMileRun}
-              </p>
-            )}
-          </fieldset>
 
-          {/* Buttons */}
-          <div className="flex gap-4">
-            <button
-              type="submit"
-              className="flex-1 neumorph px-6 py-3 rounded-lg hover:shadow-lg transition duration-200 font-medium"
-            >
-              Calculate ACFT Score
-            </button>
-            <button
-              type="button"
-              onClick={onReset}
-              className="flex-1 neumorph px-6 py-3 rounded-lg hover:shadow-lg transition duration-200 font-medium"
-            >
-              Reset
-            </button>
-          </div>
-        </form>
-
-        {calculationError && (
-          <div className="neumorph-inset rounded-lg border-red-500/40 p-4" role="alert">
-            <p className="text-red-600 dark:text-red-400">{calculationError}</p>
-          </div>
-        )}
-
-        {showResult && result && (
-          <div className="space-y-6">
-            <ACFTResultDisplay result={result} />
-
-            <SaveResult
-              calculatorType="acft-calculator"
-              calculatorName="ACFT Score Calculator"
-              data={{
-                totalScore: result.totalScore,
-                overallCategory: result.overallCategory,
-                passing: result.passing,
-                eventScores: result.eventScores.map(e => ({
-                  event: e.eventName,
-                  points: e.points,
-                  rawDisplay: e.rawDisplay,
-                })),
-              }}
-            />
-
-            <div className="neumorph p-6 rounded-lg">
-              <h3 className="text-lg font-semibold mb-4">Understanding Your ACFT Score</h3>
-              <div className="space-y-3 text-sm">
-                <p>
-                  <strong>Scoring:</strong> Each of the 6 events is scored from 0-100 points, for a
-                  maximum total of 600. You must score at least 60 points on every event to pass.
-                </p>
-                <p>
-                  <strong>Category Tiers:</strong> Gold requires 540+ total (90+ avg per event),
-                  Silver requires 480+ (80+ avg), Bronze requires 420+ (70+ avg), and Pass requires
-                  360+ (60+ avg) with no event below 60.
-                </p>
-                <p>
-                  <strong>Gender-Based Scoring:</strong> The ACFT uses separate scoring tables for
-                  males and females. Raw performance values are converted to points using
-                  gender-specific breakpoints that reflect physiological differences.
-                </p>
-                <p>
-                  <strong>Training Focus:</strong> Prioritize your weakest events first. A balanced
-                  approach across all 6 events is more effective than maxing out one or two events
-                  while neglecting others.
-                </p>
+            {/* Sprint-Drag-Carry */}
+            <fieldset>
+              <legend className="block text-sm font-medium mb-1">
+                {EVENT_NAMES.sprintDragCarry} (time)
+              </legend>
+              <div className="flex gap-3">
+                <div className="flex-1">
+                  <label htmlFor="sdcMinutes" className="block text-xs text-gray-600 mb-1">
+                    Minutes
+                  </label>
+                  <input
+                    aria-invalid={errors.sprintDragCarry ? true : undefined}
+                    aria-describedby={errors.sprintDragCarry ? 'sprintDragCarry-error' : undefined}
+                    name="sdcMinutes"
+                    autoComplete="off"
+                    inputMode="decimal"
+                    type="number"
+                    id="sdcMinutes"
+                    value={sdcMinutes}
+                    onChange={e =>
+                      setSdcMinutes(e.target.value === '' ? '' : parseInt(e.target.value, 10))
+                    }
+                    className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                      errors.sprintDragCarry ? 'border border-red-500' : ''
+                    }`}
+                    placeholder="e.g. 2…"
+                    min="0"
+                    max="10"
+                    step="1"
+                  />
+                </div>
+                <div className="flex items-end pb-3 text-lg font-medium">:</div>
+                <div className="flex-1">
+                  <label htmlFor="sdcSeconds" className="block text-xs text-gray-600 mb-1">
+                    Seconds
+                  </label>
+                  <input
+                    aria-invalid={errors.sprintDragCarry ? true : undefined}
+                    aria-describedby={errors.sprintDragCarry ? 'sprintDragCarry-error' : undefined}
+                    name="sdcSeconds"
+                    autoComplete="off"
+                    inputMode="decimal"
+                    type="number"
+                    id="sdcSeconds"
+                    value={sdcSeconds}
+                    onChange={e =>
+                      setSdcSeconds(e.target.value === '' ? '' : parseInt(e.target.value, 10))
+                    }
+                    className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                      errors.sprintDragCarry ? 'border border-red-500' : ''
+                    }`}
+                    placeholder="e.g. 30…"
+                    min="0"
+                    max="59"
+                    step="1"
+                  />
+                </div>
               </div>
+              {errors.sprintDragCarry && (
+                <p id="sprintDragCarry-error" role="alert" className="text-red-500 text-sm mt-1">
+                  {errors.sprintDragCarry}
+                </p>
+              )}
+            </fieldset>
+
+            {/* Plank */}
+            <fieldset>
+              <legend className="block text-sm font-medium mb-1">{EVENT_NAMES.plank} (time)</legend>
+              <div className="flex gap-3">
+                <div className="flex-1">
+                  <label htmlFor="plankMinutes" className="block text-xs text-gray-600 mb-1">
+                    Minutes
+                  </label>
+                  <input
+                    aria-invalid={errors.plank ? true : undefined}
+                    aria-describedby={errors.plank ? 'plank-error' : undefined}
+                    name="plankMinutes"
+                    autoComplete="off"
+                    inputMode="decimal"
+                    type="number"
+                    id="plankMinutes"
+                    value={plankMinutes}
+                    onChange={e =>
+                      setPlankMinutes(e.target.value === '' ? '' : parseInt(e.target.value, 10))
+                    }
+                    className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                      errors.plank ? 'border border-red-500' : ''
+                    }`}
+                    placeholder="e.g. 2…"
+                    min="0"
+                    max="10"
+                    step="1"
+                  />
+                </div>
+                <div className="flex items-end pb-3 text-lg font-medium">:</div>
+                <div className="flex-1">
+                  <label htmlFor="plankSeconds" className="block text-xs text-gray-600 mb-1">
+                    Seconds
+                  </label>
+                  <input
+                    aria-invalid={errors.plank ? true : undefined}
+                    aria-describedby={errors.plank ? 'plank-error' : undefined}
+                    name="plankSeconds"
+                    autoComplete="off"
+                    inputMode="decimal"
+                    type="number"
+                    id="plankSeconds"
+                    value={plankSeconds}
+                    onChange={e =>
+                      setPlankSeconds(e.target.value === '' ? '' : parseInt(e.target.value, 10))
+                    }
+                    className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                      errors.plank ? 'border border-red-500' : ''
+                    }`}
+                    placeholder="e.g. 30…"
+                    min="0"
+                    max="59"
+                    step="1"
+                  />
+                </div>
+              </div>
+              {errors.plank && (
+                <p id="plank-error" role="alert" className="text-red-500 text-sm mt-1">
+                  {errors.plank}
+                </p>
+              )}
+            </fieldset>
+
+            {/* Two-Mile Run */}
+            <fieldset>
+              <legend className="block text-sm font-medium mb-1">
+                {EVENT_NAMES.twoMileRun} (time)
+              </legend>
+              <div className="flex gap-3">
+                <div className="flex-1">
+                  <label htmlFor="tmrMinutes" className="block text-xs text-gray-600 mb-1">
+                    Minutes
+                  </label>
+                  <input
+                    aria-invalid={errors.twoMileRun ? true : undefined}
+                    aria-describedby={errors.twoMileRun ? 'twoMileRun-error' : undefined}
+                    name="tmrMinutes"
+                    autoComplete="off"
+                    inputMode="decimal"
+                    type="number"
+                    id="tmrMinutes"
+                    value={tmrMinutes}
+                    onChange={e =>
+                      setTmrMinutes(e.target.value === '' ? '' : parseInt(e.target.value, 10))
+                    }
+                    className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                      errors.twoMileRun ? 'border border-red-500' : ''
+                    }`}
+                    placeholder="e.g. 2…"
+                    min="0"
+                    max="40"
+                    step="1"
+                  />
+                </div>
+                <div className="flex items-end pb-3 text-lg font-medium">:</div>
+                <div className="flex-1">
+                  <label htmlFor="tmrSeconds" className="block text-xs text-gray-600 mb-1">
+                    Seconds
+                  </label>
+                  <input
+                    aria-invalid={errors.twoMileRun ? true : undefined}
+                    aria-describedby={errors.twoMileRun ? 'twoMileRun-error' : undefined}
+                    name="tmrSeconds"
+                    autoComplete="off"
+                    inputMode="decimal"
+                    type="number"
+                    id="tmrSeconds"
+                    value={tmrSeconds}
+                    onChange={e =>
+                      setTmrSeconds(e.target.value === '' ? '' : parseInt(e.target.value, 10))
+                    }
+                    className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                      errors.twoMileRun ? 'border border-red-500' : ''
+                    }`}
+                    placeholder="e.g. 30…"
+                    min="0"
+                    max="59"
+                    step="1"
+                  />
+                </div>
+              </div>
+              {errors.twoMileRun && (
+                <p id="twoMileRun-error" role="alert" className="text-red-500 text-sm mt-1">
+                  {errors.twoMileRun}
+                </p>
+              )}
+            </fieldset>
+
+            {/* Buttons */}
+            <div>
+              <button type="submit" className="ui-btn-primary w-full">
+                Calculate ACFT Score
+              </button>
+              <button
+                type="button"
+                onClick={onReset}
+                className="mt-1 block px-1 text-sm font-semibold underline decoration-[1.5px] underline-offset-[0.18em] hover:bg-mark hover:text-[var(--on-mark)]"
+              >
+                Reset
+              </button>
+            </div>
+          </form>
+
+          {calculationError && (
+            <div className="neumorph-inset rounded-lg border-red-500/40 p-4" role="alert">
+              <p className="text-red-600 dark:text-red-400">{calculationError}</p>
+            </div>
+          )}
+        </div>
+
+        <div className="calc-aside space-y-10 md:col-span-2">
+          {showResult && result && (
+            <>
+              <ACFTResultDisplay result={result} />
+
+              <SaveResult
+                calculatorType="acft-calculator"
+                calculatorName="ACFT Score Calculator"
+                data={{
+                  totalScore: result.totalScore,
+                  overallCategory: result.overallCategory,
+                  passing: result.passing,
+                  eventScores: result.eventScores.map(e => ({
+                    event: e.eventName,
+                    points: e.points,
+                    rawDisplay: e.rawDisplay,
+                  })),
+                }}
+              />
+            </>
+          )}
+
+          <div className="neumorph p-6 rounded-lg">
+            <h2>Understanding Your ACFT Score</h2>
+            <div className="space-y-3">
+              <p>
+                <strong>Scoring:</strong> Each of the 6 events is scored from 0-100 points, for a
+                maximum total of 600. You must score at least 60 points on every event to pass.
+              </p>
+              <p>
+                <strong>Category Tiers:</strong> Gold requires 540+ total (90+ avg per event),
+                Silver requires 480+ (80+ avg), Bronze requires 420+ (70+ avg), and Pass requires
+                360+ (60+ avg) with no event below 60.
+              </p>
+              <p>
+                <strong>Gender-Based Scoring:</strong> The ACFT uses separate scoring tables for
+                males and females. Raw performance values are converted to points using
+                gender-specific breakpoints that reflect physiological differences.
+              </p>
+              <p>
+                <strong>Training Focus:</strong> Prioritize your weakest events first. A balanced
+                approach across all 6 events is more effective than maxing out one or two events
+                while neglecting others.
+              </p>
             </div>
           </div>
-        )}
-      </div>
+        </div>
+      </>
     </CalculatorPageLayout>
   );
 }

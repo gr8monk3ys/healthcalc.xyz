@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const ACFTTrainingPlanPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Military Fitness
-      </span>
+      <span className="text-sm font-bold">Military Fitness</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         ACFT Training: Event-by-Event Workout Plans That Actually Work
       </h1>
@@ -69,7 +67,7 @@ const ACFTTrainingPlanPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-lg font-semibold mb-3">Phase 1: Foundation (Weeks 1-3)</h3>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Focus on movement quality and building work capacity</li>
           <li>Moderate weights, moderate volume, lots of technique practice</li>
           <li>Running: build your weekly mileage base with easy runs</li>
@@ -77,7 +75,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <h3 className="text-lg font-semibold mt-4 mb-3">Phase 2: Build (Weeks 4-6)</h3>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Increase intensity across all events</li>
           <li>Heavier deadlifts, faster SDC practice, harder run intervals</li>
           <li>Start combining events in single sessions to build fatigue tolerance</li>
@@ -85,7 +83,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <h3 className="text-lg font-semibold mt-4 mb-3">Phase 3: Peak and Taper (Weeks 7-8)</h3>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Reduce volume but maintain intensity</li>
           <li>Practice full ACFT simulation in Week 7</li>
           <li>Light activity only in the 3-4 days before the test</li>
@@ -106,7 +104,7 @@ const ACFTTrainingPlanPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-4">
         <p className="font-semibold mb-2">Phase 1 (Weeks 1-3): Build the pattern</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Day 1: Hex bar deadlift, 4 sets of 5 reps at 65-70% of estimated max. Focus on perfect
             form. Flat back. Full lockout. Controlled descent.
@@ -122,7 +120,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Phase 2 (Weeks 4-6): Build strength</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Day 1: Hex bar deadlift, work up to a heavy set of 3 reps. Then 3 back-off sets of 3 at
             85% of that weight. This is where you build actual strength.
@@ -138,7 +136,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Phase 3 (Weeks 7-8): Peak</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Week 7: Test your 3RM. Warm up thoroughly, then work up in increments. This tells you
             where you stand.
@@ -150,7 +148,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
       </div>
 
-      <div className="neumorph p-6 rounded-lg my-6 bg-yellow-50 dark:bg-yellow-900/10">
+      <div className="my-6 border-t-4 border-ink pt-2">
         <p className="font-semibold mb-2">Common deadlift training mistake:</p>
         <p>
           Training with sets of 10 reps. This builds endurance, not maximal strength. The ACFT tests
@@ -172,7 +170,7 @@ const ACFTTrainingPlanPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-4">
         <p className="font-semibold mb-2">Phase 1 (Weeks 1-3): Build explosiveness</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Box jumps: 4 sets of 5 reps. Focus on explosive hip extension. Full extension at the
             top.
@@ -192,7 +190,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Phase 2 (Weeks 4-6): Refine and progress</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Increase box jump height. Add depth jumps (step off a box, absorb landing, jump
             immediately).
@@ -212,7 +210,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Phase 3 (Weeks 7-8): Polish</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Week 7: Test day simulation. Warm up, take your practice throw, then two max-effort
             record throws. Note your best distance.
@@ -236,7 +234,7 @@ const ACFTTrainingPlanPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-4">
         <p className="font-semibold mb-2">Phase 1 (Weeks 1-3): Build the muscle</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Dumbbell bench press: 3 sets of 10-12 reps. This builds raw chest and tricep strength
             beyond what push-ups alone can provide.
@@ -253,7 +251,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Phase 2 (Weeks 4-6): Build endurance</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Increase push-up volume: 4 sets to 80% of max, with 60-second rest periods (shorter rest
             forces adaptation).
@@ -270,7 +268,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Phase 3 (Weeks 7-8): Test and taper</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Week 7: Full 2-minute hand-release push-up test. Record your count. This is your
             baseline for test day.
@@ -279,7 +277,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
       </div>
 
-      <div className="neumorph p-6 rounded-lg my-6 bg-yellow-50 dark:bg-yellow-900/10">
+      <div className="my-6 border-t-4 border-ink pt-2">
         <p className="font-semibold mb-2">The pacing trap:</p>
         <p>
           Soldiers who go fast in the first 30 seconds typically get 5-8 fewer reps than soldiers
@@ -302,7 +300,7 @@ const ACFTTrainingPlanPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-4">
         <p className="font-semibold mb-2">Phase 1 (Weeks 1-3): Build the components</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Sled drags: If you have access to a sled, drag 90 lbs (the test weight) for 4 x 50
             meters. If no sled is available, use a heavy tire or even a training buddy on a towel on
@@ -323,7 +321,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Phase 2 (Weeks 4-6): Combine and condition</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Practice the full SDC event once per week. Time yourself. Record it. This is your most
             important training data point.
@@ -344,7 +342,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Phase 3 (Weeks 7-8): Sharpen</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Week 7: Full SDC test at max effort. This is your baseline for test day.</li>
           <li>
             Week 8: One light practice session. Walk through each phase at 60% effort. Stay sharp
@@ -366,7 +364,7 @@ const ACFTTrainingPlanPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-4">
         <p className="font-semibold mb-2">Phase 1 (Weeks 1-3): Build the base</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Plank holds: 3 sets at 70% of your max hold time. If you can hold for 2 minutes, do 3 x
             1:24. Rest 60 seconds between sets.
@@ -386,7 +384,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Phase 2 (Weeks 4-6): Progressive overload</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Increase plank hold to 80% of max, 3 sets, with only 45 seconds rest. The shorter rest
             forces your core to recover faster.
@@ -407,7 +405,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Phase 3 (Weeks 7-8): Test and maintain</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Week 7: Max plank hold test. Note your time. Plug it into the{' '}
             <Link href="/acft-calculator" className="text-accent hover:underline">
@@ -436,7 +434,7 @@ const ACFTTrainingPlanPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-4">
         <p className="font-semibold mb-2">Phase 1 (Weeks 1-3): Build your aerobic base</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             3 runs per week. Two easy runs at conversational pace (you should be able to talk in
             full sentences), one tempo run at a “comfortably hard” pace for 15-20 minutes.
@@ -452,7 +450,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Phase 2 (Weeks 4-6): Add intervals</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Replace one easy run with interval training. The intervals are the key to getting
             faster.
@@ -476,7 +474,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
 
         <p className="font-semibold mt-4 mb-2">Phase 3 (Weeks 7-8): Race-specific prep</p>
-        <ul className="list-disc list-inside space-y-1">
+        <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
             Week 7: Time trial. Run 2 miles at max effort after a proper warmup. This is your test
             day predictor. Note: on the actual ACFT, you will be fatigued from 5 previous events, so
@@ -486,7 +484,7 @@ const ACFTTrainingPlanPageContent = (
         </ul>
       </div>
 
-      <div className="neumorph p-6 rounded-lg my-6 bg-yellow-50 dark:bg-yellow-900/10">
+      <div className="my-6 border-t-4 border-ink pt-2">
         <p className="font-semibold mb-2">Why intervals work better than just running more:</p>
         <p>
           Running at a pace faster than your current 2-mile pace forces physiological adaptations

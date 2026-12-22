@@ -98,9 +98,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Barbell Weight Sets for Your Home Gym in 2026
         </h1>
@@ -138,7 +136,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#cap-barbell" className="text-accent hover:underline">
                 CAP Barbell 300-lb Olympic Set - Best Overall
@@ -169,10 +167,9 @@ const BestBarbellWeightSetsHomeGymPageContent = (
 
         {/* Intro */}
         <p>
-          I set up my first home gym five years ago with a cheap barbell set I found on Craigslist.
-          The bar had a permanent bend, the plates rattled on every rep, and the coating chipped off
-          and left black dust all over my garage floor. That setup taught me more about what not to
-          buy than any review could have.
+          A cheap secondhand barbell set can come with a bent bar, plates that rattle on every rep,
+          and a coating that chips off and leaves black dust all over your floor. A few checks
+          before you buy will save you from that.
         </p>
 
         <p>
@@ -191,8 +188,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         </p>
 
         <p>
-          I tested five different options ranging from budget cast iron to premium bumper plates.
-          Here is what actually holds up under heavy training.
+          This guide compares five options ranging from budget cast iron to premium bumper plates.
         </p>
 
         {/* Toolkit Box */}
@@ -221,7 +217,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         {/* More Guides Box */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-adjustable-dumbbells-home-gym"
@@ -253,7 +249,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">Why barbell training beats everything else</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Progressive overload:</strong> You can add weight in small increments (2.5 lbs
               at a time with micro plates) and track every single increase. That measurable progress
@@ -281,10 +277,10 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         </div>
 
         {/* What to Look For */}
-        <h2 className="text-2xl font-bold mt-8 mb-4">What I looked for when testing</h2>
+        <h2 className="text-2xl font-bold mt-8 mb-4">What to look for</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Bar quality:</strong> Does the bar spin smoothly? Is the knurling sharp enough
               to grip but not tear up your hands? Will it bend under heavy loads?
@@ -321,13 +317,8 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">CAP Barbell 300-lb Olympic Set</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -336,20 +327,18 @@ const BestBarbellWeightSetsHomeGymPageContent = (
             The CAP Barbell 300-lb set is the most complete package you can buy without paying
             premium prices. You get a 7-foot Olympic bar rated for 300 pounds, 255 pounds of grip
             plates (two 45s, two 35s, two 25s, four 10s, two 5s, and four 2.5s), spring collars, and
-            everything ships together. I have been training with this exact set for two years and it
-            still looks almost new.
+            everything ships together.{' '}
           </p>
 
           <p className="mb-4">
             The bar has decent knurling and center marks for hand placement. It is not
             competition-grade, but the spin is adequate for power cleans and the sleeves load
             smoothly. The plates have integrated handles that make them easier to carry and load
-            compared to flat iron discs. The black enamel coating has held up better than I
-            expected. A few small chips after hundreds of workouts, but no major flaking.
+            compared to flat iron discs. The black enamel coating helps protect them from rust.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>7-foot Olympic bar, 300 lb weight capacity, standard 2-inch sleeves</li>
             <li>255 lbs of grip plates with integrated handles</li>
             <li>
@@ -390,7 +379,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Bar is functional but not premium quality, knurling wears
               smooth over time, spring collars are basic (upgrade to lockjaw collars for heavy
-              lifts), plates can have minor weight variance (1-2 lbs)
+              lifts), plates can have minor weight variance
             </p>
           </div>
 
@@ -414,13 +403,8 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Quality
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Quality</span>
               <h3 className="text-xl font-semibold">REP Fitness Iron Plates</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.8 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -428,20 +412,19 @@ const BestBarbellWeightSetsHomeGymPageContent = (
           <p className="mb-4">
             REP Fitness makes some of the best plates you can buy without spending $5 per pound on
             calibrated competition plates. These iron plates are machined to tighter tolerances than
-            most budget options. My 45-lb plates weigh 45.2, 45.1, 45.3, and 45.0 pounds. That kind
-            of accuracy matters when you are tracking progressive overload week to week.
+            most budget options, within 1% of the stated weight. That kind of accuracy matters when
+            you are tracking progressive overload week to week.
           </p>
 
           <p className="mb-4">
-            The black powder coat finish is thicker and more durable than enamel paint. After two
-            years of use, my plates still look almost new. No chipping, minimal scratching, and the
-            coating has not worn thin anywhere. The hole diameter is precise, so plates slide onto
-            the bar smoothly but do not rattle during sets. If you already have a good bar and just
-            need plates, these are worth the extra cost over generic cast iron.
+            The black powder coat finish is thicker and more durable than enamel paint. The hole
+            diameter is precise, so plates slide onto the bar smoothly and rattle less during sets.
+            If you already have a good bar and just need plates, these are worth the extra cost over
+            generic cast iron.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>
               Machined cast iron with precision weight tolerances (within 1% of stated weight)
             </li>
@@ -506,35 +489,29 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">BalanceFrom Cast Iron Plates</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
 
           <p className="mb-4">
-            The BalanceFrom plates are the cheapest option that I can still recommend without major
-            reservations. They cost half what REP Fitness charges and about 30% less than the CAP
-            Barbell set. The coating is basic enamel paint, not powder coat, so you will see some
-            chipping after a few months of use. But the iron underneath is solid and the plates are
-            heavy enough to train with for years.
+            The BalanceFrom plates are the cheapest option on this list. They cost half what REP
+            Fitness charges and about 30% less than the CAP Barbell set. The coating is basic enamel
+            paint, not powder coat, so expect some chipping over time. But the iron underneath is
+            solid and the plates are heavy enough to train with for years.
           </p>
 
           <p className="mb-4">
-            Weight accuracy is decent but not exceptional. My 45-lb plates range from 44.1 to 46.3
-            pounds. That variance matters less for beginners than intermediates, but it is something
-            to be aware of. The hole sizing is a bit loose, so expect some rattle on the bar during
-            sets. Not a dealbreaker, just slightly annoying. If your budget is tight and you need to
-            get under the bar this month instead of next year, these plates get the job done.
+            Weight accuracy is looser than on the REP Fitness plates. That matters less for
+            beginners than intermediates, but it is something to be aware of. The hole sizing is a
+            bit loose, so expect some rattle on the bar during sets. Not a dealbreaker, just
+            slightly annoying. If your budget is tight and you need to get under the bar this month
+            instead of next year, these plates get the job done.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Cast iron construction with black enamel paint coating</li>
             <li>Standard 2-inch Olympic hole diameter</li>
             <li>Available in sets or individual pairs: 2.5, 5, 10, 25, 35, 45 lb plates</li>
@@ -571,8 +548,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Enamel coating chips and flakes over time, weight tolerance is
-              loose (1-3 lbs variance), hole sizing causes rattle on the bar, not as durable as
-              powder-coated plates
+              loose, hole sizing causes rattle on the bar, not as durable as powder-coated plates
             </p>
           </div>
 
@@ -596,13 +572,8 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Beginners
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Beginners</span>
               <h3 className="text-xl font-semibold">Fitness Gear 300 lb Olympic Weight Set</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -619,12 +590,11 @@ const BestBarbellWeightSetsHomeGymPageContent = (
             The set includes a 7-foot bar, 255 pounds of plates, and spring collars. The bar is
             basic but functional. It will handle 300 pounds without bending, which is more than
             enough for most home gym lifters. The rubber-coated plates are quieter when you set them
-            down compared to bare iron, and the coating seems to hold up reasonably well. After six
-            months of testing, I see minor scuffing but no major damage.
+            down compared to bare iron.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>7-foot Olympic bar rated for 300 lbs</li>
             <li>255 lbs of rubber-coated grip plates with large handles</li>
             <li>
@@ -664,8 +634,8 @@ const BestBarbellWeightSetsHomeGymPageContent = (
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Rubber coating adds bulk to plates (takes up more room on the
-              bar), weight accuracy is average (1-2 lb variance), handles can interfere with some
-              exercises like floor presses, slightly more expensive than CAP Barbell
+              bar), weight accuracy is average, handles can interfere with some exercises like floor
+              presses, slightly more expensive than CAP Barbell
             </p>
           </div>
 
@@ -689,13 +659,8 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Bumper Plates
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Bumper Plates</span>
               <h3 className="text-xl font-semibold">Rogue Echo Bumper Plates</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.9 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -703,22 +668,19 @@ const BestBarbellWeightSetsHomeGymPageContent = (
           <p className="mb-4">
             If you do Olympic lifts (cleans, snatches, jerks) or CrossFit-style workouts, you need
             bumper plates. Iron plates will crack and destroy your floor if you drop them from
-            overhead. Rogue Echo bumpers are built for exactly that kind of abuse. I have been
-            dropping these plates from shoulder height three or four times a week for over a year,
-            and they still look and perform like new.
+            overhead. Rogue Echo bumpers are built for exactly that kind of abuse.{' '}
           </p>
 
           <p className="mb-4">
-            The rubber is dense and durable. Cheaper bumper plates develop soft spots and warping
-            after repeated drops. Echos bounce consistently and the steel insert that fits on the
-            bar has not loosened at all. Weight accuracy is excellent, within 10 grams on every
-            plate I tested. The black rubber is less flashy than color-coded competition bumpers,
-            but it hides scuff marks better. If you train in a garage or basement and drop barbells
-            regularly, these plates will outlast everything else on this list.
+            The rubber is dense and durable. Cheaper bumper plates can develop soft spots and
+            warping after repeated drops. Weight tolerance is listed as within 10 grams. The black
+            rubber is less flashy than color-coded competition bumpers, but it hides scuff marks
+            better. If you train in a garage or basement and drop barbells regularly, these plates
+            will outlast everything else on this list.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>High-density rubber construction designed for dropping from overhead</li>
             <li>Steel insert with low-bounce design and precise fit</li>
             <li>Available in 10, 15, 25, 35, 45 lb plates (all same diameter)</li>
@@ -785,7 +747,6 @@ const BestBarbellWeightSetsHomeGymPageContent = (
                 <th className="border p-3 text-center">Price tier</th>
                 <th className="border p-3 text-center">Weight Included</th>
                 <th className="border p-3 text-center">Material</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Best For</th>
               </tr>
             </thead>
@@ -795,7 +756,6 @@ const BestBarbellWeightSetsHomeGymPageContent = (
                 <td className="border p-3 text-center">Mid-range</td>
                 <td className="border p-3 text-center">255 lbs + bar</td>
                 <td className="border p-3 text-center">Cast iron</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.6</td>
                 <td className="border p-3 text-center">Overall</td>
               </tr>
               <tr className="bg-gray-50">
@@ -803,7 +763,6 @@ const BestBarbellWeightSetsHomeGymPageContent = (
                 <td className="border p-3 text-center">Mid-range</td>
                 <td className="border p-3 text-center">Varies by pair</td>
                 <td className="border p-3 text-center">Machined iron</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.8</td>
                 <td className="border p-3 text-center">Quality</td>
               </tr>
               <tr>
@@ -811,7 +770,6 @@ const BestBarbellWeightSetsHomeGymPageContent = (
                 <td className="border p-3 text-center">Budget</td>
                 <td className="border p-3 text-center">Varies by set</td>
                 <td className="border p-3 text-center">Cast iron</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Budget</td>
               </tr>
               <tr className="bg-gray-50">
@@ -819,7 +777,6 @@ const BestBarbellWeightSetsHomeGymPageContent = (
                 <td className="border p-3 text-center">Mid-range</td>
                 <td className="border p-3 text-center">255 lbs + bar</td>
                 <td className="border p-3 text-center">Rubber-coated</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Beginners</td>
               </tr>
               <tr>
@@ -827,7 +784,6 @@ const BestBarbellWeightSetsHomeGymPageContent = (
                 <td className="border p-3 text-center">Premium</td>
                 <td className="border p-3 text-center">Sold individually</td>
                 <td className="border p-3 text-center">Rubber bumper</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.9</td>
                 <td className="border p-3 text-center">Bumper plates</td>
               </tr>
             </tbody>
@@ -840,7 +796,7 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         </h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Store plates off the ground:</strong> Use a plate tree or wall-mounted storage
               to keep plates off concrete floors. Direct contact with concrete accelerates rust,
@@ -876,12 +832,11 @@ const BestBarbellWeightSetsHomeGymPageContent = (
         {/* Final Recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best for most people:</strong> The{' '}
             <strong>CAP Barbell 300-lb Olympic Set</strong> gives you everything you need in one
-            package. Bar, plates, collars, and enough weight to train for years. This is the set I
-            recommend most often.
+            package. Bar, plates, collars, and enough weight to train for years.{' '}
           </li>
           <li>
             <strong>Best long-term investment:</strong> The <strong>REP Fitness Iron Plates</strong>{' '}

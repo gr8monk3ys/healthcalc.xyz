@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const CalorieCountingPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Weight Management
-      </span>
+      <span className="text-sm font-bold">Weight Management</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         Does Calorie Counting Actually Work? A Look at the Evidence
       </h1>
@@ -133,7 +131,7 @@ const CalorieCountingPageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Protein:</strong> 20-30% of calories consumed are used in processing. Eat 100
             calories of chicken breast and your body spends 20-30 calories just digesting it.
@@ -285,7 +283,7 @@ const CalorieCountingPageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Protein:</strong> 1 palm-sized portion per meal (roughly 20-30g of protein)
           </li>
@@ -352,7 +350,7 @@ const CalorieCountingPageContent = (
       <p>Here is what I tell people who ask whether they should count calories:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ol className="list-decimal list-inside space-y-3">
+        <ol className="list-decimal list-outside pl-5 space-y-3">
           <li>
             <strong>Track everything for 2-4 weeks.</strong> Use an app like MyFitnessPal or
             Cronometer. Be as accurate as you can. The point is not precision, it is education.
@@ -413,7 +411,7 @@ const CalorieCountingPageContent = (
           Whether you are tracking closely or just building awareness, these calculators can help
           you understand your baseline:
         </p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/calorie-deficit" className="text-accent hover:underline">
               Calorie Deficit Calculator

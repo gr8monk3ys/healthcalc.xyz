@@ -100,9 +100,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Blender Bottles and Shaker Cups in 2026
         </h1>
@@ -138,7 +136,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#blenderbottle-classic" className="text-accent hover:underline">
                 BlenderBottle Classic V2 28oz
@@ -169,10 +167,9 @@ const BestBlenderBottlesProteinShakesPageContent = (
 
         {/* Intro */}
         <p>
-          I have gone through at least six shaker bottles in the past three years. Some cracked. One
-          leaked all over the inside of my gym bag. Another developed a smell that no amount of soap
-          could fix. Finding a good shaker bottle sounds simple until you are standing in a puddle
-          of protein shake at the gym wondering where things went wrong.
+          Cheap shaker bottles crack, leak inside gym bags, and develop smells that no amount of
+          soap can fix. Finding a good one sounds simple until you are standing in a puddle of
+          protein shake at the gym wondering where things went wrong.
         </p>
 
         <p>
@@ -187,8 +184,8 @@ const BestBlenderBottlesProteinShakesPageContent = (
         </p>
 
         <p>
-          I tested each of these bottles with whey protein, casein (thicker and harder to mix), and
-          pre-workout powder. Here is what I found.
+          This guide compares five bottles on how they mix, how they seal, and how easy they are to
+          clean.
         </p>
 
         {/* Toolkit */}
@@ -216,7 +213,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
         {/* More Guides */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-protein-bars-on-the-go"
@@ -247,14 +244,14 @@ const BestBlenderBottlesProteinShakesPageContent = (
         {/* Why Your Shaker Bottle Matters */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Why your shaker bottle actually matters</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Mixing quality:</strong> Clumpy protein shakes are undrinkable. A good mixing
               mechanism breaks down powder completely in 10-15 seconds of shaking.
             </li>
             <li>
               <strong>Leak-proof seal:</strong> One bad seal and your gym bag smells like vanilla
-              whey for a month. I learned this the hard way.
+              whey for a month.{' '}
             </li>
             <li>
               <strong>Odor resistance:</strong> Plastic absorbs smells over time. If you have ever
@@ -278,31 +275,25 @@ const BestBlenderBottlesProteinShakesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall Value</span>
               <h3 className="text-xl font-semibold">BlenderBottle Classic V2 28oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
           <p className="mb-4">
             There is a reason the BlenderBottle Classic is the best-selling shaker bottle on Amazon.
             It just works. The BlenderBall wire whisk inside is made from 316 surgical-grade
-            stainless steel, and it breaks down protein powder faster than any other ball-based
-            system I have tried. Ten shakes and my whey was smooth every single time. Casein took a
-            few more shakes but still came out lump-free.
+            stainless steel, and it breaks up the powder as you shake. Casein is thicker than whey,
+            so give it a few more shakes.
           </p>
           <p className="mb-4">
             The V2 version fixed the main complaint about the original: the flip cap now has a wider
-            opening and a more secure snap. I have carried this in my bag upside down without a
-            single leak. The plastic is BPA-free and the measurements on the side are easy to read.
-            You could buy three of these for the price of one premium option and just rotate them.
+            opening and a more secure snap. The plastic is BPA-free and the measurements on the side
+            are easy to read. You could buy three of these for the price of one premium option and
+            just rotate them.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>28oz capacity with measurement markings up to 20oz</li>
             <li>316 surgical-grade stainless steel BlenderBall wire whisk</li>
             <li>Screw-on lid with leak-proof seal</li>
@@ -349,33 +340,26 @@ const BestBlenderBottlesProteinShakesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Upgrade
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Upgrade</span>
               <h3 className="text-xl font-semibold">BlenderBottle Pro Series 28oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
           <p className="mb-4">
             The Pro Series is what you get when you take the Classic V2 and fix the two things
             people complain about most: odor and cleaning. The plastic is treated with
-            Odor-Resistant technology, and I can confirm it works. I left a casein shake in the Pro
-            Series overnight (not on purpose, I forgot it in my car), and after washing it the next
-            morning, there was no lingering smell. The Classic would have needed vinegar and baking
-            soda after that.
+            Odor-Resistant technology, so it holds less of the smell that a casein shake leaves
+            behind in the Classic.
           </p>
           <p className="mb-4">
             The rounded base is the other big difference. The Classic has corners at the bottom
             where protein powder collects and hardens if you do not wash it right away. The Pro
-            Series rounded bottom means the BlenderBall reaches everything, and cleaning takes half
-            the effort. It also has a locking mechanism on the flip cap that prevents accidental
-            opening in your bag. Worth the small price difference if you use a shaker daily.
+            Series rounded bottom means the BlenderBall reaches everything, and cleaning is easier.
+            It also has a locking mechanism on the flip cap that prevents accidental opening in your
+            bag. Worth the small price difference if you use a shaker daily.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>28oz capacity with rounded base for better mixing</li>
             <li>Odor-resistant technology in the plastic itself</li>
             <li>Same 316 surgical-grade stainless steel BlenderBall</li>
@@ -396,8 +380,8 @@ const BestBlenderBottlesProteinShakesPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Odor-resistant plastic (genuinely works), rounded base is much
-              easier to clean, locking flip cap, same reliable BlenderBall system
+              <strong>Pros:</strong> Odor-resistant plastic, rounded base is much easier to clean,
+              locking flip cap, same reliable BlenderBall system
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Still not insulated, only a few dollars cheaper than completely
@@ -423,13 +407,8 @@ const BestBlenderBottlesProteinShakesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Most Innovative
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Most Innovative</span>
               <h3 className="text-xl font-semibold">Helimix 2.0 Vortex Blender 28oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -437,19 +416,18 @@ const BestBlenderBottlesProteinShakesPageContent = (
             The Helimix takes a completely different approach. There is no blending ball, no whisk,
             no loose parts rattling around. Instead, the inside of the bottle has a patented helix
             shape that creates a vortex when you shake it. The liquid spirals through the ridges and
-            breaks up powder on its own. Sounds like marketing fluff, but it genuinely works. My
-            whey protein came out just as smooth as with a BlenderBall.
+            breaks up powder on its own.
           </p>
           <p className="mb-4">
             The real advantage is cleaning. No ball to fish out, no small parts to lose, no metal
             piece banging around in your dishwasher. You rinse it, maybe hit it with a bottle brush,
             and you are done. It is also made in the USA, which matters to some people. The
             trade-off is that the bottle is slightly narrower than a standard BlenderBottle, so
-            fitting ice cubes in can be tight. And casein protein, which is thicker, needed about
-            five more seconds of shaking compared to a BlenderBall.
+            fitting ice cubes in can be tight. And casein protein, which is thicker, needs more
+            shaking than it would with a BlenderBall.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>28oz capacity with internal helix vortex design</li>
             <li>No blending ball or whisk needed (zero loose parts)</li>
             <li>Made in the USA</li>
@@ -499,13 +477,8 @@ const BestBlenderBottlesProteinShakesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Insulated
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Insulated</span>
               <h3 className="text-xl font-semibold">Ice Shaker Insulated Stainless Steel 26oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -513,20 +486,16 @@ const BestBlenderBottlesProteinShakesPageContent = (
             If you have ever mixed a protein shake at 7 AM and not gotten around to drinking it
             until 10 AM, you know how bad a warm protein shake tastes. The Ice Shaker fixes that
             problem completely. It is double-wall vacuum insulated stainless steel, the same tech as
-            a Yeti or Hydro Flask. The company claims your drinks stay cold for 30+ hours, and in my
-            testing that held up. I put ice and a shake in at 6 AM and there was still ice floating
-            at noon.
+            a Yeti or Hydro Flask. The company claims your drinks stay cold for 30+ hours.
           </p>
           <p className="mb-4">
             The mixing mechanism is a twist-on agitator built into the lid, not a loose ball. It
             works well with whey but is not quite as effective as a BlenderBall for thicker mixes.
-            The stainless steel construction means zero odor absorption. I left one in my gym bag
-            for a week once and learned a lesson about washing promptly, but even then, the bottle
-            itself did not hold the smell after a proper wash. The downside is the price. This is
-            three times the cost of a BlenderBottle Classic. And it is heavier.
+            The stainless steel construction means zero odor absorption. The downside is the price.
+            This is three times the cost of a BlenderBottle Classic. And it is heavier.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>26oz capacity with double-wall vacuum insulation</li>
             <li>Kitchen-grade stainless steel (no odor, no rust)</li>
             <li>Keeps drinks cold for 30+ hours</li>
@@ -547,8 +516,8 @@ const BestBlenderBottlesProteinShakesPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Incredible insulation (ice lasts all day), stainless steel
-              never absorbs odors, no condensation, premium build quality
+              <strong>Pros:</strong> Incredible insulation (30+ hours cold, per the company),
+              stainless steel never absorbs odors, no condensation, premium build quality
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Most expensive option on this list, heavier than plastic
@@ -575,13 +544,8 @@ const BestBlenderBottlesProteinShakesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Most Unique
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Most Unique</span>
               <h3 className="text-xl font-semibold">SHAKESPHERE Tumbler 24oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -589,8 +553,8 @@ const BestBlenderBottlesProteinShakesPageContent = (
             The SHAKESPHERE looks nothing like any other shaker bottle. It has a capsule shape,
             rounded on both ends, which forces liquid to move in a circular pattern when you shake
             it. There is no blending ball, no whisk, no internal parts at all. The shape itself does
-            the mixing. I was skeptical, but it actually mixes protein powder about as well as a
-            Helimix. Not quite BlenderBall level, but close enough that I did not notice clumps.
+            the mixing. Expect it to be a little less effective than a BlenderBall with thick
+            powders.
           </p>
           <p className="mb-4">
             The capsule shape has a practical benefit too. It fits into cup holders better than
@@ -602,7 +566,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
             bottom, which is surprisingly annoying when you are trying to set it down at the gym.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>24oz capacity in a patented capsule shape</li>
             <li>No blending ball, whisk, or internal parts needed</li>
             <li>Rounded interior with no corners for easy cleaning</li>
@@ -613,15 +577,14 @@ const BestBlenderBottlesProteinShakesPageContent = (
           </ul>
           <h4 className="font-semibold mt-4 mb-2">Who it is best for:</h4>
           <p>
-            People who want something different and value easy cleaning above everything else. The
-            SHAKESPHERE is fun to use and genuinely effective. It is a great conversation starter at
-            the gym. If you drink shakes in your car often, the cup holder fit is a real plus. Just
-            know you are sacrificing some capacity and the ability to set the bottle down flat.
+            People who want something different and value easy cleaning above everything else. If
+            you drink shakes in your car often, the cup holder fit is a real plus. Just know you are
+            sacrificing some capacity and the ability to set the bottle down flat.
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> No loose parts at all, incredibly easy to clean, unique design
-              that actually works, fits car cup holders well
+              <strong>Pros:</strong> No loose parts at all, incredibly easy to clean, unique capsule
+              design, fits car cup holders well
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Smaller 24oz capacity, cannot stand upright on flat surfaces
@@ -711,7 +674,7 @@ const BestBlenderBottlesProteinShakesPageContent = (
           Tips for getting the most out of your shaker bottle
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Liquid first, powder second.</strong> Always add your water or milk before the
               protein powder. This prevents clumping at the bottom before you even start shaking.
@@ -745,11 +708,8 @@ const BestBlenderBottlesProteinShakesPageContent = (
 
         {/* Final Recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <p className="mb-4">
-          After testing all five, here is how I would break it down based on what matters most to
-          you:
-        </p>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <p className="mb-4">Here is how the five break down based on what matters most to you:</p>
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Tightest budget:</strong> <strong>BlenderBottle Classic V2.</strong> You are
             getting the most popular shaker in the world for the price of a fast food combo meal.
@@ -758,17 +718,16 @@ const BestBlenderBottlesProteinShakesPageContent = (
           <li>
             <strong>Daily driver:</strong> <strong>BlenderBottle Pro Series.</strong> The
             odor-resistant plastic and rounded base make it worth the small price difference if you
-            mix a shake every day. I would pick this over the Classic for long-term use.
+            mix a shake every day. Pick this over the Classic for long-term use.
           </li>
           <li>
             <strong>Hate the BlenderBall:</strong> <strong>Helimix 2.0 Vortex.</strong> No loose
-            parts, quiet shaking, genuinely effective mixing. This is the bottle I grab when I am
-            mixing a shake at work.
+            parts, quiet shaking. A good bottle for mixing a shake at work.
           </li>
           <li>
             <strong>Pre-made shakes:</strong> <strong>Ice Shaker.</strong> If you mix shakes in
             advance or work out in heat, the insulation is a game-changer. Expensive, but nothing
-            else keeps drinks cold this long.
+            else on this list is insulated.
           </li>
           <li>
             <strong>Easiest cleanup:</strong> <strong>SHAKESPHERE.</strong> The capsule shape is

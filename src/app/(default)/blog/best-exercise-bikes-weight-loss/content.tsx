@@ -113,9 +113,7 @@ const BestExerciseBikesWeightLossPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Exercise Bikes for Weight Loss in 2026
         </h1>
@@ -151,7 +149,7 @@ const BestExerciseBikesWeightLossPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#schwinn-ic4" className="text-accent hover:underline">
                 Best Overall: Schwinn IC4 Indoor Cycling Bike
@@ -181,11 +179,9 @@ const BestExerciseBikesWeightLossPageContent = (
         </div>
 
         <p>
-          I bought my first exercise bike during a January sale five years ago. It was cheap. It was
-          loud. My downstairs neighbors hated me. I rode it maybe ten times before it became an
-          expensive clothes rack. So when I started testing bikes for this review, I already knew
-          what I didn’t want. I wanted something quiet enough to ride at 6 AM, smooth enough to keep
-          me engaged, and sturdy enough to survive daily use for more than three months.
+          A cheap, loud exercise bike annoys the neighbors and ends up as an expensive clothes rack.
+          What you want is a bike quiet enough to ride at 6 AM, smooth enough to keep you engaged,
+          and sturdy enough to survive daily use.
         </p>
 
         <p>
@@ -203,13 +199,11 @@ const BestExerciseBikesWeightLossPageContent = (
         </p>
 
         <p>
-          I spent three months rotating between these five bikes. I tracked calories with a chest
-          strap heart rate monitor and compared the results against our{' '}
+          This guide compares five bikes, from budget to premium. Before you pick one, use our{' '}
           <Link href="/tdee" className="text-accent hover:underline">
             TDEE Calculator
           </Link>{' '}
-          estimates. What follows is what I actually found, not marketing copy from the
-          manufacturers.
+          to see how many calories you need to burn.
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -239,12 +233,10 @@ const BestExerciseBikesWeightLossPageContent = (
         </h2>
 
         <p>
-          Running burns more calories per hour. That’s true. But I know exactly one person who
-          started running for weight loss and actually stuck with it past month three. Exercise
-          bikes have a staying power that treadmills and outdoor running just don’t, especially for
-          people carrying extra weight. Your knees don’t ache. Your ankles don’t swell. You can
-          watch Netflix while you pedal and genuinely enjoy the session instead of counting down the
-          minutes.
+          Running burns more calories per hour. That’s true. But exercise bikes have a staying power
+          that treadmills and outdoor running just don’t, especially for people carrying extra
+          weight. Your knees don’t ache. Your ankles don’t swell. You can watch Netflix while you
+          pedal and genuinely enjoy the session instead of counting down the minutes.
         </p>
 
         <p>
@@ -260,7 +252,7 @@ const BestExerciseBikesWeightLossPageContent = (
 
         <p>There are real reasons indoor cycling sticks better than other cardio options:</p>
 
-        <ul className="list-disc list-inside my-4 space-y-2">
+        <ul className="list-disc list-outside pl-5 my-4 space-y-2">
           <li>
             <strong>Zero impact on joints:</strong> You can ride daily without worrying about
             overuse injuries that sideline runners and jumpers
@@ -292,17 +284,15 @@ const BestExerciseBikesWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Editor’s Choice
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Editor’s Choice</span>
               <h3 className="text-xl font-semibold">Schwinn IC4 Indoor Cycling Bike</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
 
           <p className="mb-4">
-            The IC4 is the bike I’d buy if I could only have one. It hits that rare sweet spot where
-            the build quality justifies the price without crossing into luxury territory. Magnetic
+            If you only look at one bike, make it the IC4. It hits that rare sweet spot where the
+            build quality justifies the price without crossing into luxury territory. Magnetic
             resistance means it’s whisper-quiet, which matters a lot more than you’d think at 5:30
             in the morning. And with 100 resistance levels, you can fine-tune your workout intensity
             instead of jumping between vague “easy” and “hard” settings like cheaper bikes force you
@@ -310,7 +300,7 @@ const BestExerciseBikesWeightLossPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>100 levels of magnetic resistance for precise intensity control</li>
             <li>Bluetooth connectivity pairs with Peloton, Zwift, and other cycling apps</li>
             <li>Dual-link pedals with toe cages and SPD clip compatibility</li>
@@ -319,25 +309,22 @@ const BestExerciseBikesWeightLossPageContent = (
             <li>Built-in heart rate sensors on handlebars plus Bluetooth HR strap included</li>
           </ul>
 
-          <h4 className="font-semibold mt-4 mb-2">Why I picked it as the best:</h4>
+          <h4 className="font-semibold mt-4 mb-2">Why it’s the best:</h4>
           <p>
             The Bluetooth connectivity is what separates the IC4 from bikes twice its price. You can
             pair it with the Peloton app (a monthly subscription, way cheaper than a Peloton bike)
-            and get instructor-led classes that actually make you push harder. I burned 15% more
-            calories during guided rides compared to solo sessions. That’s not willpower. That’s
-            just having someone yell at you through a screen.
+            and get instructor-led classes that can push you harder than a solo session.
           </p>
 
           <p className="mt-2">
             The included heart rate strap is a nice bonus. Most bikes at this price make you buy one
-            separately, and knowing your actual heart rate during intervals changes how you train. I
-            paired mine with our{' '}
+            separately, and knowing your actual heart rate during intervals changes how you train.
+            Pair it with our{' '}
             <Link href="/heart-rate-zones" className="text-accent hover:underline">
               Heart Rate Zones calculator
             </Link>{' '}
-            to make sure I was spending enough time in the fat-burning zone rather than just
-            grinding away at a steady pace. The magnetic resistance is genuinely silent. I rode this
-            at full intensity while my partner slept in the next room. No complaints.
+            to make sure you spend enough time in the fat-burning zone rather than just grinding
+            away at a steady pace. The magnetic resistance is near-silent.
           </p>
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
@@ -346,8 +333,8 @@ const BestExerciseBikesWeightLossPageContent = (
               included HR strap, near-silent magnetic resistance, SPD-compatible pedals
             </p>
             <p className="text-sm mt-2">
-              <strong>Cons:</strong> No built-in screen (you’ll need a tablet), assembly takes about
-              90 minutes, seat can be uncomfortable for longer rides without a gel cover
+              <strong>Cons:</strong> No built-in screen (you’ll need a tablet), assembly required,
+              seat can be uncomfortable for longer rides without a gel cover
             </p>
           </div>
           <div className="mt-4">
@@ -369,9 +356,7 @@ const BestExerciseBikesWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">Sunny Health SF-B1805</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -386,7 +371,7 @@ const BestExerciseBikesWeightLossPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>44 lb chrome flywheel for smooth, consistent momentum</li>
             <li>Magnetic resistance system with micro-adjustable knob</li>
             <li>Heavy-duty steel frame supports up to 300 lbs</li>
@@ -397,18 +382,15 @@ const BestExerciseBikesWeightLossPageContent = (
 
           <h4 className="font-semibold mt-4 mb-2">The honest assessment:</h4>
           <p>
-            This bike punches way above its weight class. I expected the ride quality to feel cheap
-            at this price, but that heavy flywheel genuinely delivers. The momentum carries through
-            the dead spots in your pedal stroke in a way that lighter flywheels just can’t
-            replicate. If you’ve never ridden a bike with a flywheel under 30 pounds, trust me, the
-            difference is night and day.
+            The heavy flywheel is the reason to buy this bike. Its momentum carries through the dead
+            spots in your pedal stroke in a way that lighter flywheels just can’t replicate. If
+            you’ve only ridden bikes with a flywheel under 30 pounds, expect a smoother ride here.
           </p>
 
           <p className="mt-2">
             The trade-off is obvious: no connectivity. You can’t sync this with Peloton or Zwift or
             track your metrics through an app. You get a basic LCD display that shows speed,
-            distance, time, and calories (those calorie numbers are wildly inaccurate, by the way,
-            so ignore them and use our{' '}
+            distance, time, and calories (treat those calorie numbers as rough guesses and use our{' '}
             <Link href="/calories-burned" className="text-accent hover:underline">
               Calories Burned Calculator
             </Link>{' '}
@@ -423,7 +405,7 @@ const BestExerciseBikesWeightLossPageContent = (
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> No Bluetooth or app connectivity, basic LCD display, calorie
-              tracking on the display is inaccurate, seat is firm out of the box
+              count on the display is only a rough guess, seat is firm out of the box
             </p>
           </div>
           <div className="mt-4">
@@ -445,24 +427,21 @@ const BestExerciseBikesWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Premium
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Premium</span>
               <h3 className="text-xl font-semibold">Bowflex VeloCore</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
 
           <p className="mb-4">
-            I’ll be straight with you. This is a lot of money for an exercise bike. The VeloCore
-            knows this, and it tries very hard to justify the price tag. The 16-inch HD touchscreen
-            is gorgeous. The JRNY app integration is seamless. And the leaning mode, where the
-            entire bike tilts side to side as you ride, is genuinely unlike anything else I’ve
-            tested.
+            This is a lot of money for an exercise bike. The VeloCore knows this, and it tries very
+            hard to justify the price tag. The 16-inch HD touchscreen is gorgeous. The JRNY app is
+            built in. And the leaning mode, where the entire bike tilts side to side as you ride, is
+            unlike anything else on this list.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>16-inch HD touchscreen with JRNY app built in</li>
             <li>Leaning mode engages core and obliques during rides</li>
             <li>100 magnetic resistance levels with auto-adjust during classes</li>
@@ -477,8 +456,7 @@ const BestExerciseBikesWeightLossPageContent = (
             bike upright, you’re basically paying a premium for features you can get on the Schwinn
             IC4 with an inexpensive tablet. But in lean mode, the VeloCore becomes something
             different entirely. Turning the bike side to side during sprints fires up your obliques
-            and stabilizer muscles in a way that standard cycling never touches. After a 45-minute
-            lean ride, my core was sore in places I didn’t know could get sore from cycling.
+            and stabilizer muscles in a way that standard cycling never touches.{' '}
           </p>
 
           <p className="mt-2">
@@ -519,23 +497,20 @@ const BestExerciseBikesWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Compact
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Compact</span>
               <h3 className="text-xl font-semibold">Exerpeutic Folding Magnetic Bike</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
 
           <p className="mb-4">
-            Not everyone has a spare room or a garage for gym equipment. I tested this in a studio
-            apartment, and it genuinely disappears when you fold it up. Half the footprint of a
-            standard bike. Slide it behind the couch or into a closet and forget it’s there until
-            tomorrow’s ride.
+            Not everyone has a spare room or a garage for gym equipment. This bike all but
+            disappears when you fold it up. Half the footprint of a standard bike. Slide it behind
+            the couch or into a closet and forget it’s there until tomorrow’s ride.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Folds to approximately half its full size for storage</li>
             <li>8 levels of magnetic resistance with easy-turn knob</li>
             <li>Large cushioned seat with backrest for comfort</li>
@@ -546,20 +521,19 @@ const BestExerciseBikesWeightLossPageContent = (
 
           <h4 className="font-semibold mt-4 mb-2">Who this is really for:</h4>
           <p>
-            Let me be clear about what this bike is and what it isn’t. This is a semi-recumbent bike
-            with 8 resistance levels. It’s not going to give you the intense indoor cycling
-            experience of a Schwinn IC4 or a Peloton. The resistance maxes out at a level that a fit
-            person would consider moderate. If you’re already in decent shape and want brutal
-            interval training, this isn’t your bike.
+            Know what this bike is and what it isn’t. This is a semi-recumbent bike with 8
+            resistance levels. It’s not going to give you the intense indoor cycling experience of a
+            Schwinn IC4 or a Peloton. The resistance maxes out at a level that a fit person would
+            consider moderate. If you’re already in decent shape and want brutal interval training,
+            this isn’t your bike.
           </p>
 
           <p className="mt-2">
             But if you’re just starting your weight loss journey, or if you have joint issues that
             make upright cycling uncomfortable, or if you simply need something that fits in a small
             apartment, the Exerpeutic is hard to beat for the price. The reclined seating position
-            is much easier on your lower back than traditional cycling posture. I know several
-            people over 50 who started their fitness journey on exactly this kind of bike because it
-            felt accessible rather than intimidating. Use our{' '}
+            is much easier on your lower back than traditional cycling posture. It’s a less
+            intimidating place to start. Use our{' '}
             <Link href="/calorie-deficit" className="text-accent hover:underline">
               Calorie Deficit Calculator
             </Link>{' '}
@@ -596,9 +570,7 @@ const BestExerciseBikesWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">YOSUDA Indoor Cycling Bike</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -606,14 +578,13 @@ const BestExerciseBikesWeightLossPageContent = (
 
           <p className="mb-4">
             YOSUDA is one of those brands you’ve never heard of until you start reading exercise
-            bike reviews, and then you see it everywhere. There’s a reason for that. This budget
-            bike delivers a ride quality that feels like it should cost far more. The 35-pound
+            bike reviews, and then you see it everywhere. There’s a reason for that. The 35-pound
             flywheel is heavier than what most budget bikes offer, and it makes a real difference in
             how natural the pedaling feels.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>35 lb flywheel for smooth and consistent riding feel</li>
             <li>Adjustable friction resistance with infinite settings</li>
             <li>iPad/tablet holder integrated into the handlebars</li>
@@ -624,21 +595,20 @@ const BestExerciseBikesWeightLossPageContent = (
 
           <h4 className="font-semibold mt-4 mb-2">The reality check:</h4>
           <p>
-            I need to mention one thing upfront. The YOSUDA uses friction resistance (a felt pad
-            pressing against the flywheel) instead of magnetic resistance. This means it will make
-            some noise during high-resistance intervals. Not loud enough to wake someone sleeping in
-            the next room, but noticeably louder than the Schwinn IC4 or Sunny Health. The felt pad
-            will also wear down over time and eventually need replacing, though that’s a cheap fix.
+            One thing to know upfront. The YOSUDA uses friction resistance (a felt pad pressing
+            against the flywheel) instead of magnetic resistance. This means it will make some noise
+            during high-resistance intervals. Expect it to be louder than the Schwinn IC4 or Sunny
+            Health. The felt pad will also wear down over time and eventually need replacing, though
+            that’s a cheap fix.
           </p>
 
           <p className="mt-2">
             That said, friction resistance has one advantage that magnetic resistance doesn’t: you
             get infinite adjustment. Instead of clicking between set levels, you turn the knob to
             any position you want. Some people actually prefer this because you can find exactly the
-            resistance that matches the effort you want for any given interval. I used this bike for
-            HIIT sessions where I’d alternate between light spinning and maximum resistance every 30
-            seconds, and the friction knob let me dial in the transitions faster than clicking
-            through digital levels. For the price, I genuinely can’t complain.
+            resistance that matches the effort you want for any given interval. It also suits HIIT
+            sessions, where you alternate between light spinning and maximum resistance every 30
+            seconds.
           </p>
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
@@ -669,9 +639,8 @@ const BestExerciseBikesWeightLossPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <p>
-            Owning a bike is step one. Using it consistently is the part where most people fail. I
-            lost 22 pounds over six months of indoor cycling, and here’s the approach that worked
-            for me. It’s not complicated.
+            Owning a bike is step one. Using it consistently is the part where most people fail.
+            Here’s a simple approach.
           </p>
 
           <h3 className="font-semibold mt-4 mb-2">Start with three rides per week</h3>
@@ -774,7 +743,7 @@ const BestExerciseBikesWeightLossPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final Recommendations</h2>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>If you want the best overall bike:</strong> The <strong>Schwinn IC4</strong>{' '}
             gives you Peloton-quality rides without the Peloton price tag. The 100 resistance levels
@@ -783,15 +752,14 @@ const BestExerciseBikesWeightLossPageContent = (
           </li>
           <li>
             <strong>If you’re watching your budget:</strong> The{' '}
-            <strong>Sunny Health SF-B1805</strong> delivers a surprisingly premium ride feel thanks
-            to that heavy 44lb flywheel. You lose the app connectivity, but you gain a bike that
-            will last for years at half the cost.
+            <strong>Sunny Health SF-B1805</strong> delivers a smooth ride thanks to that heavy 44lb
+            flywheel. You lose the app connectivity, but you gain a bike that will last for years at
+            half the cost.
           </li>
           <li>
             <strong>If money isn’t the constraint:</strong> The <strong>Bowflex VeloCore</strong> is
-            the most engaging indoor cycling experience I’ve tested. The leaning mode turns passive
-            pedaling into a full-body workout. Just be ready for the subscription cost on top of the
-            purchase price.
+            the most engaging bike on this list. The leaning mode turns passive pedaling into a
+            full-body workout. Just be ready for the subscription cost on top of the purchase price.
           </li>
           <li>
             <strong>If you live in a small apartment:</strong> The{' '}
@@ -801,8 +769,8 @@ const BestExerciseBikesWeightLossPageContent = (
           </li>
           <li>
             <strong>If you want the most for your money:</strong> The{' '}
-            <strong>YOSUDA Indoor Cycling Bike</strong> punches above its weight class. The heavy
-            flywheel and solid construction feel like a much more expensive bike at a budget price.
+            <strong>YOSUDA Indoor Cycling Bike</strong> gives you a heavy flywheel and solid
+            construction at a budget price.
           </li>
         </ul>
 
@@ -828,7 +796,7 @@ const BestExerciseBikesWeightLossPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-treadmills-home-weight-loss"

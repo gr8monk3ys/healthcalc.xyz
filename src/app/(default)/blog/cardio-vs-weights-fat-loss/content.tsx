@@ -122,7 +122,7 @@ const CardioVsWeightsFatLossContentContent = (
         “afterburn effect.”
       </p>
 
-      <div className="neumorph-card rounded-xl p-6 my-8 bg-blue-50 dark:bg-blue-900/20">
+      <div className="my-8 border-t-4 border-ink pt-2">
         <h3 className="text-xl font-semibold mb-3 text-gray-900 dark:text-white">
           Quick Comparison
         </h3>
@@ -220,7 +220,7 @@ const CardioVsWeightsFatLossContentContent = (
         months and years.
       </p>
 
-      <div className="neumorph-card rounded-xl p-6 my-8 bg-green-50 dark:bg-green-900/20">
+      <div className="my-8 border-t-4 border-ink pt-2">
         <h3 className="text-xl font-semibold mb-3 text-gray-900 dark:text-white">
           Calculate Your Baseline
         </h3>

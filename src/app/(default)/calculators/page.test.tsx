@@ -3,7 +3,7 @@
  */
 import { render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
-import { CALCULATOR_HUBS } from '@/constants/calculatorCatalog';
+import { CALCULATOR_CATALOG, CALCULATOR_HUBS } from '@/constants/calculatorCatalog';
 import CalculatorCategoriesPage from './page';
 
 vi.mock('next/link', () => ({
@@ -32,11 +32,10 @@ describe('Calculator Categories Page', () => {
   it('renders heading, breadcrumb, and category links', () => {
     render(<CalculatorCategoriesPage />);
 
-    expect(screen.getByRole('heading', { name: 'Calculator Categories' })).toBeInTheDocument();
-    expect(screen.getByTestId('breadcrumb')).toHaveTextContent('Home > Calculators');
     expect(
-      screen.getByText('Explore calculators by category to find the exact tool you need faster.')
+      screen.getByRole('heading', { name: `All ${CALCULATOR_CATALOG.length} Calculators` })
     ).toBeInTheDocument();
+    expect(screen.getByTestId('breadcrumb')).toHaveTextContent('Home > Calculators');
 
     const categoryLinks = Array.from(document.querySelectorAll('a[href^="/calculators/"]')).filter(
       link => link.getAttribute('href') !== '/calculators'
@@ -45,11 +44,13 @@ describe('Calculator Categories Page', () => {
     expect(categoryLinks).toHaveLength(CALCULATOR_HUBS.length);
   });
 
-  it('shows known hub labels with call-to-action text', () => {
+  it('lists every calculator under its hub', () => {
     render(<CalculatorCategoriesPage />);
 
     expect(screen.getByRole('heading', { name: 'Weight Loss & Management' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Body Composition' })).toBeInTheDocument();
-    expect(screen.getAllByText('View calculators →').length).toBe(CALCULATOR_HUBS.length);
+    for (const { slug, title } of CALCULATOR_CATALOG) {
+      expect(screen.getByRole('link', { name: title })).toHaveAttribute('href', `/${slug}`);
+    }
   });
 });

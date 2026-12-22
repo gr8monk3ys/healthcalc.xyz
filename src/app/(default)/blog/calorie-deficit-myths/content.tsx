@@ -38,9 +38,7 @@ export const metadata: Metadata = {
 const CalorieDeficitMythsPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Weight Management
-      </span>
+      <span className="text-sm font-bold">Weight Management</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         5 Myths About Calorie Deficits Debunked
       </h1>
@@ -99,7 +97,7 @@ const CalorieDeficitMythsPageContent = (
           3,500-calorie rule gets less accurate the longer you diet.
         </p>
         <p className="mt-4">Your body adapts to calorie restriction through various mechanisms:</p>
-        <ul className="list-disc list-inside mt-2">
+        <ul className="list-disc list-outside pl-5 mt-2">
           <li>Reduced metabolic rate as your body mass decreases</li>
           <li>Your body gets better at doing more with less energy</li>
           <li>Hormonal changes that affect hunger and energy expenditure</li>
@@ -130,7 +128,7 @@ const CalorieDeficitMythsPageContent = (
           Weight loss is rarely linear. Your body weight can fluctuate significantly from day to day
           and week to week due to factors completely unrelated to fat loss:
         </p>
-        <ul className="list-disc list-inside mt-4">
+        <ul className="list-disc list-outside pl-5 mt-4">
           <li>
             Water retention (especially after high-sodium meals or during certain phases of the
             menstrual cycle)
@@ -171,7 +169,7 @@ const CalorieDeficitMythsPageContent = (
           burning fat when calories are restricted.
         </p>
         <p className="mt-4">What actually happens:</p>
-        <ul className="list-disc list-inside mt-2">
+        <ul className="list-disc list-outside pl-5 mt-2">
           <li>
             Your metabolic rate does decrease beyond what would be expected from just losing body
             mass
@@ -219,7 +217,7 @@ const CalorieDeficitMythsPageContent = (
           metabolic “damage” is much weaker. Most studies show that metabolic adaptations are
           largely reversible:
         </p>
-        <ul className="list-disc list-inside mt-4">
+        <ul className="list-disc list-outside pl-5 mt-4">
           <li>Metabolic rate typically recovers as calorie intake increases</li>
           <li>The recovery may take time (weeks to months) but is generally complete</li>
           <li>
@@ -256,7 +254,7 @@ const CalorieDeficitMythsPageContent = (
           Individual responses to the same calorie deficit can vary dramatically due to numerous
           factors:
         </p>
-        <ul className="list-disc list-inside mt-4">
+        <ul className="list-disc list-outside pl-5 mt-4">
           <li>Genetic differences in metabolic efficiency</li>
           <li>Variations in gut microbiome composition</li>
           <li>Differences in non-exercise activity thermogenesis (NEAT)</li>
@@ -288,7 +286,7 @@ const CalorieDeficitMythsPageContent = (
         messier than the internet tells you. Here’s what actually helps:
       </p>
 
-      <ul className="list-disc list-inside mt-4 mb-6">
+      <ul className="list-disc list-outside pl-5 mt-4 mb-6">
         <li>Accept that weight loss won’t be steady or predictable</li>
         <li>Use a moderate deficit, typically 20-25% below maintenance, not a crash diet</li>
         <li>Track weekly averages, not daily weigh-ins</li>
@@ -308,7 +306,7 @@ const CalorieDeficitMythsPageContent = (
           These calculators account for metabolic adaptation and individual variation, so the
           numbers you get are closer to what will actually happen:
         </p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/calorie-deficit" className="text-accent hover:underline">
               Calorie Deficit Calculator

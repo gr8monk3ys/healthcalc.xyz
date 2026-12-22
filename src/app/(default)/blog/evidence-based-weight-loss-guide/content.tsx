@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const EvidenceBasedWeightLossGuidePageContent = (
   <article className="max-w-4xl mx-auto px-4 py-12">
     <header className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Weight Management
-      </span>
+      <span className="text-sm font-bold">Weight Management</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4 text-gray-900 dark:text-white">
         What the Research Actually Says About Losing Weight (and Keeping It Off)
       </h1>

@@ -10,18 +10,20 @@ test.describe('Calculators Index', () => {
     await gotoPath(page, '/calculators');
   });
 
-  test('page renders the Calculator Categories heading', async ({ page }) => {
-    await expect(page.getByRole('heading', { name: /Calculator Categories/i })).toBeVisible();
+  test('page renders the calculator index heading', async ({ page }) => {
+    await expect(page.getByRole('heading', { name: /All \d+ Calculators/ })).toBeVisible();
   });
 
-  test('page displays multiple hub cards', async ({ page }) => {
-    const viewLinks = page.getByText('View calculators →');
-    await expect(viewLinks.first()).toBeVisible();
-    const count = await viewLinks.count();
-    expect(count).toBeGreaterThan(1);
+  test('page groups the calculators under hub links', async ({ page }) => {
+    const hubLinks = page.locator('main h2 a[href^="/calculators/"]');
+    await expect(hubLinks.first()).toBeVisible();
+    expect(await hubLinks.count()).toBeGreaterThan(1);
+    await expect(
+      page.locator('main').getByRole('link', { name: 'BMI Calculator' })
+    ).toHaveAttribute('href', '/bmi');
   });
 
-  test('clicking a hub card navigates to that hub page', async ({ page }) => {
+  test('clicking a hub link navigates to that hub page', async ({ page }) => {
     const firstCard = page.locator('a[href^="/calculators/"]').first();
     const href = await firstCard.getAttribute('href');
     await firstCard.click();

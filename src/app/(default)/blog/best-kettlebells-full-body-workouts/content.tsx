@@ -97,9 +97,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
     <div className="max-w-4xl mx-auto">
       {/* Header */}
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Kettlebells for Full-Body Workouts in 2026
         </h1>
@@ -137,7 +135,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#kettlebell-kings" className="text-accent hover:underline">
                 Kettlebell Kings Powder Coat Kettlebell
@@ -168,11 +166,8 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
 
         {/* Intro */}
         <p>
-          I swing kettlebells three times a week. Have been doing it for about four years now.
-          Before that, I spent a decade doing nothing but barbell work and thought kettlebells were
-          a gimmick. Turns out they are one of the most efficient tools for building conditioning,
-          grip strength, and posterior chain power in a single movement. A ten-minute swing session
-          gets my heart rate higher than most 30-minute jogs. If you are looking to{' '}
+          Kettlebells are one of the most efficient tools for building conditioning, grip strength,
+          and posterior chain power in a single movement. If you are looking to{' '}
           <Link href="/body-fat-burn" className="text-accent hover:underline">
             burn body fat
           </Link>{' '}
@@ -186,10 +181,9 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
 
         <p>
           The problem is there are hundreds of kettlebells on Amazon, and the quality varies wildly.
-          I have owned cheap ones where the handle had sharp seams that tore up my palms. I dropped
-          one on my toe once because the coating was so slick it slipped right out of my
-          chalk-covered hands. Not fun. So I spent time comparing five popular options across
-          different price points to save you the trial and error.
+          Cheap ones can have sharp seams on the handle that tear up your palms, or a coating so
+          slick that the bell slips out of chalk-covered hands. This guide compares five popular
+          options across different price points.
         </p>
 
         {/* Toolkit */}
@@ -217,7 +211,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         {/* More buying guides */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-adjustable-dumbbells-home-gym"
@@ -256,7 +250,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
             It is physics. When you swing a 35-pound kettlebell, your glutes, hamstrings, core,
             lats, and grip are all firing at once. You cannot say that about a bicep curl.
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Conditioning and strength in one tool:</strong> Swings, cleans, snatches, and
               Turkish get-ups hit every muscle group while keeping your heart rate up.
@@ -282,10 +276,10 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         </div>
 
         {/* Selection criteria */}
-        <h2 className="text-2xl font-bold mt-8 mb-4">How we chose these kettlebells</h2>
+        <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in a kettlebell</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <p className="mb-4">I evaluated each kettlebell based on the following:</p>
-          <ul className="list-disc list-inside space-y-2">
+          <p className="mb-4">Check these before you buy:</p>
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Handle finish and diameter:</strong> The handle is everything. A rough handle
               tears calluses. A smooth handle slips. The best kettlebells have a slightly textured
@@ -322,25 +316,17 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Kettlebell Kings Powder Coat Kettlebell</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
 
           <p className="mb-4">
-            This is the kettlebell I use at home. The Kettlebell Kings Powder Coat has been my
-            primary bell for over two years, and the finish still grips well without chalk. The
-            powder coating gives it a slightly gritty texture that feels secure in your hands even
-            when you are sweating through a long set of swings. The gravity-casting process means
-            the weight distribution is even and there are no seams along the handle. I have held
-            cheap kettlebells where you can feel a ridge running down the middle of the handle. That
-            does not happen here.
+            The powder coating gives the handle a slightly gritty texture that grips without chalk,
+            even when you are sweating through a long set of swings. The gravity-casting process
+            means the weight distribution is even and there are no seams along the handle. Cheap
+            kettlebells can have a ridge running down the middle of the handle.
           </p>
 
           <p className="mb-4">
@@ -351,7 +337,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Gravity-cast single-piece construction with no handle seams</li>
             <li>Powder coat finish resists rust and improves grip without chalk</li>
             <li>Recessed logo for comfortable cleans and rack position</li>
@@ -370,8 +356,8 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Best handle texture I have used, no casting seams, recessed
-              logo is wrist-friendly, lifetime warranty, wide weight range available
+              <strong>Pros:</strong> Textured handle that grips without chalk, no casting seams,
+              recessed logo is wrist-friendly, lifetime warranty, wide weight range available
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> More expensive than basic cast iron options, powder coat can
@@ -398,13 +384,8 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">CAP Barbell Cast Iron Kettlebell</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -413,20 +394,19 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
             CAP Barbell has been making weight equipment for decades, and their cast iron kettlebell
             is about as straightforward as it gets. No fancy coating, no marketing jargon. Just a
             solid chunk of cast iron with a handle. For the price, the quality is respectable. The
-            handle is wide enough for two-handed swings and the base sits flat. I have trained with
-            a CAP 35-pounder at a friend’s garage gym and it does the job.
+            handle is wide enough for two-handed swings and the base sits flat.{' '}
           </p>
 
           <p className="mb-4">
             The finish is a basic enamel coating rather than powder coat, so it is smoother than the
             Kettlebell Kings. Some people actually prefer that for snatches because the bell rotates
             in your hand more easily. But for swings with sweaty hands, you will probably want
-            chalk. The handle also has a slight seam from the casting mold. I could feel it, but it
-            was not sharp enough to cause blisters. On a bell this cheap, that is acceptable.
+            chalk. The handle also has a slight seam from the casting mold. On a bell this cheap,
+            that is acceptable.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Solid cast iron construction</li>
             <li>Enamel coating for basic corrosion protection</li>
             <li>Wide handle for two-handed grip</li>
@@ -473,35 +453,27 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">Amazon Basics Cast Iron Kettlebell</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
 
           <p className="mb-4">
-            Amazon Basics makes a version of everything, and their kettlebell is actually not bad.
-            It is the cheapest option on this list and it comes with Prime shipping, which saves you
-            a lot on a heavy item. The cast iron body is solid and the weight has been accurate on
-            every one I have checked. The enamel finish is smooth and holds up reasonably well.
+            Amazon Basics makes a version of everything, and their kettlebell covers the basics. It
+            is the cheapest option on this list and it comes with Prime shipping, which saves you a
+            lot on a heavy item. The body is solid cast iron with a smooth enamel finish.
           </p>
 
           <p className="mb-4">
-            Here is the honest downside: the handle. It is narrower than I would like for two-handed
-            swings, and the finish is quite smooth. If your hands sweat at all, you need chalk or
-            your grip will fail before your muscles do. I also noticed the handle diameter varies
-            slightly between weight sizes in a way that feels inconsistent. The 25-pound bell has a
-            noticeably thinner handle than the 35-pound version. None of that matters much for
-            goblet squats or farmer carries, but for high-rep swings it gets annoying.
+            Here is the honest downside: the handle. It is on the narrow side for two-handed swings,
+            and the finish is quite smooth. If your hands sweat at all, you need chalk or your grip
+            will fail before your muscles do. That matters less for goblet squats or farmer carries,
+            but for high-rep swings it gets annoying.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Cast iron with enamel coating</li>
             <li>Available from 10 to 60 lbs</li>
             <li>Textured wide handle on heavier models</li>
@@ -521,13 +493,11 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
               <strong>Pros:</strong> Cheapest option with reliable quality, free Prime shipping
-              saves a lot on heavy items, decent weight accuracy, good enough for beginners and
-              casual training
+              saves a lot on heavy items, good enough for beginners and casual training
             </p>
             <p className="text-sm mt-2">
-              <strong>Cons:</strong> Handle is too smooth for sweaty hands, handle diameter
-              inconsistent across sizes, enamel chips with regular use, no specialized kettlebell
-              expertise behind the brand
+              <strong>Cons:</strong> Handle is too smooth for sweaty hands, enamel chips with
+              regular use, no specialized kettlebell expertise behind the brand
             </p>
           </div>
           <div className="mt-4">
@@ -549,13 +519,8 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Premium
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Premium</span>
               <h3 className="text-xl font-semibold">Rogue Fitness E-Coat Kettlebell</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -570,17 +535,15 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
           </p>
 
           <p className="mb-4">
-            I got to use a Rogue 35-pound bell at a CrossFit box for about three months. The handle
-            is where you really feel the quality difference. The diameter is consistent, the surface
-            has just enough grit to hold without tearing skin, and there is zero seam whatsoever. It
-            feels like one continuous piece of metal in your hand. The handle is also slightly wider
-            than most competitors, which gives you a comfortable two-hand grip without cramping your
-            fingers together. The 40-pound version is approved for the US Army Combat Fitness Test,
-            if that tells you anything about the build quality.
+            The handle is where the quality difference shows. There is no casting seam, and the
+            e-coat keeps enough natural texture to grip. The handle is also slightly wider than most
+            competitors, which gives you a comfortable two-hand grip without cramping your fingers
+            together. The 40-pound version is approved for the US Army Combat Fitness Test, if that
+            tells you anything about the build quality.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Ductile iron construction (stronger than standard cast iron)</li>
             <li>E-coat finish with semi-gloss surface and natural texture</li>
             <li>Single-cast with absolutely no handle seams</li>
@@ -599,9 +562,8 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Best handle finish of any kettlebell I have touched, ductile
-              iron will not crack, Made in USA quality, zero casting seams, approved for military
-              fitness testing
+              <strong>Pros:</strong> Best handle finish on this list, ductile iron will not crack,
+              Made in USA quality, zero casting seams, approved for military fitness testing
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Most expensive option on this list, primarily sold through
@@ -628,23 +590,18 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Starter
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Starter</span>
               <h3 className="text-xl font-semibold">JFIT Kettlebell Vinyl Coated</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
 
           <p className="mb-4">
-            The JFIT vinyl coated kettlebell is the one I recommend to friends who are just starting
-            out. The vinyl coating serves two purposes: it protects your floors from cast iron
-            damage and it makes the bell quieter when you set it down. If you live in an apartment
-            and train early in the morning, your downstairs neighbor will thank you. The coating
-            also means the bell will not rust, even if you leave it in a damp garage.
+            The JFIT vinyl coated kettlebell is the one to get if you are just starting out. The
+            vinyl coating serves two purposes: it protects your floors from cast iron damage and it
+            makes the bell quieter when you set it down. If you live in an apartment and train early
+            in the morning, your downstairs neighbor will thank you. The coating also means the bell
+            will not rust, even if you leave it in a damp garage.
           </p>
 
           <p className="mb-4">
@@ -658,7 +615,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Cast iron core with vinyl coating for floor protection</li>
             <li>Color-coded by weight for easy identification</li>
             <li>Available from 5 to 50 lbs in 10 size options</li>
@@ -707,7 +664,6 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Material</th>
                 <th className="border p-3 text-center">Best for</th>
               </tr>
@@ -716,35 +672,30 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
               <tr>
                 <td className="border p-3">Kettlebell Kings Powder Coat</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Cast iron, powder coat</td>
                 <td className="border p-3 text-center">Overall quality</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">CAP Barbell Cast Iron</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Cast iron, enamel</td>
                 <td className="border p-3 text-center">Budget training</td>
               </tr>
               <tr>
                 <td className="border p-3">Amazon Basics Cast Iron</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Cast iron, enamel</td>
                 <td className="border p-3 text-center">Cheapest reliable option</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Rogue Fitness E-Coat</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.7</td>
                 <td className="border p-3 text-center">Ductile iron, e-coat</td>
                 <td className="border p-3 text-center">Serious athletes</td>
               </tr>
               <tr>
                 <td className="border p-3">JFIT Vinyl Coated</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Cast iron, vinyl</td>
                 <td className="border p-3 text-center">Beginners, apartments</td>
               </tr>
@@ -755,12 +706,12 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         {/* Kettlebell workout tips */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Kettlebell workout tips</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Start with swings:</strong> The two-handed kettlebell swing is the foundation
               of kettlebell training. It teaches the hip hinge pattern that carries over to every
-              other movement. I did nothing but swings for my first month. Learn to snap your hips
-              and let the bell float, not muscle it up with your arms.
+              other movement. Learn to snap your hips and let the bell float, not muscle it up with
+              your arms.
             </li>
             <li>
               <strong>Pick the right starting weight:</strong> Most men should start with a 35-pound
@@ -774,8 +725,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
             </li>
             <li>
               <strong>Do not neglect unilateral work:</strong> Single-arm swings, presses, and rows
-              expose strength imbalances. My left side was noticeably weaker than my right until I
-              started doing single-arm work consistently.
+              expose strength imbalances.{' '}
             </li>
             <li>
               <strong>Use timed sets:</strong> Instead of counting reps, set a timer for 30 seconds
@@ -795,13 +745,11 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
 
         {/* Final recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
-            <strong>Best overall:</strong> The <strong>Kettlebell Kings Powder Coat</strong> is my
-            top recommendation for most people. The handle quality is noticeably better than
-            anything else at this price, and the lifetime warranty means you are buying one
-            kettlebell for life. I have abused mine for over two years and it still looks and feels
-            great.
+            <strong>Best overall:</strong> The <strong>Kettlebell Kings Powder Coat</strong> is the
+            top pick for most people. The handle is textured and seamless, and the lifetime warranty
+            means you are buying one kettlebell for life.{' '}
           </li>
           <li>
             <strong>Best on a budget:</strong> The <strong>CAP Barbell</strong> gets the job done

@@ -71,7 +71,6 @@ export interface AffiliateProduct {
   category: ProductCategory;
   url: string;
   imageUrl?: string;
-  badge?: string;
 }
 
 interface AffiliateGuide {
@@ -80,46 +79,6 @@ interface AffiliateGuide {
   description: string;
   category: ProductCategory;
 }
-
-interface AffiliateCategoryConfig {
-  title: string;
-  description: string;
-  icon: string;
-}
-
-// Product category display configurations
-export const AFFILIATE_CATEGORY_CONFIG: Record<ProductCategory, AffiliateCategoryConfig> = {
-  'fitness-tracker': {
-    title: 'Fitness Trackers',
-    description: 'Track your daily activity, heart rate, and calories burned',
-    icon: 'watch',
-  },
-  'smart-scale': {
-    title: 'Smart Scales',
-    description: 'Monitor weight, body fat percentage, and more',
-    icon: 'scale',
-  },
-  'meal-delivery': {
-    title: 'Meal Delivery Services',
-    description: 'Healthy, portion-controlled meals delivered to your door',
-    icon: 'utensils',
-  },
-  'fitness-app': {
-    title: 'Fitness Apps',
-    description: 'Track workouts, nutrition, and achieve your goals',
-    icon: 'smartphone',
-  },
-  supplement: {
-    title: 'Supplements',
-    description: 'Support your health and fitness journey',
-    icon: 'pill',
-  },
-  equipment: {
-    title: 'Fitness Equipment',
-    description: 'Quality equipment for home workouts',
-    icon: 'dumbbell',
-  },
-};
 
 // All available affiliate products
 // Partner links finalized
@@ -131,7 +90,6 @@ const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     description: 'Advanced fitness tracker with heart rate monitoring, GPS, and sleep tracking',
     category: 'fitness-tracker',
     url: amazonProductUrl('B0CC63GZ3R'),
-    badge: 'Popular',
   },
   {
     id: 'apple-watch-se',
@@ -155,7 +113,6 @@ const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     description: 'Wi-Fi smart scale with body composition analysis and app sync',
     category: 'smart-scale',
     url: amazonProductUrl('B0C3JNJPZ7'),
-    badge: 'Best Value',
   },
   {
     id: 'renpho-smart-scale',
@@ -179,7 +136,6 @@ const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     description: 'High-quality whey protein for muscle recovery and growth',
     category: 'supplement',
     url: amazonProductUrl('B002DYIZH6'),
-    badge: 'Best Seller',
   },
   {
     id: 'multivitamin',
@@ -219,7 +175,6 @@ const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     description: 'Neutral running shoe with DNA LOFT v2 cushioning for beginners',
     category: 'equipment',
     url: amazonProductUrl('B0CLMHGPYP'),
-    badge: 'Best Seller',
   },
   {
     id: 'hoka-clifton-9',
@@ -275,7 +230,6 @@ const AFFILIATE_PRODUCTS: AffiliateProduct[] = [
     description: '21g protein, 1g sugar, gluten-free protein bars',
     category: 'supplement',
     url: amazonProductUrl('B07J2MM23Z'),
-    badge: 'Popular',
   },
   {
     id: 'barebells-protein-bars',

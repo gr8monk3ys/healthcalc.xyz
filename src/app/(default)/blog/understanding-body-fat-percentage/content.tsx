@@ -58,9 +58,7 @@ const BlogPostPageContent = (
     <article>
       <header className="mb-8">
         <div className="mb-4">
-          <span className="inline-block bg-accent/10 text-accent text-xs px-3 py-1 rounded-full">
-            Body Composition
-          </span>
+          <span className="text-sm font-bold">Body Composition</span>
           <span className="inline-block ml-2 text-xs text-gray-500">
             January 3, 2026 &middot; Updated September 28, 2026
           </span>

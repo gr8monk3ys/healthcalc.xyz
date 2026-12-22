@@ -9,10 +9,10 @@ export const metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <div className="mx-auto max-w-4xl">
-      <h1 className="mb-6 text-3xl font-bold">Privacy Policy</h1>
+    <div className="facts-doc mx-auto max-w-[44rem]">
+      <h1 className="mb-6 text-4xl font-black md:text-5xl">Privacy Policy</h1>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <p className="mb-4">
           <strong>Last Updated:</strong> February 6, 2026
         </p>
@@ -22,7 +22,7 @@ export default function PrivacyPolicyPage() {
         </p>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">What We Collect</h2>
         <ul className="list-disc space-y-2 pl-6">
           <li>
@@ -61,7 +61,7 @@ export default function PrivacyPolicyPage() {
         </ul>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">How We Use Information</h2>
         <ul className="list-disc space-y-2 pl-6">
           <li>To provide calculators and show results.</li>
@@ -70,7 +70,7 @@ export default function PrivacyPolicyPage() {
         </ul>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">Storage and Security</h2>
         <p className="mb-3">
           Account authentication is handled by Supabase Auth, a third-party authentication provider.
@@ -84,7 +84,7 @@ export default function PrivacyPolicyPage() {
         </p>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">Third-Party Services</h2>
         <p>
           We use third-party analytics and advertising tools, and Sentry for error monitoring. Their
@@ -92,7 +92,7 @@ export default function PrivacyPolicyPage() {
         </p>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">Advertising and Affiliate Links</h2>
         <p className="mb-3">
           We display advertisements through Google AdSense, which may use cookies and similar
@@ -102,7 +102,7 @@ export default function PrivacyPolicyPage() {
             href="https://www.google.com/settings/ads"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-accent hover:underline"
+            className="font-bold underline"
           >
             Google’s Ads Settings
           </a>
@@ -121,7 +121,7 @@ export default function PrivacyPolicyPage() {
         </p>
       </div>
 
-      <div className="neumorph mb-8 rounded-lg p-6">
+      <div className="neumorph mb-10">
         <h2 className="mb-4 text-2xl font-semibold">Cookies</h2>
         <p className="mb-3">
           We use cookies and similar technologies for analytics, advertising, and to remember your

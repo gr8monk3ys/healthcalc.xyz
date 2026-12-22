@@ -71,9 +71,7 @@ const BestMassageGunsRecoveryPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Massage Guns for Muscle Recovery in 2026
         </h1>
@@ -106,7 +104,7 @@ const BestMassageGunsRecoveryPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#theragun-elite" className="text-accent hover:underline">
                 Theragun Elite
@@ -136,12 +134,8 @@ const BestMassageGunsRecoveryPageContent = (
         </div>
 
         <p>
-          I ignored massage guns for two years because they seemed overpriced and overhyped. Then I
-          borrowed a friend’s Hypervolt after a hard leg day and spent 15 minutes on my quads and IT
-          bands. The next morning I woke up sore, but not the kind of sore where you walk down
-          stairs sideways. The kind where you can still train. That is the point of percussion
-          massage. It will not eliminate soreness, but it reduces the severity and shortens the
-          recovery window. Use our{' '}
+          Massage guns can look overpriced and overhyped. Percussion massage will not eliminate
+          soreness, but it reduces the severity and shortens the recovery window. Use our{' '}
           <Link href="/body-fat-burn" className="text-accent hover:underline">
             Body Fat Burn Calculator
           </Link>{' '}
@@ -168,7 +162,7 @@ const BestMassageGunsRecoveryPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/blog/best-foam-rollers-recovery" className="text-accent hover:underline">
                 Best Foam Rollers for Recovery
@@ -216,8 +210,7 @@ const BestMassageGunsRecoveryPageContent = (
           <p>
             The key metrics are amplitude (how deep the head travels), stall force (how much
             pressure before it stops), and battery life. Cheap massage guns stall out when you apply
-            pressure, which makes them useless for deep tissue work. The guns below all handle
-            real-world use without stalling.
+            pressure, which makes them useless for deep tissue work.{' '}
           </p>
         </div>
 
@@ -228,13 +221,8 @@ const BestMassageGunsRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Theragun Elite</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -247,7 +235,7 @@ const BestMassageGunsRecoveryPageContent = (
             priority, this is the best tool available.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>16mm amplitude, 40 lbs stall force</li>
             <li>5 speed settings (1750-2400 percussions per minute)</li>
             <li>OLED screen shows speed and force</li>
@@ -289,13 +277,8 @@ const BestMassageGunsRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Mid-Range
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Mid-Range</span>
               <h3 className="text-xl font-semibold">Hypervolt 2</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -308,7 +291,7 @@ const BestMassageGunsRecoveryPageContent = (
             sweet spot between price and performance for most people.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>12mm amplitude, 30 lbs stall force</li>
             <li>3 speed settings (1800-3200 percussions per minute)</li>
             <li>Quiet Glide technology (quieter than Gen 1)</li>
@@ -350,13 +333,8 @@ const BestMassageGunsRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">RENPHO R3</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -369,7 +347,7 @@ const BestMassageGunsRecoveryPageContent = (
             you will use it.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>10mm amplitude, 20 speeds across 5 levels</li>
             <li>5 attachment heads included</li>
             <li>6-hour battery life, USB-C charging</li>
@@ -410,13 +388,8 @@ const BestMassageGunsRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Battery Life
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Battery Life</span>
               <h3 className="text-xl font-semibold">Ekrin B37</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -429,7 +402,7 @@ const BestMassageGunsRecoveryPageContent = (
             want something reliable and powerful without paying top-tier prices.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>12mm amplitude, 56 lbs stall force</li>
             <li>5 speed settings (1200-3200 percussions per minute)</li>
             <li>8-hour battery life, USB-C charging</li>
@@ -471,13 +444,8 @@ const BestMassageGunsRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Portable
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Portable</span>
               <h3 className="text-xl font-semibold">Bob and Brad Q2 Mini</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -490,7 +458,7 @@ const BestMassageGunsRecoveryPageContent = (
             portable option for travel.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>7mm amplitude, 3 speed settings</li>
             <li>Weighs 0.9 lbs, fits in any bag</li>
             <li>2-hour battery life, USB-C charging</li>
@@ -532,7 +500,6 @@ const BestMassageGunsRecoveryPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Amplitude</th>
                 <th className="border p-3 text-center">Battery</th>
                 <th className="border p-3 text-center">Best for</th>
@@ -542,7 +509,6 @@ const BestMassageGunsRecoveryPageContent = (
               <tr>
                 <td className="border p-3">Theragun Elite</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.7</td>
                 <td className="border p-3 text-center">16mm</td>
                 <td className="border p-3 text-center">120 min</td>
                 <td className="border p-3 text-center">Overall best</td>
@@ -550,7 +516,6 @@ const BestMassageGunsRecoveryPageContent = (
               <tr className="bg-gray-50">
                 <td className="border p-3">Hypervolt 2</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">12mm</td>
                 <td className="border p-3 text-center">180 min</td>
                 <td className="border p-3 text-center">Mid-range</td>
@@ -558,7 +523,6 @@ const BestMassageGunsRecoveryPageContent = (
               <tr>
                 <td className="border p-3">RENPHO R3</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">10mm</td>
                 <td className="border p-3 text-center">360 min</td>
                 <td className="border p-3 text-center">Budget</td>
@@ -566,7 +530,6 @@ const BestMassageGunsRecoveryPageContent = (
               <tr className="bg-gray-50">
                 <td className="border p-3">Ekrin B37</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.6</td>
                 <td className="border p-3 text-center">12mm</td>
                 <td className="border p-3 text-center">480 min</td>
                 <td className="border p-3 text-center">Battery life</td>
@@ -574,7 +537,6 @@ const BestMassageGunsRecoveryPageContent = (
               <tr>
                 <td className="border p-3">Bob and Brad Q2 Mini</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">7mm</td>
                 <td className="border p-3 text-center">120 min</td>
                 <td className="border p-3 text-center">Travel</td>
@@ -585,7 +547,7 @@ const BestMassageGunsRecoveryPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">How to use a massage gun properly</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Move slowly:</strong> Glide the gun across the muscle at about 1 inch per
               second. Fast movement does nothing.
@@ -618,7 +580,7 @@ const BestMassageGunsRecoveryPageContent = (
           <p className="mb-4">
             Most massage guns come with 4-6 attachment heads. Here is what they are actually for:
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Round ball:</strong> General use. Works for most muscle groups. This is the
               one you will use 90% of the time.
@@ -643,7 +605,7 @@ const BestMassageGunsRecoveryPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best overall:</strong> <strong>Theragun Elite</strong> if you train seriously
             and use a massage gun daily. The rotating arm and 16mm amplitude justify the price.

@@ -105,9 +105,7 @@ const BestKitchenScalesPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Kitchen Scales for Portion Control and Calorie Tracking in 2026
         </h1>
@@ -136,7 +134,7 @@ const BestKitchenScalesPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#oxo-good-grips" className="text-accent hover:underline">
                 Best Overall: OXO Good Grips
@@ -190,7 +188,7 @@ const BestKitchenScalesPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/macro" className="text-accent hover:underline">
                 Macro Calculator
@@ -214,7 +212,7 @@ const BestKitchenScalesPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/meal-delivery-services-weight-loss"
@@ -287,9 +285,7 @@ const BestKitchenScalesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Chef’s Choice
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Chef’s Choice</span>
               <h3 className="text-xl font-semibold">OXO Good Grips Food Scale</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -302,7 +298,7 @@ const BestKitchenScalesPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Pull-out display prevents bowl from blocking view</li>
             <li>11 lb (5 kg) capacity</li>
             <li>Measures in grams, ounces, pounds, and milliliters</li>
@@ -349,9 +345,7 @@ const BestKitchenScalesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                #1 Bestseller
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">#1 Bestseller</span>
               <h3 className="text-xl font-semibold">Etekcity Digital Kitchen Scale</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -363,7 +357,7 @@ const BestKitchenScalesPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>11 lb (5 kg) capacity</li>
             <li>Accurate to 1g above 5g</li>
             <li>Slim, easy-to-store design</li>
@@ -409,9 +403,7 @@ const BestKitchenScalesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Nutrition Built-in
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Nutrition Built-in</span>
               <h3 className="text-xl font-semibold">Greater Goods Nourish Scale</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
@@ -423,7 +415,7 @@ const BestKitchenScalesPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>2,000+ food nutritional database</li>
             <li>Displays calories, carbs, protein, fat, fiber, sodium</li>
             <li>No smartphone or app required</li>
@@ -469,9 +461,7 @@ const BestKitchenScalesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Smart Connected
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Smart Connected</span>
               <h3 className="text-xl font-semibold">URAMAZ Smart Food Scale</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
@@ -483,7 +473,7 @@ const BestKitchenScalesPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Bluetooth app connectivity</li>
             <li>Large food database in companion app</li>
             <li>Tracks calories, protein, carbs, fat, fiber</li>
@@ -526,7 +516,7 @@ const BestKitchenScalesPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">How to Use a Food Scale Effectively</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ol className="list-decimal list-inside space-y-3">
+          <ol className="list-decimal list-outside pl-5 space-y-3">
             <li>
               <strong>Weigh everything raw:</strong> Cooking changes weight. 4 oz raw chicken ≠ 4 oz
               cooked chicken
@@ -596,7 +586,7 @@ const BestKitchenScalesPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final Recommendations</h2>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Just starting out:</strong> Get the <strong>Etekcity</strong> - the budget price
             removes any excuse not to weigh your food

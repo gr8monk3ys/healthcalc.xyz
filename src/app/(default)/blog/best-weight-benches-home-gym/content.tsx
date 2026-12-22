@@ -98,9 +98,7 @@ const BestWeightBenchesHomeGymPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Weight Benches for Home Gym in 2026
         </h1>
@@ -138,7 +136,7 @@ const BestWeightBenchesHomeGymPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#rep-fitness-ab3000" className="text-accent hover:underline">
                 REP Fitness AB-3000 FID Bench - Best Overall
@@ -169,11 +167,9 @@ const BestWeightBenchesHomeGymPageContent = (
 
         {/* Intro */}
         <p>
-          I trained on a wobbly $50 bench for two years before I finally replaced it. The thing
-          creaked under anything over 185 lbs, the vinyl was cracking, and the back pad had a
-          permanent lean to one side. When I upgraded to a proper adjustable bench, the difference
-          was immediate. My bench press felt more stable. Incline work actually hit my upper chest
-          instead of requiring me to fight the bench angle. I should have spent the money sooner.
+          A cheap, wobbly bench creaks under heavier loads, the vinyl cracks, and the back pad
+          starts to lean to one side. A proper adjustable bench keeps you stable on flat presses and
+          holds its angle on incline work, so you are not fighting the bench.
         </p>
 
         <p>
@@ -191,8 +187,8 @@ const BestWeightBenchesHomeGymPageContent = (
         </p>
 
         <p>
-          I have tested five benches across a wide price range, from a budget pick to a premium
-          option. Here is what I found and what I honestly think about each one.
+          This guide compares five benches across a wide price range, from a budget pick to a
+          premium option.
         </p>
 
         {/* Toolkit Box */}
@@ -224,7 +220,7 @@ const BestWeightBenchesHomeGymPageContent = (
           This matters more than most people think.
         </p>
 
-        <ul className="list-disc list-inside my-4 space-y-2">
+        <ul className="list-disc list-outside pl-5 my-4 space-y-2">
           <li>
             <strong>Flat (0 degrees):</strong> The standard bench press position. Targets the middle
             portion of your chest, front delts, and triceps. This is where most people spend the
@@ -236,9 +232,9 @@ const BestWeightBenchesHomeGymPageContent = (
             45 degrees turns it into more of a shoulder press than a chest press.
           </li>
           <li>
-            <strong>Decline (-15 to -30 degrees):</strong> Targets the lower chest. Honestly, I
-            rarely use decline. Most lifters get enough lower chest work from flat pressing and
-            dips. But if you want it, a bench with decline capability gives you the option.
+            <strong>Decline (-15 to -30 degrees):</strong> Targets the lower chest. Most lifters get
+            enough lower chest work from flat pressing and dips. But if you want it, a bench with
+            decline capability gives you the option.
           </li>
           <li>
             <strong>Upright (85 to 90 degrees):</strong> Turns your bench into a seated press
@@ -263,17 +259,17 @@ const BestWeightBenchesHomeGymPageContent = (
         </p>
 
         <p>
-          My rule of thumb: buy a bench rated for at least twice your current working load. You will
-          get stronger, and you do not want to replace your bench in a year because you outgrew the
-          capacity. A 1000 lb rated bench sounds excessive until you consider that a 220 lb person
-          benching 315 lbs is already at 535 lbs of total load.
+          A good rule of thumb: buy a bench rated for at least twice your current working load. You
+          will get stronger, and you do not want to replace your bench in a year because you outgrew
+          the capacity. A 1000 lb rated bench sounds excessive until you consider that a 220 lb
+          person benching 315 lbs is already at 535 lbs of total load.
         </p>
 
         {/* Space Requirements */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Home gym space requirements</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Floor space:</strong> Most adjustable benches need about 4 to 5 feet of length
               and 2 feet of width when set up. Plan for at least 7 feet of length if you are
@@ -290,7 +286,7 @@ const BestWeightBenchesHomeGymPageContent = (
               in your gym permanently.
             </li>
             <li>
-              <strong>Flooring:</strong> Rubber feet help, but I still recommend gym mats under any
+              <strong>Flooring:</strong> Rubber feet help, but you still want gym mats under any
               bench. The bench will slide on smooth concrete or hardwood during heavy pressing.
               Horse stall mats from a farm supply store work great and cost about $40 for a 4x6 foot
               mat.
@@ -306,31 +302,26 @@ const BestWeightBenchesHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">REP Fitness AB-3000 FID Adjustable Bench</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
 
           <p className="mb-4">
-            The AB-3000 is where commercial gym quality meets home gym pricing. I have used this
-            bench for over a year now and it still feels as solid as the day I unboxed it. At 1000
-            lbs rated capacity, I never think about whether the bench can handle the load. It just
-            does.
+            The AB-3000 is where commercial gym quality meets home gym pricing. At 1000 lbs rated
+            capacity, you do not have to think about whether the bench can handle the load.
           </p>
 
           <p className="mb-4">
             The seven back pad positions cover everything from a slight incline to full upright. The
-            decline attachment is sold separately, which is the one thing that bugs me about it. But
-            the flat and incline positions are what I use 95% of the time anyway, and they are rock
-            solid. The rubber feet grip the floor well enough that the bench has never shifted
-            during heavy pressing.
+            decline attachment is sold separately, which is its main drawback. But flat and incline
+            are where most people spend their time anyway. The rubber feet help keep the bench from
+            shifting during heavy pressing.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>1000 lb weight capacity for heavy lifters</li>
             <li>7 back pad positions (0 to 85 degrees)</li>
             <li>3 seat pad positions for proper incline support</li>
@@ -389,9 +380,7 @@ const BestWeightBenchesHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Space-Saver
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Space-Saver</span>
               <h3 className="text-xl font-semibold">Bowflex 5.1S Stowable Weight Bench</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
@@ -401,21 +390,19 @@ const BestWeightBenchesHomeGymPageContent = (
             If your home gym doubles as a living room, garage workspace, or spare bedroom, the
             Bowflex 5.1S solves the biggest problem with weight benches: they take up a lot of floor
             space when you are not using them. This bench folds almost completely upright. When
-            stowed, it occupies about the same footprint as a dining chair. I have a friend with a
-            400-square-foot studio apartment who uses this bench and stores it behind a door between
-            sessions.
+            stowed, it occupies about the same footprint as a dining chair. That is small enough to
+            store behind a door between sessions.
           </p>
 
           <p className="mb-4">
-            The 600 lb weight capacity is lower than the REP Fitness, and you can feel the
-            difference in rigidity. There is a slight amount of flex under heavy loads that you
-            would never get from the AB-3000. For most home lifters pressing under 250 lbs, it is
-            perfectly fine. But if you are a bigger lifter or plan to go heavy, the lower capacity
-            is a real consideration.
+            The 600 lb weight capacity is lower than the REP Fitness, and a folding frame gives up
+            some rigidity. For most home lifters pressing under 250 lbs, it is perfectly fine. But
+            if you are a bigger lifter or plan to go heavy, the lower capacity is a real
+            consideration.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Folds upright for compact storage</li>
             <li>6 back pad positions including flat and decline</li>
             <li>600 lb weight capacity</li>
@@ -427,11 +414,9 @@ const BestWeightBenchesHomeGymPageContent = (
 
           <h4 className="font-semibold mt-4 mb-2">The space advantage:</h4>
           <p>
-            I measured it. When folded, the 5.1S takes up about 10 inches of depth and 54 inches of
-            height leaning against a wall. Compare that to a flat bench sitting on the floor taking
-            up 4 to 5 feet of length. If space is your primary constraint, nothing else on this list
-            comes close. The fold mechanism is smooth and locks firmly. I never worry about it
-            collapsing during use.
+            When folded, the 5.1S stands upright against a wall. Compare that to a flat bench
+            sitting on the floor taking up 4 to 5 feet of length. If space is your primary
+            constraint, nothing else on this list comes close.{' '}
           </p>
 
           <p className="mt-2">
@@ -448,9 +433,9 @@ const BestWeightBenchesHomeGymPageContent = (
               for a folding bench
             </p>
             <p className="text-sm mt-2">
-              <strong>Cons:</strong> 600 lb capacity limits heavy lifters, slight flex under load
-              compared to commercial benches, pad is thinner than the REP Fitness, folding mechanism
-              adds complexity that could wear over time
+              <strong>Cons:</strong> 600 lb capacity limits heavy lifters, less rigid than
+              commercial benches, pad is thinner than the REP Fitness, folding mechanism adds
+              complexity that could wear over time
             </p>
           </div>
 
@@ -474,9 +459,7 @@ const BestWeightBenchesHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">Fitness Reality 1000 Super Max Weight Bench</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -484,10 +467,8 @@ const BestWeightBenchesHomeGymPageContent = (
 
           <p className="mb-4">
             At this price, you might expect a flimsy bench that wobbles the moment you load any real
-            weight on it. The Fitness Reality 1000 genuinely surprised me. Its 800 lb weight
-            capacity is not just a marketing number. The frame is solid steel, and the construction
-            quality punches well above its price point. I have recommended this bench to at least a
-            dozen people starting home gyms on a budget, and none of them have been disappointed.
+            weight on it. The Fitness Reality 1000 is rated for 800 lbs, and the frame is solid
+            steel.
           </p>
 
           <p className="mb-4">
@@ -498,7 +479,7 @@ const BestWeightBenchesHomeGymPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>800 lb weight capacity at a budget price</li>
             <li>12 back pad positions from decline to 80 degrees</li>
             <li>Removable leg hold-down brace (no tools needed)</li>
@@ -511,25 +492,23 @@ const BestWeightBenchesHomeGymPageContent = (
           <h4 className="font-semibold mt-4 mb-2">Where it falls short:</h4>
           <p>
             The pad. It is the biggest weakness of this bench. The foam is thinner and less dense
-            than what you get on a pricier bench. After about six months of regular use, you will
-            feel the steel frame through the cushion on heavier lifts. Some people add a separate
-            bench pad on top, which solves the problem for another $20 to $30. The vinyl also tends
-            to get slippery with sweat, so keep a towel handy.
+            than what you get on a pricier bench. As it compresses with regular use, you may feel
+            the steel frame through the cushion on heavier lifts. Some people add a separate bench
+            pad on top, which solves the problem for another $20 to $30. The vinyl also tends to get
+            slippery with sweat, so keep a towel handy.
           </p>
 
           <p className="mt-2">
             The other trade-off is stability. At 35 lbs, this bench is less than half the weight of
-            the REP Fitness. It does not slide on rubber mats, but on smooth floors, you will want
-            something under the feet. Despite these issues, it is absurdly good value for the price.
-            I would rather someone buy this bench and actually start lifting than wait months to
-            save for a premium option.
+            the REP Fitness. On smooth floors, you will want something under the feet. Despite these
+            issues, it is absurdly good value for the price. It is better to buy this bench and
+            actually start lifting than to wait months to save for a premium option.
           </p>
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
               <strong>Pros:</strong> Unbeatable price for an 800 lb capacity bench, 12 angle
-              positions, includes decline and leg hold-down, folds for storage, surprisingly solid
-              frame
+              positions, includes decline and leg hold-down, folds for storage, solid steel frame
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Thin pad that compresses over time, vinyl gets slippery with
@@ -558,32 +537,30 @@ const BestWeightBenchesHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Portable
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Portable</span>
               <h3 className="text-xl font-semibold">FLYBIRD Adjustable Weight Bench</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
 
           <p className="mb-4">
-            The FLYBIRD has become one of the most popular home gym benches on Amazon, and I think
-            the reason is simple. It folds completely flat, it weighs only 28 lbs, and it sits in
-            the budget tier. You can slide it under a bed, lean it against a closet wall, or toss it
-            in your car. For people who do not have a dedicated gym space, this portability is a
-            huge deal.
+            The FLYBIRD has become one of the most popular home gym benches on Amazon, and the
+            reason is simple. It folds completely flat, it weighs only 28 lbs, and it sits in the
+            budget tier. You can slide it under a bed, lean it against a closet wall, or toss it in
+            your car. For people who do not have a dedicated gym space, this portability is a huge
+            deal.
           </p>
 
           <p className="mb-4">
-            The 620 lb capacity is respectable for a bench this light. I would not load it up with
-            400+ lbs and expect it to feel like a commercial bench, but for the vast majority of
-            home lifters working with dumbbells and moderate barbell loads, it handles the job. The
-            seven back positions cover flat through steep incline, and the three seat positions help
-            with incline work.
+            The 620 lb capacity is respectable for a bench this light. Do not load it up with 400+
+            lbs and expect it to feel like a commercial bench, but for the vast majority of home
+            lifters working with dumbbells and moderate barbell loads, it handles the job. The seven
+            back positions cover flat through steep incline, and the three seat positions help with
+            incline work.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Folds completely flat for storage under furniture</li>
             <li>620 lb weight capacity</li>
             <li>7 back pad positions and 3 seat positions</li>
@@ -596,7 +573,7 @@ const BestWeightBenchesHomeGymPageContent = (
           <h4 className="font-semibold mt-4 mb-2">Who this bench is for:</h4>
           <p>
             Apartment lifters, people who train in shared spaces, and anyone who values being able
-            to put their bench away when guests come over. I also think it is a strong pick for
+            to put their bench away when guests come over. It is also a strong pick for
             dumbbell-focused training. If you are primarily doing dumbbell presses, rows, and flyes
             rather than heavy barbell work, the FLYBIRD is more than sufficient and saves you money
             and space.
@@ -642,20 +619,18 @@ const BestWeightBenchesHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Premium
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Premium</span>
               <h3 className="text-xl font-semibold">Rogue Adjustable Bench 3.0</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
 
           <p className="mb-4">
-            Let me be upfront. This is a lot of money for a weight bench. I would not tell most
-            people to spend this much. But if you are serious about your home gym and want something
-            that will outlast you, the Rogue Adjustable Bench 3.0 is the answer to a question you
-            never have to ask again. It is built like industrial equipment. The 3x3 inch 11-gauge
-            steel frame does not flex, wobble, or creak. Ever.
+            This is a lot of money for a weight bench, and most people do not need to spend this
+            much. But if you are serious about your home gym and want something that will outlast
+            you, the Rogue Adjustable Bench 3.0 is the answer to a question you never have to ask
+            again. It is built like industrial equipment. The 3x3 inch 11-gauge steel frame is built
+            not to flex, wobble, or creak.
           </p>
 
           <p className="mb-4">
@@ -667,7 +642,7 @@ const BestWeightBenchesHomeGymPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>1000+ lb weight capacity</li>
             <li>3x3 inch 11-gauge steel frame construction</li>
             <li>6 back pad positions from flat to upright</li>
@@ -780,7 +755,7 @@ const BestWeightBenchesHomeGymPageContent = (
         {/* Final Recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best for most home gym owners:</strong> The <strong>REP Fitness AB-3000</strong>{' '}
             gives you commercial quality without the commercial price tag. If you have a dedicated
@@ -809,10 +784,10 @@ const BestWeightBenchesHomeGymPageContent = (
         </ul>
 
         <p>
-          Here is what I tell everyone who asks: buy the Fitness Reality 1000 if you are just
-          starting out. Spend a little, start training, and figure out what you actually need from a
-          bench. If you know you are in it for the long haul, go straight to the REP Fitness
-          AB-3000. It is the best balance of quality and price in the weight bench market right now.
+          The short version: buy the Fitness Reality 1000 if you are just starting out. Spend a
+          little, start training, and figure out what you actually need from a bench. If you know
+          you are in it for the long haul, go straight to the REP Fitness AB-3000. It is the best
+          balance of quality and price in the weight bench market right now.
         </p>
 
         <p className="mt-4">
@@ -834,7 +809,7 @@ const BestWeightBenchesHomeGymPageContent = (
         {/* More Buying Guides */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-adjustable-dumbbells-home-gym"

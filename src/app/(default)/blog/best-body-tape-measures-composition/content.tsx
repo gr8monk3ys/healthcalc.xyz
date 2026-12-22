@@ -83,9 +83,7 @@ const BestBodyTapeMeasuresCompositionPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Body Tape Measures for Tracking Body Composition in 2026
         </h1>
@@ -117,7 +115,7 @@ const BestBodyTapeMeasuresCompositionPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#myotape" className="text-accent hover:underline">
                 MyoTape Body Tape Measure
@@ -180,7 +178,7 @@ const BestBodyTapeMeasuresCompositionPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/whr" className="text-accent hover:underline">
                 Waist-to-Hip Ratio Calculator
@@ -210,7 +208,7 @@ const BestBodyTapeMeasuresCompositionPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-smart-scales-body-composition"
@@ -247,7 +245,7 @@ const BestBodyTapeMeasuresCompositionPageContent = (
             itself. It is how you use it. A body tape measure that locks in place and lets you take
             a reading without contorting yourself eliminates most of that inconsistency.
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Consistency beats precision:</strong> Measure at the same time of day, in the
               same spot, with the same tension. Morning before eating is best.
@@ -274,13 +272,8 @@ const BestBodyTapeMeasuresCompositionPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">MyoTape Body Tape Measure</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -288,11 +281,11 @@ const BestBodyTapeMeasuresCompositionPageContent = (
             The MyoTape has been the go-to body tape for personal trainers and fitness enthusiasts
             for years, and it has not changed much because it does not need to. You wrap it around
             yourself, push the button, and the tape self-tensions to a consistent level. Then you
-            read the measurement. That is it. No app, no Bluetooth, no batteries. It just works. I
-            have used one for over two years and it still retracts smoothly.
+            read the measurement. That is it. No app, no Bluetooth, no batteries. It just
+            works.{' '}
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>One-handed operation with push-button retraction</li>
             <li>Self-tensioning for consistent readings</li>
             <li>Locks in place so you can step away and read</li>
@@ -342,13 +335,8 @@ const BestBodyTapeMeasuresCompositionPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Smart
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Smart</span>
               <h3 className="text-xl font-semibold">RENPHO Smart Bluetooth Tape Measure</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -361,7 +349,7 @@ const BestBodyTapeMeasuresCompositionPageContent = (
             quick measurements.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Bluetooth syncs with RENPHO app for automatic tracking</li>
             <li>LCD display shows measurement on the tape</li>
             <li>Tracks 12 body areas plus 6 custom areas</li>
@@ -408,25 +396,19 @@ const BestBodyTapeMeasuresCompositionPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Budget Smart
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Budget Smart</span>
               <h3 className="text-xl font-semibold">RENPHO Smart Tape Measure</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
           <p className="mb-4">
             This is the older, slightly cheaper version of the RENPHO smart tape. It does most of
             what the Bluetooth model does for a little less. The app integration works the same way,
-            and it still syncs with Apple Health and Google Fit. The main difference is the build
-            quality feels a bit less premium. If you want smart tracking on a budget, this gets the
-            job done.
+            and it still syncs with Apple Health and Google Fit. The main difference is slightly
+            lower build quality. If you want smart tracking on a budget, this gets the job done.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Syncs with RENPHO app for measurement tracking</li>
             <li>Works with Apple Health and Google Fit</li>
             <li>Measures up to 60 inches / 150 cm</li>
@@ -474,13 +456,8 @@ const BestBodyTapeMeasuresCompositionPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Most Accurate
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Most Accurate</span>
               <h3 className="text-xl font-semibold">Lightstuff Digital Body Tape Measure</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -492,7 +469,7 @@ const BestBodyTapeMeasuresCompositionPageContent = (
             button press, which is handy if you use different calculator tools.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Digital LCD readout for clear measurements</li>
             <li>One-handed retractable operation</li>
             <li>Metric and imperial switching</li>
@@ -542,7 +519,6 @@ const BestBodyTapeMeasuresCompositionPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Type</th>
                 <th className="border p-3 text-center">Best for</th>
               </tr>
@@ -551,28 +527,24 @@ const BestBodyTapeMeasuresCompositionPageContent = (
               <tr>
                 <td className="border p-3">MyoTape</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Manual</td>
                 <td className="border p-3 text-center">Overall best</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">RENPHO Bluetooth</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Smart</td>
                 <td className="border p-3 text-center">App tracking</td>
               </tr>
               <tr>
                 <td className="border p-3">RENPHO Standard</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Smart</td>
                 <td className="border p-3 text-center">Budget smart</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Lightstuff Digital</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Digital</td>
                 <td className="border p-3 text-center">Accuracy</td>
               </tr>
@@ -582,7 +554,7 @@ const BestBodyTapeMeasuresCompositionPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">How to take accurate body measurements</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Waist:</strong> Measure at the narrowest point between your ribs and hips,
               usually at or just above the navel. Exhale normally, do not suck in.
@@ -619,7 +591,7 @@ const BestBodyTapeMeasuresCompositionPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best for most people:</strong> The <strong>MyoTape</strong> is cheap, reliable,
             and does not need batteries or an app. It will last years.

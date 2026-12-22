@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const HeartRateTrainingSciencePageContent = (
   <article className="max-w-4xl mx-auto px-4 py-12">
     <header className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Performance Training
-      </span>
+      <span className="text-sm font-bold">Performance Training</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4 text-gray-900 dark:text-white">
         Heart Rate Training Zones: The Science and How to Actually Use Them
       </h1>
@@ -411,7 +409,7 @@ const HeartRateTrainingSciencePageContent = (
         improve cardiovascular fitness, based on the polarized model and the research above.
       </p>
 
-      <div className="neumorph-card rounded-xl p-6 my-8 bg-blue-50 dark:bg-blue-900/20">
+      <div className="my-8 border-t-4 border-ink pt-2">
         <h3 className="text-lg font-semibold mb-4 text-gray-900 dark:text-white">
           Sample Week (4-5 sessions)
         </h3>

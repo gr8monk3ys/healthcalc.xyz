@@ -10,8 +10,8 @@ export const metadata = {
 
 export default function WalkingRunningEnergyGuide() {
   return (
-    <div className="max-w-4xl mx-auto">
-      <h1 className="text-3xl font-bold mb-4">Walking & Running Energy</h1>
+    <div className="facts-doc mx-auto max-w-[44rem]">
+      <h1 className="mb-6 text-4xl font-black md:text-5xl">Walking & Running Energy</h1>
       <p className="text-gray-600 mb-6">
         For most people, walking and running are how activity fits into the day, and the energy they
         burn is fairly predictable. Body weight, distance and speed do most of the work. This guide
@@ -19,7 +19,7 @@ export default function WalkingRunningEnergyGuide() {
         also compares walking with running and covers why the number on your watch often disagrees
         with ours.
       </p>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">What a MET Is</h2>
         <p className="text-gray-600 mb-3">
           A MET, or metabolic equivalent of task, compares the energy cost of an activity with
@@ -34,7 +34,7 @@ export default function WalkingRunningEnergyGuide() {
           mile) is listed at 9.8 METs.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">The Calorie Formula</h2>
         <p className="text-gray-600 mb-3">The standard conversion from METs to calories is:</p>
         <ul className="list-disc pl-5 space-y-2 text-gray-600 mb-3">
@@ -56,7 +56,7 @@ export default function WalkingRunningEnergyGuide() {
           about 360 calories, and covers about 3 miles (4.8 km).
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Walking Versus Running</h2>
         <p className="text-gray-600 mb-3">
           Per minute, running burns far more than walking. Per mile, the gap is much smaller,
@@ -88,7 +88,7 @@ export default function WalkingRunningEnergyGuide() {
           vigorous activity as roughly equal to two minutes of moderate activity.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Converting Steps to Distance</h2>
         <p className="text-gray-600 mb-3">
           Distance equals steps multiplied by stride length. Stride length varies with height, leg
@@ -108,7 +108,7 @@ export default function WalkingRunningEnergyGuide() {
           increase is worth having.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Why Your Tracker Disagrees</h2>
         <ul className="list-disc pl-5 space-y-2 text-gray-600 mb-3">
           <li>
@@ -133,7 +133,7 @@ export default function WalkingRunningEnergyGuide() {
           That is the real test.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">When to Talk to a Professional</h2>
         <p className="text-gray-600 mb-3">
           If you have joint pain, heart or lung disease, or balance problems, ask a doctor or
@@ -145,39 +145,35 @@ export default function WalkingRunningEnergyGuide() {
 
       <div className="neumorph p-6 rounded-lg">
         <h2 className="text-2xl font-semibold mb-4">Recommended Calculators</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <Link
-            href="/calories-burned-walking"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Calories Burned Walking</h3>
-            <p className="text-sm text-gray-600">Estimate walking calorie burn.</p>
-          </Link>
-          <Link
-            href="/calories-burned-running"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Calories Burned Running</h3>
-            <p className="text-sm text-gray-600">Estimate running calorie burn.</p>
-          </Link>
-          <Link
-            href="/calories-burned"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Calories Burned Calculator</h3>
-            <p className="text-sm text-gray-600">General workout calorie estimate.</p>
-          </Link>
-          <Link
-            href="/steps-to-miles"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Steps to Miles</h3>
-            <p className="text-sm text-gray-600">Convert steps into distance.</p>
-          </Link>
-        </div>
+        <ul className="facts-list border-t-0">
+          <li>
+            <Link href="/calories-burned-walking" className="facts-link facts-link--split">
+              <span className="font-extrabold">Calories Burned Walking</span>
+              <span className="text-ink-2">Estimate walking calorie burn.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/calories-burned-running" className="facts-link facts-link--split">
+              <span className="font-extrabold">Calories Burned Running</span>
+              <span className="text-ink-2">Estimate running calorie burn.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/calories-burned" className="facts-link facts-link--split">
+              <span className="font-extrabold">Calories Burned Calculator</span>
+              <span className="text-ink-2">General workout calorie estimate.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/steps-to-miles" className="facts-link facts-link--split">
+              <span className="font-extrabold">Steps to Miles</span>
+              <span className="text-ink-2">Convert steps into distance.</span>
+            </Link>
+          </li>
+        </ul>
       </div>
 
-      <div className="mt-12 border-t pt-8">
+      <div className="mt-10">
         <h2 className="text-xl font-semibold mb-4">References</h2>
         <ul className="space-y-3 text-sm text-gray-600">
           <li>

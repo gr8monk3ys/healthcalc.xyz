@@ -96,9 +96,7 @@ const BestWorkoutHeadphonesGymPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Workout Headphones for the Gym in 2026
         </h1>
@@ -111,8 +109,8 @@ const BestWorkoutHeadphonesGymPageContent = (
           <h2 className="text-xl font-semibold mb-4">Quick Picks</h2>
           <ul className="space-y-2">
             <li>
-              <strong>Best Overall:</strong> Beats Fit Pro - Wingtip fit that actually stays put,
-              solid ANC, works with Apple and Android
+              <strong>Best Overall:</strong> Beats Fit Pro - Secure wingtip fit, solid ANC, works
+              with Apple and Android
             </li>
             <li>
               <strong>Best for Running:</strong> Jabra Elite 8 Active - IP68 waterproof,
@@ -136,7 +134,7 @@ const BestWorkoutHeadphonesGymPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#beats" className="text-accent hover:underline">
                 Beats Fit Pro
@@ -167,12 +165,9 @@ const BestWorkoutHeadphonesGymPageContent = (
 
         {/* Intro */}
         <p>
-          I have worn through three pairs of AirPods at the gym. Sweat killed the first pair in four
-          months. The second pair flew out of my ear during box jumps and got stepped on. The third
-          pair just stopped holding a charge after six months of daily use. Regular earbuds are not
-          built for the gym. They slip, they die from moisture, and they distract you at the worst
-          times. I started testing sport-specific earbuds two years ago and have not looked back. If
-          you are training seriously and tracking your progress with our{' '}
+          Regular earbuds are not built for the gym. They slip, they die from moisture, and they
+          distract you at the worst times. Sport-specific earbuds are designed around those
+          problems. If you are training seriously and tracking your progress with our{' '}
           <Link href="/body-fat-burn" className="text-accent hover:underline">
             Body Fat Burn Calculator
           </Link>
@@ -204,7 +199,7 @@ const BestWorkoutHeadphonesGymPageContent = (
         {/* More Buying Guides */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-fitness-trackers-calorie-tracking"
@@ -255,31 +250,30 @@ const BestWorkoutHeadphonesGymPageContent = (
             But there is a catch. Earbuds that slip during deadlifts break your focus. Earbuds that
             die after 40 minutes leave you silent for the back half of your session. And earbuds
             that let in too much gym noise mean you crank the volume to unsafe levels just to hear
-            the beat. I have done all of these things. Bad headphones do not just annoy you. They
-            make your workouts worse.
+            the beat. Bad headphones do not just annoy you. They make your workouts worse.
           </p>
           <p>
             The five earbuds below all solve these problems differently. Some prioritize noise
             cancelling. Some prioritize fit security. One leaves your ears completely open. None of
-            them are perfect, and I will tell you exactly where each one falls short.
+            them are perfect, and this guide covers where each one falls short.
           </p>
         </div>
 
         {/* Selection Criteria */}
-        <h2 className="text-2xl font-bold mt-8 mb-4">How I picked these headphones</h2>
+        <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in workout headphones</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Sweat and water resistance:</strong> Everything here is at least IPX4. Most
-              are IP68. I have worn all five in heavy sweat sessions.
+              are IP68.{' '}
             </li>
             <li>
-              <strong>Secure fit during movement:</strong> If they fall out during burpees, box
-              jumps, or barbell rows, they did not make the list. Period.
+              <strong>Secure fit during movement:</strong> Earbuds that fall out during burpees, box
+              jumps, or barbell rows are useless at the gym.
             </li>
             <li>
-              <strong>Battery life over 6 hours:</strong> Most gym sessions run 60-90 minutes, but I
-              wanted enough battery that you do not charge daily.
+              <strong>Battery life over 6 hours:</strong> Most gym sessions run 60-90 minutes, but
+              you want enough battery that you do not charge daily.
             </li>
             <li>
               <strong>Sound quality good enough for training:</strong> You do not need audiophile
@@ -288,7 +282,7 @@ const BestWorkoutHeadphonesGymPageContent = (
             </li>
             <li>
               <strong>Sensible pricing:</strong> No flagship-priced earbuds here. Gym earbuds take a
-              beating. I picked options that can handle that abuse.
+              beating. Durability matters more than extras.
             </li>
           </ul>
         </div>
@@ -300,38 +294,29 @@ const BestWorkoutHeadphonesGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Beats Fit Pro</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
           <p className="mb-4">
-            The flexible wingtip on the Beats Fit Pro is what separates these from every other
-            earbud I have used at the gym. I have done heavy cleans, wall balls, and double-unders
-            with these in. They do not budge. Not once. The wingtip tucks into the ridge of your ear
-            and creates a secure hold that stays put even when your ears are drenched in sweat. I
-            stopped thinking about my earbuds during workouts, which is exactly what you want.
+            The flexible wingtip on the Beats Fit Pro is what separates these from the other earbuds
+            here. It tucks into the ridge of your ear and creates a secure hold for heavy cleans,
+            wall balls, and double-unders, even when your ears are drenched in sweat.
           </p>
           <p className="mb-4">
-            Sound quality is good. Not great, but good. The bass hits hard enough for hip-hop and
-            electronic music, which is most of what I listen to during training. The Apple H1 chip
-            gives you one-tap pairing with iPhones and the spatial audio is a fun gimmick, but I
-            mostly care that the Bluetooth connection never drops. And it does not. I have had zero
-            dropouts in six months of use, even with my phone across the gym in my bag.
+            Expect good sound, not great sound, with enough bass for hip-hop and electronic music.
+            The Apple H1 chip gives you one-tap pairing with iPhones, and spatial audio is a fun
+            gimmick.
           </p>
           <p className="mb-4">
             Active noise cancellation is decent but not Sony-level. It blocks out the general hum of
             a commercial gym and dulls the sound of clanging weights, but you can still hear someone
-            talking to you if they are close. For me, that is actually ideal. Full isolation at the
-            gym feels unsafe.
+            talking to you if they are close. That suits the gym, where full isolation can be
+            unsafe.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Flexible, secure-fit wingtips</li>
             <li>Apple H1 chip (also works with Android)</li>
             <li>Active Noise Cancelling and Transparency mode</li>
@@ -348,9 +333,8 @@ const BestWorkoutHeadphonesGymPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Wingtip design is the most secure fit I have tested, reliable
-              Bluetooth, good bass for training, works with both Apple and Android, Transparency
-              mode lets you hear gym staff
+              <strong>Pros:</strong> Secure wingtip fit, one-tap iPhone pairing, good bass for
+              training, works with both Apple and Android, Transparency mode lets you hear gym staff
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Only IPX4 (not fully waterproof, so do not rinse them under the
@@ -377,44 +361,35 @@ const BestWorkoutHeadphonesGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Running
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Running</span>
               <h3 className="text-xl font-semibold">Jabra Elite 8 Active</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
           <p className="mb-4">
-            I run three mornings a week, usually 5-7 miles. The Jabra Elite 8 Active has been my
-            go-to running earbud for the last eight months. These things are built like tanks. IP68
-            waterproof means they can handle a downpour, not just sweat. Jabra also had them tested
-            to MIL-STD-810H military durability standards, which sounds like marketing fluff until
-            you drop them on asphalt for the third time and they still work fine.
+            The Jabra Elite 8 Active is built like a tank. IP68 waterproof means they can handle a
+            downpour, not just sweat. Jabra also had them tested to MIL-STD-810H military durability
+            standards.
           </p>
           <p className="mb-4">
             The fit is different from the Beats. No wingtip here. Instead, Jabra uses a ShakeGrip
             coating on the earbuds themselves that creates friction against your ear canal. It
-            sounds weird but it works. They stay in during runs without any wing or hook mechanism.
-            The downside is that they are not as instantly secure as the Beats when you first put
-            them in. You need to twist them slightly to get the right angle, and if you rush it,
-            they can feel loose for the first few minutes until your body heat warms the material.
+            sounds weird, but it means no wing or hook mechanism. The downside is that they are not
+            as instantly secure as the Beats when you first put them in. You need to twist them
+            slightly to get the right angle, and if you rush it, they can feel loose.
           </p>
           <p className="mb-4">
-            Sound quality is a step up from the Beats, honestly. The bass is punchy without being
-            muddy, and Jabra’s app lets you customize the EQ to your preferences. I bump up the low
-            end for running and flatten it for podcasts. The HearThrough mode (Jabra’s version of
-            transparency) is the best I have used. It sounds natural, not robotic. Important when
-            you need to hear traffic on a morning run. Track your running calorie burn with our{' '}
+            Jabra’s app lets you customize the EQ, so you can bump up the low end for running and
+            flatten it for podcasts. The HearThrough mode (Jabra’s version of transparency) lets in
+            the sound around you, which is important when you need to hear traffic on a morning run.
+            Track your running calorie burn with our{' '}
             <Link href="/body-fat-burn" className="text-accent hover:underline">
               Body Fat Burn Calculator
             </Link>{' '}
             to see how your sessions add up.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>IP68 dust and waterproof rating</li>
             <li>MIL-STD-810H military durability certification</li>
             <li>Jabra ShakeGrip friction coating for secure fit</li>
@@ -433,9 +408,9 @@ const BestWorkoutHeadphonesGymPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> IP68 truly waterproof (you can actually rinse them), best
-              transparency mode I have tested, military durability rating, 8-hour battery life,
-              excellent call quality
+              <strong>Pros:</strong> IP68 truly waterproof (you can actually rinse them),
+              HearThrough mode for traffic awareness, military durability rating, 8-hour battery
+              life, excellent call quality
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Fit takes a moment to get right (no wingtip), the Jabra Sound+
@@ -462,22 +437,15 @@ const BestWorkoutHeadphonesGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">JBL Reflect Aero</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
           <p className="mb-4">
-            The JBL Reflect Aero has no business being this good at this price. You get active noise
-            cancelling, IP68 waterproofing, and 8 hours of battery life for forty percent less than
-            the Beats or Jabra. I recommended these to a friend who was not sure if she wanted to
-            spend more on gym earbuds, and after three months she has zero complaints. That says a
-            lot.
+            The JBL Reflect Aero packs in a lot at this price. You get active noise cancelling, IP68
+            waterproofing, and 8 hours of battery life for forty percent less than the Beats or
+            Jabra.{' '}
           </p>
           <p className="mb-4">
             JBL tuned these with a bit more bass than neutral, which works well for workout music.
@@ -489,17 +457,16 @@ const BestWorkoutHeadphonesGymPageContent = (
           </p>
           <p className="mb-4">
             Fit is handled by a combination of oval ear tips and a stubby design that sits close to
-            your ear. They stay in place during most exercises. The one exception: inverted
-            movements. During handstand push-ups and inverted rows, they can shift. For standard
-            lifting, running, and machine work, the fit holds. If you are on a budget and tracking
-            your{' '}
+            your ear. That works for standard lifting, running, and machine work. Inverted movements
+            like handstand push-ups are more likely to shift them. If you are on a budget and
+            tracking your{' '}
             <Link href="/calorie-deficit" className="text-accent hover:underline">
               calorie deficit
             </Link>
             , spending less on earbuds frees up cash for better food or a gym membership.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>IP68 dust and waterproof</li>
             <li>Adaptive Noise Cancelling with Ambient Aware</li>
             <li>JBL Signature Sound with customizable EQ</li>
@@ -546,13 +513,8 @@ const BestWorkoutHeadphonesGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Bone Conduction
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Bone Conduction</span>
               <h3 className="text-xl font-semibold">Shokz OpenRun Pro</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -564,22 +526,21 @@ const BestWorkoutHeadphonesGymPageContent = (
             a compromise. It is a safety feature.
           </p>
           <p className="mb-4">
-            I run roads at 5:30 AM when it is still dark. I tried running with noise-cancelling
-            earbuds twice and almost got clipped by a car both times. Switched to the OpenRun Pro
-            and never looked back for outdoor runs. The sound quality is obviously not as good as
-            in-ear buds. Bass is thin and the overall sound feels like it is coming from tiny
-            speakers near your ears rather than inside them. Because that is exactly what is
-            happening. You will not enjoy classical music on these. But for podcasts, audiobooks,
-            and workout playlists, the sound is good enough to keep you entertained.
+            That matters most if you run on roads in the dark, when noise-cancelling earbuds are a
+            real risk. The sound quality is obviously not as good as in-ear buds. Bass is thin and
+            the overall sound feels like it is coming from tiny speakers near your ears rather than
+            inside them. Because that is exactly what is happening. You will not enjoy classical
+            music on these. But for podcasts, audiobooks, and workout playlists, the sound is good
+            enough to keep you entertained.
           </p>
           <p className="mb-4">
-            The wraparound band design means these never fall off. I mean never. They stay put
-            during sprints, hill repeats, and even if you shake your head. The downside is they are
-            not great in a loud gym. Without noise isolation, all you hear is clanging plates over
-            your music. I keep these strictly for outdoor training and use something else indoors.
+            The wraparound band design keeps these in place during sprints and hill repeats. The
+            downside is they are not great in a loud gym. Without noise isolation, all you hear is
+            clanging plates over your music. Keep these for outdoor training and use something else
+            indoors.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Bone conduction technology (ears stay open)</li>
             <li>IP55 water and sweat resistant</li>
             <li>10 hours battery life</li>
@@ -601,9 +562,9 @@ const BestWorkoutHeadphonesGymPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Full situational awareness while listening, never falls off,
-              lightest option on this list at 29g, 10-hour battery outlasts everything else here, no
-              ear fatigue even on long runs
+              <strong>Pros:</strong> Full situational awareness while listening, secure wraparound
+              band, lightest option on this list at 29g, 10-hour battery outlasts everything else
+              here, nothing in your ear canals on long runs
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Thin bass and lower audio quality compared to in-ear buds,
@@ -631,42 +592,33 @@ const BestWorkoutHeadphonesGymPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best ANC
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best ANC</span>
               <h3 className="text-xl font-semibold">Sony WF-1000XM5</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
           <p className="mb-4">
             If noise cancellation is your top priority, the Sony XM5 is in a different league from
-            everything else on this list. The ANC blocks out a loud commercial gym almost
-            completely. That guy doing 300-pound deadlift drops three feet from you? You hear a
-            faint thud instead of a crash. The overhead speaker playing pop hits? Gone. It is
-            borderline eerie how quiet things get. For people who train better when the world
-            disappears, nothing else comes close.
+            everything else on this list. It is the one to get if you want to block out dropped
+            deadlifts and the overhead speaker playing pop hits, or if you just train better when
+            the world disappears.
           </p>
           <p className="mb-4">
-            Sound quality is the best here by a wide margin. Sony’s Integrated Processor V2 and LDAC
-            codec deliver actual high-resolution audio. I normally would not care about this for gym
-            use, but I noticed the difference during long treadmill sessions where I listen to music
-            for 45-60 minutes straight. The soundstage is wider, the bass is tighter, and vocals sit
-            clearly in the mix. If you also use your earbuds outside the gym for commuting, work, or
-            calls, the XM5 punches way above what gym-specific earbuds can do.
+            Sound quality is the best here. Sony’s Integrated Processor V2 and LDAC codec deliver
+            actual high-resolution audio. That matters most on long treadmill sessions where you
+            listen to music for 45-60 minutes straight. If you also use your earbuds outside the gym
+            for commuting, work, or calls, the XM5 punches way above what gym-specific earbuds can
+            do.
           </p>
           <p className="mb-4">
             Here is the honest part. The XM5 was not designed for the gym. Sony rates it IPX4, same
             as the Beats, so it handles sweat. But the fit is where it gets tricky. These are
             foam-tip earbuds designed for comfort, not sport security. During lifting, rowing, and
-            cycling, they stay in fine. During anything bouncy (running, jump rope, box jumps), they
-            gradually work loose. I have to reseat them every 15-20 minutes during a HIIT session.
-            At this price, that is frustrating.
+            cycling, that is fine. During anything bouncy (running, jump rope, box jumps), they can
+            work loose and need reseating. At this price, that is frustrating.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Industry-leading Active Noise Cancellation</li>
             <li>Sony Integrated Processor V2</li>
             <li>LDAC and DSEE Extreme for high-resolution audio</li>
@@ -693,7 +645,7 @@ const BestWorkoutHeadphonesGymPageContent = (
             <p className="text-sm">
               <strong>Pros:</strong> Best-in-class noise cancellation, best sound quality on this
               list, multipoint Bluetooth connection, wireless charging case, 8-hour battery,
-              Speak-to-Chat is genuinely useful at the gym
+              Speak-to-Chat
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> The most expensive option here, fit is not secure enough for
@@ -721,7 +673,6 @@ const BestWorkoutHeadphonesGymPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">IP Rating</th>
                 <th className="border p-3 text-center">Battery</th>
                 <th className="border p-3 text-center">Best for</th>
@@ -731,7 +682,6 @@ const BestWorkoutHeadphonesGymPageContent = (
               <tr>
                 <td className="border p-3">Beats Fit Pro</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">4.5/5</td>
                 <td className="border p-3 text-center">IPX4</td>
                 <td className="border p-3 text-center">6h (24h)</td>
                 <td className="border p-3 text-center">Overall gym use</td>
@@ -739,7 +689,6 @@ const BestWorkoutHeadphonesGymPageContent = (
               <tr className="bg-gray-50">
                 <td className="border p-3">Jabra Elite 8 Active</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">4.4/5</td>
                 <td className="border p-3 text-center">IP68</td>
                 <td className="border p-3 text-center">8h (32h)</td>
                 <td className="border p-3 text-center">Running</td>
@@ -747,7 +696,6 @@ const BestWorkoutHeadphonesGymPageContent = (
               <tr>
                 <td className="border p-3">JBL Reflect Aero</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">4.3/5</td>
                 <td className="border p-3 text-center">IP68</td>
                 <td className="border p-3 text-center">8h (24h)</td>
                 <td className="border p-3 text-center">Budget pick</td>
@@ -755,7 +703,6 @@ const BestWorkoutHeadphonesGymPageContent = (
               <tr className="bg-gray-50">
                 <td className="border p-3">Shokz OpenRun Pro</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">4.4/5</td>
                 <td className="border p-3 text-center">IP55</td>
                 <td className="border p-3 text-center">10h</td>
                 <td className="border p-3 text-center">Outdoor running</td>
@@ -763,7 +710,6 @@ const BestWorkoutHeadphonesGymPageContent = (
               <tr>
                 <td className="border p-3">Sony WF-1000XM5</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">4.6/5</td>
                 <td className="border p-3 text-center">IPX4</td>
                 <td className="border p-3 text-center">8h (24h)</td>
                 <td className="border p-3 text-center">Noise cancelling</td>
@@ -775,7 +721,7 @@ const BestWorkoutHeadphonesGymPageContent = (
         {/* Tips for Choosing */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Tips for choosing workout headphones</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Match the headphone to the workout:</strong> Lifting and machines? Any earbud
               works. Running or HIIT? You need a secure sport fit like the Beats or Jabra. Outdoor
@@ -784,8 +730,7 @@ const BestWorkoutHeadphonesGymPageContent = (
             <li>
               <strong>IP ratings matter more than you think:</strong> IPX4 handles sweat. IP68
               handles rain, rinse-off, and accidental drops in puddles. If you sweat heavily, go
-              IP68. My IPX4 earbuds last about a year before moisture eventually gets in. My IP68
-              earbuds are still going strong after 18 months.
+              IP68.{' '}
             </li>
             <li>
               <strong>ANC is not always better at the gym:</strong> Full noise cancellation can make
@@ -806,19 +751,19 @@ const BestWorkoutHeadphonesGymPageContent = (
             </li>
             <li>
               <strong>Skip over-ear headphones for the gym:</strong> They trap heat, slide during
-              bench press, and get soaked in sweat. I tried it. It is miserable. Over-ears are for
-              the commute, not the squat rack.
+              bench press, and get soaked in sweat. Over-ears are for the commute, not the squat
+              rack.
             </li>
           </ul>
         </div>
 
         {/* Final Recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>General gym use:</strong> <strong>Beats Fit Pro</strong> are the safest pick.
             The wingtip fit works for every type of training and the ANC is good enough without
-            being isolating. If I could only own one pair for the gym, these are it.
+            being isolating. If you only own one pair for the gym, make it these.
           </li>
           <li>
             <strong>Running (outdoor or treadmill):</strong> <strong>Jabra Elite 8 Active</strong>{' '}

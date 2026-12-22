@@ -328,6 +328,11 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
 }
 
 // Custom hook to use the preferences context
+/** The preferences, or undefined outside a PreferencesProvider (tests, embeds). */
+export function useOptionalPreferences(): PreferencesContextType | undefined {
+  return useContext(PreferencesContext);
+}
+
 export function usePreferences(): PreferencesContextType {
   const context = useContext(PreferencesContext);
 

@@ -12,6 +12,7 @@ import {
   useSharedResultPrefill,
 } from '@/hooks/useSharedResultPrefill';
 import { Gender } from '@/types/common';
+import { FactGroup, FactRow } from '@/components/ui/Facts';
 import { formatNumber } from '@/utils/formatNumber';
 import { useCalculatorForm } from '@/hooks/useCalculatorForm';
 import { focusFirstInvalidField } from '@/utils/focusFirstInvalidField';
@@ -60,48 +61,43 @@ function FitnessAgeResultCard({
       <h2 className="mb-4 text-lg font-semibold">Your Result</h2>
       {result ? (
         <>
-          <p className="text-sm text-gray-600 dark:text-gray-300">Estimated Fitness Age</p>
-          <p className="text-5xl font-bold leading-tight">{formatNumber(result.fitnessAge, 1)}</p>
-          <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">{result.summary}</p>
+          <FactRow
+            figure
+            label="Estimated Fitness Age"
+            value={formatNumber(result.fitnessAge, 1)}
+          />
+          <FactRow
+            label="Age Gap"
+            value={`${result.ageGap >= 0 ? '+' : ''}${formatNumber(result.ageGap, 1)} years`}
+          />
+          <FactRow
+            label="Confidence"
+            value={<span className="capitalize">{result.confidenceLabel}</span>}
+          />
+          <p className="border-t border-ink pt-2">{result.summary}</p>
 
           <div className="mt-4">
-            <div className="mb-1 flex items-center justify-between text-xs text-gray-500">
+            <div className="h-3 border border-ink">
+              <div className="h-full bg-ink" style={{ width: `${scorePercent}%` }} />
+            </div>
+            <div className="mt-1 flex items-center justify-between text-sm">
               <span>Older profile</span>
               <span>Younger profile</span>
             </div>
-            <div className="h-3 rounded-full bg-slate-200 dark:bg-slate-700">
-              <div
-                className="h-full rounded-full bg-gradient-to-r from-rose-500 via-amber-500 to-emerald-500"
-                style={{ width: `${scorePercent}%` }}
-              />
-            </div>
           </div>
 
-          <div className="mt-5 grid grid-cols-2 gap-3 text-sm">
-            <div className="neumorph-inset rounded-lg p-3">
-              <p className="text-xs uppercase tracking-wide opacity-60">Age Gap</p>
-              <p className="text-lg font-semibold">
-                {result.ageGap >= 0 ? '+' : ''}
-                {formatNumber(result.ageGap, 1)} years
-              </p>
-            </div>
-            <div className="neumorph-inset rounded-lg p-3">
-              <p className="text-xs uppercase tracking-wide opacity-60">Confidence</p>
-              <p className="text-lg font-semibold capitalize">{result.confidenceLabel}</p>
-            </div>
-          </div>
-
-          <div className="mt-5 space-y-2 text-sm">
-            <p className="font-medium">Component breakdown (years)</p>
-            <ul className="space-y-1 text-gray-600 dark:text-gray-300">
-              <li>Aerobic capacity: {formatNumber(result.components.aerobicAdjustment, 1)}</li>
-              <li>Resting HR: {formatNumber(result.components.heartRateAdjustment, 1)}</li>
-              <li>Training volume: {formatNumber(result.components.trainingAdjustment, 1)}</li>
-              <li>Mobility/balance: {formatNumber(result.components.mobilityAdjustment, 1)}</li>
-              <li>BMI penalty: {formatNumber(result.components.bmiPenalty, 1)}</li>
-              <li>Body-fat penalty: {formatNumber(result.components.bodyFatPenalty, 1)}</li>
-            </ul>
-          </div>
+          <FactGroup title="Component breakdown (years)">
+            {[
+              { label: 'Aerobic capacity', years: result.components.aerobicAdjustment },
+              { label: 'Resting HR', years: result.components.heartRateAdjustment },
+              { label: 'Training volume', years: result.components.trainingAdjustment },
+              { label: 'Mobility/balance', years: result.components.mobilityAdjustment },
+              { label: 'BMI penalty', years: result.components.bmiPenalty },
+              { label: 'Body-fat penalty', years: result.components.bodyFatPenalty },
+            ].map(({ label, years }) => (
+              <FactRow key={label} label={label} value={formatNumber(years, 1)} />
+            ))}
+          </FactGroup>
         </>
       ) : (
         <p className="text-sm text-gray-600 dark:text-gray-300">
@@ -111,35 +107,21 @@ function FitnessAgeResultCard({
       )}
 
       <div className="mt-6">
-        <h3 className="mb-2 text-sm font-semibold uppercase tracking-wide opacity-60">
-          Improve Inputs
-        </h3>
-        <div className="grid grid-cols-2 gap-2 text-sm">
-          <Link
-            href={localizePath('/vo2-max')}
-            className="glass-panel rounded-lg px-3 py-2 transition hover:border-accent/40 hover:text-accent"
-          >
-            VO2 Max
-          </Link>
-          <Link
-            href={localizePath('/resting-heart-rate')}
-            className="glass-panel rounded-lg px-3 py-2 transition hover:border-accent/40 hover:text-accent"
-          >
-            Resting HR
-          </Link>
-          <Link
-            href={localizePath('/bmi')}
-            className="glass-panel rounded-lg px-3 py-2 transition hover:border-accent/40 hover:text-accent"
-          >
-            BMI
-          </Link>
-          <Link
-            href={localizePath('/body-fat')}
-            className="glass-panel rounded-lg px-3 py-2 transition hover:border-accent/40 hover:text-accent"
-          >
-            Body Fat
-          </Link>
-        </div>
+        <h3 className="mb-2">Improve Inputs</h3>
+        <ul className="facts-list">
+          {[
+            { href: '/vo2-max', name: 'VO2 Max' },
+            { href: '/resting-heart-rate', name: 'Resting HR' },
+            { href: '/bmi', name: 'BMI' },
+            { href: '/body-fat', name: 'Body Fat' },
+          ].map(({ href, name }) => (
+            <li key={href}>
+              <Link href={localizePath(href)} className="facts-link">
+                {name}
+              </Link>
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
   );

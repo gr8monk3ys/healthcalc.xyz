@@ -61,16 +61,14 @@ const featuredCalculators = [
   {
     title: 'GLP-1/Ozempic Calculator',
     description:
-      'Track GLP-1 medication dosing schedules, titration timelines, and expected outcomes.',
+      'Get calorie, protein, and hydration targets for eating well on Ozempic, Wegovy, Mounjaro, or Zepbound.',
     path: '/glp1-calculator',
-    badge: 'New',
   },
   {
     title: 'Army ACFT Calculator',
     description:
       'Score all six events of the Army Combat Fitness Test with age and gender adjustments.',
     path: '/acft-calculator',
-    badge: 'New',
   },
 ];
 
@@ -107,15 +105,15 @@ const whyReasons = [
   {
     title: 'Privacy First',
     description:
-      'No account required. No data leaves your browser. Your measurements stay on your device, not on our servers.',
+      'No account required. The math runs in your browser, and your measurements only leave it if you sign in to save a result or share one.',
   },
   {
     title: 'Completely Free',
     description:
-      'No paywalls, no premium tiers, no “unlock full results” gates. Ads keep the tools free — your numbers never sit behind one.',
+      'No paywalls, no premium tiers, no “unlock full results” gates. Ads pay for the site, and your result never sits behind one.',
   },
   {
-    title: 'Open Source Formulas',
+    title: 'Formulas You Can Check',
     description:
       'The calculation methodology behind every tool is transparent. You can see exactly which formula produced your result.',
   },
@@ -132,7 +130,7 @@ const HomeContent = (
           <span className="text-gradient">{CALCULATOR_COUNT - 3} more</span> health calculators
         </h1>
         <p className="mt-6 max-w-xl text-lg leading-7 text-ink-2">
-          Free tools for calorie planning, body composition, GLP-1 tracking, Army fitness testing,
+          Free tools for calorie planning, body composition, GLP-1 nutrition, Army fitness testing,
           and day-to-day health decisions.
         </p>
 
@@ -147,12 +145,12 @@ const HomeContent = (
 
         <Link
           href="/search"
-          className="mt-6 flex min-h-12 max-w-xl items-center gap-3 border border-ink px-4 text-ink-2 hover:bg-paper-2"
+          className="mt-6 flex min-h-12 max-w-xl items-center gap-3 border border-ink px-4 py-2 leading-snug text-ink-2 hover:bg-paper-2"
         >
           <svg
             aria-hidden="true"
             xmlns="http://www.w3.org/2000/svg"
-            className="h-5 w-5 text-ink"
+            className="h-5 w-5 shrink-0 text-ink"
             fill="none"
             viewBox="0 0 24 24"
             stroke="currentColor"
@@ -193,47 +191,45 @@ const HomeContent = (
     </section>
 
     <section>
-      <h2 className={sectionTitleClass}>See It in 43 Seconds</h2>
+      <h2 className={sectionTitleClass}>See Every Feature in 70 Seconds</h2>
       <p className="mt-3 max-w-2xl text-ink-2">
-        A short narrated tour of what HealthCalc does and how it works.
+        Search, the calorie, body fat and heart rate calculators, and the Metric | Imperial switch,
+        each used for real and narrated.
       </p>
       <video
-        src="/videos/healthcalc-demo.mp4"
         controls
         playsInline
-        preload="metadata"
+        preload="none"
+        poster="/videos/healthcalc-demo-poster.jpg"
         width={1280}
-        height={720}
+        height={800}
         aria-label="HealthCalc demo video"
-        className="mt-6 aspect-video h-auto w-full max-w-4xl border border-ink bg-ink"
-      />
+        className="mt-6 aspect-[16/10] h-auto w-full max-w-4xl border border-ink bg-ink"
+      >
+        <source src="/videos/healthcalc-demo.mp4" type="video/mp4" />
+        <track
+          kind="captions"
+          src="/videos/healthcalc-demo.vtt"
+          srcLang="en"
+          label="English"
+          default
+        />
+      </video>
     </section>
 
     <section className="perf-defer-section">
       <div className="mb-8">
-        <h2 className={sectionTitleClass}>Most Popular Calculators</h2>
-        <p className="mt-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 text-ink-2">
-          Quickly jump into the tools users rely on most.
-          <Link href="/calculators" className="text-accent">
-            View All Categories &rarr;
-          </Link>
-        </p>
+        <h2 className={sectionTitleClass}>Good Places to Start</h2>
       </div>
 
       <div className="grid grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2 lg:grid-cols-3">
         {featuredCalculators.map(calculator => (
-          <div key={calculator.path} className="relative">
-            {calculator.badge && (
-              <span className="absolute right-0 top-3 bg-mark px-1.5 text-xs font-black uppercase text-[#0b0b0b]">
-                {calculator.badge}
-              </span>
-            )}
-            <CalculatorCard
-              title={calculator.title}
-              description={calculator.description}
-              path={calculator.path}
-            />
-          </div>
+          <CalculatorCard
+            key={calculator.path}
+            title={calculator.title}
+            description={calculator.description}
+            path={calculator.path}
+          />
         ))}
       </div>
 
@@ -263,9 +259,7 @@ const HomeContent = (
                 {chain.name}
               </h3>
               <p className="text-sm text-ink-2">{chain.description}</p>
-              <p className="text-sm font-bold tabular-nums">
-                {chain.steps.length} steps <span aria-hidden="true">{'→'}</span>
-              </p>
+              <p className="text-sm font-bold tabular-nums">{chain.steps.length} steps</p>
             </Link>
           </li>
         ))}
@@ -308,9 +302,7 @@ const HomeContent = (
               {post.title}
             </h3>
             <p className="mt-2 text-sm text-ink-2">{post.excerpt}</p>
-            <p className="mt-4 text-sm font-bold">
-              {post.category} &middot; Read Article <span aria-hidden="true">&rarr;</span>
-            </p>
+            <p className="mt-4 text-sm font-bold">{post.category}</p>
           </Link>
         ))}
       </div>
@@ -325,9 +317,7 @@ const HomeContent = (
     <section className="bg-ink px-6 py-12 text-paper md:px-12 md:py-16">
       <div className="max-w-2xl">
         <h2 className="text-4xl font-black md:text-5xl">Ready to Run Your Numbers?</h2>
-        <p className="mt-4 text-lg">
-          It takes less than a minute. No sign-up, no data stored, no paywall — just answers.
-        </p>
+        <p className="mt-4 text-lg">It takes less than a minute. No sign-up and no paywall.</p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <Link
             href="/bmi"

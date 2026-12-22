@@ -113,9 +113,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Water Bottles for Hydration Tracking in 2026
         </h1>
@@ -144,8 +142,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
               tech price
             </li>
             <li>
-              <strong>Best Everyday Carry:</strong> CamelBak Eddy+ 32oz - Bite valve that never
-              leaks
+              <strong>Best Everyday Carry:</strong> CamelBak Eddy+ 32oz - Spill-proof bite valve
             </li>
           </ul>
         </div>
@@ -153,7 +150,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#hidrate" className="text-accent hover:underline">
                 Best Smart Bottle: HidrateSpark PRO
@@ -194,22 +191,20 @@ const BestWaterBottlesHydrationTrackingPageContent = (
 
         {/* Intro */}
         <p>
-          I forget to drink water. There, I said it. I can go an entire morning running on coffee
-          and good intentions, then wonder why I have a headache by 2 PM. Sound familiar? I finally
-          got serious about tracking my daily water intake after using our{' '}
+          It is easy to run on coffee and good intentions all morning, then wonder why you have a
+          headache by 2 PM. Check your daily target with our{' '}
           <Link href="/water-intake" className="text-accent hover:underline">
             Water Intake Calculator
           </Link>{' '}
-          and realizing I was hitting maybe half of what my body actually needs. The right water
-          bottle made a real difference for me. Not in some life-changing, Instagram-transformation
-          way. Just in a quiet, consistent “oh, I actually feel better” kind of way.
+          and you may find you are drinking less than your body needs. The right water bottle makes
+          it easier to close that gap.
         </p>
 
         <p className="mt-4">
-          I spent the last few months testing bottles that help you actually track how much you
-          drink. Some are high-tech with Bluetooth and glowing LEDs. Others just have lines on the
-          side. Both approaches work. It depends on what kind of person you are and how much
-          friction you want between you and your water.
+          This guide covers bottles that help you actually track how much you drink. Some are
+          high-tech with Bluetooth and glowing LEDs. Others just have lines on the side. Both
+          approaches work. It depends on what kind of person you are and how much friction you want
+          between you and your water.
         </p>
 
         {/* Toolkit box */}
@@ -234,7 +229,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         {/* More buying guides */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-fitness-trackers-calorie-tracking"
@@ -268,9 +263,9 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         </h2>
 
         <p>
-          You already know you should drink more water. Everyone knows that. But here is what
-          surprised me when I started paying attention: even mild dehydration (losing just 1-2% of
-          your body water) tanks your energy, makes workouts feel harder, and slows your metabolism.
+          You already know you should drink more water. Everyone knows that. But this part is easy
+          to miss: even mild dehydration (losing just 1-2% of your body water) tanks your energy,
+          makes workouts feel harder, and slows your metabolism.
         </p>
 
         <p className="mt-4">
@@ -280,7 +275,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           which means you quit sooner and burn fewer calories.
         </p>
 
-        <ul className="list-disc list-inside my-4 space-y-2">
+        <ul className="list-disc list-outside pl-5 my-4 space-y-2">
           <li>
             <strong>Metabolism:</strong> Studies show drinking 500ml of water can temporarily boost
             metabolic rate by 24-30% for about an hour
@@ -312,21 +307,16 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Smart
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Smart</span>
               <h3 className="text-xl font-semibold">HidrateSpark PRO</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
 
           <p className="mb-4">
-            I was skeptical about a “smart” water bottle. It felt like one of those products that
-            exists just because it can, not because it should. Then the bottle glowed at me during a
-            long work session and I realized I had not had a sip in three hours. OK. Point taken.
+            A “smart” water bottle can sound like one of those products that exists just because it
+            can, not because it should. The case for it is simple. If you get absorbed in work and
+            forget to drink for three hours, the bottle glows at you.
           </p>
 
           <p className="mb-4">
@@ -338,14 +328,12 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           </p>
 
           <p className="mb-4">
-            The insulation is legit. Ice water stayed cold for a full day at my desk, and the bottle
-            itself feels solid without being too heavy. My one complaint is the straw lid. It works
-            fine, but cleaning it requires a small brush and more patience than I usually have on a
-            Monday morning.
+            The main drawback is the straw lid. It works fine, but cleaning it requires a small
+            brush and some patience.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>LED glow reminders (customizable colors and frequency)</li>
             <li>Bluetooth app tracks every sip automatically</li>
             <li>Syncs with Apple Health, Fitbit, and Garmin</li>
@@ -368,8 +356,8 @@ const BestWaterBottlesHydrationTrackingPageContent = (
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Automatic sip tracking without manual logging, satisfying glow
-              reminders, solid insulation, app integrations with major fitness platforms
+              <strong>Pros:</strong> Automatic sip tracking without manual logging, glow reminders,
+              insulated steel, app integrations with major fitness platforms
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Battery needs charging every 10-14 days, straw lid is fiddly to
@@ -397,22 +385,15 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Classic
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Classic</span>
               <h3 className="text-xl font-semibold">Nalgene Sustain Wide Mouth 32oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.8 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
 
           <p className="mb-4">
             The Nalgene is the Honda Civic of water bottles. Not flashy. Not exciting. Just
-            reliable, affordable, and practically indestructible. I have dropped mine on concrete,
-            left it in a hot car, frozen it solid, and thrown it in the dishwasher more times than I
-            can count. It looks the same as the day I bought it.
+            reliable, affordable, and practically indestructible.{' '}
           </p>
 
           <p className="mb-4">
@@ -426,11 +407,11 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           <p className="mb-4">
             The trade-off is obvious: no insulation. Your cold water will be room temperature in a
             couple hours. And the wide mouth means you will probably dribble on yourself at least
-            once if you try to drink while walking. I speak from experience.
+            once if you try to drink while walking.{' '}
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Clear ml and oz markings for manual tracking</li>
             <li>Tritan plastic, BPA/BPS-free</li>
             <li>Made from 50% certified recycled content</li>
@@ -479,21 +460,15 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Insulated
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Insulated</span>
               <h3 className="text-xl font-semibold">Hydro Flask Wide Mouth 32oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
 
           <p className="mb-4">
-            I am going to be honest: I bought my first Hydro Flask because everyone else at the gym
-            had one. Trend follower? Sure. But the thing actually works. I fill it with ice water at
-            7 AM and it is still cold at 5 PM. On a hot day, that matters more than you would think.
+            The reason to buy a Hydro Flask is the insulation. On a hot day, that matters more than
+            you would think.
           </p>
 
           <p className="mb-4">
@@ -511,7 +486,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>TempShield double-wall vacuum insulation</li>
             <li>Keeps drinks cold 24 hours, hot 12 hours</li>
             <li>18/8 pro-grade stainless steel</li>
@@ -560,13 +535,8 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Budget Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Budget Pick</span>
               <h3 className="text-xl font-semibold">Hydration Nation 32oz Time Marker Bottle</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -579,10 +549,9 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           </p>
 
           <p className="mb-4">
-            I liked this approach more than I expected. There is something satisfying about looking
-            at the bottle and seeing that you are ahead of schedule. No app required. No charging.
-            Just a visual cue that works. The Tritan plastic is sturdy, the straw is convenient, and
-            the flip-top lid seals well enough that I have tossed it in a gym bag without issues.
+            There is something satisfying about looking at the bottle and seeing that you are ahead
+            of schedule. No app required. No charging. Just a visual cue. The Tritan plastic is
+            sturdy, and you get a straw and a flip-top lid.
           </p>
 
           <p className="mb-4">
@@ -594,7 +563,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Printed time markers from 7 AM to 9 PM</li>
             <li>Volume markings in ounces</li>
             <li>BPA-free Tritan plastic</li>
@@ -614,8 +583,8 @@ const BestWaterBottlesHydrationTrackingPageContent = (
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Time markers are surprisingly effective, very affordable,
-              lightweight, straw is convenient, no batteries or app needed
+              <strong>Pros:</strong> Built-in time markers, very affordable, lightweight, straw is
+              convenient, no batteries or app needed
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Time markers only work if you start on schedule, no insulation,
@@ -643,40 +612,34 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Everyday
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Everyday</span>
               <h3 className="text-xl font-semibold">CamelBak Eddy+ 32oz</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
 
           <p className="mb-4">
-            The CamelBak Eddy+ is the bottle I grab most often for everyday use. The bite valve is
-            the reason. You just bite and sip. No unscrewing, no flipping, no tilting. It is the
-            fastest way to get water in your face, which means you are more likely to actually drink
-            throughout the day.
+            The CamelBak Eddy+ is the best pick for everyday use. The bite valve is the reason. You
+            just bite and sip. No unscrewing, no flipping, no tilting. It is the fastest way to get
+            water in your face, which means you are more likely to actually drink throughout the
+            day.
           </p>
 
           <p className="mb-4">
             The design is simple and well-thought-out. The straw reaches the bottom of the bottle so
             you get every last drop. The lid locks shut for transport and the carry handle makes it
-            easy to clip to a bag. CamelBak also redesigned the cap for easier cleaning, which was
-            my main gripe with older versions.
+            easy to clip to a bag. CamelBak also redesigned the cap for easier cleaning, which was a
+            weak point of older versions.
           </p>
 
           <p className="mb-4">
-            Tracking-wise, you get clear volume markings on the side. Nothing fancy. But here is
-            what I have found: the easier it is to drink from a bottle, the more you drink. Period.
-            I consistently drink more water on days I carry the Eddy+ compared to bottles with screw
-            tops or narrow mouths. The low friction matters more than any smart feature.
+            Tracking-wise, you get clear volume markings on the side. Nothing fancy. But the easier
+            it is to drink from a bottle, the more you are likely to drink. The low friction matters
+            more than any smart feature.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Bite valve for easy one-handed sipping</li>
             <li>Spill-proof when closed</li>
             <li>BPA/BPS/BPF-free Tritan Renew (50% recycled)</li>
@@ -696,7 +659,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Bite valve encourages more frequent sipping, truly spill-proof,
+              <strong>Pros:</strong> Bite valve encourages more frequent sipping, spill-proof,
               lightweight, lifetime warranty, improved cleanability over older models
             </p>
             <p className="text-sm mt-2">
@@ -784,10 +747,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
           Hydration Tips That Actually Work
         </h2>
 
-        <p>
-          I have tried a lot of hydration “hacks” over the years. Most of them are overthinking a
-          simple problem. Here is what has actually worked for me:
-        </p>
+        <p>Most hydration “hacks” are overthinking a simple problem. Stick to these basics:</p>
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="font-semibold mb-2">1. Start before you are thirsty</h3>
@@ -834,24 +794,21 @@ const BestWaterBottlesHydrationTrackingPageContent = (
         {/* Final Recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final Recommendations</h2>
 
-        <p>
-          After months of testing, here is how I would break it down depending on what kind of
-          person you are:
-        </p>
+        <p>Here is how it breaks down depending on what kind of person you are:</p>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>If you want technology to keep you accountable:</strong> The{' '}
-            <strong>HidrateSpark PRO</strong> is the real deal. The auto-tracking and glow reminders
-            work. It is not a gimmick.
+            <strong>HidrateSpark PRO</strong> logs your water for you and glows when you fall
+            behind.
           </li>
           <li>
             <strong>If you want something cheap and unkillable:</strong> Get the{' '}
-            <strong>Nalgene</strong>. I am convinced these will survive the apocalypse.
+            <strong>Nalgene</strong>. It might survive the apocalypse.
           </li>
           <li>
             <strong>If you hate lukewarm water:</strong> The <strong>Hydro Flask</strong> earns its
-            price with insulation that actually holds up all day.
+            price with insulation rated for up to 24 hours cold.
           </li>
           <li>
             <strong>If you want a visual schedule on a budget:</strong> The{' '}

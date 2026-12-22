@@ -10,8 +10,8 @@ export const metadata = {
 
 export default function BodyCompositionGuide() {
   return (
-    <div className="max-w-4xl mx-auto">
-      <h1 className="text-3xl font-bold mb-4">Body Composition Guide</h1>
+    <div className="facts-doc mx-auto max-w-[44rem]">
+      <h1 className="mb-6 text-4xl font-black md:text-5xl">Body Composition Guide</h1>
       <p className="text-gray-600 mb-6">
         Body weight alone does not say much about health. Two people with the same weight can carry
         very different amounts of muscle and fat, and fat stored around the abdomen carries
@@ -19,7 +19,7 @@ export default function BodyCompositionGuide() {
         pieces. Below we go through the main measures and the formulas our calculators use, then
         suggest how to read them as a set.
       </p>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Body Mass Index (BMI)</h2>
         <p className="text-gray-600 mb-3">
           BMI is weight in kilograms divided by height in meters squared. The World Health
@@ -47,7 +47,7 @@ export default function BodyCompositionGuide() {
           suggest.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Body Fat Percentage</h2>
         <p className="text-gray-600 mb-3">
           Body fat percentage is the share of your weight that is fat tissue. Our body fat
@@ -80,7 +80,7 @@ export default function BodyCompositionGuide() {
           naturally carry more essential fat than men, so their ranges are higher.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Lean Body Mass</h2>
         <p className="text-gray-600 mb-3">
           Lean body mass is everything that is not fat: muscle, bone, organs, and water. It is
@@ -89,7 +89,7 @@ export default function BodyCompositionGuide() {
           muscle. Adequate protein and resistance training help preserve it.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Waist Measurements and Fat Distribution</h2>
         <p className="text-gray-600 mb-3">
           Where fat is stored matters. Abdominal fat, especially around the organs, is more closely
@@ -112,7 +112,7 @@ export default function BodyCompositionGuide() {
           after breathing out normally, with the tape level and snug but not compressing the skin.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Using the Numbers Together</h2>
         <p className="text-gray-600 mb-3">
           We would look at these together. BMI gives context, a waist measure shows where fat sits,
@@ -125,7 +125,7 @@ export default function BodyCompositionGuide() {
           measurement noise can hide real progress over short periods.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">When to Talk to a Professional</h2>
         <p className="text-gray-600 mb-3">
           Talk to a doctor if your waist measure or BMI places you in a higher-risk range, if you
@@ -137,33 +137,35 @@ export default function BodyCompositionGuide() {
 
       <div className="neumorph p-6 rounded-lg">
         <h2 className="text-2xl font-semibold mb-4">Recommended Calculators</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <Link href="/bmi" className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset">
-            <h3 className="font-semibold text-accent">BMI Calculator</h3>
-            <p className="text-sm text-gray-600">Body mass index screening tool.</p>
-          </Link>
-          <Link href="/body-fat" className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset">
-            <h3 className="font-semibold text-accent">Body Fat Calculator</h3>
-            <p className="text-sm text-gray-600">Estimate body fat percentage.</p>
-          </Link>
-          <Link
-            href="/lean-body-mass"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Lean Body Mass Calculator</h3>
-            <p className="text-sm text-gray-600">Estimate lean mass and fat mass.</p>
-          </Link>
-          <Link
-            href="/waist-to-height-ratio"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Waist-to-Height Ratio</h3>
-            <p className="text-sm text-gray-600">Assess central fat distribution.</p>
-          </Link>
-        </div>
+        <ul className="facts-list border-t-0">
+          <li>
+            <Link href="/bmi" className="facts-link facts-link--split">
+              <span className="font-extrabold">BMI Calculator</span>
+              <span className="text-ink-2">Body mass index screening tool.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/body-fat" className="facts-link facts-link--split">
+              <span className="font-extrabold">Body Fat Calculator</span>
+              <span className="text-ink-2">Estimate body fat percentage.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/lean-body-mass" className="facts-link facts-link--split">
+              <span className="font-extrabold">Lean Body Mass Calculator</span>
+              <span className="text-ink-2">Estimate lean mass and fat mass.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/waist-to-height-ratio" className="facts-link facts-link--split">
+              <span className="font-extrabold">Waist-to-Height Ratio</span>
+              <span className="text-ink-2">Assess central fat distribution.</span>
+            </Link>
+          </li>
+        </ul>
       </div>
 
-      <div className="mt-12 border-t pt-8">
+      <div className="mt-10">
         <h2 className="text-xl font-semibold mb-4">References</h2>
         <ul className="space-y-3 text-sm text-gray-600">
           <li>
