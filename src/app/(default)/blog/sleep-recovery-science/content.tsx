@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const SleepRecoverySciencePageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Recovery Science
-      </span>
+      <span className="text-sm font-bold">Recovery Science</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         Sleep and Recovery: What the Research Says About Optimizing Rest
       </h1>
@@ -178,7 +176,7 @@ const SleepRecoverySciencePageContent = (
         (about 9.8 hours), but here is what happened:
       </p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>They still snacked more after dinner during the subsequent week of restricted sleep</li>
         <li>Their total body weight increased by about 1.5 kg over the study period</li>
         <li>
@@ -211,7 +209,7 @@ const SleepRecoverySciencePageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Leptin decreased by 18%.</strong> Leptin is your satiety hormone. Lower leptin
             means you feel less full after eating.
@@ -335,7 +333,7 @@ const SleepRecoverySciencePageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-2">What They Get Right</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>Total sleep time:</strong> Most wrist-based trackers are reasonably accurate for
             total sleep duration, within about 15-30 minutes for most users. A 2019 validation study
@@ -355,7 +353,7 @@ const SleepRecoverySciencePageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-2">What They Get Wrong</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>Sleep staging:</strong> Consumer devices are poor at distinguishing deep sleep
             from light sleep and moderately unreliable for REM detection. They use accelerometry and
@@ -495,7 +493,7 @@ const SleepRecoverySciencePageContent = (
         protocol, ranked roughly by effect size:
       </p>
 
-      <ol className="list-decimal list-inside space-y-3 my-4">
+      <ol className="list-decimal list-outside pl-5 space-y-3 my-4">
         <li>
           <strong>Consistent sleep and wake times</strong> (within 30 minutes, including weekends).
           This is the foundation everything else builds on.
@@ -538,7 +536,7 @@ const SleepRecoverySciencePageContent = (
           Our calculators can help you plan your sleep schedule and understand how caffeine affects
           your rest:
         </p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/sleep" className="text-accent hover:underline">
               Sleep Calculator

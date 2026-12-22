@@ -8,7 +8,7 @@ export default function WaterIntakeInfo() {
         Water supports energy, digestion, and temperature regulation. This calculator estimates a
         daily intake target based on body weight and activity level.
       </p>
-      <ul className="list-disc list-inside text-gray-600 space-y-2">
+      <ul className="list-disc list-outside pl-5 text-gray-600 space-y-2">
         <li>Increase intake during heat, high altitude, or intense workouts.</li>
         <li>Spread water throughout the day for better absorption.</li>
         <li>Pair hydration with electrolytes during long training sessions.</li>

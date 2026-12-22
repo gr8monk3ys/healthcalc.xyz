@@ -113,9 +113,7 @@ const BestGymBagsWorkoutGearPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Gym Bags for Workout Gear in 2026
         </h1>
@@ -153,7 +151,7 @@ const BestGymBagsWorkoutGearPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#adidas" className="text-accent hover:underline">
                 Best Overall: Adidas Defender IV Duffel
@@ -235,7 +233,7 @@ const BestGymBagsWorkoutGearPageContent = (
         {/* More buying guides */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-workout-gloves-weightlifting"
@@ -267,7 +265,7 @@ const BestGymBagsWorkoutGearPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in a gym bag</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Separate shoe compartment:</strong> This is the single most important feature.
               Your sweaty shoes should never sit on top of your clean clothes. A ventilated shoe
@@ -304,7 +302,7 @@ const BestGymBagsWorkoutGearPageContent = (
             can see everything inside, fits easily in a locker, and gives you room to pack without
             playing Tetris. But it is not the only option.
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Duffel bags:</strong> Best for people who drive to the gym or have a short
               commute. Wide opening gives easy access. Sits flat in a locker. Most popular choice
@@ -335,13 +333,8 @@ const BestGymBagsWorkoutGearPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Adidas Defender IV Duffel Bag</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -363,7 +356,7 @@ const BestGymBagsWorkoutGearPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Water-resistant base material</li>
             <li>Dedicated zippered shoe compartment</li>
             <li>Available in small (32L), medium (37L), and large (56L)</li>
@@ -398,7 +391,7 @@ const BestGymBagsWorkoutGearPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B09BZZJF11?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Adidas+Defender+IV+Duffel+Bag&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -416,13 +409,8 @@ const BestGymBagsWorkoutGearPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Durability
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Durability</span>
               <h3 className="text-xl font-semibold">Under Armour Undeniable 5.0 Duffle Bag</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -445,7 +433,7 @@ const BestGymBagsWorkoutGearPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>UA Storm technology with DWR water-repellent finish</li>
             <li>Abrasion-resistant bottom panel</li>
             <li>Large vented shoe and laundry pocket</li>
@@ -491,7 +479,7 @@ const BestGymBagsWorkoutGearPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B09MFM1TCN?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Under+Armour+Undeniable+5.0+Duffle+Bag&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -509,13 +497,8 @@ const BestGymBagsWorkoutGearPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">Nike Brasilia 9.5 Training Duffel Bag</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -537,7 +520,7 @@ const BestGymBagsWorkoutGearPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>41-liter capacity in the medium size</li>
             <li>Ventilated separate shoe pocket</li>
             <li>600D polyester construction</li>
@@ -582,7 +565,7 @@ const BestGymBagsWorkoutGearPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B09QZ25TGY?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Nike+Brasilia+9.5+Training+Duffel+Bag&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -600,13 +583,8 @@ const BestGymBagsWorkoutGearPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Premium
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Premium</span>
               <h3 className="text-xl font-semibold">King Kong CORE Gym Bag</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -630,7 +608,7 @@ const BestGymBagsWorkoutGearPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>1000-denier nylon construction</li>
             <li>Fully waterproof base panel</li>
             <li>Dedicated shoe, wet gear, and valuables compartments</li>
@@ -676,7 +654,7 @@ const BestGymBagsWorkoutGearPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B07NQ3NB88?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=King+Kong+CORE+Gym+Bag&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -694,13 +672,8 @@ const BestGymBagsWorkoutGearPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Compact
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Compact</span>
               <h3 className="text-xl font-semibold">Vooray Burner Gym Duffel</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -722,7 +695,7 @@ const BestGymBagsWorkoutGearPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Separate ventilated shoe and laundry compartment</li>
             <li>Lightweight construction at under 1 pound</li>
             <li>Front zippered valuables pocket</li>
@@ -765,7 +738,7 @@ const BestGymBagsWorkoutGearPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B07YNQTQQS?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Vooray+Burner+Gym+Duffel&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -786,7 +759,6 @@ const BestGymBagsWorkoutGearPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Material</th>
                 <th className="border p-3 text-center">Best For</th>
               </tr>
@@ -795,35 +767,30 @@ const BestGymBagsWorkoutGearPageContent = (
               <tr>
                 <td className="border p-3">Adidas Defender IV</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Polyester</td>
                 <td className="border p-3 text-center">Overall best</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">UA Undeniable 5.0</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.6</td>
                 <td className="border p-3 text-center">Polyester + DWR</td>
                 <td className="border p-3 text-center">Durability</td>
               </tr>
               <tr>
                 <td className="border p-3">Nike Brasilia 9.5</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">600D Polyester</td>
                 <td className="border p-3 text-center">Value</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">King Kong CORE</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.7</td>
                 <td className="border p-3 text-center">1000D Nylon</td>
                 <td className="border p-3 text-center">Premium</td>
               </tr>
               <tr>
                 <td className="border p-3">Vooray Burner</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Polyester</td>
                 <td className="border p-3 text-center">Compact</td>
               </tr>
@@ -881,7 +848,7 @@ const BestGymBagsWorkoutGearPageContent = (
           most to you:
         </p>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>If you want the best all-around option:</strong> The{' '}
             <strong>Adidas Defender IV</strong> nails the balance between price, durability, and

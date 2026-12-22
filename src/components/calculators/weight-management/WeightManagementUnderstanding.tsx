@@ -144,7 +144,7 @@ const WeightManagementUnderstandingContent = (
               </ul>
             </div>
           </div>
-          <div className="bg-blue-50 dark:bg-blue-900/20 p-4 rounded-lg mt-4">
+          <div className="mt-4 border-t-4 border-ink pt-2">
             <p className="text-sm text-blue-800 dark:text-blue-200">
               <span className="font-medium">Tip:</span> If the calculator adjusts your timeline,
               it’s protecting your health and long-term success. Trust the recommendation.
@@ -331,7 +331,7 @@ const WeightManagementUnderstandingContent = (
             <li>You experience persistent fatigue, poor sleep, or mood issues</li>
             <li>You’re no longer making progress in the gym (if applicable)</li>
           </ul>
-          <div className="bg-yellow-50 dark:bg-yellow-900/20 p-4 rounded-lg mt-4">
+          <div className="mt-4 border-t-4 border-ink pt-2">
             <p className="text-sm text-yellow-800 dark:text-yellow-200">
               <span className="font-medium">Important:</span> If you experience extreme fatigue,
               hair loss, menstrual cycle disruptions, or other concerning symptoms, consult a

@@ -97,9 +97,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
     <div className="max-w-4xl mx-auto">
       {/* Header */}
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Kettlebells for Full-Body Workouts in 2026
         </h1>
@@ -137,7 +135,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         {/* Table of Contents */}
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#kettlebell-kings" className="text-accent hover:underline">
                 Kettlebell Kings Powder Coat Kettlebell
@@ -217,7 +215,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         {/* More buying guides */}
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-adjustable-dumbbells-home-gym"
@@ -256,7 +254,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
             It is physics. When you swing a 35-pound kettlebell, your glutes, hamstrings, core,
             lats, and grip are all firing at once. You cannot say that about a bicep curl.
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Conditioning and strength in one tool:</strong> Swings, cleans, snatches, and
               Turkish get-ups hit every muscle group while keeping your heart rate up.
@@ -285,7 +283,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">How we chose these kettlebells</h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">I evaluated each kettlebell based on the following:</p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Handle finish and diameter:</strong> The handle is everything. A rough handle
               tears calluses. A smooth handle slips. The best kettlebells have a slightly textured
@@ -322,13 +320,8 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Kettlebell Kings Powder Coat Kettlebell</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -351,7 +344,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Gravity-cast single-piece construction with no handle seams</li>
             <li>Powder coat finish resists rust and improves grip without chalk</li>
             <li>Recessed logo for comfortable cleans and rack position</li>
@@ -381,7 +374,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0796GZB6K?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Kettlebell+Kings+Powder+Coat+Kettlebell&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -398,13 +391,8 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">CAP Barbell Cast Iron Kettlebell</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -426,7 +414,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Solid cast iron construction</li>
             <li>Enamel coating for basic corrosion protection</li>
             <li>Wide handle for two-handed grip</li>
@@ -473,13 +461,8 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">Amazon Basics Cast Iron Kettlebell</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -501,7 +484,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Cast iron with enamel coating</li>
             <li>Available from 10 to 60 lbs</li>
             <li>Textured wide handle on heavier models</li>
@@ -549,13 +532,8 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Premium
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Premium</span>
               <h3 className="text-xl font-semibold">Rogue Fitness E-Coat Kettlebell</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -580,7 +558,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Ductile iron construction (stronger than standard cast iron)</li>
             <li>E-coat finish with semi-gloss surface and natural texture</li>
             <li>Single-cast with absolutely no handle seams</li>
@@ -611,7 +589,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0796J14R1?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Rogue+Fitness+E-Coat+Kettlebell&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -628,13 +606,8 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Starter
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Starter</span>
               <h3 className="text-xl font-semibold">JFIT Kettlebell Vinyl Coated</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -658,7 +631,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Cast iron core with vinyl coating for floor protection</li>
             <li>Color-coded by weight for easy identification</li>
             <li>Available from 5 to 50 lbs in 10 size options</li>
@@ -707,7 +680,6 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Material</th>
                 <th className="border p-3 text-center">Best for</th>
               </tr>
@@ -716,35 +688,30 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
               <tr>
                 <td className="border p-3">Kettlebell Kings Powder Coat</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Cast iron, powder coat</td>
                 <td className="border p-3 text-center">Overall quality</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">CAP Barbell Cast Iron</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Cast iron, enamel</td>
                 <td className="border p-3 text-center">Budget training</td>
               </tr>
               <tr>
                 <td className="border p-3">Amazon Basics Cast Iron</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Cast iron, enamel</td>
                 <td className="border p-3 text-center">Cheapest reliable option</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Rogue Fitness E-Coat</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.7</td>
                 <td className="border p-3 text-center">Ductile iron, e-coat</td>
                 <td className="border p-3 text-center">Serious athletes</td>
               </tr>
               <tr>
                 <td className="border p-3">JFIT Vinyl Coated</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.3</td>
                 <td className="border p-3 text-center">Cast iron, vinyl</td>
                 <td className="border p-3 text-center">Beginners, apartments</td>
               </tr>
@@ -755,7 +722,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
         {/* Kettlebell workout tips */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Kettlebell workout tips</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Start with swings:</strong> The two-handed kettlebell swing is the foundation
               of kettlebell training. It teaches the hip hinge pattern that carries over to every
@@ -795,7 +762,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
 
         {/* Final recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best overall:</strong> The <strong>Kettlebell Kings Powder Coat</strong> is my
             top recommendation for most people. The handle quality is noticeably better than

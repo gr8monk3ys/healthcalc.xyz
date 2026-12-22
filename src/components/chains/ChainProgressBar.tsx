@@ -19,52 +19,34 @@ export default function ChainProgressBar({
   const { currentStepIndex, completedSlugs } = chainState;
 
   return (
-    <div className="glass-panel mb-4 rounded-xl px-4 py-3">
-      <div className="flex items-center justify-between gap-3">
-        <div className="min-w-0 flex-1">
-          <p className="truncate text-xs font-medium uppercase tracking-wide opacity-60">
-            {chain.name}
-          </p>
-          <div className="mt-2 flex items-center gap-1.5 overflow-x-auto">
-            {chain.steps.map((step, i) => {
-              const isCompleted = completedSlugs.includes(step.slug);
-              const isCurrent = i === currentStepIndex;
-
-              return (
-                <React.Fragment key={step.slug}>
-                  {i > 0 && (
-                    <div
-                      className={`hidden h-0.5 w-4 sm:block ${
-                        isCompleted ? 'bg-[var(--accent)]' : 'bg-foreground opacity-15'
-                      }`}
-                    />
-                  )}
-                  <span
-                    className={`shrink-0 rounded-full px-2.5 py-1 text-xs font-medium transition-colors ${
-                      isCurrent
-                        ? 'bg-[var(--accent)] text-white shadow-sm'
-                        : isCompleted
-                          ? 'bg-[var(--accent)] bg-opacity-20 text-[var(--accent)]'
-                          : 'bg-foreground bg-opacity-5 opacity-50'
-                    }`}
-                  >
-                    {isCompleted && !isCurrent ? '\u2713 ' : ''}
-                    {step.label}
-                  </span>
-                </React.Fragment>
-              );
-            })}
-          </div>
-        </div>
+    <div className="mb-6 border-y-4 border-ink py-3">
+      <div className="flex items-baseline justify-between gap-4">
+        <p className="font-extrabold">
+          {chain.name}, step {currentStepIndex + 1} of {chain.steps.length}
+        </p>
         <button
           type="button"
           onClick={onExit}
-          className="shrink-0 rounded-lg px-3 py-1.5 text-xs font-medium opacity-60 transition-opacity hover:opacity-100"
+          className="shrink-0 px-1 text-sm font-semibold underline hover:bg-mark hover:text-[var(--on-mark)]"
           aria-label="Exit guided workflow"
         >
           Exit
         </button>
       </div>
+      <ol className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+        {chain.steps.map((step, i) => {
+          const isCompleted = completedSlugs.includes(step.slug);
+          const isCurrent = i === currentStepIndex;
+          return (
+            <li key={step.slug} aria-current={isCurrent ? 'step' : undefined}>
+              <span className={isCurrent ? 'facts-mark' : ''}>
+                {isCompleted && !isCurrent ? '\u2713 ' : ''}
+                {step.label}
+              </span>
+            </li>
+          );
+        })}
+      </ol>
     </div>
   );
 }

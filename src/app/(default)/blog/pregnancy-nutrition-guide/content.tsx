@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const PregnancyNutritionGuidePageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Pregnancy Health
-      </span>
+      <span className="text-sm font-bold">Pregnancy Health</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         Pregnancy Nutrition: Evidence-Based Guidelines for Each Trimester
       </h1>
@@ -71,7 +69,7 @@ const PregnancyNutritionGuidePageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">Additional Daily Calories by Trimester</h3>
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>First trimester (weeks 1-12):</strong> No additional calories needed. Zero. The
             embryo is tiny (about the size of a lime by week 12) and requires minimal extra energy.
@@ -119,7 +117,7 @@ const PregnancyNutritionGuidePageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">IOM 2009 Gestational Weight Gain Guidelines</h3>
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Underweight (BMI &lt; 18.5):</strong> 28-40 pounds total, approximately 1 lb per
             week in the second and third trimesters
@@ -271,7 +269,7 @@ const PregnancyNutritionGuidePageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">Evidence-Based Strategies</h3>
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Ginger:</strong> The most studied remedy, with several RCTs supporting efficacy.
             ACOG recommends ginger supplements (250 mg four times daily) as a first-line treatment.
@@ -318,7 +316,7 @@ const PregnancyNutritionGuidePageContent = (
       </p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Risk Factors</h3>
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>Pre-pregnancy BMI above 25</li>
         <li>Age over 35</li>
         <li>Family history of type 2 diabetes</li>
@@ -338,7 +336,7 @@ const PregnancyNutritionGuidePageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Distribute carbohydrates evenly</strong> across 3 meals and 2-3 snacks per day.
             Most GDM meal plans target 30-45g of carbs at meals and 15-30g at snacks.
@@ -380,7 +378,7 @@ const PregnancyNutritionGuidePageContent = (
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Genuinely Avoid</h3>
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>High-mercury fish:</strong> Shark, swordfish, king mackerel, and tilefish. These
             accumulate methylmercury, which crosses the placenta and is neurotoxic to the developing
@@ -411,7 +409,7 @@ const PregnancyNutritionGuidePageContent = (
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Probably Overcautious</h3>
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>All sushi:</strong> The concern is parasites in raw fish. In practice, sushi
             from reputable restaurants in the US is flash-frozen (FDA requirement), which kills
@@ -451,7 +449,7 @@ const PregnancyNutritionGuidePageContent = (
 
       <p>The research on this is clear:</p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>Reduced risk of gestational diabetes (by about 30% per a 2017 meta-analysis)</li>
         <li>Reduced risk of preeclampsia</li>
         <li>Reduced risk of excessive weight gain</li>
@@ -487,7 +485,7 @@ const PregnancyNutritionGuidePageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">First Trimester (Weeks 1-12)</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>Prioritize folate (400 mcg min) and begin prenatal vitamins if not already taking</li>
           <li>No extra calories needed</li>
           <li>Focus on hydration and whatever foods you can tolerate if experiencing nausea</li>
@@ -498,7 +496,7 @@ const PregnancyNutritionGuidePageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">Second Trimester (Weeks 13-26)</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>Increase intake by roughly 340 calories/day</li>
           <li>Ensure adequate iron intake (27 mg/day) as blood volume expands</li>
           <li>Prioritize DHA (200-300 mg/day) for fetal brain development</li>
@@ -510,7 +508,7 @@ const PregnancyNutritionGuidePageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">Third Trimester (Weeks 27-40)</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>Increase intake by roughly 450 calories/day</li>
           <li>Continue iron supplementation (anemia is most common in the third trimester)</li>
           <li>Ensure adequate calcium (1,000 mg/day) for fetal bone development</li>
@@ -527,7 +525,7 @@ const PregnancyNutritionGuidePageContent = (
         <p className="mb-4">
           Our calculators can help you track key metrics throughout your pregnancy:
         </p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/pregnancy-weight-gain" className="text-accent hover:underline">
               Pregnancy Weight Gain Calculator

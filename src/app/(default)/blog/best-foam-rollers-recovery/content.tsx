@@ -79,9 +79,7 @@ const BestFoamRollersRecoveryPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Foam Rollers and Recovery Tools in 2026
         </h1>
@@ -115,7 +113,7 @@ const BestFoamRollersRecoveryPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#triggerpoint" className="text-accent hover:underline">
                 TriggerPoint GRID Foam Roller
@@ -176,7 +174,7 @@ const BestFoamRollersRecoveryPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-home-gym-equipment-beginners"
@@ -231,13 +229,8 @@ const BestFoamRollersRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">TriggerPoint GRID Foam Roller</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -250,7 +243,7 @@ const BestFoamRollersRecoveryPageContent = (
             the same as the day I bought it.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Patented multi-density EVA foam surface</li>
             <li>Hollow ABS core that holds up to 500 lbs</li>
             <li>Three texture zones for different massage intensities</li>
@@ -291,13 +284,8 @@ const BestFoamRollersRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">LuxFit High Density Foam Roller</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -310,7 +298,7 @@ const BestFoamRollersRecoveryPageContent = (
             with some rolling experience will appreciate it.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>36 inches long, 6 inches diameter</li>
             <li>Molded polypropylene, 2 lbs per cubic foot density</li>
             <li>Smooth surface, will not lose shape</li>
@@ -350,13 +338,8 @@ const BestFoamRollersRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">LuxFit Speckled Foam Roller</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -368,7 +351,7 @@ const BestFoamRollersRecoveryPageContent = (
             TriggerPoint GRID, this fills that gap.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>36 inches long, multi-density speckled foam</li>
             <li>3-year warranty</li>
             <li>Repels liquids, easy to maintain</li>
@@ -408,13 +391,8 @@ const BestFoamRollersRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Portable
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Portable</span>
               <h3 className="text-xl font-semibold">TheraGun Mini (3rd Generation)</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -428,7 +406,7 @@ const BestFoamRollersRecoveryPageContent = (
             in a carry-on as well.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Ultra-portable percussion massager</li>
             <li>3 speed settings</li>
             <li>180-minute battery life, USB-C charging</li>
@@ -470,13 +448,8 @@ const BestFoamRollersRecoveryPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Back
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Back</span>
               <h3 className="text-xl font-semibold">Chirp Wheel+ Back Roller (3-Pack)</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -489,7 +462,7 @@ const BestFoamRollersRecoveryPageContent = (
             foam rollers are too wide to get between the shoulder blades effectively.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>3 sizes: 6 inches (deep), 10 inches (medium), 12 inches (gentle)</li>
             <li>5-inch width fits between shoulder blades</li>
             <li>PVC core with padded foam exterior</li>
@@ -514,7 +487,7 @@ const BestFoamRollersRecoveryPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B084DDFXB1?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Chirp+Wheel%2B+Back+Roller+%283-Pack%29&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -532,7 +505,6 @@ const BestFoamRollersRecoveryPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Product</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Type</th>
                 <th className="border p-3 text-center">Best for</th>
               </tr>
@@ -541,35 +513,30 @@ const BestFoamRollersRecoveryPageContent = (
               <tr>
                 <td className="border p-3">TriggerPoint GRID</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.6</td>
                 <td className="border p-3 text-center">Textured 13″</td>
                 <td className="border p-3 text-center">Overall best</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">LuxFit HD</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Solid 36″</td>
                 <td className="border p-3 text-center">Budget</td>
               </tr>
               <tr>
                 <td className="border p-3">LuxFit Speckled</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Multi-density 36″</td>
                 <td className="border p-3 text-center">Value</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">TheraGun Mini</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Massage gun</td>
                 <td className="border p-3 text-center">Travel</td>
               </tr>
               <tr>
                 <td className="border p-3">Chirp Wheel+</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Back wheel (3)</td>
                 <td className="border p-3 text-center">Back pain</td>
               </tr>
@@ -579,7 +546,7 @@ const BestFoamRollersRecoveryPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Foam rolling basics</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Roll slowly:</strong> 1-2 inches per second. Fast rolling does almost nothing.
             </li>
@@ -608,7 +575,7 @@ const BestFoamRollersRecoveryPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best overall:</strong> <strong>TriggerPoint GRID</strong> is the gold standard
             for a reason. Durable, portable, effective.

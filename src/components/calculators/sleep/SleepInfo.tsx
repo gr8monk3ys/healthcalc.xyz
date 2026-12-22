@@ -8,7 +8,7 @@ export default function SleepInfo() {
         Most sleep cycles last about 90 minutes. Waking up between cycles can help you feel more
         rested. This calculator suggests bedtimes or wake times based on common cycle lengths.
       </p>
-      <ul className="list-disc list-inside text-gray-600 space-y-2">
+      <ul className="list-disc list-outside pl-5 text-gray-600 space-y-2">
         <li>Aim for 4-6 cycles (6 to 9 hours) whenever possible.</li>
         <li>Keep a consistent schedule to improve sleep quality.</li>
         <li>Reduce screen time and caffeine close to bedtime.</li>

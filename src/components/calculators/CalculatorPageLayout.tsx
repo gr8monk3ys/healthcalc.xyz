@@ -16,7 +16,6 @@ import RelatedCalculators from '@/components/RelatedCalculators';
 import EmbedCalculator from '@/components/calculators/EmbedCalculator';
 import AdBlock from '@/components/AdBlock';
 import RelatedGuides from '@/components/RelatedGuides';
-import Accordion from '@/components/ui/Accordion';
 import { ResultsEmailCapture } from '@/components/ResultsEmailCapture';
 import { toAbsoluteUrl } from '@/lib/site';
 import { NEWSLETTER_ENABLED } from '@/lib/newsletter';
@@ -124,8 +123,8 @@ function SupplementalDisclosure({
   className?: string;
 }): React.ReactElement {
   return (
-    <details className={`group glass-panel rounded-2xl ${className}`}>
-      <summary className="flex cursor-pointer list-none items-center justify-between gap-3 rounded-2xl px-5 py-4 text-sm font-semibold text-slate-900 marker:hidden hover:bg-[var(--surface-muted)] dark:text-white">
+    <details className={`group facts-doc border-b border-ink ${className}`}>
+      <summary className="facts-link cursor-pointer list-none items-center font-bold marker:hidden [&::-webkit-details-marker]:hidden">
         {summary}
         <svg
           aria-hidden="true"
@@ -144,7 +143,7 @@ function SupplementalDisclosure({
           />
         </svg>
       </summary>
-      <div className="px-5 pb-5">{children}</div>
+      <div className="pt-3 pb-8">{children}</div>
     </details>
   );
 }
@@ -284,7 +283,7 @@ function CalculatorPageLayoutContent({
   return (
     <ErrorBoundary>
       <ResultsShareProvider>
-        <div className="max-w-4xl mx-auto" data-calculator-page="">
+        <div className="mx-auto max-w-5xl" data-calculator-page="">
           {isCurrentChainStep && chainState && (
             <ChainProgressBar chainState={chainState} onExit={exitChain} />
           )}
@@ -300,7 +299,7 @@ function CalculatorPageLayoutContent({
           </div>
 
           <div
-            className={`grid grid-cols-1 md:grid-cols-3 md:max-lg:grid-cols-1 md:max-lg:[&>*]:col-auto gap-8 mb-8 ${
+            className={`calc-grid mb-12 grid grid-cols-1 gap-8 ${
               showResultsCapture ? '' : 'calc-grid--form-primary'
             }`}
           >
@@ -337,55 +336,6 @@ function CalculatorPageLayoutContent({
             <AdBlock slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_RESULT} format="rectangle" />
           </div>
 
-          <div className="perf-defer-section mb-6">
-            <SocialShare
-              url={localizePath(`/${calculatorSlug}`)}
-              title={socialTitle}
-              description={socialDescription}
-              hashtags={shareHashtags}
-            />
-          </div>
-
-          <div className="perf-defer-section">
-            <Accordion title={t('calculator.embed.title')} defaultOpen={false}>
-              <EmbedCalculator calculatorSlug={calculatorSlug} title={title} />
-            </Accordion>
-          </div>
-
-          <div className="perf-defer-section">
-            <RelatedCalculators
-              currentSlug={calculatorSlug}
-              title={t('calculator.relatedCalculators.title')}
-            />
-          </div>
-
-          {availableChains.length > 0 && (
-            <div className="perf-defer-section my-8">
-              <h2 className="mb-4 border-b-4 border-ink pb-1 text-2xl font-black">
-                Guided Workflows
-              </h2>
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                {availableChains.map(chain => (
-                  <Link
-                    key={chain.id}
-                    href={`/chains?start=${chain.id}`}
-                    className="glass-panel rounded-xl p-4 transition hover:-translate-y-0.5 hover:shadow-lg block"
-                  >
-                    <p className="font-medium text-sm">{chain.name}</p>
-                    <p className="mt-1 text-xs opacity-60">{chain.description}</p>
-                    <p className="mt-2 text-xs text-[var(--accent)] font-medium">
-                      {chain.steps.length} steps &middot; Start workflow &rarr;
-                    </p>
-                  </Link>
-                ))}
-              </div>
-            </div>
-          )}
-
-          <div className="perf-defer-section">
-            <RelatedGuides title={t('calculator.relatedGuides.title')} />
-          </div>
-
           <FAQSection
             faqs={faqs}
             title={
@@ -394,44 +344,78 @@ function CalculatorPageLayoutContent({
                 topic: title.replace(' Calculator', ''),
               })
             }
-            className="perf-defer-section mb-8"
+            className="perf-defer-section"
           />
 
           {understandingSection ? (
             <SupplementalDisclosure
               summary={`Learn More About ${title.replace(' Calculator', '')}`}
-              className="perf-defer-section my-8"
+              className="perf-defer-section"
             >
               {understandingSection}
             </SupplementalDisclosure>
           ) : null}
 
-          {relatedArticles && relatedArticles.length > 0 ? (
-            <SupplementalDisclosure
-              summary={t('calculator.relatedArticles.title')}
-              className="perf-defer-section my-8"
-            >
+          <div className="perf-defer-section mt-14 grid gap-x-12 gap-y-10 md:grid-cols-2">
+            <RelatedCalculators
+              currentSlug={calculatorSlug}
+              title={t('calculator.relatedCalculators.title')}
+            />
+            <RelatedGuides title={t('calculator.relatedGuides.title')} />
+            {availableChains.length > 0 && (
+              <section>
+                <h2 className="facts-title mb-2">Guided Workflows</h2>
+                <ul className="facts-list">
+                  {availableChains.map(chain => (
+                    <li key={chain.id}>
+                      <Link href={`/chains?start=${chain.id}`} className="facts-link">
+                        <span className="min-w-0">
+                          <span className="block font-bold">{chain.name}</span>
+                          <span className="block text-sm text-ink-2">{chain.description}</span>
+                        </span>
+                        <span className="shrink-0 text-sm font-bold tabular-nums">
+                          {chain.steps.length} steps
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {relatedArticles && relatedArticles.length > 0 ? (
               <RelatedArticles
                 currentSlug=""
                 articles={relatedArticles}
                 title={t('calculator.relatedArticles.title')}
-                className="my-0"
               />
-            </SupplementalDisclosure>
-          ) : null}
+            ) : null}
+          </div>
 
-          {NEWSLETTER_ENABLED ? (
-            <SupplementalDisclosure
-              summary={newsletterTitle ?? 'Newsletter'}
-              className="perf-defer-section my-8"
-            >
-              <NewsletterSignup
-                title={newsletterTitle}
-                description={newsletterDescription}
-                className="my-0"
+          <div className="perf-defer-section mt-14">
+            {/* The result has its own share bar; one is enough. */}
+            {showResultsCapture ? null : (
+              <SocialShare
+                url={localizePath(`/${calculatorSlug}`)}
+                title={socialTitle}
+                description={socialDescription}
+                hashtags={shareHashtags}
+                className="mb-6"
               />
+            )}
+            <SupplementalDisclosure summary={t('calculator.embed.title')}>
+              <EmbedCalculator calculatorSlug={calculatorSlug} title={title} />
             </SupplementalDisclosure>
-          ) : null}
+
+            {NEWSLETTER_ENABLED ? (
+              <SupplementalDisclosure summary={newsletterTitle ?? 'Newsletter'}>
+                <NewsletterSignup
+                  title={newsletterTitle}
+                  description={newsletterDescription}
+                  className="my-0"
+                />
+              </SupplementalDisclosure>
+            ) : null}
+          </div>
 
           <StructuredData data={structuredData} />
           <StructuredData

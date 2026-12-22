@@ -105,9 +105,7 @@ const BestSmartScalesPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Smart Scales for Body Composition Tracking in 2026
         </h1>
@@ -137,7 +135,7 @@ const BestSmartScalesPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#withings-body-smart" className="text-accent hover:underline">
                 Best Overall: Withings Body Smart
@@ -201,7 +199,7 @@ const BestSmartScalesPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/body-fat" className="text-accent hover:underline">
                 Body Fat Calculator
@@ -225,7 +223,7 @@ const BestSmartScalesPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-fitness-trackers-calorie-tracking"
@@ -253,7 +251,7 @@ const BestSmartScalesPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-4">Key Features to Consider</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Accuracy:</strong> Look for scales with multiple sensors and ITO (Indium Tin
               Oxide) coating for better conductivity
@@ -284,9 +282,7 @@ const BestSmartScalesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Editor’s Choice
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Editor’s Choice</span>
               <h3 className="text-xl font-semibold">Withings Body Smart</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -299,7 +295,7 @@ const BestSmartScalesPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>
               8 body composition metrics (weight, BMI, fat mass, muscle mass, bone mass, water %,
               visceral fat, BMR)
@@ -358,9 +354,7 @@ const BestSmartScalesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">RENPHO Smart Scale</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -373,7 +367,7 @@ const BestSmartScalesPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>
               13 body measurements including weight, BMI, body fat, muscle mass, metabolic age
             </li>
@@ -426,9 +420,7 @@ const BestSmartScalesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Most Features
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Most Features</span>
               <h3 className="text-xl font-semibold">Eufy Smart Scale P2 Pro</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
@@ -441,7 +433,7 @@ const BestSmartScalesPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>16 body measurements including heart rate, BMI, body fat, muscle mass, BMR</li>
             <li>ITO coating for accurate bioelectrical impedance analysis</li>
             <li>3D Virtual Body Model showing visual progress</li>
@@ -497,9 +489,7 @@ const BestSmartScalesPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Beginner Friendly
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Beginner Friendly</span>
               <h3 className="text-xl font-semibold">Etekcity ESF-551</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -511,7 +501,7 @@ const BestSmartScalesPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Best For:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>First-time smart scale buyers</li>
             <li>Households that want an easy setup</li>
             <li>Budget-conscious tracking</li>
@@ -558,7 +548,7 @@ const BestSmartScalesPageContent = (
             actually what matters most for health monitoring.
           </p>
           <p className="mt-4">For best accuracy with any smart scale:</p>
-          <ul className="list-disc list-inside mt-2 space-y-1">
+          <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
             <li>Weigh yourself at the same time daily (morning, after bathroom, before eating)</li>
             <li>Ensure bare feet are dry and positioned correctly on sensors</li>
             <li>Stay hydrated consistently from day to day</li>
@@ -573,7 +563,7 @@ const BestSmartScalesPageContent = (
 
         <p>Your smart scale data becomes more powerful when combined with our calculators:</p>
 
-        <ul className="list-disc list-inside space-y-3 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-3 my-6">
           <li>
             <strong>BMI Trends:</strong> Use our{' '}
             <Link href="/bmi" className="text-accent hover:underline">
@@ -654,7 +644,7 @@ const BestSmartScalesPageContent = (
 
         <p>The best smart scale for you depends on your budget and needs:</p>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Invest in accuracy:</strong> Get the <strong>Withings Body Smart</strong> if you
             want the most reliable data and can afford the premium

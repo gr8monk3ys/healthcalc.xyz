@@ -152,6 +152,39 @@ export default function FFMICalculator({ serverHeader }: { serverHeader?: React.
     weight,
   });
 }
+const faqs = [
+  {
+    question: 'What is a good FFMI?',
+    answer:
+      'For natural lifters, an adjusted FFMI of 20-22 is good, 22-24 is excellent, and 24-25 is exceptional. Values above 25 are rare without performance-enhancing drugs.',
+  },
+  {
+    question: 'How is FFMI different from BMI?',
+    answer:
+      'BMI measures total body mass relative to height, while FFMI measures only lean mass (muscle, bone, organs) relative to height. FFMI is more useful for assessing muscle development and doesn’t penalize muscular individuals like BMI does.',
+  },
+  {
+    question: 'Why does FFMI need to be adjusted for height?',
+    answer:
+      'Taller individuals naturally have lower FFMI values due to the square relationship between height and mass. The adjustment formula normalizes all values to 1.8m height, making comparisons fair regardless of height.',
+  },
+  {
+    question: 'Can I achieve an FFMI of 25 naturally?',
+    answer:
+      'While possible for genetic outliers with years of dedicated training and optimal nutrition, an adjusted FFMI of 25 represents the upper limit of natural potential for most people. Values significantly above 25 are very unlikely to be natural.',
+  },
+  {
+    question: 'How accurate does my body fat percentage need to be?',
+    answer:
+      'FFMI is highly sensitive to body fat percentage. A 5% error in body fat can change your FFMI by 1-2 points. Use the most accurate measurement method available (DEXA, hydrostatic weighing, or multiple-site caliper measurements).',
+  },
+  {
+    question: 'What was the original FFMI research?',
+    answer:
+      'Kouri et al. (1995) studied 157 male athletes (83 drug-free, 74 steroid users). They found drug-free athletes had an adjusted FFMI of 22.8 ± 2.3, with a maximum of 25.4, while steroid users averaged 26.4 ± 2.4, with some exceeding 30.',
+  },
+];
+
 function renderFFMICalculatorView({
   serverHeader,
   bodyFatPercentage,
@@ -173,7 +206,7 @@ function renderFFMICalculatorView({
       description="Calculate your Fat-Free Mass Index (FFMI) to assess muscle mass development and compare to natural muscular potential"
       calculatorSlug="ffmi"
       chainResultData={chainResultData}
-      faqs={[]}
+      faqs={faqs}
       relatedArticles={[]}
       structuredData={{
         '@context': 'https://schema.org',
@@ -184,273 +217,212 @@ function renderFFMICalculatorView({
       }}
       showResultsCapture={showResult}
     >
-      <div className="grid md:grid-cols-2 gap-6">
-        <div className="neumorph p-6 rounded-lg">
-          <form
-            onSubmit={e => {
-              handleSubmit(e);
-              focusFirstInvalidField(e.currentTarget);
-            }}
-          >
-            <div className="space-y-4">
-              {/* Weight Input */}
-              <div>
-                <label htmlFor="weight" className="block text-sm font-medium mb-1">
-                  Weight
-                  <span className="text-red-500 ml-1">*</span>
-                </label>
-                <div className="flex gap-2">
+      <>
+        <div className="md:col-span-1">
+          <div className="neumorph p-6 rounded-lg">
+            <h2>Enter Your Details</h2>
+            <form
+              onSubmit={e => {
+                handleSubmit(e);
+                focusFirstInvalidField(e.currentTarget);
+              }}
+            >
+              <div className="space-y-4">
+                {/* Weight Input */}
+                <div>
+                  <label htmlFor="weight" className="block text-sm font-medium mb-1">
+                    Weight
+                    <span className="text-red-500 ml-1">*</span>
+                  </label>
+                  <div className="flex gap-2">
+                    <input
+                      aria-invalid={errors.weight ? true : undefined}
+                      aria-describedby={errors.weight ? 'weight-error' : undefined}
+                      name="weight"
+                      autoComplete="off"
+                      inputMode="decimal"
+                      id="weight"
+                      type="number"
+                      step="0.1"
+                      value={weight.value}
+                      onChange={e =>
+                        weight.setValue(e.target.value === '' ? '' : parseFloat(e.target.value))
+                      }
+                      placeholder={weight.placeholder}
+                      className={`flex-1 neumorph-inset px-4 py-2 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                        errors.weight ? 'ring-2 ring-red-500' : ''
+                      }`}
+                    />
+                    <button
+                      type="button"
+                      onClick={weight.toggle}
+                      className="neumorph px-4 py-2 rounded-lg hover:bg-gray-100 transition-colors font-medium"
+                    >
+                      {weight.unit}
+                    </button>
+                  </div>
+                  {errors.weight && (
+                    <p id="weight-error" role="alert" className="text-red-500 text-xs mt-1">
+                      {errors.weight}
+                    </p>
+                  )}
+                </div>
+
+                {/* Height Input */}
+                <div>
+                  <label htmlFor="height" className="block text-sm font-medium mb-1">
+                    Height
+                    <span className="text-red-500 ml-1">*</span>
+                  </label>
+                  <div className="flex gap-2">
+                    <input
+                      aria-invalid={errors.height ? true : undefined}
+                      aria-describedby={errors.height ? 'height-error' : undefined}
+                      name="height"
+                      autoComplete="off"
+                      inputMode="decimal"
+                      id="height"
+                      type="number"
+                      step="0.1"
+                      value={height.value}
+                      onChange={e =>
+                        height.setValue(e.target.value === '' ? '' : parseFloat(e.target.value))
+                      }
+                      placeholder={height.placeholder}
+                      className={`flex-1 neumorph-inset px-4 py-2 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                        errors.height ? 'ring-2 ring-red-500' : ''
+                      }`}
+                    />
+                    <button
+                      type="button"
+                      onClick={height.toggle}
+                      className="neumorph px-4 py-2 rounded-lg hover:bg-gray-100 transition-colors font-medium"
+                    >
+                      {height.unit}
+                    </button>
+                  </div>
+                  {errors.height && (
+                    <p id="height-error" role="alert" className="text-red-500 text-xs mt-1">
+                      {errors.height}
+                    </p>
+                  )}
+                </div>
+
+                {/* Body Fat Percentage Input */}
+                <div>
+                  <label htmlFor="bodyFatPercentage" className="block text-sm font-medium mb-1">
+                    Body Fat Percentage
+                    <span className="text-red-500 ml-1">*</span>
+                  </label>
                   <input
-                    aria-invalid={errors.weight ? true : undefined}
-                    aria-describedby={errors.weight ? 'weight-error' : undefined}
-                    name="weight"
+                    aria-invalid={errors.bodyFatPercentage ? true : undefined}
+                    aria-describedby={
+                      errors.bodyFatPercentage ? 'bodyFatPercentage-error' : undefined
+                    }
+                    name="bodyFatPercentage"
                     autoComplete="off"
                     inputMode="decimal"
-                    id="weight"
+                    id="bodyFatPercentage"
                     type="number"
                     step="0.1"
-                    value={weight.value}
+                    value={bodyFatPercentage}
                     onChange={e =>
-                      weight.setValue(e.target.value === '' ? '' : parseFloat(e.target.value))
+                      setBodyFatPercentage(e.target.value === '' ? '' : parseFloat(e.target.value))
                     }
-                    placeholder={weight.placeholder}
-                    className={`flex-1 neumorph-inset px-4 py-2 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                      errors.weight ? 'ring-2 ring-red-500' : ''
+                    placeholder="e.g. 15…"
+                    className={`w-full neumorph-inset px-4 py-2 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                      errors.bodyFatPercentage ? 'ring-2 ring-red-500' : ''
                     }`}
                   />
-                  <button
-                    type="button"
-                    onClick={weight.toggle}
-                    className="neumorph px-4 py-2 rounded-lg hover:bg-gray-100 transition-colors font-medium"
-                  >
-                    {weight.unit}
-                  </button>
-                </div>
-                {errors.weight && (
-                  <p id="weight-error" role="alert" className="text-red-500 text-xs mt-1">
-                    {errors.weight}
+                  {errors.bodyFatPercentage && (
+                    <p
+                      id="bodyFatPercentage-error"
+                      role="alert"
+                      className="text-red-500 text-xs mt-1"
+                    >
+                      {errors.bodyFatPercentage}
+                    </p>
+                  )}
+                  <p className="text-xs text-gray-500 mt-1">
+                    If you don’t know your body fat percentage, use our{' '}
+                    <Link href={localizePath('/body-fat')} className="text-accent hover:underline">
+                      Body Fat Calculator
+                    </Link>{' '}
+                    first.
                   </p>
+                </div>
+
+                {/* Submit Button */}
+                <button
+                  type="submit"
+                  className="w-full bg-accent text-white py-3 rounded-lg font-semibold hover:bg-accent-dark transition-colors neumorph-button"
+                >
+                  Calculate FFMI
+                </button>
+
+                {/* Calculation Error */}
+                {calculationError && (
+                  <div className="bg-red-50 border border-red-200 rounded-lg p-4" role="alert">
+                    <p className="text-red-600 text-sm">{calculationError}</p>
+                  </div>
                 )}
               </div>
+            </form>
+          </div>
+        </div>
 
-              {/* Height Input */}
-              <div>
-                <label htmlFor="height" className="block text-sm font-medium mb-1">
-                  Height
-                  <span className="text-red-500 ml-1">*</span>
-                </label>
-                <div className="flex gap-2">
-                  <input
-                    aria-invalid={errors.height ? true : undefined}
-                    aria-describedby={errors.height ? 'height-error' : undefined}
-                    name="height"
-                    autoComplete="off"
-                    inputMode="decimal"
-                    id="height"
-                    type="number"
-                    step="0.1"
-                    value={height.value}
-                    onChange={e =>
-                      height.setValue(e.target.value === '' ? '' : parseFloat(e.target.value))
-                    }
-                    placeholder={height.placeholder}
-                    className={`flex-1 neumorph-inset px-4 py-2 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                      errors.height ? 'ring-2 ring-red-500' : ''
-                    }`}
-                  />
-                  <button
-                    type="button"
-                    onClick={height.toggle}
-                    className="neumorph px-4 py-2 rounded-lg hover:bg-gray-100 transition-colors font-medium"
-                  >
-                    {height.unit}
-                  </button>
-                </div>
-                {errors.height && (
-                  <p id="height-error" role="alert" className="text-red-500 text-xs mt-1">
-                    {errors.height}
-                  </p>
-                )}
-              </div>
+        <div className="calc-aside space-y-10 md:col-span-2">
+          {showResult && result ? <FFMIResultDisplay result={result} /> : null}
 
-              {/* Body Fat Percentage Input */}
-              <div>
-                <label htmlFor="bodyFatPercentage" className="block text-sm font-medium mb-1">
-                  Body Fat Percentage
-                  <span className="text-red-500 ml-1">*</span>
-                </label>
-                <input
-                  aria-invalid={errors.bodyFatPercentage ? true : undefined}
-                  aria-describedby={
-                    errors.bodyFatPercentage ? 'bodyFatPercentage-error' : undefined
-                  }
-                  name="bodyFatPercentage"
-                  autoComplete="off"
-                  inputMode="decimal"
-                  id="bodyFatPercentage"
-                  type="number"
-                  step="0.1"
-                  value={bodyFatPercentage}
-                  onChange={e =>
-                    setBodyFatPercentage(e.target.value === '' ? '' : parseFloat(e.target.value))
-                  }
-                  placeholder="e.g. 15…"
-                  className={`w-full neumorph-inset px-4 py-2 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                    errors.bodyFatPercentage ? 'ring-2 ring-red-500' : ''
-                  }`}
-                />
-                {errors.bodyFatPercentage && (
-                  <p
-                    id="bodyFatPercentage-error"
-                    role="alert"
-                    className="text-red-500 text-xs mt-1"
-                  >
-                    {errors.bodyFatPercentage}
-                  </p>
-                )}
-                <p className="text-xs text-gray-500 mt-1">
-                  If you don’t know your body fat percentage, use our{' '}
-                  <Link href={localizePath('/body-fat')} className="text-accent hover:underline">
-                    Body Fat Calculator
-                  </Link>{' '}
-                  first.
-                </p>
-              </div>
-
-              {/* Submit Button */}
-              <button
-                type="submit"
-                className="w-full bg-accent text-white py-3 rounded-lg font-semibold hover:bg-accent-dark transition-colors neumorph-button"
-              >
-                Calculate FFMI
-              </button>
-
-              {/* Calculation Error */}
-              {calculationError && (
-                <div className="bg-red-50 border border-red-200 rounded-lg p-4" role="alert">
-                  <p className="text-red-600 text-sm">{calculationError}</p>
-                </div>
-              )}
+          <div className="neumorph p-6 rounded-lg">
+            <h2>What is FFMI?</h2>
+            <div className="space-y-3">
+              <p>
+                Fat-Free Mass Index (FFMI) is a measurement that normalizes lean body mass for
+                height, similar to how BMI normalizes total body weight. It was developed to assess
+                muscle development and help distinguish between natural and enhanced athletes.
+              </p>
+              <p>
+                The formula was introduced by Kouri et al. (1995) in their landmark study comparing
+                drug-free athletes to steroid users. They found that natural bodybuilders rarely
+                exceeded an adjusted FFMI of 25, while steroid users commonly exceeded this
+                threshold.
+              </p>
+              <p>
+                <strong>Key FFMI Ranges:</strong>
+              </p>
+              <ul className="list-disc list-outside pl-5 space-y-1">
+                <li>18-20: Average untrained individual</li>
+                <li>20-22: Above average with consistent training</li>
+                <li>22-23: Excellent development, dedicated training</li>
+                <li>23-25: Superior, near natural genetic limit</li>
+                <li>25+: Typically requires performance-enhancing drugs</li>
+              </ul>
+              <p>
+                <strong>Important Notes:</strong>
+              </p>
+              <ul className="list-disc list-outside pl-5 space-y-1">
+                <li>
+                  FFMI requires an accurate body fat percentage measurement. Inaccurate body fat
+                  estimates will skew results.
+                </li>
+                <li>
+                  The adjusted FFMI accounts for height differences, normalizing all values to a
+                  1.8m (5′11″) reference height.
+                </li>
+                <li>
+                  While FFMI is a useful indicator, it’s not a definitive test for steroid use.
+                  Exceptional genetic outliers and measurement errors can affect results.
+                </li>
+                <li>
+                  Factors like hydration, training status, and measurement timing can influence the
+                  calculation.
+                </li>
+              </ul>
             </div>
-          </form>
-        </div>
-
-        {/* Result Display */}
-        {showResult && result && (
-          <div>
-            <FFMIResultDisplay result={result} />
-          </div>
-        )}
-      </div>
-
-      {/* Information Section */}
-      <div className="mt-8 neumorph p-6 rounded-lg">
-        <h2 className="text-xl font-semibold mb-4">What is FFMI?</h2>
-        <div className="space-y-3 text-sm">
-          <p>
-            Fat-Free Mass Index (FFMI) is a measurement that normalizes lean body mass for height,
-            similar to how BMI normalizes total body weight. It was developed to assess muscle
-            development and help distinguish between natural and enhanced athletes.
-          </p>
-          <p>
-            The formula was introduced by Kouri et al. (1995) in their landmark study comparing
-            drug-free athletes to steroid users. They found that natural bodybuilders rarely
-            exceeded an adjusted FFMI of 25, while steroid users commonly exceeded this threshold.
-          </p>
-          <p>
-            <strong>Key FFMI Ranges:</strong>
-          </p>
-          <ul className="list-disc list-inside ml-4 space-y-1">
-            <li>18-20: Average untrained individual</li>
-            <li>20-22: Above average with consistent training</li>
-            <li>22-23: Excellent development, dedicated training</li>
-            <li>23-25: Superior, near natural genetic limit</li>
-            <li>25+: Typically requires performance-enhancing drugs</li>
-          </ul>
-          <p>
-            <strong>Important Notes:</strong>
-          </p>
-          <ul className="list-disc list-inside ml-4 space-y-1">
-            <li>
-              FFMI requires an accurate body fat percentage measurement. Inaccurate body fat
-              estimates will skew results.
-            </li>
-            <li>
-              The adjusted FFMI accounts for height differences, normalizing all values to a 1.8m
-              (5′11″) reference height.
-            </li>
-            <li>
-              While FFMI is a useful indicator, it’s not a definitive test for steroid use.
-              Exceptional genetic outliers and measurement errors can affect results.
-            </li>
-            <li>
-              Factors like hydration, training status, and measurement timing can influence the
-              calculation.
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      {/* FAQ Section */}
-      <div className="mt-8 neumorph p-6 rounded-lg">
-        <h2 className="text-xl font-semibold mb-4">Frequently Asked Questions</h2>
-        <div className="space-y-4">
-          <div>
-            <h3 className="font-medium mb-1">What is a good FFMI?</h3>
-            <p className="text-sm text-gray-600">
-              For natural lifters, an adjusted FFMI of 20-22 is good, 22-24 is excellent, and 24-25
-              is exceptional. Values above 25 are rare without performance-enhancing drugs.
-            </p>
-          </div>
-
-          <div>
-            <h3 className="font-medium mb-1">How is FFMI different from BMI?</h3>
-            <p className="text-sm text-gray-600">
-              BMI measures total body mass relative to height, while FFMI measures only lean mass
-              (muscle, bone, organs) relative to height. FFMI is more useful for assessing muscle
-              development and doesn’t penalize muscular individuals like BMI does.
-            </p>
-          </div>
-
-          <div>
-            <h3 className="font-medium mb-1">Why does FFMI need to be adjusted for height?</h3>
-            <p className="text-sm text-gray-600">
-              Taller individuals naturally have lower FFMI values due to the square relationship
-              between height and mass. The adjustment formula normalizes all values to 1.8m height,
-              making comparisons fair regardless of height.
-            </p>
-          </div>
-
-          <div>
-            <h3 className="font-medium mb-1">Can I achieve an FFMI of 25 naturally?</h3>
-            <p className="text-sm text-gray-600">
-              While possible for genetic outliers with years of dedicated training and optimal
-              nutrition, an adjusted FFMI of 25 represents the upper limit of natural potential for
-              most people. Values significantly above 25 are very unlikely to be natural.
-            </p>
-          </div>
-
-          <div>
-            <h3 className="font-medium mb-1">
-              How accurate does my body fat percentage need to be?
-            </h3>
-            <p className="text-sm text-gray-600">
-              FFMI is highly sensitive to body fat percentage. A 5% error in body fat can change
-              your FFMI by 1-2 points. Use the most accurate measurement method available (DEXA,
-              hydrostatic weighing, or multiple-site caliper measurements).
-            </p>
-          </div>
-
-          <div>
-            <h3 className="font-medium mb-1">What was the original FFMI research?</h3>
-            <p className="text-sm text-gray-600">
-              Kouri et al. (1995) studied 157 male athletes (83 drug-free, 74 steroid users). They
-              found drug-free athletes had an adjusted FFMI of 22.8 ± 2.3, with a maximum of 25.4,
-              while steroid users averaged 26.4 ± 2.4, with some exceeding 30.
-            </p>
           </div>
         </div>
-      </div>
+      </>
     </CalculatorPageLayout>
   );
 }

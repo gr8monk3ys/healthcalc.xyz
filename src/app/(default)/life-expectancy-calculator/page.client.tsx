@@ -381,349 +381,352 @@ function renderLifeExpectancyCalculatorView({
       }}
       showResultsCapture={showResult}
     >
-      <div className="space-y-8">
-        <form
-          onSubmit={e => {
-            handleSubmit(e);
-            focusFirstInvalidField(e.currentTarget);
-          }}
-          className="neumorph p-6 rounded-lg space-y-6"
-        >
-          <h2 className="text-xl font-semibold mb-4">Estimate Your Life Expectancy</h2>
+      <>
+        <div className="calc-form-long md:col-span-1">
+          <form
+            onSubmit={e => {
+              handleSubmit(e);
+              focusFirstInvalidField(e.currentTarget);
+            }}
+            className="neumorph p-6 rounded-lg space-y-6"
+          >
+            <h2 className="text-xl font-semibold mb-4">Estimate Your Life Expectancy</h2>
 
-          {/* Age and Gender */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {/* Age and Gender */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label htmlFor="age" className="block text-sm font-medium mb-1">
+                  Age
+                </label>
+                <input
+                  aria-invalid={errors.age ? true : undefined}
+                  aria-describedby={errors.age ? 'age-error' : undefined}
+                  name="age"
+                  autoComplete="off"
+                  inputMode="decimal"
+                  type="number"
+                  id="age"
+                  value={age}
+                  onChange={e => setAge(e.target.value === '' ? '' : parseInt(e.target.value, 10))}
+                  className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                    errors.age ? 'border border-red-500' : ''
+                  }`}
+                  placeholder="e.g. 45…"
+                  min="1"
+                  max="120"
+                />
+                {errors.age && (
+                  <p id="age-error" role="alert" className="text-red-500 text-sm mt-1">
+                    {errors.age}
+                  </p>
+                )}
+              </div>
+
+              <div>
+                <label htmlFor="gender" className="block text-sm font-medium mb-1">
+                  Gender
+                </label>
+                <select
+                  name="gender"
+                  id="gender"
+                  value={gender}
+                  onChange={e => setGender(e.target.value as 'male' | 'female')}
+                  className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                >
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                </select>
+              </div>
+            </div>
+
+            {/* BMI */}
             <div>
-              <label htmlFor="age" className="block text-sm font-medium mb-1">
-                Age
+              <label htmlFor="bmi" className="block text-sm font-medium mb-1">
+                BMI (Body Mass Index)
               </label>
               <input
-                aria-invalid={errors.age ? true : undefined}
-                aria-describedby={errors.age ? 'age-error' : undefined}
-                name="age"
+                aria-invalid={errors.bmi ? true : undefined}
+                aria-describedby={errors.bmi ? 'bmi-error' : undefined}
+                name="bmi"
                 autoComplete="off"
                 inputMode="decimal"
                 type="number"
-                id="age"
-                value={age}
-                onChange={e => setAge(e.target.value === '' ? '' : parseInt(e.target.value, 10))}
+                id="bmi"
+                value={bmi}
+                onChange={e => setBmi(e.target.value === '' ? '' : parseFloat(e.target.value))}
                 className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                  errors.age ? 'border border-red-500' : ''
+                  errors.bmi ? 'border border-red-500' : ''
                 }`}
-                placeholder="e.g. 45…"
-                min="1"
-                max="120"
+                placeholder="e.g. 22.5…"
+                step="0.1"
+                min="10"
+                max="60"
               />
-              {errors.age && (
-                <p id="age-error" role="alert" className="text-red-500 text-sm mt-1">
-                  {errors.age}
+              {errors.bmi && (
+                <p id="bmi-error" role="alert" className="text-red-500 text-sm mt-1">
+                  {errors.bmi}
+                </p>
+              )}
+              <p className="text-xs text-gray-600 mt-1">
+                Not sure of your BMI? Use our BMI calculator first.
+              </p>
+            </div>
+
+            {/* Smoking Status */}
+            <div>
+              <label htmlFor="smokingStatus" className="block text-sm font-medium mb-1">
+                Smoking Status
+              </label>
+              <select
+                name="smokingStatus"
+                id="smokingStatus"
+                value={smokingStatus}
+                onChange={e => setSmokingStatus(e.target.value as SmokingStatus)}
+                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                <option value="never">Never Smoked</option>
+                <option value="former">Former Smoker</option>
+                <option value="current-light">Current Smoker (Light)</option>
+                <option value="current-heavy">Current Smoker (Heavy)</option>
+              </select>
+            </div>
+
+            {/* Alcohol Intake */}
+            <div>
+              <label htmlFor="alcoholIntake" className="block text-sm font-medium mb-1">
+                Alcohol Intake
+              </label>
+              <select
+                name="alcoholIntake"
+                id="alcoholIntake"
+                value={alcoholIntake}
+                onChange={e => setAlcoholIntake(e.target.value as AlcoholIntake)}
+                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                <option value="none">None</option>
+                <option value="light">Light (1-7 drinks/week)</option>
+                <option value="moderate">Moderate (8-14 drinks/week)</option>
+                <option value="heavy">Heavy (15+ drinks/week)</option>
+              </select>
+            </div>
+
+            {/* Exercise Frequency */}
+            <div>
+              <label htmlFor="exerciseFrequency" className="block text-sm font-medium mb-1">
+                Exercise Frequency
+              </label>
+              <select
+                name="exerciseFrequency"
+                id="exerciseFrequency"
+                value={exerciseFrequency}
+                onChange={e => setExerciseFrequency(e.target.value as ExerciseFrequency)}
+                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                <option value="sedentary">Sedentary (little to no exercise)</option>
+                <option value="light">Light (1-2 days/week)</option>
+                <option value="moderate">Moderate (3-4 days/week)</option>
+                <option value="active">Active (5-6 days/week)</option>
+                <option value="very-active">Very Active (daily intense exercise)</option>
+              </select>
+            </div>
+
+            {/* Diet Quality */}
+            <div>
+              <label htmlFor="dietQuality" className="block text-sm font-medium mb-1">
+                Diet Quality
+              </label>
+              <select
+                name="dietQuality"
+                id="dietQuality"
+                value={dietQuality}
+                onChange={e => setDietQuality(e.target.value as DietQuality)}
+                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                <option value="poor">Poor (high processed food, low fruits/vegetables)</option>
+                <option value="average">Average (mixed diet)</option>
+                <option value="good">Good (mostly whole foods)</option>
+                <option value="excellent">Excellent (Mediterranean/plant-rich diet)</option>
+              </select>
+            </div>
+
+            {/* Sleep Hours */}
+            <div>
+              <label htmlFor="sleepHours" className="block text-sm font-medium mb-1">
+                Average Sleep (hours per night)
+              </label>
+              <input
+                aria-invalid={errors.sleepHours ? true : undefined}
+                aria-describedby={errors.sleepHours ? 'sleepHours-error' : undefined}
+                name="sleepHours"
+                autoComplete="off"
+                inputMode="decimal"
+                type="number"
+                id="sleepHours"
+                value={sleepHours}
+                onChange={e =>
+                  setSleepHours(e.target.value === '' ? '' : parseFloat(e.target.value))
+                }
+                className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+                  errors.sleepHours ? 'border border-red-500' : ''
+                }`}
+                placeholder="e.g. 7.5…"
+                step="0.5"
+                min="3"
+                max="12"
+              />
+              {errors.sleepHours && (
+                <p id="sleepHours-error" role="alert" className="text-red-500 text-sm mt-1">
+                  {errors.sleepHours}
                 </p>
               )}
             </div>
 
+            {/* Stress Level */}
             <div>
-              <label htmlFor="gender" className="block text-sm font-medium mb-1">
-                Gender
+              <label htmlFor="stressLevel" className="block text-sm font-medium mb-1">
+                Stress Level
               </label>
               <select
-                name="gender"
-                id="gender"
-                value={gender}
-                onChange={e => setGender(e.target.value as 'male' | 'female')}
+                name="stressLevel"
+                id="stressLevel"
+                value={stressLevel}
+                onChange={e => setStressLevel(e.target.value as StressLevel)}
                 className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               >
-                <option value="male">Male</option>
-                <option value="female">Female</option>
+                <option value="low">Low</option>
+                <option value="moderate">Moderate</option>
+                <option value="high">High</option>
+                <option value="very-high">Very High</option>
               </select>
             </div>
-          </div>
 
-          {/* BMI */}
-          <div>
-            <label htmlFor="bmi" className="block text-sm font-medium mb-1">
-              BMI (Body Mass Index)
-            </label>
-            <input
-              aria-invalid={errors.bmi ? true : undefined}
-              aria-describedby={errors.bmi ? 'bmi-error' : undefined}
-              name="bmi"
-              autoComplete="off"
-              inputMode="decimal"
-              type="number"
-              id="bmi"
-              value={bmi}
-              onChange={e => setBmi(e.target.value === '' ? '' : parseFloat(e.target.value))}
-              className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                errors.bmi ? 'border border-red-500' : ''
-              }`}
-              placeholder="e.g. 22.5…"
-              step="0.1"
-              min="10"
-              max="60"
-            />
-            {errors.bmi && (
-              <p id="bmi-error" role="alert" className="text-red-500 text-sm mt-1">
-                {errors.bmi}
+            {/* Family History of Longevity */}
+            <div>
+              <label className="flex items-center">
+                <input
+                  type="checkbox"
+                  name="familyHistoryLongevity"
+                  checked={familyHistoryLongevity}
+                  onChange={e => setFamilyHistoryLongevity(e.target.checked)}
+                  className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
+                />
+                <span className="text-sm font-medium">Family History of Longevity</span>
+              </label>
+              <p className="text-xs text-gray-600 mt-1 ml-6">
+                Check if close relatives (parents, grandparents) lived past 85
               </p>
-            )}
-            <p className="text-xs text-gray-600 mt-1">
-              Not sure of your BMI? Use our BMI calculator first.
-            </p>
-          </div>
+            </div>
 
-          {/* Smoking Status */}
-          <div>
-            <label htmlFor="smokingStatus" className="block text-sm font-medium mb-1">
-              Smoking Status
-            </label>
-            <select
-              name="smokingStatus"
-              id="smokingStatus"
-              value={smokingStatus}
-              onChange={e => setSmokingStatus(e.target.value as SmokingStatus)}
-              className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              <option value="never">Never Smoked</option>
-              <option value="former">Former Smoker</option>
-              <option value="current-light">Current Smoker (Light)</option>
-              <option value="current-heavy">Current Smoker (Heavy)</option>
-            </select>
-          </div>
+            {/* Chronic Conditions */}
+            <div>
+              <fieldset>
+                <legend className="block text-sm font-medium mb-2">
+                  Chronic Conditions (select all that apply)
+                </legend>
+                <div className="neumorph-inset p-4 rounded-lg grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {CHRONIC_CONDITIONS.map(condition => (
+                    <label key={condition.value} className="flex items-center cursor-pointer">
+                      <input
+                        type="checkbox"
+                        name="chronicConditions"
+                        value={condition.value}
+                        checked={chronicConditions.includes(condition.value)}
+                        onChange={() => handleConditionToggle(condition.value)}
+                        className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
+                      />
+                      <span className="text-sm">{condition.label}</span>
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+            </div>
 
-          {/* Alcohol Intake */}
-          <div>
-            <label htmlFor="alcoholIntake" className="block text-sm font-medium mb-1">
-              Alcohol Intake
-            </label>
-            <select
-              name="alcoholIntake"
-              id="alcoholIntake"
-              value={alcoholIntake}
-              onChange={e => setAlcoholIntake(e.target.value as AlcoholIntake)}
-              className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              <option value="none">None</option>
-              <option value="light">Light (1-7 drinks/week)</option>
-              <option value="moderate">Moderate (8-14 drinks/week)</option>
-              <option value="heavy">Heavy (15+ drinks/week)</option>
-            </select>
-          </div>
+            {/* Social Connections */}
+            <div>
+              <label htmlFor="socialConnections" className="block text-sm font-medium mb-1">
+                Social Connections
+              </label>
+              <select
+                name="socialConnections"
+                id="socialConnections"
+                value={socialConnections}
+                onChange={e => setSocialConnections(e.target.value as SocialConnection)}
+                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                <option value="isolated">Isolated (few or no close relationships)</option>
+                <option value="some">Some (a few close friends/family)</option>
+                <option value="strong">Strong (active social life and community)</option>
+              </select>
+            </div>
 
-          {/* Exercise Frequency */}
-          <div>
-            <label htmlFor="exerciseFrequency" className="block text-sm font-medium mb-1">
-              Exercise Frequency
-            </label>
-            <select
-              name="exerciseFrequency"
-              id="exerciseFrequency"
-              value={exerciseFrequency}
-              onChange={e => setExerciseFrequency(e.target.value as ExerciseFrequency)}
-              className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              <option value="sedentary">Sedentary (little to no exercise)</option>
-              <option value="light">Light (1-2 days/week)</option>
-              <option value="moderate">Moderate (3-4 days/week)</option>
-              <option value="active">Active (5-6 days/week)</option>
-              <option value="very-active">Very Active (daily intense exercise)</option>
-            </select>
-          </div>
+            {/* Buttons */}
+            <div>
+              <button type="submit" className="ui-btn-primary w-full">
+                Calculate Life Expectancy
+              </button>
+              <button
+                type="button"
+                onClick={onReset}
+                className="mt-1 block px-1 text-sm font-semibold underline decoration-[1.5px] underline-offset-[0.18em] hover:bg-mark hover:text-[var(--on-mark)]"
+              >
+                Reset
+              </button>
+            </div>
+          </form>
 
-          {/* Diet Quality */}
-          <div>
-            <label htmlFor="dietQuality" className="block text-sm font-medium mb-1">
-              Diet Quality
-            </label>
-            <select
-              name="dietQuality"
-              id="dietQuality"
-              value={dietQuality}
-              onChange={e => setDietQuality(e.target.value as DietQuality)}
-              className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              <option value="poor">Poor (high processed food, low fruits/vegetables)</option>
-              <option value="average">Average (mixed diet)</option>
-              <option value="good">Good (mostly whole foods)</option>
-              <option value="excellent">Excellent (Mediterranean/plant-rich diet)</option>
-            </select>
-          </div>
+          {calculationError && (
+            <div className="neumorph-inset rounded-lg border-red-500/40 p-4" role="alert">
+              <p className="text-red-600 dark:text-red-400">{calculationError}</p>
+            </div>
+          )}
+        </div>
 
-          {/* Sleep Hours */}
-          <div>
-            <label htmlFor="sleepHours" className="block text-sm font-medium mb-1">
-              Average Sleep (hours per night)
-            </label>
-            <input
-              aria-invalid={errors.sleepHours ? true : undefined}
-              aria-describedby={errors.sleepHours ? 'sleepHours-error' : undefined}
-              name="sleepHours"
-              autoComplete="off"
-              inputMode="decimal"
-              type="number"
-              id="sleepHours"
-              value={sleepHours}
-              onChange={e => setSleepHours(e.target.value === '' ? '' : parseFloat(e.target.value))}
-              className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                errors.sleepHours ? 'border border-red-500' : ''
-              }`}
-              placeholder="e.g. 7.5…"
-              step="0.5"
-              min="3"
-              max="12"
-            />
-            {errors.sleepHours && (
-              <p id="sleepHours-error" role="alert" className="text-red-500 text-sm mt-1">
-                {errors.sleepHours}
-              </p>
-            )}
-          </div>
+        <div className="calc-aside space-y-10 md:col-span-2">
+          {showResult && result && (
+            <>
+              <LifeExpectancyResultDisplay result={result} />
 
-          {/* Stress Level */}
-          <div>
-            <label htmlFor="stressLevel" className="block text-sm font-medium mb-1">
-              Stress Level
-            </label>
-            <select
-              name="stressLevel"
-              id="stressLevel"
-              value={stressLevel}
-              onChange={e => setStressLevel(e.target.value as StressLevel)}
-              className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              <option value="low">Low</option>
-              <option value="moderate">Moderate</option>
-              <option value="high">High</option>
-              <option value="very-high">Very High</option>
-            </select>
-          </div>
-
-          {/* Family History of Longevity */}
-          <div>
-            <label className="flex items-center">
-              <input
-                type="checkbox"
-                name="familyHistoryLongevity"
-                checked={familyHistoryLongevity}
-                onChange={e => setFamilyHistoryLongevity(e.target.checked)}
-                className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
+              <SaveResult
+                calculatorType="life-expectancy-calculator"
+                calculatorName="Life Expectancy Calculator"
+                data={{
+                  estimatedLifeExpectancy: result.estimatedLifeExpectancy,
+                  healthAge: result.healthAge,
+                  remainingYears: result.remainingYears,
+                  netEffect: result.netEffect,
+                  percentileRank: result.percentileRank,
+                }}
               />
-              <span className="text-sm font-medium">Family History of Longevity</span>
-            </label>
-            <p className="text-xs text-gray-600 mt-1 ml-6">
-              Check if close relatives (parents, grandparents) lived past 85
-            </p>
-          </div>
+            </>
+          )}
 
-          {/* Chronic Conditions */}
-          <div>
-            <fieldset>
-              <legend className="block text-sm font-medium mb-2">
-                Chronic Conditions (select all that apply)
-              </legend>
-              <div className="neumorph-inset p-4 rounded-lg grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {CHRONIC_CONDITIONS.map(condition => (
-                  <label key={condition.value} className="flex items-center cursor-pointer">
-                    <input
-                      type="checkbox"
-                      name="chronicConditions"
-                      value={condition.value}
-                      checked={chronicConditions.includes(condition.value)}
-                      onChange={() => handleConditionToggle(condition.value)}
-                      className="mr-2 w-4 h-4 text-accent focus-visible:ring-2 focus-visible:ring-accent"
-                    />
-                    <span className="text-sm">{condition.label}</span>
-                  </label>
-                ))}
-              </div>
-            </fieldset>
-          </div>
-
-          {/* Social Connections */}
-          <div>
-            <label htmlFor="socialConnections" className="block text-sm font-medium mb-1">
-              Social Connections
-            </label>
-            <select
-              name="socialConnections"
-              id="socialConnections"
-              value={socialConnections}
-              onChange={e => setSocialConnections(e.target.value as SocialConnection)}
-              className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
-            >
-              <option value="isolated">Isolated (few or no close relationships)</option>
-              <option value="some">Some (a few close friends/family)</option>
-              <option value="strong">Strong (active social life and community)</option>
-            </select>
-          </div>
-
-          {/* Buttons */}
-          <div className="flex gap-4">
-            <button
-              type="submit"
-              className="flex-1 neumorph px-6 py-3 rounded-lg hover:shadow-lg transition duration-200 font-medium"
-            >
-              Calculate Life Expectancy
-            </button>
-            <button
-              type="button"
-              onClick={onReset}
-              className="flex-1 neumorph px-6 py-3 rounded-lg hover:shadow-lg transition duration-200 font-medium"
-            >
-              Reset
-            </button>
-          </div>
-        </form>
-
-        {calculationError && (
-          <div className="neumorph-inset rounded-lg border-red-500/40 p-4" role="alert">
-            <p className="text-red-600 dark:text-red-400">{calculationError}</p>
-          </div>
-        )}
-
-        {showResult && result && (
-          <div className="space-y-6">
-            <LifeExpectancyResultDisplay result={result} />
-
-            <SaveResult
-              calculatorType="life-expectancy-calculator"
-              calculatorName="Life Expectancy Calculator"
-              data={{
-                estimatedLifeExpectancy: result.estimatedLifeExpectancy,
-                healthAge: result.healthAge,
-                remainingYears: result.remainingYears,
-                netEffect: result.netEffect,
-                percentileRank: result.percentileRank,
-              }}
-            />
-
-            <div className="neumorph p-6 rounded-lg">
-              <h3 className="text-lg font-semibold mb-4">Understanding Your Results</h3>
-              <div className="space-y-3 text-sm">
-                <p>
-                  <strong>Estimated Life Expectancy:</strong> Your projected lifespan based on
-                  current lifestyle factors compared to CDC baseline data for your gender. This is a
-                  statistical estimate, not a prediction.
-                </p>
-                <p>
-                  <strong>Health Age:</strong> Reflects how old your body effectively acts based on
-                  your habits. A health age lower than your chronological age means your lifestyle
-                  is working in your favor.
-                </p>
-                <p>
-                  <strong>Percentile Rank:</strong> Shows where you fall compared to the general
-                  population. A rank of 70 means you are projected to outlive 70% of people your age
-                  and gender.
-                </p>
-                <p>
-                  <strong>Lifestyle Factors:</strong> Each factor is based on large-scale
-                  epidemiological studies. The years gained or lost represent average effects across
-                  populations and may differ for individuals.
-                </p>
-              </div>
+          <div className="neumorph p-6 rounded-lg">
+            <h2>Understanding Your Results</h2>
+            <div className="space-y-3">
+              <p>
+                <strong>Estimated Life Expectancy:</strong> Your projected lifespan based on current
+                lifestyle factors compared to CDC baseline data for your gender. This is a
+                statistical estimate, not a prediction.
+              </p>
+              <p>
+                <strong>Health Age:</strong> Reflects how old your body effectively acts based on
+                your habits. A health age lower than your chronological age means your lifestyle is
+                working in your favor.
+              </p>
+              <p>
+                <strong>Percentile Rank:</strong> Shows where you fall compared to the general
+                population. A rank of 70 means you are projected to outlive 70% of people your age
+                and gender.
+              </p>
+              <p>
+                <strong>Lifestyle Factors:</strong> Each factor is based on large-scale
+                epidemiological studies. The years gained or lost represent average effects across
+                populations and may differ for individuals.
+              </p>
             </div>
           </div>
-        )}
-      </div>
+        </div>
+      </>
     </CalculatorPageLayout>
   );
 }

@@ -21,168 +21,130 @@ const GLP1ResultDisplay: React.FC<GLP1ResultDisplayProps> = ({ result, medicatio
   const monthlyLossMin = Math.round(result.expectedWeightLossPerWeek.min * 4.3 * 10) / 10;
   const monthlyLossMax = Math.round(result.expectedWeightLossPerWeek.max * 4.3 * 10) / 10;
 
+  const macros = [
+    {
+      label: 'Protein',
+      grams: `${result.proteinMinGrams}-${result.proteinMaxGrams}`,
+      calories: proteinCalories,
+      share: result.proteinPercentage,
+    },
+    {
+      label: 'Fat',
+      grams: result.fatGrams,
+      calories: fatCalories,
+      share: Math.round((fatCalories / result.adjustedCalories) * 100),
+    },
+    {
+      label: 'Carbs',
+      grams: result.carbGrams,
+      calories: carbCalories,
+      share: Math.round((carbCalories / result.adjustedCalories) * 100),
+    },
+  ];
+
   return (
     <div id="glp1-result" className="neumorph p-6 rounded-lg animate-fade-in">
-      <h2 className="text-xl font-semibold mb-4">Your GLP-1 Nutrition Targets</h2>
+      <h2>Your GLP-1 Nutrition Targets</h2>
 
-      {/* Medication & Goal */}
-      <div className="flex flex-wrap gap-3 mb-6">
-        <span className="neumorph-inset px-3 py-1 rounded-full text-sm font-medium">
-          {MEDICATION_LABELS[medication]}
+      <div className="facts-row facts-row--figure">
+        <span>
+          Adjusted Daily Calories
+          <span className="block text-sm font-normal">kcal/day</span>
         </span>
-        <span className="neumorph-inset px-3 py-1 rounded-full text-sm font-medium">
-          {GOAL_LABELS[goal]}
+        <span>{result.adjustedCalories}</span>
+      </div>
+      <div className="facts-row">
+        <span>Medication</span>
+        <span>{MEDICATION_LABELS[medication]}</span>
+      </div>
+      <div className="facts-row">
+        <span>Goal</span>
+        <span>{GOAL_LABELS[goal]}</span>
+      </div>
+      <div className="facts-row">
+        <span>Baseline TDEE</span>
+        <span>{result.tdee} kcal</span>
+      </div>
+      <div className="facts-row">
+        <span>Difference from TDEE</span>
+        <span className="facts-mark">
+          -{calorieReduction} kcal ({calorieReductionPercent}%)
         </span>
       </div>
 
-      {/* Adjusted Daily Calories */}
-      <div className="mb-6">
-        <h3 className="font-medium mb-2">Adjusted Daily Calories</h3>
-        <div className="neumorph-inset p-4 rounded-lg">
-          <div className="flex justify-between items-baseline mb-2">
-            <span className="text-3xl font-bold">{result.adjustedCalories}</span>
-            <span className="text-sm text-gray-600">kcal/day</span>
-          </div>
-          <div className="flex items-center gap-2 text-sm">
-            <span className="text-gray-600">Baseline TDEE: {result.tdee} kcal</span>
-            <span className="px-2 py-0.5 rounded bg-orange-100 text-orange-700 font-medium">
-              -{calorieReduction} kcal ({calorieReductionPercent}%)
-            </span>
-          </div>
+      <table className="facts-table mt-6 border-t-4 border-ink tabular-nums">
+        <caption className="sr-only">Macro Breakdown</caption>
+        <thead className="text-sm">
+          <tr>
+            <th scope="col" className="py-1.5 text-left font-bold">
+              Per day
+            </th>
+            <th scope="col" className="py-1.5 text-right font-bold">
+              Grams
+            </th>
+            <th scope="col" className="py-1.5 text-right font-bold">
+              kcal
+            </th>
+            <th scope="col" className="py-1.5 text-right font-bold">
+              Share
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {macros.map(macro => (
+            <tr key={macro.label} className="border-t border-ink">
+              <th scope="row" className="py-2 text-left font-extrabold">
+                {macro.label}
+              </th>
+              <td className="py-2 text-right text-lg font-black">{macro.grams}g</td>
+              <td className="py-2 text-right">{macro.calories}</td>
+              <td className="py-2 text-right">{macro.share}%</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
 
-          <div className="relative h-4 neumorph-inset rounded-full overflow-hidden mt-3">
-            <div
-              className="h-full bg-gradient-to-r from-blue-400 to-green-400"
-              style={{
-                width: `${Math.round((result.adjustedCalories / result.tdee) * 100)}%`,
-              }}
-            ></div>
-          </div>
-          <div className="flex justify-between text-xs mt-1 text-gray-600">
-            <span>0 kcal</span>
-            <span>TDEE: {result.tdee} kcal</span>
-          </div>
+      <div className="mt-6 border-t-4 border-ink pt-2">
+        <div className="flex items-baseline justify-between gap-4">
+          <h3>Daily Hydration Target</h3>
+          <p className="shrink-0 text-xl font-black tabular-nums">{result.hydrationLiters}L</p>
         </div>
+        <p className="mt-1 text-sm">
+          Minimum daily water intake (GLP-1 medications increase dehydration risk)
+        </p>
       </div>
 
-      {/* Macro Breakdown */}
-      <div className="mb-6">
-        <h3 className="font-medium mb-3">Macro Breakdown</h3>
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          {/* Protein */}
-          <div className="neumorph-inset p-4 rounded-lg border-blue-500/40">
-            <p className="text-xs font-medium text-gray-600 mb-1">Protein</p>
-            <p className="text-xl font-bold">
-              {result.proteinMinGrams}-{result.proteinMaxGrams}g
-            </p>
-            <p className="text-xs text-gray-600">{proteinCalories} kcal</p>
-            <p className="text-xs text-gray-600">{result.proteinPercentage}% of calories</p>
-          </div>
-
-          {/* Fat */}
-          <div className="neumorph-inset p-4 rounded-lg border-yellow-500/40">
-            <p className="text-xs font-medium text-gray-600 mb-1">Fat</p>
-            <p className="text-xl font-bold">{result.fatGrams}g</p>
-            <p className="text-xs text-gray-600">{fatCalories} kcal</p>
-            <p className="text-xs text-gray-600">
-              {Math.round((fatCalories / result.adjustedCalories) * 100)}% of calories
-            </p>
-          </div>
-
-          {/* Carbs */}
-          <div className="neumorph-inset p-4 rounded-lg border-green-500/40">
-            <p className="text-xs font-medium text-gray-600 mb-1">Carbs</p>
-            <p className="text-xl font-bold">{result.carbGrams}g</p>
-            <p className="text-xs text-gray-600">{carbCalories} kcal</p>
-            <p className="text-xs text-gray-600">
-              {Math.round((carbCalories / result.adjustedCalories) * 100)}% of calories
-            </p>
-          </div>
-        </div>
-      </div>
-
-      {/* Hydration */}
-      <div className="mb-6">
-        <h3 className="font-medium mb-2">Daily Hydration Target</h3>
-        <div className="neumorph-inset p-4 rounded-lg">
-          <div className="flex justify-between items-center">
-            <div>
-              <p className="text-2xl font-bold">{result.hydrationLiters}L</p>
-              <p className="text-xs text-gray-600">
-                Minimum daily water intake (GLP-1 medications increase dehydration risk)
-              </p>
-            </div>
-            <div className="text-4xl opacity-30" aria-hidden="true">
-              <svg aria-hidden="true" className="w-10 h-10" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
-              </svg>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Expected Monthly Weight Loss */}
-      <div className="mb-6">
-        <h3 className="font-medium mb-2">Expected Monthly Weight Loss</h3>
-        <div className="neumorph-inset p-4 rounded-lg">
-          <p className="text-xl font-bold">
-            {monthlyLossMin} - {monthlyLossMax} kg/month
-          </p>
-          <p className="text-xs text-gray-600 mt-1">
-            Based on weekly loss of {result.expectedWeightLossPerWeek.min} -{' '}
-            {result.expectedWeightLossPerWeek.max} kg. Individual results vary based on adherence,
-            exercise, and metabolic factors.
+      <div className="mt-4 border-t border-ink pt-2">
+        <div className="flex items-baseline justify-between gap-4">
+          <h3>Expected Monthly Weight Loss</h3>
+          <p className="shrink-0 text-xl font-black tabular-nums">
+            {monthlyLossMin} - {monthlyLossMax} kg
           </p>
         </div>
+        <p className="mt-1 text-sm">
+          Based on weekly loss of {result.expectedWeightLossPerWeek.min} -{' '}
+          {result.expectedWeightLossPerWeek.max} kg. Individual results vary based on adherence,
+          exercise, and metabolic factors.
+        </p>
       </div>
 
-      {/* Nutrient Priorities */}
-      {result.nutrientPriorities.length > 0 && (
-        <div className="mb-6">
-          <h3 className="font-medium mb-2">Nutrient Priorities on GLP-1 Therapy</h3>
-          <div className="neumorph-inset p-4 rounded-lg">
-            <ul className="space-y-2">
-              {result.nutrientPriorities.map(priority => (
-                <li key={priority} className="flex items-start gap-2 text-sm">
-                  <span className="text-green-500 mt-0.5 flex-shrink-0">
-                    <svg
-                      aria-hidden="true"
-                      className="w-4 h-4"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M5 13l4 4L19 7"
-                      />
-                    </svg>
-                  </span>
-                  <span>{priority}</span>
-                </li>
+      {[
+        { title: 'Nutrient Priorities on GLP-1 Therapy', items: result.nutrientPriorities },
+        { title: 'Important Notes', items: result.warnings },
+      ].map(({ title, items }) =>
+        items.length > 0 ? (
+          <div key={title} className="mt-6">
+            <h3 className="border-t-4 border-ink pt-2">{title}</h3>
+            <ul className="mt-2 list-disc space-y-1.5 pl-5">
+              {items.map(item => (
+                <li key={item}>{item}</li>
               ))}
             </ul>
           </div>
-        </div>
+        ) : null
       )}
 
-      {/* Warnings */}
-      {result.warnings.length > 0 && (
-        <div className="mb-6">
-          <h3 className="font-medium mb-2">Important Notes</h3>
-          <div className="space-y-2">
-            {result.warnings.map(warning => (
-              <div key={warning} className="neumorph-inset p-3 rounded-lg border-amber-500/40">
-                <p className="text-sm">{warning}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
-
-      <div className="mt-6 text-xs text-gray-600 border-t pt-4">
+      <div className="facts-note mt-6">
         <p>
           <strong>Disclaimer:</strong> This calculator provides general nutrition guidance for
           individuals on GLP-1 receptor agonist therapy. It is not a substitute for medical advice.

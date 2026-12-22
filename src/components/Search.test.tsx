@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { render, screen, fireEvent, waitFor } from '@testing-library/react';
-import Search, { SearchPage } from './Search';
+import Search from './Search';
+import { SearchPage } from './SearchPage';
 
 // Mock next/navigation
 const mockPush = vi.fn();

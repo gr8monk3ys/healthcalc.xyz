@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const HydrationSciencePageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Nutrition Science
-      </span>
+      <span className="text-sm font-bold">Nutrition Science</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         How Much Water Do You Actually Need? Separating Science from Marketing
       </h1>
@@ -86,7 +84,7 @@ const HydrationSciencePageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">Adequate Intake (AI) for Adults</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>Men (19+):</strong> 3.7 liters (125 oz) of total water per day
           </li>
@@ -133,7 +131,7 @@ const HydrationSciencePageContent = (
         the effects of dehydration on exercise performance. Their findings:
       </p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>At 1% body weight loss from dehydration, thermoregulation begins to be impaired</li>
         <li>
           At 2% loss, endurance performance declines measurably (cardiac output decreases, core
@@ -174,7 +172,7 @@ const HydrationSciencePageContent = (
       <p>The basic framework:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Pale straw to light yellow:</strong> Well hydrated. This is the target for most
             people most of the time.
@@ -253,7 +251,7 @@ const HydrationSciencePageContent = (
       </p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">When You Need Electrolytes</h3>
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>
           <strong>Exercise lasting longer than 60-90 minutes,</strong> especially in heat. Sweat
           contains sodium (average 500-700 mg/L, though individual variation is huge), and prolonged
@@ -278,7 +276,7 @@ const HydrationSciencePageContent = (
       <h3 className="text-xl font-semibold mt-6 mb-3">
         When You Probably Do Not Need Electrolytes
       </h3>
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>
           For workouts under 60 minutes, plain water is fine. A typical mixed diet provides plenty
           of sodium, potassium, and magnesium to replace what you lose in a short workout.
@@ -351,7 +349,7 @@ const HydrationSciencePageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">For General Daily Hydration</h3>
-        <ol className="list-decimal list-inside space-y-2">
+        <ol className="list-decimal list-outside pl-5 space-y-2">
           <li>
             <strong>Start with body weight.</strong> A reasonable baseline is roughly 30-35 mL per
             kg of body weight per day (about half your body weight in ounces for those using
@@ -378,7 +376,7 @@ const HydrationSciencePageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">For Exercise</h3>
-        <ol className="list-decimal list-inside space-y-2">
+        <ol className="list-decimal list-outside pl-5 space-y-2">
           <li>
             <strong>Pre-hydrate</strong> by drinking 5-7 mL per kg of body weight 2-4 hours before
             exercise (roughly 350-500 mL for most adults).
@@ -426,7 +424,7 @@ const HydrationSciencePageContent = (
           Use our calculators to get personalized estimates based on your body size, activity level,
           and climate:
         </p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/water-intake" className="text-accent hover:underline">
               Water Intake Calculator

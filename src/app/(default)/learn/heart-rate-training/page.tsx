@@ -10,8 +10,8 @@ export const metadata = {
 
 export default function HeartRateTrainingGuide() {
   return (
-    <div className="max-w-4xl mx-auto">
-      <h1 className="text-3xl font-bold mb-4">Heart Rate Training</h1>
+    <div className="facts-doc mx-auto max-w-[44rem]">
+      <h1 className="mb-6 text-4xl font-black md:text-5xl">Heart Rate Training</h1>
       <p className="text-gray-600 mb-6">
         Heart rate is one of the easiest ways to tell how hard you are working. It climbs
         predictably with effort, and you can measure it with a chest strap, a watch or two fingers
@@ -20,7 +20,7 @@ export default function HeartRateTrainingGuide() {
         training zones. After that we explain what each zone is for and where heart rate stops being
         a reliable guide.
       </p>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Resting Heart Rate</h2>
         <p className="text-gray-600 mb-3">
           Resting heart rate is your pulse when you are calm and have been sitting or lying quietly
@@ -31,7 +31,7 @@ export default function HeartRateTrainingGuide() {
           illness, poor sleep, or accumulated fatigue.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Estimating Maximum Heart Rate</h2>
         <p className="text-gray-600 mb-3">
           Maximum heart rate (HRmax) is the highest rate your heart reaches during all-out effort.
@@ -59,7 +59,7 @@ export default function HeartRateTrainingGuide() {
           before trying to reach your maximum.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Two Ways to Build Zones</h2>
         <p className="text-gray-600 mb-3">
           <strong>Percent of maximum</strong> multiplies HRmax by a percentage. It needs only your
@@ -89,7 +89,7 @@ export default function HeartRateTrainingGuide() {
           to change how a workout feels. Our heart rate zones calculator offers both methods.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">What the Zones Are For</h2>
         <p className="text-gray-600 mb-3">
           The CDC describes moderate-intensity activity as about 64 to 76 percent of maximum heart
@@ -121,7 +121,7 @@ export default function HeartRateTrainingGuide() {
           mix, plus muscle-strengthening activity on two or more days.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Limits and Common Mistakes</h2>
         <ul className="list-disc pl-5 space-y-2 text-gray-600 mb-3">
           <li>
@@ -148,7 +148,7 @@ export default function HeartRateTrainingGuide() {
           </li>
         </ul>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">When to Talk to a Professional</h2>
         <p className="text-gray-600 mb-3">
           Stop exercising and seek medical help if you have chest pain, unusual shortness of breath,
@@ -160,39 +160,35 @@ export default function HeartRateTrainingGuide() {
 
       <div className="neumorph p-6 rounded-lg">
         <h2 className="text-2xl font-semibold mb-4">Recommended Calculators</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <Link
-            href="/max-heart-rate"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Max Heart Rate Calculator</h3>
-            <p className="text-sm text-gray-600">Estimate max HR with common formulas.</p>
-          </Link>
-          <Link
-            href="/target-heart-rate"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Target Heart Rate Calculator</h3>
-            <p className="text-sm text-gray-600">Calculate your training zone range.</p>
-          </Link>
-          <Link
-            href="/heart-rate-zones"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Heart Rate Zones Calculator</h3>
-            <p className="text-sm text-gray-600">Zones with optional resting heart rate.</p>
-          </Link>
-          <Link
-            href="/resting-heart-rate"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Resting Heart Rate Calculator</h3>
-            <p className="text-sm text-gray-600">Evaluate fitness based on resting HR.</p>
-          </Link>
-        </div>
+        <ul className="facts-list border-t-0">
+          <li>
+            <Link href="/max-heart-rate" className="facts-link facts-link--split">
+              <span className="font-extrabold">Max Heart Rate Calculator</span>
+              <span className="text-ink-2">Estimate max HR with common formulas.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/target-heart-rate" className="facts-link facts-link--split">
+              <span className="font-extrabold">Target Heart Rate Calculator</span>
+              <span className="text-ink-2">Calculate your training zone range.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/heart-rate-zones" className="facts-link facts-link--split">
+              <span className="font-extrabold">Heart Rate Zones Calculator</span>
+              <span className="text-ink-2">Zones with optional resting heart rate.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/resting-heart-rate" className="facts-link facts-link--split">
+              <span className="font-extrabold">Resting Heart Rate Calculator</span>
+              <span className="text-ink-2">Evaluate fitness based on resting HR.</span>
+            </Link>
+          </li>
+        </ul>
       </div>
 
-      <div className="mt-12 border-t pt-8">
+      <div className="mt-10">
         <h2 className="text-xl font-semibold mb-4">References</h2>
         <ul className="space-y-3 text-sm text-gray-600">
           <li>

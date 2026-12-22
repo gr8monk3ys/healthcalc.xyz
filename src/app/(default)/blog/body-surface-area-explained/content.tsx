@@ -54,9 +54,7 @@ const SOURCES = {
 const BodySurfaceAreaExplainedPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Health &amp; Science
-      </span>
+      <span className="text-sm font-bold">Health &amp; Science</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         Body surface area explained: the Mosteller formula and why doses use it
       </h1>
@@ -358,7 +356,7 @@ const BodySurfaceAreaExplainedPageContent = (
 
       <div className="neumorph p-6 rounded-lg mt-8">
         <h3 className="text-xl font-semibold mb-4">Calculators mentioned in this guide</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/body-surface-area" className={linkClass}>
               Body Surface Area Calculator

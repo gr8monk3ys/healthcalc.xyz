@@ -84,9 +84,7 @@ const BestProteinBarsOnTheGoPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Protein Bars for On-the-Go Nutrition in 2026
         </h1>
@@ -117,7 +115,7 @@ const BestProteinBarsOnTheGoPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#quest" className="text-accent hover:underline">
                 Quest Nutrition Protein Bars
@@ -180,7 +178,7 @@ const BestProteinBarsOnTheGoPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/protein" className="text-accent hover:underline">
                 Protein Calculator
@@ -210,7 +208,7 @@ const BestProteinBarsOnTheGoPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-supplements-fitness-goals"
@@ -240,7 +238,7 @@ const BestProteinBarsOnTheGoPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in a protein bar</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Protein per calorie:</strong> Good bars hit 20g+ protein in under 250
               calories. Below that ratio, you are paying for sugar.
@@ -271,13 +269,8 @@ const BestProteinBarsOnTheGoPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Quest Nutrition Protein Bars Variety Pack</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -290,7 +283,7 @@ const BestProteinBarsOnTheGoPageContent = (
             for 15 seconds, the texture improves noticeably.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>20g protein, 1g sugar, 14g fiber per bar</li>
             <li>Keto-friendly and gluten-free</li>
             <li>12 flavors in the variety pack</li>
@@ -335,13 +328,8 @@ const BestProteinBarsOnTheGoPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Tasting
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Tasting</span>
               <h3 className="text-xl font-semibold">Barebells Protein Bars Variety Pack</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -354,7 +342,7 @@ const BestProteinBarsOnTheGoPageContent = (
             or let it expire in your desk, Barebells wins.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>20g protein, no added sugar</li>
             <li>Candy-bar-like texture with chocolate coating</li>
             <li>200-230 calories per bar</li>
@@ -399,13 +387,8 @@ const BestProteinBarsOnTheGoPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Cleanest Ingredients
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Cleanest Ingredients</span>
               <h3 className="text-xl font-semibold">RXBAR Protein Bar Variety Pack</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -418,7 +401,7 @@ const BestProteinBarsOnTheGoPageContent = (
             and higher sugar from the dates.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>12g protein from egg whites (no protein powder)</li>
             <li>Whole food ingredients: egg whites, nuts, dates</li>
             <li>No added sugar, artificial flavors, or preservatives</li>
@@ -464,13 +447,8 @@ const BestProteinBarsOnTheGoPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Flavors
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Flavors</span>
               <h3 className="text-xl font-semibold">ONE Protein Bars Best Sellers Variety Pack</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -482,7 +460,7 @@ const BestProteinBarsOnTheGoPageContent = (
             nougat. They are also the cheapest option here.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>20g protein, 1g sugar per bar</li>
             <li>Gluten-free</li>
             <li>
@@ -529,13 +507,8 @@ const BestProteinBarsOnTheGoPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Lowest Calorie
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Lowest Calorie</span>
               <h3 className="text-xl font-semibold">Built Bar Protein Bars</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -551,7 +524,7 @@ const BestProteinBarsOnTheGoPageContent = (
             much of your daily budget.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>17g protein, 130 calories per bar</li>
             <li>Real chocolate coating</li>
             <li>Marshmallow-like puff texture</li>
@@ -580,7 +553,7 @@ const BestProteinBarsOnTheGoPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0BYWZ2X39?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Built+Bar+Protein+Bars&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -651,7 +624,7 @@ const BestProteinBarsOnTheGoPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">When to eat protein bars</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Between meals:</strong> When you need to bridge a 4-5 hour gap and do not have
               access to real food.
@@ -676,7 +649,7 @@ const BestProteinBarsOnTheGoPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Best macros:</strong> <strong>Quest</strong> gives you the best
             protein-to-calorie ratio with minimal sugar.

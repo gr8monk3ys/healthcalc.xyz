@@ -54,9 +54,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
     <StructuredData data={jsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Comparisons
-        </span>
+        <span className="text-sm font-bold">Comparisons</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Treadmill vs Exercise Bike: Which Burns More Calories?
         </h1>
@@ -80,7 +78,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Jump to section</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#calorie-burn" className="text-accent hover:underline">
                 Calories burned comparison
@@ -168,7 +166,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
           </p>
 
           <h3 className="text-lg font-semibold mt-6 mb-3">Low intensity (conversational pace)</h3>
-          <ul className="list-disc list-inside space-y-1 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
             <li>
               <strong>Treadmill (3.0 mph, flat):</strong> 200 calories per 30 minutes
             </li>
@@ -184,7 +182,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
           <h3 className="text-lg font-semibold mt-6 mb-3">
             Moderate intensity (can talk but not sing)
           </h3>
-          <ul className="list-disc list-inside space-y-1 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
             <li>
               <strong>Treadmill (3.5-4.0 mph, flat):</strong> 230 calories per 30 minutes
             </li>
@@ -200,7 +198,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
           <h3 className="text-lg font-semibold mt-6 mb-3">
             High intensity (breathing hard, minimal talking)
           </h3>
-          <ul className="list-disc list-inside space-y-1 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
             <li>
               <strong>Treadmill (5.0+ mph or incline):</strong> 340 calories per 30 minutes
             </li>
@@ -214,7 +212,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
           </p>
 
           <h3 className="text-lg font-semibold mt-6 mb-3">HIIT intervals (all-out sprints)</h3>
-          <ul className="list-disc list-inside space-y-1 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
             <li>
               <strong>Treadmill (sprint intervals):</strong> 400+ calories per 30 minutes
             </li>
@@ -250,7 +248,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
             frequently without joint pain, which matters more for long-term weight loss than burning
             an extra 50 calories per session.
           </p>
-          <div className="mt-4 p-3 bg-blue-50 rounded-lg">
+          <div className="mt-4 border-t-4 border-ink pt-2">
             <p className="text-sm font-semibold">Bottom line on joints:</p>
             <p className="text-sm mt-2">
               Exercise bikes let you train consistently without pain. Consistency beats intensity
@@ -280,7 +278,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
             intensity. A leisurely walk on the treadmill produces almost no afterburn. A brutal bike
             HIIT session produces plenty. The machine matters less than how hard you push.
           </p>
-          <div className="mt-4 p-3 bg-blue-50 rounded-lg">
+          <div className="mt-4 border-t-4 border-ink pt-2">
             <p className="text-sm font-semibold">Bottom line on EPOC:</p>
             <p className="text-sm mt-2">
               Treadmills edge out bikes for afterburn, but only if you match intensity levels. Both
@@ -294,7 +292,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-lg font-semibold mb-3">Treadmills</h3>
-          <ul className="list-disc list-inside space-y-2 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-2 mb-4">
             <li>
               <strong>Space:</strong> Most treadmills need a 6 ft x 3 ft footprint. Folding models
               exist but are often less stable.
@@ -314,7 +312,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
           </ul>
 
           <h3 className="text-lg font-semibold mb-3 mt-6">Exercise bikes</h3>
-          <ul className="list-disc list-inside space-y-2 mb-4">
+          <ul className="list-disc list-outside pl-5 space-y-2 mb-4">
             <li>
               <strong>Space:</strong> Smaller footprint, usually 4 ft x 2 ft. Easier to move and
               store.
@@ -375,7 +373,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
             </Link>
             .
           </p>
-          <div className="mt-4 p-3 bg-green-50 rounded-lg">
+          <div className="mt-4 border-t-4 border-ink pt-2">
             <p className="text-sm font-semibold">My take on weight loss:</p>
             <p className="text-sm mt-2">
               If you are under 35, have no joint issues, and can handle the noise, the treadmill
@@ -421,7 +419,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
             spaces, and lets you train more frequently without pain.
           </p>
           <p className="mb-4">Here is my honest recommendation based on different situations:</p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Choose the treadmill if:</strong> You are under 35, have healthy joints, own a
               house or have space, want maximum calorie burn per minute, and enjoy running or
@@ -537,7 +535,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
             Once you decide which machine fits your needs, check out our buying guides for specific
             product recommendations:
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-treadmills-home-weight-loss"
@@ -561,7 +559,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Related reading</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-heart-rate-monitors-training"

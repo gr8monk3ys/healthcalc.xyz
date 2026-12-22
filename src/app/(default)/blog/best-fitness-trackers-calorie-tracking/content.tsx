@@ -105,9 +105,7 @@ const BestFitnessTrackersPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Fitness Trackers for Calorie Tracking in 2026
         </h1>
@@ -137,7 +135,7 @@ const BestFitnessTrackersPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#garmin-venu-4" className="text-accent hover:underline">
                 Best Overall: Garmin Venu 4
@@ -201,7 +199,7 @@ const BestFitnessTrackersPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/heart-rate-zones" className="text-accent hover:underline">
                 Heart Rate Zones Calculator
@@ -225,7 +223,7 @@ const BestFitnessTrackersPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-smart-scales-body-composition"
@@ -249,7 +247,7 @@ const BestFitnessTrackersPageContent = (
 
         <p>Your Total Daily Energy Expenditure (TDEE) consists of several components:</p>
 
-        <ul className="list-disc list-inside my-4 space-y-2">
+        <ul className="list-disc list-outside pl-5 my-4 space-y-2">
           <li>
             <strong>Basal Metabolic Rate (BMR):</strong> Calories burned at rest (~60-70% of TDEE)
           </li>
@@ -277,9 +275,7 @@ const BestFitnessTrackersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Editor’s Choice
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Editor’s Choice</span>
               <h3 className="text-xl font-semibold">Garmin Venu 4</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -292,7 +288,7 @@ const BestFitnessTrackersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Dual-frequency GPS for accurate outdoor activity tracking</li>
             <li>NEW: Built-in nutrition tracking with calorie and macro logging</li>
             <li>Body Battery energy monitoring</li>
@@ -344,9 +340,7 @@ const BestFitnessTrackersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">Fitbit Charge 6</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
@@ -359,7 +353,7 @@ const BestFitnessTrackersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Most advanced Fitbit heart rate sensor for accurate calorie burn</li>
             <li>Built-in GPS for outdoor activities</li>
             <li>40+ exercise modes with automatic detection</li>
@@ -407,9 +401,7 @@ const BestFitnessTrackersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Premium Choice
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Premium Choice</span>
               <h3 className="text-xl font-semibold">Apple Watch Ultra 2</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -422,7 +414,7 @@ const BestFitnessTrackersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Largest, brightest Apple Watch display (2000 nits)</li>
             <li>Precision dual-frequency GPS</li>
             <li>Advanced workout metrics with Training Load</li>
@@ -469,9 +461,7 @@ const BestFitnessTrackersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Android
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Android</span>
               <h3 className="text-xl font-semibold">Samsung Galaxy Watch 7</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
@@ -483,7 +473,7 @@ const BestFitnessTrackersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Body composition analysis (body fat, muscle mass, water %)</li>
             <li>Advanced sleep coaching with FDA-approved sleep apnea detection</li>
             <li>Personalized heart rate zones</li>
@@ -531,9 +521,7 @@ const BestFitnessTrackersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Budget Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Budget Pick</span>
               <h3 className="text-xl font-semibold">Xiaomi Mi Band 9</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -546,7 +534,7 @@ const BestFitnessTrackersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>24/7 heart rate and SpO2 monitoring</li>
             <li>150+ workout modes</li>
             <li>Sleep tracking with REM detection</li>
@@ -595,7 +583,7 @@ const BestFitnessTrackersPageContent = (
           </p>
 
           <h3 className="font-semibold mt-4 mb-2">Tips for Better Accuracy:</h3>
-          <ul className="list-disc list-inside mt-2 space-y-1">
+          <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
             <li>Enter accurate height, weight, and age in your tracker’s profile</li>
             <li>Update your weight regularly as it changes</li>
             <li>Wear the tracker consistently - same wrist, proper fit</li>
@@ -659,7 +647,7 @@ const BestFitnessTrackersPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final Recommendations</h2>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>For accuracy obsessives:</strong> The <strong>Garmin Venu 4</strong> with its
             nutrition tracking is the complete package

@@ -27,12 +27,11 @@ function CalculatorCard({ title, description, path, icon }: CalculatorCardProps)
           {icon ? <span className="mt-0.5 shrink-0 [&_svg]:h-6 [&_svg]:w-6">{icon}</span> : null}
         </div>
         <p className="mb-4 text-ink-2">{description}</p>
-        <div className="mt-auto font-bold">
-          <span className="group-hover:bg-mark group-hover:text-[#0b0b0b]">
+        <p className="mt-auto font-bold">
+          <span className="underline decoration-[1.5px] underline-offset-4 group-hover:bg-mark group-hover:text-[var(--on-mark)]">
             {t('calculatorCard.cta')}
-          </span>{' '}
-          <span aria-hidden="true">→</span>
-        </div>
+          </span>
+        </p>
       </div>
     </Link>
   );

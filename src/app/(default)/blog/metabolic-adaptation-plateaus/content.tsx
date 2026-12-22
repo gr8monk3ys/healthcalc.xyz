@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const MetabolicAdaptationPlateausPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Metabolism
-      </span>
+      <span className="text-sm font-bold">Metabolism</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         Why Your Diet Stopped Working: Metabolic Adaptation and Plateaus Explained
       </h1>
@@ -79,7 +77,7 @@ const MetabolicAdaptationPlateausPageContent = (
       <h3 className="text-xl font-semibold mt-6 mb-3">The Components of Metabolic Adaptation</h3>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-4">
+        <ul className="list-disc list-outside pl-5 space-y-4">
           <li>
             <strong>Reduced basal metabolic rate (BMR):</strong> As you lose weight, you have less
             tissue to maintain, so your BMR naturally drops. But adaptive thermogenesis causes it to
@@ -145,7 +143,7 @@ const MetabolicAdaptationPlateausPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-2">Six Years Post-Show</h3>
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             13 of 14 participants had regained significant weight. The average regain was 90 pounds.
           </li>
@@ -246,7 +244,7 @@ const MetabolicAdaptationPlateausPageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Continuous group:</strong> 16 weeks of continuous caloric restriction (33%
             deficit)
@@ -258,7 +256,7 @@ const MetabolicAdaptationPlateausPageContent = (
           </li>
         </ul>
         <p className="mt-4">The results were striking:</p>
-        <ul className="list-disc list-inside space-y-3 mt-3">
+        <ul className="list-disc list-outside pl-5 space-y-3 mt-3">
           <li>
             The intermittent group lost 50% more weight (14.1 kg vs 9.1 kg) despite the same total
             duration of dieting
@@ -291,7 +289,7 @@ const MetabolicAdaptationPlateausPageContent = (
       <p>These terms get used interchangeably but they are different things:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Refeed day:</strong> A single day of eating at maintenance or slightly above,
             typically with increased carbohydrates. The rationale is to temporarily boost leptin and
@@ -352,7 +350,7 @@ const MetabolicAdaptationPlateausPageContent = (
         nothing to do with fat:
       </p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>
           <strong>Sodium intake:</strong> A high-sodium meal can cause 2-3 pounds of water retention
           for 24-48 hours
@@ -397,7 +395,7 @@ const MetabolicAdaptationPlateausPageContent = (
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ol className="list-decimal list-inside space-y-4">
+        <ol className="list-decimal list-outside pl-5 space-y-4">
           <li>
             <strong>Audit your intake first.</strong> Track every single thing you eat for one week,
             including oils, sauces, drinks, and “bites” while cooking. Research consistently shows
@@ -485,7 +483,7 @@ const MetabolicAdaptationPlateausPageContent = (
         maintained the loss for 5.5 years. Their common behaviors:
       </p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>78% eat breakfast daily</li>
         <li>75% weigh themselves at least once a week</li>
         <li>62% watch fewer than 10 hours of TV per week</li>
@@ -515,7 +513,7 @@ const MetabolicAdaptationPlateausPageContent = (
           Use these calculators to estimate your metabolic rate, plan your deficit, and track your
           goals:
         </p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/tdee" className="text-accent hover:underline">
               TDEE Calculator

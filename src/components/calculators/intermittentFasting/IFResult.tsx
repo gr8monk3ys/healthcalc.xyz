@@ -52,7 +52,7 @@ export default function IFResult({ result, weightUnit }: IFResultProps) {
         <div className="relative h-16 neumorph-inset rounded-full overflow-hidden">
           {/* Fasting period */}
           <div
-            className="absolute top-0 left-0 h-full bg-blue-200 dark:bg-blue-900"
+            className="absolute top-0 left-0 h-full bg-ink"
             style={{ width: `${(result.fastingHours / 24) * 100}%` }}
           >
             <div className="flex items-center justify-center h-full">
@@ -63,7 +63,7 @@ export default function IFResult({ result, weightUnit }: IFResultProps) {
           </div>
           {/* Eating period */}
           <div
-            className="absolute top-0 h-full bg-green-200 dark:bg-green-900"
+            className="absolute top-0 h-full bg-mark text-[var(--on-mark)]"
             style={{
               left: `${(result.fastingHours / 24) * 100}%`,
               width: `${(result.eatingHours / 24) * 100}%`,

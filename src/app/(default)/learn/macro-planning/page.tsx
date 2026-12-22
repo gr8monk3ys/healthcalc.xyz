@@ -10,8 +10,8 @@ export const metadata = {
 
 export default function MacroPlanningGuide() {
   return (
-    <div className="max-w-4xl mx-auto">
-      <h1 className="text-3xl font-bold mb-4">Macro Planning</h1>
+    <div className="facts-doc mx-auto max-w-[44rem]">
+      <h1 className="mb-6 text-4xl font-black md:text-5xl">Macro Planning</h1>
       <p className="text-gray-600 mb-6">
         Protein, carbohydrate and fat supply almost all of your calories, and together they are
         called macronutrients. Once you know roughly how many calories you need, a macro plan
@@ -21,7 +21,7 @@ export default function MacroPlanningGuide() {
         to build a plan from scratch, then go through the mistakes that make tracking more of a
         chore than it needs to be.
       </p>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Calories per Gram</h2>
         <p className="text-gray-600 mb-3">Each macronutrient provides a fixed amount of energy:</p>
         <ul className="list-disc pl-5 space-y-2 text-gray-600 mb-3">
@@ -35,7 +35,7 @@ export default function MacroPlanningGuide() {
           protein is 400 calories, and 70 grams of fat is 630 calories.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Accepted Ranges for Adults</h2>
         <p className="text-gray-600 mb-3">
           The National Academies set Acceptable Macronutrient Distribution Ranges (AMDRs) for
@@ -54,7 +54,7 @@ export default function MacroPlanningGuide() {
           acids, fiber, and micronutrients.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Setting Protein First</h2>
         <p className="text-gray-600 mb-3">
           Protein is the most useful macro to set first, because needs scale with body weight rather
@@ -71,7 +71,7 @@ export default function MacroPlanningGuide() {
           protein across three or four meals makes these amounts easier to reach.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Building a Plan: Worked Example</h2>
         <p className="text-gray-600 mb-3">
           Suppose an 80 kg adult who lifts weights has a target of 2,400 calories per day.
@@ -98,7 +98,7 @@ export default function MacroPlanningGuide() {
           fiber per 1,000 calories, which at 2,400 calories works out to roughly 34 grams per day.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Adjusting Macros for Your Goal</h2>
         <ul className="list-disc pl-5 space-y-2 text-gray-600 mb-3">
           <li>
@@ -128,7 +128,7 @@ export default function MacroPlanningGuide() {
           more filling per calorie.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Common Mistakes</h2>
         <ul className="list-disc pl-5 space-y-2 text-gray-600 mb-3">
           <li>
@@ -150,7 +150,7 @@ export default function MacroPlanningGuide() {
           </li>
         </ul>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">When to Talk to a Professional</h2>
         <p className="text-gray-600 mb-3">
           People with kidney disease, diabetes, liver disease, or a history of disordered eating
@@ -162,27 +162,35 @@ export default function MacroPlanningGuide() {
 
       <div className="neumorph p-6 rounded-lg">
         <h2 className="text-2xl font-semibold mb-4">Recommended Calculators</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <Link href="/macro" className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset">
-            <h3 className="font-semibold text-accent">Macro Calculator</h3>
-            <p className="text-sm text-gray-600">Set protein, carbs, and fat targets.</p>
-          </Link>
-          <Link href="/protein" className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset">
-            <h3 className="font-semibold text-accent">Protein Intake Calculator</h3>
-            <p className="text-sm text-gray-600">Estimate daily protein goals.</p>
-          </Link>
-          <Link href="/carb-intake" className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset">
-            <h3 className="font-semibold text-accent">Carb Intake Calculator</h3>
-            <p className="text-sm text-gray-600">Convert carb percentage into grams.</p>
-          </Link>
-          <Link href="/fat-intake" className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset">
-            <h3 className="font-semibold text-accent">Fat Intake Calculator</h3>
-            <p className="text-sm text-gray-600">Convert fat percentage into grams.</p>
-          </Link>
-        </div>
+        <ul className="facts-list border-t-0">
+          <li>
+            <Link href="/macro" className="facts-link facts-link--split">
+              <span className="font-extrabold">Macro Calculator</span>
+              <span className="text-ink-2">Set protein, carbs, and fat targets.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/protein" className="facts-link facts-link--split">
+              <span className="font-extrabold">Protein Intake Calculator</span>
+              <span className="text-ink-2">Estimate daily protein goals.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/carb-intake" className="facts-link facts-link--split">
+              <span className="font-extrabold">Carb Intake Calculator</span>
+              <span className="text-ink-2">Convert carb percentage into grams.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/fat-intake" className="facts-link facts-link--split">
+              <span className="font-extrabold">Fat Intake Calculator</span>
+              <span className="text-ink-2">Convert fat percentage into grams.</span>
+            </Link>
+          </li>
+        </ul>
       </div>
 
-      <div className="mt-12 border-t pt-8">
+      <div className="mt-10">
         <h2 className="text-xl font-semibold mb-4">References</h2>
         <ul className="space-y-3 text-sm text-gray-600">
           <li>

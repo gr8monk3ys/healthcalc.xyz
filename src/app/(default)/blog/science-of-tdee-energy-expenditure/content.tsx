@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const ScienceOfTDEEPageContent = (
   <article className="max-w-4xl mx-auto px-4 py-12">
     <header className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Energy Science
-      </span>
+      <span className="text-sm font-bold">Energy Science</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4 text-gray-900 dark:text-white">
         The Science Behind TDEE: Why Most Calorie Calculators Get It Wrong
       </h1>
@@ -120,7 +118,7 @@ const ScienceOfTDEEPageContent = (
         equation predicts.
       </p>
 
-      <div className="neumorph-card rounded-xl p-6 my-8 bg-blue-50 dark:bg-blue-900/20">
+      <div className="my-8 border-t-4 border-ink pt-2">
         <h4 className="text-lg font-semibold mb-3 text-gray-900 dark:text-white">
           BMR by the Numbers
         </h4>
@@ -218,7 +216,7 @@ const ScienceOfTDEEPageContent = (
         people, and it’s almost completely invisible.
       </p>
 
-      <div className="neumorph-card rounded-xl p-6 my-8 bg-yellow-50 dark:bg-yellow-900/20">
+      <div className="my-8 border-t-4 border-ink pt-2">
         <h4 className="text-lg font-semibold mb-3 text-gray-900 dark:text-white">
           Why NEAT Matters More Than Your Gym Session
         </h4>
@@ -440,7 +438,7 @@ const ScienceOfTDEEPageContent = (
 
       <p>If you lost weight, your TDEE is higher than what you ate. Same math in reverse.</p>
 
-      <div className="neumorph-card rounded-xl p-6 my-8 bg-green-50 dark:bg-green-900/20">
+      <div className="my-8 border-t-4 border-ink pt-2">
         <h4 className="text-lg font-semibold mb-3 text-gray-900 dark:text-white">
           Example Calculation
         </h4>

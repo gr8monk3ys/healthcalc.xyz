@@ -7,7 +7,7 @@ function TableHeader({ column }: { column: ProgrammaticTableColumn }) {
   return (
     <th
       scope="col"
-      className={`px-4 py-3 text-xs font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-300 ${alignClass}`}
+      className={`px-4 py-3 text-sm font-semibold text-gray-600 dark:text-gray-300 ${alignClass}`}
     >
       {column.label}
     </th>
@@ -49,9 +49,7 @@ export default function ProgrammaticResultPage({ data }: { data: ProgrammaticPag
       </nav>
 
       <header className="glass-panel rounded-2xl p-6 md:p-8">
-        <p className="text-xs uppercase tracking-wide text-gray-500 dark:text-gray-400">
-          Pre-computed result page
-        </p>
+        <p className="text-sm text-gray-500 dark:text-gray-400">Pre-computed result page</p>
         <h1 className="mt-2 text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-100">
           {data.pageTitle}
         </h1>

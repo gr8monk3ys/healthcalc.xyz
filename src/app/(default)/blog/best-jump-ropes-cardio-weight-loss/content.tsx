@@ -88,9 +88,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Jump Ropes for Cardio and Weight Loss in 2026
         </h1>
@@ -126,7 +124,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#crossrope" className="text-accent hover:underline">
                 Crossrope Get Lean Set
@@ -199,7 +197,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-running-shoes-weight-loss"
@@ -259,7 +257,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">How I picked these ropes</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Rotation quality:</strong> The rope needs to spin smoothly and consistently.
               Cheap bushings create uneven rotation that trips you up. All five ropes here use ball
@@ -293,13 +291,8 @@ const BestJumpRopesCardioWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Overall
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Crossrope Get Lean Set</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -328,7 +321,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
             enjoy jumping rope, start with the DEGOL below and upgrade later.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Interchangeable rope system with Slim Handles</li>
             <li>Includes 1/4 lb and 1/2 lb weighted ropes</li>
             <li>Weight is in the rope, not the handles</li>
@@ -374,13 +367,8 @@ const BestJumpRopesCardioWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Speed
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Speed</span>
               <h3 className="text-xl font-semibold">WOD Nation Speed Jump Rope</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -407,7 +395,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
             time their jumps. But once you have the rhythm down, this rope flies.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Dual cable system: 2.2mm speed cable and 3.3mm training cable</li>
             <li>Alloy steel handles with ball bearing swivel</li>
             <li>11-foot cables, adjustable to any height</li>
@@ -451,13 +439,8 @@ const BestJumpRopesCardioWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for CrossFit
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for CrossFit</span>
               <h3 className="text-xl font-semibold">Rogue SR-2S Speed Rope 3.0</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -487,7 +470,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
             difference.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>CNC machined aircraft-grade aluminum handles (5.25 inches)</li>
             <li>Precision ball bearing system with high-speed oil</li>
             <li>3/32-inch coated speed cable, adjustable length</li>
@@ -533,13 +516,8 @@ const BestJumpRopesCardioWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">DEGOL Skipping Rope</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.3 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -568,7 +546,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
             burning calories, and getting a solid workout, it does exactly what it needs to do.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Ball bearing rotation system</li>
             <li>6-inch memory foam handles for comfort</li>
             <li>9-foot PVC-coated steel cable, adjustable</li>
@@ -616,13 +594,8 @@ const BestJumpRopesCardioWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Boxers
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Boxers</span>
               <h3 className="text-xl font-semibold">Buddy Lee Aero Speed 2.0</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -652,7 +625,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
             has a character that other ropes do not.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Sonic Rocket Speed swivel bearing system (upgraded in 2.0)</li>
             <li>PVC cable with slight weight for feedback</li>
             <li>Contoured aerodynamic handles</li>
@@ -746,7 +719,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Jump rope tips for beginners</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Size your rope correctly:</strong> Stand on the center of the rope with one
               foot. The handles should reach your armpits. Too long and you will trip; too short and
@@ -800,7 +773,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Serious about jump rope cardio:</strong> <strong>Crossrope Get Lean Set</strong>{' '}
             gives you two weighted ropes and a system that grows with you. The weight in the rope

@@ -178,7 +178,103 @@ function pageClientTemplate({
   slug: string;
   pascal: string;
 }) {
-  return `'use client';\n\nimport React, { useState, useCallback } from 'react';\nimport CalculatorPageLayout from '@/components/calculators/CalculatorPageLayout';\nimport CalculatorForm from '@/components/calculators/CalculatorForm';\nimport CalculatorErrorDisplay from '@/components/calculators/CalculatorErrorDisplay';\nimport ${pascal}Result from '@/components/calculators/${slug}/${pascal}Result';\nimport ${pascal}Info from '@/components/calculators/${slug}/${pascal}Info';\nimport { isEmpty } from '@/utils/validation';\nimport { calculate${pascal} } from '@/utils/calculators/${toCamel(slug)}';\nimport type { ${pascal}Result as ${pascal}ResultType } from '@/types/${toCamel(slug)}';\n\nconst faqs = [\n  {\n    question: 'How is this calculated?',\n    answer: 'This calculator uses standard formulas to provide a reliable estimate. Use it as a helpful starting point.',\n  },\n  {\n    question: 'How often should I recalculate?',\n    answer: 'Recalculate whenever your measurements or goals change to keep recommendations accurate.',\n  },\n  {\n    question: 'Is this medical advice?',\n    answer: 'No. This tool provides estimates and is not a substitute for professional medical advice.',\n  },\n];\n\nconst relatedArticles = [\n  {\n    title: 'TDEE Explained: Calculate Your Daily Calorie Needs',\n    description: 'Understand how daily energy expenditure impacts your goals.',\n    slug: 'tdee-explained',\n    date: 'February 15, 2025',\n    readTime: '12 min read',\n    category: 'Metabolism',\n  },\n];\n\nexport default function ${pascal}Calculator({ serverHeader }: { serverHeader?: React.ReactNode }) {\n  const [input, setInput] = useState<number | ''>('');\n  const [errors, setErrors] = useState<{ input?: string }>({});\n  const [result, setResult] = useState<${pascal}ResultType | null>(null);\n  const [calculationError, setCalculationError] = useState<string | null>(null);\n\n  const handleSubmit = useCallback(\n    (event: React.FormEvent) => {\n      event.preventDefault();\n      setCalculationError(null);\n\n      const newErrors: { input?: string } = {};\n      if (isEmpty(input)) {\n        newErrors.input = 'This field is required';\n      }\n\n      setErrors(newErrors);\n\n      if (Object.keys(newErrors).length === 0 && typeof input === 'number') {\n        try {\n          setResult(calculate${pascal}(input));\n        } catch (error) {\n          setCalculationError('Unable to calculate. Please double-check your input.');\n        }\n      }\n    },\n    [input]\n  );\n\n  const handleReset = useCallback(() => {\n    setInput('');\n    setErrors({});\n    setResult(null);\n    setCalculationError(null);\n  }, []);\n\n  return (\n    <CalculatorPageLayout\n      serverHeader={serverHeader}\n      title="${title}"\n      description="${description}"\n      calculatorSlug="${slug}"\n      faqs={faqs}\n      relatedArticles={relatedArticles}\n      structuredData={{\n        '@context': 'https://schema.org',\n        '@type': 'WebPage',\n        name: '${title}',\n        description: '${description}',\n        url: 'https://www.healthcalc.xyz/${slug}',\n      }}\n      understandingSection={<${pascal}Info />}\n    >\n      <div className="md:col-span-1">\n        <CalculatorForm\n          title="${title}"\n          onSubmit={handleSubmit}\n          onReset={handleReset}\n          fields={[\n            {\n              name: 'input',\n              label: 'Input',\n              type: 'number',\n              value: input,\n              onChange: setInput,\n              error: errors.input,\n              placeholder: 'Enter a value',\n            },\n          ]}\n        />\n        <CalculatorErrorDisplay error={calculationError} />\n      </div>\n\n      <div className="md:col-span-2">\n        <${pascal}Result result={result} />\n      </div>\n    </CalculatorPageLayout>\n  );\n}\n`;
+  return `'use client';
+
+import React, { useState } from 'react';
+import CalculatorPageLayout from '@/components/calculators/CalculatorPageLayout';
+import CalculatorForm from '@/components/calculators/CalculatorForm';
+import { useCalculatorForm } from '@/hooks/useCalculatorForm';
+import CalculatorErrorDisplay from '@/components/calculators/CalculatorErrorDisplay';
+import ${pascal}Result from '@/components/calculators/${slug}/${pascal}Result';
+import ${pascal}Info from '@/components/calculators/${slug}/${pascal}Info';
+import { isEmpty } from '@/utils/validation';
+import { calculate${pascal} } from '@/utils/calculators/${toCamel(slug)}';
+import type { ${pascal}Result as ${pascal}ResultType } from '@/types/${toCamel(slug)}';
+
+const faqs = [
+  {
+    question: 'How is this calculated?',
+    answer: 'This calculator uses standard formulas to provide a reliable estimate. Use it as a helpful starting point.',
+  },
+  {
+    question: 'How often should I recalculate?',
+    answer: 'Recalculate whenever your measurements or goals change to keep recommendations accurate.',
+  },
+  {
+    question: 'Is this medical advice?',
+    answer: 'No. This tool provides estimates and is not a substitute for professional medical advice.',
+  },
+];
+
+const relatedArticles = [
+  {
+    title: 'TDEE Explained: Calculate Your Daily Calorie Needs',
+    description: 'Understand how daily energy expenditure impacts your goals.',
+    slug: 'tdee-explained',
+    date: 'February 15, 2025',
+    readTime: '12 min read',
+    category: 'Metabolism',
+  },
+];
+
+export default function ${pascal}Calculator({ serverHeader }: { serverHeader?: React.ReactNode }) {
+  const [input, setInput] = useState<number | ''>('');
+  const { result, calculationError, errors, handleSubmit, handleReset } =
+    useCalculatorForm<${pascal}ResultType>({
+      validate: () => {
+        const newErrors: Record<string, string> = {};
+        if (isEmpty(input)) newErrors.input = 'This field is required';
+        return newErrors;
+      },
+      calculate: () => calculate${pascal}(input as number),
+    });
+
+  const onReset = () => handleReset(() => setInput(''));
+
+  return (
+    <CalculatorPageLayout
+      serverHeader={serverHeader}
+      title="${title}"
+      description="${description}"
+      calculatorSlug="${slug}"
+      faqs={faqs}
+      relatedArticles={relatedArticles}
+      structuredData={{
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: '${title}',
+        description: '${description}',
+        url: 'https://www.healthcalc.xyz/${slug}',
+      }}
+      understandingSection={<${pascal}Info />}
+    >
+      <div className="md:col-span-1">
+        <CalculatorForm
+          title="${title}"
+          onSubmit={handleSubmit}
+          onReset={onReset}
+          fields={[
+            {
+              name: 'input',
+              label: 'Input',
+              type: 'number',
+              value: input,
+              onChange: setInput,
+              error: errors.input,
+              placeholder: 'Enter a value',
+            },
+          ]}
+        />
+        <CalculatorErrorDisplay error={calculationError} />
+      </div>
+
+      <div className="md:col-span-2">
+        <${pascal}Result result={result} />
+      </div>
+    </CalculatorPageLayout>
+  );
+}
+`;
 }
 
 function resultTemplate({

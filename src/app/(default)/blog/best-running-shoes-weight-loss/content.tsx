@@ -75,9 +75,7 @@ const BestRunningShoesWeightLossPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Running Shoes for Weight Loss in 2026
         </h1>
@@ -113,7 +111,7 @@ const BestRunningShoesWeightLossPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#brooks" className="text-accent hover:underline">
                 Brooks Ghost 16
@@ -181,7 +179,7 @@ const BestRunningShoesWeightLossPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-fitness-trackers-calorie-tracking"
@@ -245,7 +243,7 @@ const BestRunningShoesWeightLossPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">How I picked these shoes</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Cushioning first:</strong> Heavier runners need more shock absorption. Every
               shoe here has at least moderate cushioning.
@@ -276,13 +274,8 @@ const BestRunningShoesWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Beginners
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Beginners</span>
               <h3 className="text-xl font-semibold">Brooks Ghost 16</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -295,7 +288,7 @@ const BestRunningShoesWeightLossPageContent = (
             because it handles neutral gaits without issue and mild overpronation without complaint.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>DNA LOFT v2 cushioning (nitrogen-infused midsole)</li>
             <li>12mm heel-to-toe drop</li>
             <li>Engineered mesh upper with 3D Fit Print</li>
@@ -337,13 +330,8 @@ const BestRunningShoesWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Cushioning
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Cushioning</span>
               <h3 className="text-xl font-semibold">HOKA Clifton 9</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -357,7 +345,7 @@ const BestRunningShoesWeightLossPageContent = (
             entirely.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Compression-molded EVA midsole</li>
             <li>Meta-Rocker geometry for smooth stride</li>
             <li>5mm heel-to-toe drop</li>
@@ -399,13 +387,8 @@ const BestRunningShoesWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best All-Around
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best All-Around</span>
               <h3 className="text-xl font-semibold">Nike Pegasus 41</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -418,7 +401,7 @@ const BestRunningShoesWeightLossPageContent = (
             excelling or failing at anything specific.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>React X foam midsole with Zoom Air unit</li>
             <li>10mm heel-to-toe drop</li>
             <li>Flywire cables integrated into the lacing system</li>
@@ -460,13 +443,8 @@ const BestRunningShoesWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Stability
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Stability</span>
               <h3 className="text-xl font-semibold">ASICS Gel-Kayano 31</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -481,7 +459,7 @@ const BestRunningShoesWeightLossPageContent = (
             This shoe addresses both.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>4D Guidance System for stability</li>
             <li>FF BLAST PLUS Eco cushioning (20% bio-based)</li>
             <li>PureGEL technology in the heel</li>
@@ -523,13 +501,8 @@ const BestRunningShoesWeightLossPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Premium
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Premium</span>
               <h3 className="text-xl font-semibold">New Balance Fresh Foam X 1080v13</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.7 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -543,7 +516,7 @@ const BestRunningShoesWeightLossPageContent = (
             durability issue the v12 had.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Fresh Foam X midsole (data-informed cushioning geometry)</li>
             <li>Hypoknit upper with bootie construction</li>
             <li>6mm heel-to-toe drop</li>
@@ -568,7 +541,7 @@ const BestRunningShoesWeightLossPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0BHZGJYFM?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=New+Balance+Fresh+Foam+X+1080v13&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -633,7 +606,7 @@ const BestRunningShoesWeightLossPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Running tips for weight loss</h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Start with run/walk intervals:</strong> Run 2 minutes, walk 1 minute. Repeat
               for 20-30 minutes. This is not cheating; it is how most beginners build endurance
@@ -697,7 +670,7 @@ const BestRunningShoesWeightLossPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>New to running:</strong> <strong>Brooks Ghost 16</strong> works for almost
             everyone and feels good from the first run.

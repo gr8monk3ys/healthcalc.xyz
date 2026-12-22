@@ -91,9 +91,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Yoga Mats for Home Workouts in 2026
         </h1>
@@ -129,7 +127,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#manduka-pro" className="text-accent hover:underline">
                 Manduka PRO Yoga Mat
@@ -200,7 +198,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-resistance-bands-strength-training"
@@ -247,7 +245,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">What to look for in a yoga mat</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Thickness:</strong> Standard is 4-5mm. Thicker (6-10mm) mats are better for
               sensitive joints but can reduce stability in balance poses. Thinner (1-3mm) travel
@@ -285,13 +283,8 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Premium Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Premium Pick</span>
               <h3 className="text-xl font-semibold">Manduka PRO Yoga Mat</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -311,7 +304,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
             the floor. It does not slide around on hardwood or bunch up during transitions.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>6mm thick, ultra-dense cushioning</li>
             <li>Closed-cell surface that blocks sweat absorption</li>
             <li>71 inches long, fits taller practitioners</li>
@@ -349,7 +342,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0C843CJMP?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Manduka+PRO+Yoga+Mat&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -366,13 +359,8 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best for Alignment
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best for Alignment</span>
               <h3 className="text-xl font-semibold">Liforme Original Yoga Mat</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9733; 4.6 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -391,7 +379,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
             is thinner than the Manduka but still comfortable for kneeling poses.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Patented AlignForMe alignment marker system</li>
             <li>GripForMe surface that improves grip when damp</li>
             <li>4.2mm natural rubber base with polyurethane top</li>
@@ -449,13 +437,8 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Budget Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Budget Pick</span>
               <h3 className="text-xl font-semibold">Gaiam Essentials Thick Yoga Mat</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.5 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -475,7 +458,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
             your house.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>10mm (2/5 inch) extra-thick padding</li>
             <li>72 inches long by 24 inches wide</li>
             <li>Includes easy-cinch carrying strap</li>
@@ -532,13 +515,8 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Eco-Friendly Pick
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Eco-Friendly Pick</span>
               <h3 className="text-xl font-semibold">Jade Harmony Yoga Mat</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -559,7 +537,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
             is right in the standard range.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>100% natural rubber, no PVC or synthetic materials</li>
             <li>3/16 inch (4.7mm) standard thickness</li>
             <li>Open-cell construction for strong grip</li>
@@ -617,13 +595,8 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Amazon Best Seller
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Amazon Best Seller</span>
               <h3 className="text-xl font-semibold">BalanceFrom GoYoga All-Purpose Yoga Mat</h3>
-              <p className="text-sm text-yellow-600 mt-1">
-                &#9733;&#9733;&#9733;&#9733;&#9734; 4.4 out of 5
-              </p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -642,7 +615,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
             knowing.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>1/4 inch (6mm) thickness, good balance of comfort and stability</li>
             <li>71 inches long by 24 inches wide</li>
             <li>Double-sided non-slip surfaces</li>
@@ -702,7 +675,6 @@ const BestYogaMatsHomeWorkoutsPageContent = (
                 <th className="border p-3 text-center">Price tier</th>
                 <th className="border p-3 text-center">Thickness</th>
                 <th className="border p-3 text-center">Material</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Best for</th>
               </tr>
             </thead>
@@ -712,7 +684,6 @@ const BestYogaMatsHomeWorkoutsPageContent = (
                 <td className="border p-3 text-center">Premium</td>
                 <td className="border p-3 text-center">6mm</td>
                 <td className="border p-3 text-center">PVC (closed-cell)</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Durability</td>
               </tr>
               <tr className="bg-gray-50">
@@ -720,7 +691,6 @@ const BestYogaMatsHomeWorkoutsPageContent = (
                 <td className="border p-3 text-center">Premium</td>
                 <td className="border p-3 text-center">4.2mm</td>
                 <td className="border p-3 text-center">PU + Natural Rubber</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9733; 4.6</td>
                 <td className="border p-3 text-center">Alignment</td>
               </tr>
               <tr>
@@ -728,7 +698,6 @@ const BestYogaMatsHomeWorkoutsPageContent = (
                 <td className="border p-3 text-center">Budget</td>
                 <td className="border p-3 text-center">10mm</td>
                 <td className="border p-3 text-center">NBR Foam</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.5</td>
                 <td className="border p-3 text-center">Joint comfort</td>
               </tr>
               <tr className="bg-gray-50">
@@ -736,7 +705,6 @@ const BestYogaMatsHomeWorkoutsPageContent = (
                 <td className="border p-3 text-center">Mid-range</td>
                 <td className="border p-3 text-center">4.7mm</td>
                 <td className="border p-3 text-center">Natural Rubber</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Eco-friendly</td>
               </tr>
               <tr>
@@ -744,7 +712,6 @@ const BestYogaMatsHomeWorkoutsPageContent = (
                 <td className="border p-3 text-center">Budget</td>
                 <td className="border p-3 text-center">6mm</td>
                 <td className="border p-3 text-center">NBR Foam</td>
-                <td className="border p-3 text-center">&#9733;&#9733;&#9733;&#9733;&#9734; 4.4</td>
                 <td className="border p-3 text-center">Budget</td>
               </tr>
             </tbody>
@@ -755,7 +722,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
           Tips for getting the most out of your yoga mat
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Break in new mats:</strong> PVC mats like the Manduka PRO need a break-in
               period. Sprinkle coarse sea salt on the surface, let it sit overnight, then wipe it
@@ -789,7 +756,7 @@ const BestYogaMatsHomeWorkoutsPageContent = (
         </div>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final recommendations</h2>
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>If budget is not a concern:</strong> The <strong>Manduka PRO</strong> is the mat
             I keep coming back to. The lifetime warranty means you buy it once. The dense cushioning

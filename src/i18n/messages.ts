@@ -189,10 +189,10 @@ export const EN_MESSAGES: Record<MessageKey, string> = {
   'calculator.embed.poweredBy': 'Powered by {brand}',
   'calculator.relatedCalculators.title': 'Related Calculators',
   'calculator.relatedGuides.title': 'Related Guides',
-  'calculator.relatedGuides.explore': 'Explore Guide →',
+  'calculator.relatedGuides.explore': 'Explore Guide',
   'calculator.relatedArticles.title': 'Related Articles',
   'calculator.results.announcement': 'Your results are ready below.',
-  'calculator.relatedArticles.viewAll': 'View All Articles →',
+  'calculator.relatedArticles.viewAll': 'View All Articles',
   'calculator.faq.titleTemplate': 'Frequently Asked Questions About {topic}',
   'calculator.resultsShare.title': 'Share Your Results',
   'calculator.resultsShare.description':

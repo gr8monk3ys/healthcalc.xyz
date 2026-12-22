@@ -10,8 +10,8 @@ export const metadata = {
 
 export default function PregnancyHealthGuide() {
   return (
-    <div className="max-w-4xl mx-auto">
-      <h1 className="text-3xl font-bold mb-4">Pregnancy Health</h1>
+    <div className="facts-doc mx-auto max-w-[44rem]">
+      <h1 className="mb-6 text-4xl font-black md:text-5xl">Pregnancy Health</h1>
       <p className="text-gray-600 mb-6">
         Pregnancy calculators answer planning questions. When is the baby due? What week am I in?
         How much weight gain is typical? They are planning tools and nothing more. Your midwife or
@@ -19,7 +19,7 @@ export default function PregnancyHealthGuide() {
         your own health. Below we explain how the calculations work and what the standard
         recommendations say, and list the signs that mean you should call your care team.
       </p>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">How a Due Date Is Calculated</h2>
         <p className="text-gray-600 mb-3">
           Pregnancy is conventionally dated from the first day of your last menstrual period (LMP),
@@ -50,7 +50,7 @@ export default function PregnancyHealthGuide() {
           using it to confirm or adjust the date.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">What Full Term Means</h2>
         <p className="text-gray-600 mb-3">
           A due date is an estimate, and only a minority of babies arrive on that exact day. ACOG
@@ -67,7 +67,7 @@ export default function PregnancyHealthGuide() {
           when each day past the due date can feel long.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Recommended Weight Gain</h2>
         <p className="text-gray-600 mb-3">
           In 2009 the Institute of Medicine (now the National Academy of Medicine) published weight
@@ -95,7 +95,7 @@ export default function PregnancyHealthGuide() {
           for breastfeeding.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Eating for Pregnancy</h2>
         <p className="text-gray-600 mb-3">
           The idea of eating for two overstates actual needs. Energy needs usually do not rise in
@@ -119,7 +119,7 @@ export default function PregnancyHealthGuide() {
           </li>
         </ul>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">Ovulation and Planning</h2>
         <p className="text-gray-600 mb-3">
           If you are trying to conceive, ovulation usually happens about 14 days before your next
@@ -129,7 +129,7 @@ export default function PregnancyHealthGuide() {
           window. Ovulation tests or tracking basal temperature can narrow it further.
         </p>
       </section>
-      <section className="neumorph p-6 rounded-lg mb-8">
+      <section className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-3">When to Contact Your Care Team</h2>
         <p className="text-gray-600 mb-3">
           Book a prenatal appointment once you have a positive test. Contact your midwife or doctor
@@ -143,36 +143,35 @@ export default function PregnancyHealthGuide() {
 
       <div className="neumorph p-6 rounded-lg">
         <h2 className="text-2xl font-semibold mb-4">Recommended Calculators</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <Link
-            href="/pregnancy-due-date"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Pregnancy Due Date</h3>
-            <p className="text-sm text-gray-600">Estimate due date from last period.</p>
-          </Link>
-          <Link
-            href="/due-date-by-conception"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Due Date by Conception</h3>
-            <p className="text-sm text-gray-600">Estimate due date from conception.</p>
-          </Link>
-          <Link
-            href="/pregnancy-weight-gain"
-            className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset"
-          >
-            <h3 className="font-semibold text-accent">Pregnancy Weight Gain</h3>
-            <p className="text-sm text-gray-600">Recommended weight gain ranges.</p>
-          </Link>
-          <Link href="/ovulation" className="neumorph p-4 rounded-lg hover:shadow-neumorph-inset">
-            <h3 className="font-semibold text-accent">Ovulation Calculator</h3>
-            <p className="text-sm text-gray-600">Estimate fertile window.</p>
-          </Link>
-        </div>
+        <ul className="facts-list border-t-0">
+          <li>
+            <Link href="/pregnancy-due-date" className="facts-link facts-link--split">
+              <span className="font-extrabold">Pregnancy Due Date</span>
+              <span className="text-ink-2">Estimate due date from last period.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/due-date-by-conception" className="facts-link facts-link--split">
+              <span className="font-extrabold">Due Date by Conception</span>
+              <span className="text-ink-2">Estimate due date from conception.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/pregnancy-weight-gain" className="facts-link facts-link--split">
+              <span className="font-extrabold">Pregnancy Weight Gain</span>
+              <span className="text-ink-2">Recommended weight gain ranges.</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/ovulation" className="facts-link facts-link--split">
+              <span className="font-extrabold">Ovulation Calculator</span>
+              <span className="text-ink-2">Estimate fertile window.</span>
+            </Link>
+          </li>
+        </ul>
       </div>
 
-      <div className="mt-12 border-t pt-8">
+      <div className="mt-10">
         <h2 className="text-xl font-semibold mb-4">References</h2>
         <ul className="space-y-3 text-sm text-gray-600">
           <li>

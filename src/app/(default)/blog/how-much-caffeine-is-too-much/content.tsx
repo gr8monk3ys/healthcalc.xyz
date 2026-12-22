@@ -51,9 +51,7 @@ const SOURCES = {
 const HowMuchCaffeineIsTooMuchPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Nutrition
-      </span>
+      <span className="text-sm font-bold">Nutrition</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         How much caffeine is too much? The 400 mg figure and where it comes from
       </h1>

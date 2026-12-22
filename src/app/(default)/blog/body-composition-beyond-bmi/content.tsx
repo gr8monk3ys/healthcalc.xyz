@@ -5,9 +5,7 @@ import AdBlock from '@/components/AdBlock';
 const BodyCompositionBeyondBMIPageContent = (
   <article className="max-w-4xl mx-auto px-4 py-12">
     <header className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Body Composition
-      </span>
+      <span className="text-sm font-bold">Body Composition</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4 text-gray-900 dark:text-white">
         Body Composition: Why BMI Tells You Almost Nothing Useful
       </h1>

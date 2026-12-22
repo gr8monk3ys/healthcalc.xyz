@@ -21,21 +21,21 @@ export const metadata: Metadata = {
 };
 
 const EditorialProcessPageContent = (
-  <div className="max-w-4xl mx-auto">
-    <h1 className="text-3xl font-bold mb-2">Our Editorial Process</h1>
+  <div className="facts-doc mx-auto max-w-[44rem]">
+    <h1 className="mb-6 text-4xl font-black md:text-5xl">Our Editorial Process</h1>
     <p className="text-gray-600 dark:text-gray-400 mb-8">
       How we research, build, and maintain trustworthy health tools and content.
     </p>
 
     {/* Overview */}
-    <div className="neumorph p-6 mb-8 rounded-lg">
+    <div className="neumorph mb-10">
       <h2 className="text-2xl font-semibold mb-4">Our Commitment to Accuracy</h2>
       <p className="mb-4">
-        HealthCalc provides health and fitness calculators that millions of people depend on to make
-        decisions about their wellbeing. We take that responsibility seriously. Every calculator
-        formula, every piece of educational content, and every recommendation on this site goes
-        through a structured process designed to ensure it is accurate, current, and backed by
-        credible science.
+        HealthCalc provides health and fitness calculators that people use to make decisions about
+        their wellbeing. We take that responsibility seriously. Every calculator formula, every
+        piece of educational content, and every recommendation on this site goes through a
+        structured process designed to ensure it is accurate, current, and backed by credible
+        science.
       </p>
       <p>
         Health content is classified as “Your Money or Your Life” (YMYL) by major search engines
@@ -46,7 +46,7 @@ const EditorialProcessPageContent = (
     </div>
 
     {/* Methodology at a Glance */}
-    <div id="methodology" className="neumorph p-6 mb-8 rounded-lg">
+    <div id="methodology" className="neumorph mb-10">
       <h2 className="text-2xl font-semibold mb-4">Our Methodology at a Glance</h2>
       <p className="mb-4">
         Every calculator on HealthCalc is built on a specific, published formula chosen for its
@@ -115,7 +115,7 @@ const EditorialProcessPageContent = (
     </div>
 
     {/* How We Review Content */}
-    <div id="review-process" className="neumorph p-6 mb-8 rounded-lg">
+    <div id="review-process" className="neumorph mb-10">
       <h2 className="text-2xl font-semibold mb-4">How We Review Content</h2>
       <p className="mb-4">
         Content review at HealthCalc is not a one-time event. It is a continuous cycle that ensures
@@ -148,7 +148,7 @@ const EditorialProcessPageContent = (
       <p className="text-sm text-gray-600 dark:text-gray-400">
         Each piece of reviewed content shows a “Last reviewed” date. If you believe something needs
         updating, please{' '}
-        <Link href="/contact" className="text-accent hover:underline">
+        <Link href="/contact" className="font-bold underline">
           let us know
         </Link>
         .
@@ -156,7 +156,7 @@ const EditorialProcessPageContent = (
     </div>
 
     {/* Research Process */}
-    <div className="neumorph p-6 mb-8 rounded-lg">
+    <div className="neumorph mb-10">
       <h2 className="text-2xl font-semibold mb-4">How We Research Content</h2>
       <p className="mb-4">
         All content on HealthCalc starts with a review of the current scientific literature. We draw
@@ -189,7 +189,7 @@ const EditorialProcessPageContent = (
     </div>
 
     {/* Calculator Formulas */}
-    <div className="neumorph p-6 mb-8 rounded-lg">
+    <div className="neumorph mb-10">
       <h2 className="text-2xl font-semibold mb-4">Scientific Formulas Behind Our Calculators</h2>
       <p className="mb-4">
         Our calculators are built on formulas that have been validated in controlled research
@@ -264,7 +264,7 @@ const EditorialProcessPageContent = (
     </div>
 
     {/* Review Process */}
-    <div className="neumorph p-6 mb-8 rounded-lg">
+    <div className="neumorph mb-10">
       <h2 className="text-2xl font-semibold mb-4">Our Review Process</h2>
       <p className="mb-4">
         Every piece of content goes through a multi-step review before publication:
@@ -324,7 +324,7 @@ const EditorialProcessPageContent = (
     </div>
 
     {/* Update Frequency */}
-    <div className="neumorph p-6 mb-8 rounded-lg">
+    <div className="neumorph mb-10">
       <h2 className="text-2xl font-semibold mb-4">How Often We Update Content</h2>
       <p className="mb-4">
         Health science evolves, and so does our content. We review our calculators and educational
@@ -346,7 +346,7 @@ const EditorialProcessPageContent = (
         <li>
           <strong>User-reported issues</strong> are investigated and addressed promptly. If you
           notice an error, please{' '}
-          <Link href="/contact" className="text-accent hover:underline">
+          <Link href="/contact" className="font-bold underline">
             contact us
           </Link>
           .
@@ -355,7 +355,7 @@ const EditorialProcessPageContent = (
     </div>
 
     {/* Sources Policy */}
-    <div className="neumorph p-6 mb-8 rounded-lg">
+    <div className="neumorph mb-10">
       <h2 className="text-2xl font-semibold mb-4">Sources and References</h2>
       <p className="mb-4">
         We believe in transparency about where our information comes from. When we cite a specific
@@ -391,7 +391,7 @@ const EditorialProcessPageContent = (
     </div>
 
     {/* Limitations & Disclaimers */}
-    <div id="limitations" className="neumorph p-6 mb-8 rounded-lg">
+    <div id="limitations" className="neumorph mb-10">
       <h2 className="text-2xl font-semibold mb-4">Limitations &amp; Disclaimers</h2>
       <p className="mb-4">
         We are honest about what our tools can and cannot do. Online health calculators are useful

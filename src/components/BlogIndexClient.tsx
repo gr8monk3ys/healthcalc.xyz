@@ -6,11 +6,7 @@ import Image from 'next/image';
 import { useLocale } from '@/context/LocaleContext';
 import { useUrlSearchParam } from '@/hooks/useUrlSearchParam';
 import type { SupportedLocale } from '@/i18n/config';
-import {
-  getCategoryType,
-  getCategoryBadgeLabel,
-  getCategorySortPriority,
-} from '@/constants/blogCategories';
+import { getCategoryType, getCategorySortPriority } from '@/constants/blogCategories';
 
 type BlogStrings = {
   searchPlaceholder: string;
@@ -147,74 +143,49 @@ interface BlogIndexClientProps {
   posts: BlogPost[];
 }
 
-const TYPE_BADGE_STYLES: Record<string, string> = {
-  Guide: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400',
-  Review: 'bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-400',
-  Comparison: 'bg-sky-100 text-sky-700 dark:bg-sky-900/30 dark:text-sky-400',
-};
-
-function PostCard({
-  post,
-  priority = false,
-  large = false,
-}: {
-  post: BlogPost;
-  priority?: boolean;
-  large?: boolean;
-}): React.ReactElement {
+function FeaturedPost({ post }: { post: BlogPost }): React.ReactElement {
   const { localizePath } = useLocale();
-  const postType = getCategoryType(post.category);
-  const badgeLabel = getCategoryBadgeLabel(postType);
-  const badgeStyle = TYPE_BADGE_STYLES[badgeLabel] || TYPE_BADGE_STYLES.Guide;
-
   return (
-    <Link
-      href={localizePath(`/blog/${post.slug}`)}
-      className={`group block glass-panel-strong rounded-3xl overflow-hidden transition-transform duration-200 hover:-translate-y-0.5 h-full ${
-        // Long list: let the browser skip layout/paint for off-screen cards.
-        priority ? '' : '[content-visibility:auto] [contain-intrinsic-size:auto_26rem]'
-      }`}
-    >
-      <div className="relative hc-aspect-og overflow-hidden bg-slate-100/70 dark:bg-slate-900/40">
+    <Link href={localizePath(`/blog/${post.slug}`)} className="group block">
+      <div className="hc-aspect-og relative overflow-hidden border border-ink">
         <Image
           src={post.image}
           alt=""
           fill
-          sizes={large ? '(max-width: 768px) 100vw, 560px' : '(max-width: 768px) 100vw, 448px'}
-          priority={priority}
-          className="object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
-        />
-        <div
-          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/25 via-transparent to-transparent opacity-90"
-          aria-hidden="true"
+          sizes="(max-width: 768px) 100vw, 320px"
+          priority
+          className="object-cover"
         />
       </div>
-      <div className="p-5">
-        <div className="flex items-center gap-2 mb-2">
-          <span className="inline-block bg-accent/10 text-accent text-xs font-semibold px-2.5 py-0.5 rounded-full">
-            {post.category}
-          </span>
-          <span
-            className={`inline-block text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full ${badgeStyle}`}
-          >
-            {badgeLabel}
-          </span>
-        </div>
-        <h3 className={`font-bold mb-1.5 leading-snug ${large ? 'text-xl' : 'text-lg'}`}>
-          {post.title}
-        </h3>
-        <p className="text-slate-600 dark:text-slate-300 text-sm mb-3 line-clamp-2">
-          {post.description}
-        </p>
-        <div className="flex items-center text-xs text-slate-500 dark:text-slate-400">
-          <span>{post.date}</span>
-          <span className="mx-1.5" aria-hidden="true">
-            &middot;
-          </span>
-          <span>{post.readTime}</span>
-        </div>
-      </div>
+      <h3 className="mt-3 text-lg font-extrabold leading-snug underline-offset-4 group-hover:underline">
+        {post.title}
+      </h3>
+      <p className="mt-1 text-sm text-ink-2">{post.description}</p>
     </Link>
+  );
+}
+
+function PostList({ posts }: { posts: BlogPost[] }): React.ReactElement {
+  const { localizePath } = useLocale();
+  return (
+    <ul className="facts-list">
+      {posts.map(post => (
+        <li key={post.slug}>
+          <Link
+            href={localizePath(`/blog/${post.slug}`)}
+            className="facts-link facts-link--split [--facts-cols:minmax(0,1fr)_9rem]"
+          >
+            <span>
+              <h3 className="text-lg font-extrabold leading-snug">{post.title}</h3>
+              <span className="mt-0.5 hidden text-sm text-ink-2 md:block">{post.description}</span>
+            </span>
+            <span className="text-sm text-ink-2 md:text-right">
+              {post.category}, {post.readTime}
+            </span>
+          </Link>
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -364,27 +335,11 @@ function renderBlogIndexClientView({
   showSectioned,
   strings,
 }: BlogIndexClientViewProps) {
-  const [leadPost, secondPost, thirdPost] = featuredPosts;
-
   return (
     <>
       {/* Search */}
       <div className="mb-6">
-        <div className="glass-panel rounded-2xl flex items-center px-4 py-3 focus-within:ring-2 focus-within:ring-accent">
-          <svg
-            className="w-5 h-5 text-gray-400 mr-3 flex-shrink-0"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-            aria-hidden="true"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-            />
-          </svg>
+        <div className="flex items-center border border-ink px-4 focus-within:outline focus-within:outline-[3px] focus-within:outline-offset-2 focus-within:outline-ink">
           <input
             name="q"
             autoComplete="off"
@@ -392,7 +347,7 @@ function renderBlogIndexClientView({
             placeholder={strings.searchPlaceholder}
             value={inputValue}
             onChange={e => handleSearchChange(e.target.value)}
-            className="w-full bg-transparent outline-none text-sm placeholder-slate-400 dark:placeholder-slate-500"
+            className="min-h-12 w-full bg-transparent outline-none placeholder:text-ink-2"
             aria-label={strings.searchAria}
           />
           {inputValue && (
@@ -405,7 +360,7 @@ function renderBlogIndexClientView({
                   clearTimeout(debounceRef.current);
                 }
               }}
-              className="ml-2 text-gray-400 hover:text-gray-600"
+              className="-mr-2 inline-flex h-11 w-11 shrink-0 items-center justify-center hover:bg-mark hover:text-[var(--on-mark)]"
               aria-label={strings.clearSearchAria}
             >
               <svg
@@ -428,17 +383,13 @@ function renderBlogIndexClientView({
       </div>
 
       {/* Category Filters */}
-      <div className="mb-8 overflow-x-auto scrollbar-hide -mx-4 px-4">
-        <div className="flex gap-2 min-w-max pb-1">
+      <div className="-mx-4 mb-10 overflow-x-auto px-4">
+        <div className="flex min-w-max gap-2 pb-1 md:min-w-0 md:flex-wrap">
           <button
             type="button"
             onClick={() => setActiveCategory(ALL_CATEGORY)}
             aria-pressed={activeCategory === ALL_CATEGORY}
-            className={`px-4 py-2 rounded-full text-sm font-medium transition whitespace-nowrap ${
-              activeCategory === ALL_CATEGORY
-                ? 'bg-accent text-white shadow-lg'
-                : 'elevated-pill hover:-translate-y-0.5'
-            }`}
+            className="facts-toggle whitespace-nowrap text-sm"
           >
             {strings.allLabel} ({posts.length})
           </button>
@@ -448,11 +399,7 @@ function renderBlogIndexClientView({
               type="button"
               onClick={() => setActiveCategory(category)}
               aria-pressed={activeCategory === category}
-              className={`px-4 py-2 rounded-full text-sm font-medium transition whitespace-nowrap ${
-                activeCategory === category
-                  ? 'bg-accent text-white shadow-lg'
-                  : 'elevated-pill hover:-translate-y-0.5'
-              }`}
+              className="facts-toggle whitespace-nowrap text-sm"
             >
               {category} ({count})
             </button>
@@ -460,124 +407,55 @@ function renderBlogIndexClientView({
         </div>
       </div>
 
-      {/* Featured Section */}
-      {showFeatured && leadPost && secondPost && thirdPost && (
-        <section className="mb-10" aria-label={strings.featuredSectionAria}>
-          <h2 className="text-lg font-bold mb-4 text-accent">{strings.featuredTitle}</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            <div className="md:row-span-2">
-              <PostCard post={leadPost} priority large />
-            </div>
-            <div>
-              <PostCard post={secondPost} priority />
-            </div>
-            <div>
-              <PostCard post={thirdPost} priority />
-            </div>
+      {showFeatured && featuredPosts.length > 0 && (
+        <section className="mb-14" aria-label={strings.featuredSectionAria}>
+          <h2 className="facts-title mb-4 border-b-[10px] border-ink pb-2">
+            {strings.featuredTitle}
+          </h2>
+          <div className="grid gap-8 md:grid-cols-3 md:gap-6">
+            {featuredPosts.map(post => (
+              <FeaturedPost key={post.slug} post={post} />
+            ))}
           </div>
         </section>
       )}
 
       {/* Results Count (announced as filters change) */}
-      <p className="text-sm text-slate-500 dark:text-slate-400 mb-4" aria-live="polite">
+      <p className="mb-4 text-sm text-ink-2" aria-live="polite">
         {strings.resultsCount(mainPosts.length, posts.length)}
         {inputValue.trim() && (
           <span>
             {' '}
             {strings.resultsForPrefix} &ldquo;
-            <span className="font-medium text-gray-700">{inputValue.trim()}</span>
+            <span className="font-bold text-ink">{inputValue.trim()}</span>
             &rdquo;
           </span>
         )}
       </p>
 
-      {/* Post Grid - sectioned when showing all, flat when filtered */}
       {mainPosts.length > 0 ? (
         showSectioned ? (
-          <>
-            {/* Guides & Research section */}
+          <div className="space-y-14">
             {guidePosts.length > 0 && (
-              <section className="mb-10" aria-label={strings.guidesTitle}>
-                <h2 className="text-lg font-bold mb-4 flex items-center gap-2">
-                  <svg
-                    className="w-5 h-5 text-emerald-600 dark:text-emerald-400"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                    aria-hidden="true"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
-                    />
-                  </svg>
-                  {strings.guidesTitle}
-                </h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  {guidePosts.map(post => (
-                    <PostCard key={post.slug} post={post} />
-                  ))}
-                </div>
+              <section aria-label={strings.guidesTitle}>
+                <h2 className="facts-title mb-3">{strings.guidesTitle}</h2>
+                <PostList posts={guidePosts} />
               </section>
             )}
-
-            {/* Product Reviews section */}
             {reviewPosts.length > 0 && (
               <section aria-label={strings.reviewsTitle}>
-                <h2 className="text-lg font-bold mb-4 flex items-center gap-2">
-                  <svg
-                    className="w-5 h-5 text-amber-600 dark:text-amber-400"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                    aria-hidden="true"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"
-                    />
-                  </svg>
-                  {strings.reviewsTitle}
-                </h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  {reviewPosts.map(post => (
-                    <PostCard key={post.slug} post={post} />
-                  ))}
-                </div>
+                <h2 className="facts-title mb-3">{strings.reviewsTitle}</h2>
+                <PostList posts={reviewPosts} />
               </section>
             )}
-          </>
-        ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {mainPosts.map(post => (
-              <PostCard key={post.slug} post={post} />
-            ))}
           </div>
+        ) : (
+          <PostList posts={mainPosts} />
         )
       ) : (
-        <div className="glass-panel rounded-3xl p-8 text-center">
-          <svg
-            className="w-12 h-12 mx-auto text-gray-300 mb-3"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-            aria-hidden="true"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={1.5}
-              d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-            />
-          </svg>
-          <p className="text-slate-700 dark:text-slate-200 font-medium mb-1">
-            {strings.emptyTitle}
-          </p>
-          <p className="text-slate-500 dark:text-slate-400 text-sm">{strings.emptyBody}</p>
+        <div className="border-t-4 border-ink pt-4">
+          <p className="text-lg font-extrabold">{strings.emptyTitle}</p>
+          <p className="mt-1 text-ink-2">{strings.emptyBody}</p>
           <button
             type="button"
             onClick={() => {
@@ -588,7 +466,7 @@ function renderBlogIndexClientView({
                 clearTimeout(debounceRef.current);
               }
             }}
-            className="mt-4 text-accent text-sm font-medium hover:underline"
+            className="ui-btn-soft mt-4"
           >
             {strings.clearAllFilters}
           </button>

@@ -1,7 +1,7 @@
 /**
  * @vitest-environment jsdom
  */
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import ContactPage from './page';
 
@@ -19,11 +19,11 @@ describe('Contact page', () => {
 
     render(<ContactPage />);
 
-    expect(screen.getByRole('alert')).toHaveTextContent(/contact form is unavailable/i);
-    expect(screen.getByRole('link', { name: 'lorenzosca7+healthcalc@gmail.com' })).toHaveAttribute(
-      'href',
-      'mailto:lorenzosca7+healthcalc@gmail.com'
-    );
+    const alert = screen.getByRole('alert');
+    expect(alert).toHaveTextContent(/contact form is unavailable/i);
+    expect(
+      within(alert).getByRole('link', { name: 'lorenzosca7+healthcalc@gmail.com' })
+    ).toHaveAttribute('href', 'mailto:lorenzosca7+healthcalc@gmail.com');
     expect(screen.queryByRole('form', { name: 'Contact form' })).not.toBeInTheDocument();
   });
 

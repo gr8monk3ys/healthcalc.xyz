@@ -39,7 +39,7 @@ them every time, not only when one happens to trigger:
 - `src/app/(default)/<slug>/` — per calculator: `page.tsx` (server shim: static header, re-exports metadata), `page.client.tsx` (the calculator; `bmi` and `conversions` keep theirs under `src/components/`) and `layout.tsx` (metadata). Every calculator renders through `CalculatorPageLayout`. There are no `/api/<slug>` routes; the only calculator API is `/api/embed/[calculator]`.
 - `src/utils/calculators/` — pure calculation functions with colocated tests. `calculateBMR`/`calculateTDEE` in `tdee.ts` are shared; do not reimplement.
 - `src/utils/validation.ts` (`validateAge`, `validateWeight`, ... return `{ isValid, error?, sanitized? }`) and `src/utils/conversions.ts` — the only places for input validation and unit conversion.
-- `src/hooks/useCalculatorForm.ts` — shared submit/validate/result state, used by 54 of 56 calculators (all but `bmi` and `conversions`).
+- `src/hooks/useCalculatorForm.ts` — shared submit/validate/result state, used by every calculator except `conversions` (a live unit converter with no form submit); `src/hooks/useCalculatorForm.test.tsx` fails if a catalog calculator stops using it.
 - `src/lib/blog/registry.ts` — blog post metadata; post bodies are TSX at `src/app/(default)/blog/<slug>/content.tsx`, registered in `blog/[slug]/postBodies.tsx`.
 - `src/lib/<dir>/` (`blog`, `db`, `supabase`) are packages: files in a subfolder inside one are private; import only its root files from outside (enforced by `lint:boundaries`).
 - `src/lib/db/` — submissions and saved results; Postgres (`pg`) in production, `node:sqlite` locally, selected by `SUBMISSIONS_DB_DRIVER`.

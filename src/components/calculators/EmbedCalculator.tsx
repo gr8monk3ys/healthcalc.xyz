@@ -123,7 +123,7 @@ export default function EmbedCalculator({
       <div>
         <label
           htmlFor={`${calculatorSlug}-embed-code`}
-          className="block text-xs uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-2"
+          className="block text-sm text-gray-500 dark:text-gray-400 mb-2"
         >
           Embed Code
         </label>
@@ -141,7 +141,7 @@ export default function EmbedCalculator({
       </div>
 
       <div className="mt-6 border-t border-gray-200 dark:border-gray-700 pt-6">
-        <h3 className="text-sm font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-3">
+        <h3 className="text-sm font-semibold text-gray-500 dark:text-gray-400 mb-3">
           Request Embed Approval
         </h3>
         <form className="grid grid-cols-1 md:grid-cols-2 gap-4" onSubmit={handleRequestSubmit}>

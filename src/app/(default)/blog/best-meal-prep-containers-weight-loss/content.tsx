@@ -113,9 +113,7 @@ const BestMealPrepContainersPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Meal Prep Containers for Weight Loss in 2026
         </h1>
@@ -199,9 +197,7 @@ const BestMealPrepContainersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Glass
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Glass</span>
               <h3 className="text-xl font-semibold">Prep Naturals Glass Containers</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -214,7 +210,7 @@ const BestMealPrepContainersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>Borosilicate glass - won’t shatter from temperature changes</li>
             <li>3-compartment design for balanced meals (protein, carbs, veggies)</li>
             <li>BPA-free snap-lock lids with silicone seals</li>
@@ -251,7 +247,7 @@ const BestMealPrepContainersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B071JCQMXS?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Prep+Naturals+Glass+Containers&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -268,9 +264,7 @@ const BestMealPrepContainersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Budget
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Budget</span>
               <h3 className="text-xl font-semibold">Freshware 15-Pack</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
@@ -282,7 +276,7 @@ const BestMealPrepContainersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>3-compartment design (2.5 cups total capacity)</li>
             <li>BPA-free plastic</li>
             <li>Microwave, dishwasher, and freezer safe</li>
@@ -318,7 +312,7 @@ const BestMealPrepContainersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B018STACQ8?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Freshware+15-Pack&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -335,9 +329,7 @@ const BestMealPrepContainersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">Fitpacker Meal Prep</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
@@ -350,7 +342,7 @@ const BestMealPrepContainersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>7 containers with 3 compartments each</li>
             <li>Thicker BPA-free plastic than budget options</li>
             <li>Reinforced snap-lock lids</li>
@@ -387,7 +379,7 @@ const BestMealPrepContainersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B079QHPP2Y?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Fitpacker+Meal+Prep&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -404,9 +396,7 @@ const BestMealPrepContainersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Design
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Design</span>
               <h3 className="text-xl font-semibold">Bentgo Prep 2-Compartment</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
@@ -419,7 +409,7 @@ const BestMealPrepContainersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>10 containers with 2 compartments each</li>
             <li>Available in 5 colors (Mint, Blush, Grey, Rose, Slate)</li>
             <li>Ultra-slim design stacks flat in the fridge</li>
@@ -456,7 +446,7 @@ const BestMealPrepContainersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B097BNGG8Q?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Bentgo+Prep+2-Compartment&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -473,9 +463,7 @@ const BestMealPrepContainersPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Leak-Proof
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Leak-Proof</span>
               <h3 className="text-xl font-semibold">Rubbermaid Brilliance</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
@@ -488,7 +476,7 @@ const BestMealPrepContainersPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>5 containers (variety of sizes)</li>
             <li>Crystal-clear Tritan plastic (looks like glass)</li>
             <li>4-latch leak-proof seal system</li>
@@ -530,7 +518,7 @@ const BestMealPrepContainersPageContent = (
           </div>
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B071RCDPFX?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Rubbermaid+Brilliance&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -544,7 +532,7 @@ const BestMealPrepContainersPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="font-semibold mb-3">Choose Glass If:</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>You mostly eat at home or have a short commute</li>
             <li>You reheat in the oven or want to avoid plastic in the microwave</li>
             <li>You prep acidic foods (tomato sauce, vinaigrettes) that stain plastic</li>
@@ -552,7 +540,7 @@ const BestMealPrepContainersPageContent = (
           </ul>
 
           <h3 className="font-semibold mt-4 mb-3">Choose Plastic If:</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>You carry meals in a backpack or gym bag</li>
             <li>You need lightweight containers for travel</li>
             <li>You want more containers for less money</li>
@@ -569,7 +557,7 @@ const BestMealPrepContainersPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="font-semibold mb-3">Prep Strategy:</h3>
-          <ol className="list-decimal list-inside space-y-3">
+          <ol className="list-decimal list-outside pl-5 space-y-3">
             <li>
               <strong>Weigh once, repeat forever:</strong> Weigh your protein, carbs, and veggies
               for the first batch. Note how much fits in each compartment. From then on, you can
@@ -649,7 +637,7 @@ const BestMealPrepContainersPageContent = (
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Final Recommendations</h2>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>New to meal prep?</strong> Start with the <strong>Freshware 15-Pack</strong>.
             It’s cheap enough that you won’t feel bad if meal prep doesn’t stick.

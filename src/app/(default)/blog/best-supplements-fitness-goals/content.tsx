@@ -121,9 +121,7 @@ const BestSupplementsFitnessGoalsPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-          Product Reviews
-        </span>
+        <span className="text-sm font-bold">Product Reviews</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Supplements for Your Fitness Goals in 2026
         </h1>
@@ -163,7 +161,7 @@ const BestSupplementsFitnessGoalsPageContent = (
 
         <div className="neumorph p-4 rounded-lg mb-6">
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="#optimum-nutrition-gold-standard" className="text-accent hover:underline">
                 Best Overall Protein: Optimum Nutrition Gold Standard Whey
@@ -235,7 +233,7 @@ const BestSupplementsFitnessGoalsPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">Related calculators</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/protein" className="text-accent hover:underline">
                 Protein Calculator
@@ -265,7 +263,7 @@ const BestSupplementsFitnessGoalsPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-3">More buying guides</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link
                 href="/blog/best-kitchen-scales-portion-control"
@@ -305,7 +303,7 @@ const BestSupplementsFitnessGoalsPageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-4">Key Criteria</h3>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Third-Party Testing:</strong> Look for NSF Certified for Sport, Informed
               Sport, or USP verification to ensure purity and label accuracy
@@ -337,11 +335,8 @@ const BestSupplementsFitnessGoalsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded-full mb-2">
-                Editor’s Choice
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Editor’s Choice</span>
               <h3 className="text-xl font-semibold">Optimum Nutrition Gold Standard 100% Whey</h3>
-              <p className="text-sm text-yellow-600 mt-1">★★★★★ 4.7 out of 5 stars</p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -355,7 +350,7 @@ const BestSupplementsFitnessGoalsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>24g protein per scoop with only 1g sugar and 3g carbs</li>
             <li>Primary source is whey protein isolate (fastest absorbing)</li>
             <li>5.5g BCAAs and 4g glutamine per serving</li>
@@ -420,11 +415,8 @@ const BestSupplementsFitnessGoalsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full mb-2">
-                Best Value
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Value</span>
               <h3 className="text-xl font-semibold">Myprotein Impact Whey Protein</h3>
-              <p className="text-sm text-yellow-600 mt-1">★★★★☆ 4.5 out of 5 stars</p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -438,7 +430,7 @@ const BestSupplementsFitnessGoalsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>21g protein per 25g scoop (84% protein by weight)</li>
             <li>4.5g BCAAs per serving including 2g leucine</li>
             <li>Over 40 flavors from classic chocolate to unique options like Salted Caramel</li>
@@ -482,7 +474,7 @@ const BestSupplementsFitnessGoalsPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0BRFQM87Y?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Myprotein+Impact+Whey+Protein&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -500,11 +492,8 @@ const BestSupplementsFitnessGoalsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full mb-2">
-                NSF Certified
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">NSF Certified</span>
               <h3 className="text-xl font-semibold">Thorne Creatine Monohydrate</h3>
-              <p className="text-sm text-yellow-600 mt-1">★★★★★ 4.6 out of 5 stars</p>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
           </div>
@@ -518,7 +507,7 @@ const BestSupplementsFitnessGoalsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>5g creatine monohydrate per scoop (clinically effective dose)</li>
             <li>NSF Certified for Sport (trusted by professional and Olympic athletes)</li>
             <li>Unflavored and mixes easily into any beverage</li>
@@ -562,7 +551,7 @@ const BestSupplementsFitnessGoalsPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B0BL2WT4NM?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Thorne+Creatine+Monohydrate&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -580,11 +569,8 @@ const BestSupplementsFitnessGoalsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full mb-2">
-                Whole Food Sourced
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Whole Food Sourced</span>
               <h3 className="text-xl font-semibold">Garden of Life Vitamin Code Men</h3>
-              <p className="text-sm text-yellow-600 mt-1">★★★★☆ 4.5 out of 5 stars</p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -598,7 +584,7 @@ const BestSupplementsFitnessGoalsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>RAW whole food multivitamin with vitamins A, C, D3, E, B-complex, and zinc</li>
             <li>Live probiotics and enzymes for digestive support</li>
             <li>23 organically grown fruits and vegetables</li>
@@ -657,11 +643,8 @@ const BestSupplementsFitnessGoalsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full mb-2">
-                Third-Party Tested
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Third-Party Tested</span>
               <h3 className="text-xl font-semibold">Nordic Naturals Ultimate Omega</h3>
-              <p className="text-sm text-yellow-600 mt-1">★★★★★ 4.6 out of 5 stars</p>
             </div>
             <span className="text-2xl font-bold text-accent">Budget</span>
           </div>
@@ -675,7 +658,7 @@ const BestSupplementsFitnessGoalsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>1280mg total omega-3s per serving (650mg EPA + 450mg DHA)</li>
             <li>Triglyceride form for superior absorption (up to 70% better than ethyl ester)</li>
             <li>Third-party tested for environmental toxins, heavy metals, and oxidation</li>
@@ -737,11 +720,8 @@ const BestSupplementsFitnessGoalsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full mb-2">
-                Clinically Dosed
-              </span>
+              <span className="facts-mark mb-2 inline-block text-sm">Clinically Dosed</span>
               <h3 className="text-xl font-semibold">Transparent Labs BULK Pre-Workout</h3>
-              <p className="text-sm text-yellow-600 mt-1">★★★★☆ 4.5 out of 5 stars</p>
             </div>
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
@@ -755,7 +735,7 @@ const BestSupplementsFitnessGoalsPageContent = (
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-inside space-y-1">
+          <ul className="list-disc list-outside pl-5 space-y-1">
             <li>8g citrulline malate (clinically dosed for pumps and endurance)</li>
             <li>4g beta-alanine (reduces muscle fatigue during high-rep sets)</li>
             <li>200mg caffeine from natural sources (effective without overstimulation)</li>
@@ -800,7 +780,7 @@ const BestSupplementsFitnessGoalsPageContent = (
 
           <div className="mt-4">
             <a
-              href="https://www.amazon.com/dp/B078HBS7X3?tag=gr8monk3ys-20"
+              href="https://www.amazon.com/s?k=Transparent+Labs+BULK+Pre-Workout&tag=gr8monk3ys-20"
               target="_blank"
               rel="noopener noreferrer sponsored"
               className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
@@ -819,7 +799,6 @@ const BestSupplementsFitnessGoalsPageContent = (
               <tr className="bg-gray-100">
                 <th className="border p-3 text-left">Supplement</th>
                 <th className="border p-3 text-center">Price tier</th>
-                <th className="border p-3 text-center">Rating</th>
                 <th className="border p-3 text-center">Category</th>
                 <th className="border p-3 text-center">Best For</th>
               </tr>
@@ -828,42 +807,36 @@ const BestSupplementsFitnessGoalsPageContent = (
               <tr>
                 <td className="border p-3">ON Gold Standard Whey</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">★★★★★ 4.7</td>
                 <td className="border p-3 text-center">Protein</td>
                 <td className="border p-3 text-center">Overall best protein</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Myprotein Impact Whey</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">★★★★☆ 4.5</td>
                 <td className="border p-3 text-center">Protein</td>
                 <td className="border p-3 text-center">Budget protein</td>
               </tr>
               <tr>
                 <td className="border p-3">Thorne Creatine</td>
                 <td className="border p-3 text-center">Mid-range</td>
-                <td className="border p-3 text-center">★★★★★ 4.6</td>
                 <td className="border p-3 text-center">Creatine</td>
                 <td className="border p-3 text-center">Strength & power</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Garden of Life Multi</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">★★★★☆ 4.5</td>
                 <td className="border p-3 text-center">Multivitamin</td>
                 <td className="border p-3 text-center">Micronutrient gaps</td>
               </tr>
               <tr>
                 <td className="border p-3">Nordic Naturals Omega</td>
                 <td className="border p-3 text-center">Budget</td>
-                <td className="border p-3 text-center">★★★★★ 4.6</td>
                 <td className="border p-3 text-center">Omega-3</td>
                 <td className="border p-3 text-center">Joint & heart health</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Transparent Labs BULK</td>
                 <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">★★★★☆ 4.5</td>
                 <td className="border p-3 text-center">Pre-Workout</td>
                 <td className="border p-3 text-center">Training performance</td>
               </tr>
@@ -879,7 +852,7 @@ const BestSupplementsFitnessGoalsPageContent = (
             Our selection process prioritized evidence-based effectiveness and ingredient
             transparency:
           </p>
-          <ul className="list-disc list-inside space-y-2">
+          <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Scientific Evidence:</strong> Every supplement category (protein, creatine,
               omega-3, etc.) is backed by robust peer-reviewed research. We did not include any
@@ -916,7 +889,7 @@ const BestSupplementsFitnessGoalsPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">When to Take Each Supplement</h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <ul className="list-disc list-inside space-y-3">
+          <ul className="list-disc list-outside pl-5 space-y-3">
             <li>
               <strong>Whey Protein:</strong> Within 30-60 minutes after training for recovery, or
               any time of day to hit your daily protein target. Timing is less critical than total
@@ -944,7 +917,7 @@ const BestSupplementsFitnessGoalsPageContent = (
         {/* Final Recommendations */}
         <h2 className="text-2xl font-bold mt-8 mb-4">Final Recommendations</h2>
 
-        <ul className="list-disc list-inside space-y-2 my-6">
+        <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
             <strong>Building muscle:</strong> Start with <strong>ON Gold Standard Whey</strong> and{' '}
             <strong>Thorne Creatine</strong> - these two have the strongest research support for

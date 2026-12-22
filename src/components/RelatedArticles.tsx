@@ -46,36 +46,29 @@ export default function RelatedArticles({
   }
 
   return (
-    <div className={`glass-panel rounded-3xl p-7 md:p-8 my-8 ${className}`}>
-      <h2 className="text-2xl font-bold mb-6">{resolvedTitle}</h2>
-
-      <div className="space-y-6">
+    <section className={className}>
+      <h2 className="facts-title mb-2">{resolvedTitle}</h2>
+      <ul className="facts-list">
         {relatedArticles.map(article => (
-          <Link
-            key={article.slug}
-            href={localizePath(`/blog/${article.slug}`)}
-            className="glass-panel-strong block rounded-2xl p-5 transition-transform duration-200 hover:-translate-y-0.5"
-          >
-            <span className="inline-block bg-accent/10 text-accent text-xs px-2 py-1 rounded-full mb-2">
-              {article.category}
-            </span>
-            <h3 className="font-bold mb-2">{article.title}</h3>
-            <p className="text-sm text-slate-600 dark:text-slate-300 mb-2">{article.description}</p>
-            <div className="flex items-center text-xs text-slate-500 dark:text-slate-400">
-              <span>{article.date}</span>
-              <span className="mx-2">•</span>
-              <span>{article.readTime}</span>
-            </div>
-          </Link>
+          <li key={article.slug}>
+            <Link href={localizePath(`/blog/${article.slug}`)} className="facts-link">
+              <span className="min-w-0">
+                <span className="block font-bold">{article.title}</span>
+                <span className="block text-sm text-ink-2">
+                  {article.category}, {article.readTime}
+                </span>
+              </span>
+            </Link>
+          </li>
         ))}
-      </div>
-
-      <div className="mt-4 text-center">
-        <Link href={localizePath('/blog')} className="inline-block text-accent hover:underline">
-          {t('calculator.relatedArticles.viewAll')}
-        </Link>
-      </div>
-    </div>
+      </ul>
+      <Link
+        href={localizePath('/blog')}
+        className="text-accent mt-3 inline-flex min-h-11 items-center text-sm"
+      >
+        {t('calculator.relatedArticles.viewAll')}
+      </Link>
+    </section>
   );
 }
 

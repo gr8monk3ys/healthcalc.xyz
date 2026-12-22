@@ -38,9 +38,7 @@ export const metadata: Metadata = {
 const TDEEExplainedPageContent = (
   <div className="max-w-4xl mx-auto">
     <div className="mb-8">
-      <span className="inline-block bg-accent/10 text-accent text-sm px-3 py-1 rounded-full">
-        Energy Expenditure
-      </span>
+      <span className="text-sm font-bold">Energy Expenditure</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         TDEE Explained: How Many Calories Do You Really Need?
       </h1>
@@ -83,7 +81,7 @@ const TDEEExplainedPageContent = (
       <p>That relationship is the energy balance equation, and it works like this:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
-        <ul className="list-disc list-inside space-y-3">
+        <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             If you consume <strong>fewer calories than your TDEE</strong>, you’ll be in a calorie
             deficit and lose weight
@@ -121,7 +119,7 @@ const TDEEExplainedPageContent = (
           For most people, BMR accounts for approximately 60-70% of their total daily energy
           expenditure, making it the largest component of TDEE. Your BMR is primarily determined by:
         </p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>
             <strong>Body size and composition</strong>: Larger bodies require more energy; muscle
             tissue burns more calories than fat tissue
@@ -154,7 +152,7 @@ const TDEEExplainedPageContent = (
           TEF typically accounts for about 10% of your total daily energy expenditure, though this
           varies based on the composition of your diet:
         </p>
-        <ul className="list-disc list-inside mt-2 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
           <li>
             <strong>Protein</strong>: Has the highest thermic effect, burning approximately 20-30%
             of the calories consumed
@@ -181,7 +179,7 @@ const TDEEExplainedPageContent = (
           EAT is the calories burned during intentional exercise: running, weightlifting, swimming,
           cycling, and so on. It varies widely between people based on:
         </p>
-        <ul className="list-disc list-inside mt-4 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-4 space-y-1">
           <li>
             <strong>Exercise frequency</strong>: How often you work out
           </li>
@@ -210,7 +208,7 @@ const TDEEExplainedPageContent = (
           NEAT covers every calorie you burn through movement that is not structured exercise. This
           includes:
         </p>
-        <ul className="list-disc list-inside mt-4 space-y-1">
+        <ul className="list-disc list-outside pl-5 mt-4 space-y-1">
           <li>Walking around your home or office</li>
           <li>Fidgeting</li>
           <li>Standing</li>
@@ -241,10 +239,10 @@ const TDEEExplainedPageContent = (
 
       <p>The most common approach to estimating TDEE involves two steps:</p>
 
-      <ol className="list-decimal list-inside space-y-4 my-4">
+      <ol className="list-decimal list-outside pl-5 space-y-4 my-4">
         <li>
           <strong>Calculate BMR using a formula</strong>. The most widely used formulas include:
-          <ul className="list-disc list-inside ml-6 mt-2 space-y-1">
+          <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
             <li>
               <strong>Mifflin-St Jeor Equation</strong>: Considered the most accurate for most
               people
@@ -260,7 +258,7 @@ const TDEEExplainedPageContent = (
         </li>
         <li>
           <strong>Multiply BMR by an activity factor</strong> based on your typical activity level:
-          <ul className="list-disc list-inside ml-6 mt-2 space-y-1">
+          <ul className="list-disc list-outside pl-5 mt-2 space-y-1">
             <li>
               <strong>Sedentary (1.2)</strong>: Little or no exercise, desk job
             </li>
@@ -299,7 +297,7 @@ const TDEEExplainedPageContent = (
 
       <p>For more precise TDEE measurement, scientific methods include:</p>
 
-      <ul className="list-disc list-inside space-y-3 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-3 my-4">
         <li>
           <strong>Doubly Labeled Water (DLW)</strong>: Considered the gold standard for measuring
           energy expenditure outside of a laboratory setting. This method involves drinking water
@@ -326,7 +324,7 @@ const TDEEExplainedPageContent = (
 
       <p>This is the most practical approach for most people. It skips the formulas entirely:</p>
 
-      <ol className="list-decimal list-inside space-y-2 my-4">
+      <ol className="list-decimal list-outside pl-5 space-y-2 my-4">
         <li>Track your calorie intake accurately for 2-3 weeks</li>
         <li>Monitor your weight daily (taking a weekly average)</li>
         <li>If your weight remains stable, your average calorie intake equals your TDEE</li>
@@ -347,7 +345,7 @@ const TDEEExplainedPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">Physical Factors</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>Body size and composition</strong>: Larger bodies and those with more muscle
             mass have higher TDEEs
@@ -369,7 +367,7 @@ const TDEEExplainedPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">Lifestyle Factors</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>Physical activity</strong>: Both exercise and non-exercise activity
             significantly impact TDEE
@@ -394,7 +392,7 @@ const TDEEExplainedPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-xl font-semibold mb-3">Adaptive Factors</h3>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <strong>Weight loss</strong>: As you lose weight, your TDEE decreases due to having less
             body mass to maintain
@@ -431,7 +429,7 @@ const TDEEExplainedPageContent = (
         of that number, you risk:
       </p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>Create too small a deficit, leading to frustratingly slow progress</li>
         <li>
           Create too large a deficit, leading to excessive hunger, nutrient deficiencies, muscle
@@ -453,7 +451,7 @@ const TDEEExplainedPageContent = (
         reasonable TDEE estimate helps you:
       </p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>Create an appropriate surplus (typically 10-20% above TDEE)</li>
         <li>Minimize excessive fat gain while maximizing muscle growth</li>
         <li>Adjust your intake during different phases of training</li>
@@ -466,7 +464,7 @@ const TDEEExplainedPageContent = (
         struggle. After reaching a goal, knowing your updated TDEE lets you:
       </p>
 
-      <ul className="list-disc list-inside space-y-2 my-4">
+      <ul className="list-disc list-outside pl-5 space-y-2 my-4">
         <li>Transition to a sustainable maintenance calorie level</li>
         <li>Make informed adjustments as your activity levels or other factors change</li>
         <li>Prevent unintentional weight regain or loss</li>
@@ -525,7 +523,7 @@ const TDEEExplainedPageContent = (
 
       <h3 className="text-xl font-semibold mt-6 mb-3">For Weight Loss</h3>
 
-      <ol className="list-decimal list-inside space-y-2 my-4">
+      <ol className="list-decimal list-outside pl-5 space-y-2 my-4">
         <li>
           Calculate your estimated TDEE using our{' '}
           <Link href="/tdee" className="text-accent hover:underline">
@@ -546,7 +544,7 @@ const TDEEExplainedPageContent = (
 
       <h3 className="text-xl font-semibold mt-6 mb-3">For Muscle Gain</h3>
 
-      <ol className="list-decimal list-inside space-y-2 my-4">
+      <ol className="list-decimal list-outside pl-5 space-y-2 my-4">
         <li>Calculate your estimated TDEE</li>
         <li>Create a moderate surplus of 10-20% above your TDEE</li>
         <li>Monitor both weight and body composition changes</li>
@@ -561,7 +559,7 @@ const TDEEExplainedPageContent = (
         For Body Recomposition (Losing Fat While Gaining Muscle)
       </h3>
 
-      <ol className="list-decimal list-inside space-y-2 my-4">
+      <ol className="list-decimal list-outside pl-5 space-y-2 my-4">
         <li>Calculate your estimated TDEE</li>
         <li>Consume calories at or slightly below TDEE (0-10% deficit)</li>
         <li>Follow a structured resistance training program</li>
@@ -574,7 +572,7 @@ const TDEEExplainedPageContent = (
 
       <h3 className="text-xl font-semibold mt-6 mb-3">For Weight Maintenance</h3>
 
-      <ol className="list-decimal list-inside space-y-2 my-4">
+      <ol className="list-decimal list-outside pl-5 space-y-2 my-4">
         <li>Calculate your estimated TDEE at your goal weight</li>
         <li>Gradually adjust calories to maintenance level after weight loss or gain</li>
         <li>Monitor weight regularly and make small adjustments as needed</li>
@@ -594,7 +592,7 @@ const TDEEExplainedPageContent = (
 
       <p>In practice, the process looks like this:</p>
 
-      <ol className="list-decimal list-inside space-y-2 my-4">
+      <ol className="list-decimal list-outside pl-5 space-y-2 my-4">
         <li>Get an estimate (calculator, tracking method, or both)</li>
         <li>Set your calories based on your goal</li>
         <li>Follow it for 2-3 weeks</li>
@@ -612,7 +610,7 @@ const TDEEExplainedPageContent = (
           Tools to Help You Calculate and Use Your TDEE
         </h3>
         <p className="mb-4">These calculators can help you put the concepts above into practice:</p>
-        <ul className="list-disc list-inside space-y-2">
+        <ul className="list-disc list-outside pl-5 space-y-2">
           <li>
             <Link href="/tdee" className="text-accent hover:underline">
               TDEE Calculator
