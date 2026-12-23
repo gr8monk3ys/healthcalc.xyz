@@ -1,8 +1,7 @@
 'use client';
 
-import React, { Suspense } from 'react';
+import React from 'react';
 import { notFound, useParams } from 'next/navigation';
-import { BlogLoadingFallback } from '@/components/DynamicComponent';
 import AffiliateDisclosure from '@/components/AffiliateDisclosure';
 import { BlogEmailCapture } from '@/components/BlogEmailCapture';
 import { AuthorBio } from '@/components/AuthorBio';
@@ -36,7 +35,7 @@ export default function BlogPost(): React.JSX.Element {
   const hasAffiliateLinks = BLOG_REGISTRY.find(p => p.slug === slug)?.affiliate;
 
   return (
-    <Suspense fallback={<BlogLoadingFallback />}>
+    <>
       <AuthorBio variant="compact" className="mb-6" />
       {hasAffiliateLinks && <AffiliateDisclosure variant="short" />}
       <div onClick={trackAffiliateClick} onAuxClick={trackAffiliateClick}>
@@ -44,6 +43,6 @@ export default function BlogPost(): React.JSX.Element {
       </div>
       <BlogEmailCapture className="mt-8 mb-8" />
       {hasAffiliateLinks && <AffiliateDisclosure />}
-    </Suspense>
+    </>
   );
 }
