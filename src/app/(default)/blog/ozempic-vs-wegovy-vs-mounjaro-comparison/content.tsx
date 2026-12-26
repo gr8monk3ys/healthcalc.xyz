@@ -41,9 +41,9 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
       </div>
 
       <p>
-        The question I get most often about GLP-1 medications is some version of “which one is
-        best?” It depends on your situation. But that does not mean all three options are
-        interchangeable. The differences are real, measurable, and worth understanding.
+        A common question about GLP-1 medications is “which one is best?” It depends on your
+        situation. But that does not mean all three options are interchangeable. The differences are
+        real, measurable, and worth understanding.
       </p>
 
       <p>

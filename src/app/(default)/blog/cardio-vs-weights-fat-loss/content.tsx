@@ -15,7 +15,7 @@ export const metadata: Metadata = {
       'The truth about cardio versus resistance training for fat loss. Learn what research shows about EPOC, muscle mass, and metabolism.',
     type: 'article',
     publishedTime: '2026-02-08T00:00:00Z',
-    authors: ['HealthCalc Team'],
+    authors: ['HealthCalc'],
     images: [
       {
         url: '/images/blog/cardio-vs-weights-fat-loss.jpg',
@@ -45,7 +45,7 @@ const structuredData = {
   dateModified: '2026-02-08T00:00:00Z',
   author: {
     '@type': 'Organization',
-    name: 'HealthCalc Team',
+    name: 'HealthCalc',
   },
   publisher: {
     '@type': 'Organization',
@@ -149,10 +149,7 @@ const CardioVsWeightsFatLossContentContent = (
         What Research Actually Shows About EPOC
       </h2>
 
-      <p>
-        I’ve read through dozens of studies on this, and here’s what the data consistently shows:
-        EPOC is real, but it’s been oversold.
-      </p>
+      <p>EPOC is real, but it’s been oversold.</p>
 
       <p>
         A 2002 study in the European Journal of Applied Physiology found that high-intensity
@@ -291,8 +288,8 @@ const CardioVsWeightsFatLossContentContent = (
       </p>
 
       <p>
-        Same scale weight. Completely different body composition. That’s why I always tell people:
-        the scale doesn’t tell you the whole story. Check your{' '}
+        Same scale weight. Completely different body composition. The scale doesn’t tell you the
+        whole story. Check your{' '}
         <Link href="/body-fat" className="text-blue-600 dark:text-blue-400 hover:underline">
           body fat percentage
         </Link>{' '}

@@ -45,16 +45,13 @@ const ACFTTrainingPlanPageContent = (
       <AdBlock format="horizontal" />
 
       <p>
-        I have trained for the ACFT the wrong way and the right way. The wrong way was doing random
-        workouts and hoping that general fitness would carry me. It did not. I scored 430 on my
-        first attempt. Not bad, but nowhere near where I wanted to be.
+        Random workouts and general fitness only carry you so far on the ACFT. Six events test six
+        different things, and the weakest one decides whether you pass.
       </p>
 
       <p>
-        The right way was building a structured program that addressed each event with specific
-        training methods, progressed intensity over 8 weeks, and peaked for test day. That approach
-        took me from 430 to 548 in a single training cycle. The program I am sharing here is based
-        on what worked for me and for the soldiers I have coached since.
+        This is a structured 8-week program instead. It trains each event with its own methods,
+        raises the intensity in phases, and tapers before test day.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">The 8-Week Program Structure</h2>
@@ -94,10 +91,9 @@ const ACFTTrainingPlanPageContent = (
       <h2 className="text-2xl font-bold mt-8 mb-4">Event 1: 3 Repetition Maximum Deadlift (MDL)</h2>
 
       <p>
-        Here is my strong opinion on ACFT deadlift training: most soldiers do not deadlift heavy
-        enough in training. They get nervous about injury, stick to moderate weights, and then
-        wonder why they stall at 200 lbs on test day. The deadlift is a strength event. You need to
-        train heavy to get stronger. Period.
+        It is easy to train the deadlift too light. Sticking to moderate weights out of worry about
+        injury means the test weight is the heaviest thing you have lifted. The deadlift is a
+        strength event. You need to train heavy to get stronger. Period.
       </p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Deadlift Progression Plan</h3>
@@ -224,10 +220,10 @@ const ACFTTrainingPlanPageContent = (
       <h2 className="text-2xl font-bold mt-8 mb-4">Event 3: Hand-Release Push-Ups (HRP)</h2>
 
       <p>
-        This is where I disagree with most ACFT training advice. The standard recommendation is “do
-        more push-ups.” That is lazy coaching. If you are stuck at 25 hand-release push-ups and you
-        just do more sets of 25, you will stay stuck at 25. You need to build the muscles that
-        perform the push-up and train the endurance of those muscles separately.
+        The usual advice is “do more push-ups,” and it runs out quickly. If you are stuck at 25
+        hand-release push-ups and you just do more sets of 25, you will stay stuck at 25. You need
+        to build the muscles that perform the push-up and train the endurance of those muscles
+        separately.
       </p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Push-Up Volume Programming</h3>
@@ -281,9 +277,9 @@ const ACFTTrainingPlanPageContent = (
         <p className="font-semibold mb-2">The pacing trap:</p>
         <p>
           Soldiers who go fast in the first 30 seconds typically get 5-8 fewer reps than soldiers
-          who pace themselves. My recommendation: aim for one rep every 2 seconds for the first
-          minute (30 reps), then push harder in the second minute. This prevents the “arms turn to
-          jelly at 45 seconds” phenomenon that kills scores.
+          who pace themselves. Aim for one rep every 2 seconds for the first minute (30 reps), then
+          push harder in the second minute. This prevents the “arms turn to jelly at 45 seconds”
+          phenomenon that kills scores.
         </p>
       </div>
 
@@ -354,10 +350,9 @@ const ACFTTrainingPlanPageContent = (
       <h2 className="text-2xl font-bold mt-8 mb-4">Event 5: Plank (PLK)</h2>
 
       <p>
-        Plank training is boring. I am not going to pretend otherwise. But boring works. The plank
-        is an isometric endurance event, and you train it with progressive overload applied to
-        isometric holds. The key insight is that just holding a plank until you collapse is not
-        optimal training. You need structure.
+        Plank training is boring, but it works. The plank is an isometric endurance event, and you
+        train it with progressive overload applied to isometric holds. The key insight is that just
+        holding a plank until you collapse is not optimal training. You need structure.
       </p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Plank Endurance Programming</h3>
@@ -426,8 +421,8 @@ const ACFTTrainingPlanPageContent = (
       <p>
         Most soldiers train for the two-mile run by running two miles. That is like training for the
         deadlift by just doing max-effort deadlifts every session. It works up to a point, then you
-        plateau hard. The soldiers I have seen make the biggest improvements in their run times are
-        the ones who stopped running the same 2-mile loop at the same pace every other day.
+        plateau hard. Running the same 2-mile loop at the same pace every other day is the habit to
+        break.
       </p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Run Training: Interval-Based Approach</h3>
@@ -497,8 +492,8 @@ const ACFTTrainingPlanPageContent = (
       <h2 className="text-2xl font-bold mt-8 mb-4">Sample Weekly Schedule</h2>
 
       <p>
-        Here is how I structure a typical training week during Phase 2 (Weeks 4-6). This assumes you
-        are training 5 days per week with 2 rest days. Adjust based on your unit schedule.
+        This is a typical training week during Phase 2 (Weeks 4-6). It assumes you are training
+        5 days per week with 2 rest days. Adjust based on your unit schedule.
       </p>
 
       <div className="overflow-x-auto my-6">
@@ -602,20 +597,20 @@ const ACFTTrainingPlanPageContent = (
       <h2 className="text-2xl font-bold mt-8 mb-4">Recovery and Nutrition for Soldiers</h2>
 
       <p>
-        I am going to be blunt: the Army does not make recovery easy. Between duty hours, field
-        training, and the general grind of garrison life, sleep and nutrition often take a back
-        seat. But if you are serious about your ACFT score, you need to treat recovery as part of
-        your training program, not an afterthought.
+        The Army does not make recovery easy. Between duty hours, field training, and the general
+        grind of garrison life, sleep and nutrition often take a back seat. But if you are serious
+        about your ACFT score, you need to treat recovery as part of your training program, not an
+        afterthought.
       </p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Sleep</h3>
 
       <p>
-        Seven hours minimum. I know that sounds impossible during a field rotation. But during your
-        8-week ACFT training block, prioritize sleep. Your muscles do not get stronger during the
-        workout. They get stronger during recovery. Cut the sleep short and you cut the gains short.
-        Research consistently shows that sleep deprivation impairs strength output, reaction time,
-        and endurance. All things the ACFT tests.
+        Seven hours minimum. That may be impossible during a field rotation. During your 8-week ACFT
+        training block, prioritize sleep. Your muscles do not get stronger during the workout. They
+        get stronger during recovery. Cut the sleep short and you cut the gains short. Research
+        consistently shows that sleep deprivation impairs strength output, reaction time, and
+        endurance. All things the ACFT tests.
       </p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Nutrition</h3>
@@ -624,9 +619,9 @@ const ACFTTrainingPlanPageContent = (
         <p className="font-semibold mb-2">Calorie intake:</p>
         <p>
           If you are actively training 5 days per week, you need to eat enough to support that
-          training. Undereating is the number one recovery killer I see in soldiers. The DFAC meals
-          may not be gourmet, but eat enough of them. If you are losing weight unintentionally
-          during your training block, you are not eating enough.
+          training. Undereating slows recovery. The DFAC meals may not be gourmet, but eat enough of
+          them. If you are losing weight unintentionally during your training block, you are not
+          eating enough.
         </p>
 
         <p className="font-semibold mt-4 mb-2">Protein:</p>
@@ -647,8 +642,8 @@ const ACFTTrainingPlanPageContent = (
         <p className="font-semibold mt-4 mb-2">Pre-test meal (morning of the ACFT):</p>
         <p>
           Eat 2-3 hours before the test. Something you have eaten before training and tolerated
-          well. My go-to recommendation: oatmeal with a banana and a tablespoon of peanut butter.
-          Carbs for energy, some protein, easy to digest. Do not try anything new on test day.
+          well. One option: oatmeal with a banana and a tablespoon of peanut butter. Carbs for
+          energy, some protein, easy to digest. Do not try anything new on test day.
         </p>
       </div>
 
@@ -663,10 +658,9 @@ const ACFTTrainingPlanPageContent = (
       <h2 className="text-2xl font-bold mt-8 mb-4">How to Peak for Test Day</h2>
 
       <p>
-        Peaking is the art of arriving at test day fresh, strong, and ready. The biggest mistake
-        soldiers make is training hard right up until the test. I see it every cycle. Soldiers
-        grinding through heavy deadlifts and hard runs 48 hours before the ACFT, then wondering why
-        their legs feel like concrete on test morning.
+        Peaking is the art of arriving at test day fresh, strong, and ready. The mistake to avoid is
+        training hard right up until the test. Heavy deadlifts and hard runs 48 hours before the
+        ACFT leave your legs tired on test morning.
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">

@@ -7,7 +7,7 @@ import type { BMIPageCopy } from '@/i18n/pages/bmi';
 import NextSteps from '@/components/calculators/NextSteps';
 import BodyCompositionVisual from '@/components/calculators/BodyCompositionVisual';
 import ReviewedBy from '@/components/ReviewedBy';
-import { EDITORIAL_TEAM } from '@/constants/reviewers';
+import { SITE_AUTHOR } from '@/constants/reviewers';
 import { formatNumber, formatOrdinal } from '@/utils/formatNumber';
 import { BMI_GAUGE_SEGMENTS, getBMIGaugePosition } from './bmiGauge';
 
@@ -299,7 +299,7 @@ const BMIResultDisplay: React.FC<BMIResultDisplayProps> = ({
 
       <NextSteps insight={nextStepsData.insight} steps={nextStepsData.steps} />
 
-      <ReviewedBy reviewer={EDITORIAL_TEAM} lastReviewed="2026-02-01" />
+      <ReviewedBy reviewer={SITE_AUTHOR} lastReviewed="2026-02-01" />
 
       <p className="facts-note mt-6">{content.note}</p>
     </div>

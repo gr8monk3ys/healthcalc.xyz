@@ -2,7 +2,7 @@ import React from 'react';
 import type { HeartRateZonesResult } from '@/types/heartRateZones';
 import NextSteps from '@/components/calculators/NextSteps';
 import ReviewedBy from '@/components/ReviewedBy';
-import { EDITORIAL_TEAM } from '@/constants/reviewers';
+import { SITE_AUTHOR } from '@/constants/reviewers';
 
 interface HeartRateZonesResultProps {
   result: HeartRateZonesResult | null;
@@ -71,7 +71,7 @@ export default function HeartRateZonesResult({ result }: HeartRateZonesResultPro
         ]}
       />
 
-      <ReviewedBy reviewer={EDITORIAL_TEAM} lastReviewed="2026-02-01" />
+      <ReviewedBy reviewer={SITE_AUTHOR} lastReviewed="2026-02-01" />
     </div>
   );
 }

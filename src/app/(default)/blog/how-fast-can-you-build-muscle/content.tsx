@@ -101,17 +101,13 @@ const HowFastCanYouBuildMusclePageContent = (
         <AdBlock format="horizontal" />
 
         <p>
-          I’ve been lifting weights for over a decade. In that time, I’ve watched countless people
-          start training with unrealistic expectations, get discouraged when they don’t look like a
-          Men’s Health cover model after three months, and quit altogether. The problem isn’t their
-          work ethic. It’s that social media has completely distorted what natural muscle building
-          actually looks like.
+          Building muscle is slower than social media makes it look. If you expect a magazine cover
+          after three months, you’re likely to quit just as the training starts to work.
         </p>
 
         <p>
-          Let me give you the truth about muscle growth rates. It’s slower than you want it to be.
-          But once you accept that reality, you can actually make consistent progress instead of
-          spinning your wheels chasing impossible standards.
+          This guide gives realistic rates for each training level, what changes them, and how to
+          track your own.
         </p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">
@@ -121,7 +117,7 @@ const HowFastCanYouBuildMusclePageContent = (
         <p>
           Alan Aragon, one of the most respected figures in evidence-based nutrition, developed a
           simple model for realistic muscle gain expectations. It’s based on your training
-          experience level, not your age or genetics (though those matter too, which I’ll get to).
+          experience level, not your age or genetics (though those matter too, as covered below).
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -208,16 +204,12 @@ const HowFastCanYouBuildMusclePageContent = (
         </div>
 
         <p>
-          In my first year of serious training (after messing around in the gym for months with no
-          plan), I gained about 18 pounds of muscle. I went from looking like I’d never touched a
-          weight to looking like someone who clearly lifted. That single year created more visible
-          change than the next four years combined.
+          The first year of serious training usually brings the most visible change you will see.
         </p>
 
         <p>
-          But here’s the thing: those newbie gains don’t last. By month 10 or 11, I noticed the
-          progress slowing. By year two, I was lucky to gain half a pound of muscle per month. It
-          wasn’t because my program got worse. It was because I was no longer a beginner.
+          Those newbie gains don’t last. Progress slows as the first year ends. That doesn’t mean
+          your program got worse. It means you’re no longer a beginner.
         </p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">
@@ -257,8 +249,8 @@ const HowFastCanYouBuildMusclePageContent = (
 
         <p>
           The intermediate phase is where you learn whether you actually enjoy training or if you
-          were just chasing the rapid changes of being a beginner. I’ve seen more people quit in
-          year two than in any other period of training.
+          were just chasing the rapid changes of being a beginner. Slower progress makes this an
+          easy point to quit.
         </p>
 
         <p>
@@ -305,16 +297,13 @@ const HowFastCanYouBuildMusclePageContent = (
         </div>
 
         <p>
-          I’m honest about where I am: somewhere between intermediate and advanced. After seven
-          years of consistent training, my muscle gains have slowed to maybe 4-5 pounds per year.
-          Some years I gain more fat than muscle during a bulking phase. Some years I spin my wheels
-          entirely.
+          At this stage a bulking phase can add more fat than muscle, and some years bring no clear
+          progress at all.
         </p>
 
         <p>
-          But here’s what keeps me going: even those tiny gains compound over time. The difference
-          between me now and me three years ago is definitely noticeable, even though any individual
-          year wasn’t dramatic. This is a long game.
+          Small gains still add up. A few pounds a year is hard to see month to month and easy to
+          see over three years.
         </p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">
@@ -330,10 +319,9 @@ const HowFastCanYouBuildMusclePageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-4">Genetics</h3>
           <p>
-            I hate this answer as much as you do, but it’s true: some people are genetic responders
-            to resistance training and some aren’t. Your muscle fiber type distribution, hormone
-            levels, myostatin production, and dozens of other genetic factors influence how quickly
-            you build muscle.
+            Some people respond to resistance training much more than others. Your muscle fiber type
+            distribution, hormone levels, myostatin production, and dozens of other genetic factors
+            influence how quickly you build muscle.
           </p>
           <p className="mt-4">
             You can’t change this. You can optimize what you’ve been given, but you can’t become a
@@ -347,13 +335,12 @@ const HowFastCanYouBuildMusclePageContent = (
           <h3 className="text-xl font-semibold mb-4">Age</h3>
           <p>
             If you’re in your teens or twenties, you have naturally higher testosterone and growth
-            hormone levels. You recover faster. You build muscle more easily. I started lifting
-            seriously at 22, which put me in an optimal window.
+            hormone levels. You recover faster. You build muscle more easily.
           </p>
           <p className="mt-4">
             That doesn’t mean you can’t build muscle after 30, 40, or 50. You absolutely can. But
-            the rate will likely be on the lower end of the ranges I mentioned. Someone starting at
-            45 might gain 8-10 pounds in their first year instead of 18-20.
+            the rate will likely be on the lower end of the ranges above. Someone starting at 45
+            might gain 8-10 pounds in their first year instead of 18-20.
           </p>
         </div>
 
@@ -364,10 +351,7 @@ const HowFastCanYouBuildMusclePageContent = (
             hours per night consistently, you’re leaving gains on the table. Period.
           </p>
           <p className="mt-4">
-            I’ve tracked this in my own training. When I average 8 hours of sleep, I make steady
-            progress. When life gets busy and I’m down to 6 hours, my strength stalls even with
-            identical training and nutrition. Your body doesn’t build muscle in the gym. It builds
-            muscle while you sleep.
+            Your body doesn’t build muscle in the gym. It builds muscle while you sleep.
           </p>
         </div>
 
@@ -379,9 +363,8 @@ const HowFastCanYouBuildMusclePageContent = (
             additional benefits (despite what supplement companies tell you).
           </p>
           <p className="mt-4">
-            For me at 180 pounds, that’s 125-180 grams daily. I aim for about 150 grams most days.
-            That’s not hard to hit if you’re eating whole foods with decent protein content at each
-            meal. Our{' '}
+            At 180 pounds, that’s 125-180 grams daily. That’s not hard to hit if you’re eating whole
+            foods with decent protein content at each meal. Our{' '}
             <Link href="/protein" className="text-accent hover:underline">
               Protein Calculator
             </Link>{' '}
@@ -410,9 +393,8 @@ const HowFastCanYouBuildMusclePageContent = (
         </h2>
 
         <p>
-          Let me cut through all the noise about training splits, exercise selection, tempo, time
-          under tension, and every other variable people obsess over. There’s one principle that
-          matters more than everything else combined: progressive overload.
+          Training splits, exercise selection, tempo and time under tension all matter less than one
+          principle: progressive overload.
         </p>
 
         <p>
@@ -452,10 +434,9 @@ const HowFastCanYouBuildMusclePageContent = (
         </div>
 
         <p>
-          I keep a training log (just a simple notebook) where I write down every set, rep, and
-          weight. Before each workout, I look at what I did last time and try to beat it in some
-          small way. Some weeks I add 5 pounds. Some weeks I just get one extra rep. Some weeks I
-          maintain the same numbers but with better form.
+          Keep a training log, even a plain notebook, with every set, rep and weight. Before each
+          workout, look at what you did last time and try to beat it in some small way: 5 more
+          pounds, one extra rep, or the same numbers with better form.
         </p>
 
         <p>
@@ -479,8 +460,7 @@ const HowFastCanYouBuildMusclePageContent = (
         <p>
           Let’s talk about the elephant in the room: those 12-week transformation posts you see on
           Instagram. The ones where someone goes from average to shredded and jacked in three
-          months. I’m going to be blunt: most of them are misleading at best and fraudulent at
-          worst.
+          months. Many of them are misleading.
         </p>
 
         <p>Here’s what’s usually happening in those posts:</p>
@@ -514,9 +494,9 @@ const HowFastCanYouBuildMusclePageContent = (
         </div>
 
         <p>
-          I’m not saying dramatic transformations never happen naturally. They do, especially for
-          complete beginners who are also overweight. Losing 20 pounds of fat while gaining 10
-          pounds of muscle in your first year can create a striking visual change.
+          Dramatic natural transformations do happen, especially for complete beginners who are also
+          overweight. Losing 20 pounds of fat while gaining 10 pounds of muscle in your first year
+          can create a striking visual change.
         </p>
 
         <p>
@@ -544,7 +524,7 @@ const HowFastCanYouBuildMusclePageContent = (
           meal or sodium intake.
         </p>
 
-        <p>Here’s how I actually track muscle gain progress:</p>
+        <p>A practical way to track muscle gain:</p>
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-4">Effective Muscle Gain Tracking Methods</h3>
@@ -581,9 +561,9 @@ const HowFastCanYouBuildMusclePageContent = (
         </div>
 
         <p>
-          I weigh myself every morning after using the bathroom and before eating. I log it in a
-          spreadsheet and track the weekly average. I take measurements on the first of each month.
-          I take progress photos every eight weeks.
+          Weigh yourself every morning after using the bathroom and before eating, and track the
+          weekly average. Take measurements on the first of each month and progress photos every
+          eight weeks.
         </p>
 
         <p>
@@ -611,10 +591,9 @@ const HowFastCanYouBuildMusclePageContent = (
         </h2>
 
         <p>
-          After everything I’ve written, the message is simple: building muscle naturally is slow.
-          If you’re a beginner, you might gain 15-20 pounds in your first year. If you’re
-          intermediate, maybe 6-10 pounds per year. If you’re advanced, you’ll be lucky to add 3-5
-          pounds annually.
+          Building muscle naturally is slow. If you’re a beginner, you might gain 15-20 pounds in
+          your first year. If you’re intermediate, maybe 6-10 pounds per year. If you’re advanced,
+          you’ll be lucky to add 3-5 pounds annually.
         </p>
 
         <p>
@@ -631,16 +610,13 @@ const HowFastCanYouBuildMusclePageContent = (
         </p>
 
         <p>
-          I’ve been training for seven years. I’ve gained somewhere around 35-40 pounds of muscle in
-          that time. That’s an average of 5-6 pounds per year. Some years were better than others.
-          Some years I gained mostly fat and had to diet it back off. But the trend line over time
-          is up.
+          Some years will be better than others, and some will bring mostly fat that you have to
+          diet back off. What counts is the trend over several years.
         </p>
 
         <p>
-          If I’d given up after year two when progress slowed down, I’d have missed out on years of
-          additional gains. Small, incremental progress is still progress. Trust the process, track
-          your data, and give it time.
+          If you give up in year two, when progress slows, you miss the years of smaller gains that
+          follow. Track your data and give it time.
         </p>
 
         <div className="neumorph p-6 rounded-lg mt-8">

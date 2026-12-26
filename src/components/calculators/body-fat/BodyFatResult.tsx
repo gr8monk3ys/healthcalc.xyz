@@ -7,7 +7,7 @@ import { BODY_FAT_CATEGORIES } from '@/constants/bodyFat';
 import NextSteps from '@/components/calculators/NextSteps';
 import BodyCompositionVisual from '@/components/calculators/BodyCompositionVisual';
 import ReviewedBy from '@/components/ReviewedBy';
-import { EDITORIAL_TEAM } from '@/constants/reviewers';
+import { SITE_AUTHOR } from '@/constants/reviewers';
 import { formatNumber } from '@/utils/formatNumber';
 
 interface BodyFatResultDisplayProps {
@@ -240,7 +240,7 @@ const BodyFatResultDisplay: React.FC<BodyFatResultDisplayProps> = ({
 
       <NextSteps insight={nextStepsData.insight} steps={nextStepsData.steps} />
 
-      <ReviewedBy reviewer={EDITORIAL_TEAM} lastReviewed="2026-02-01" />
+      <ReviewedBy reviewer={SITE_AUTHOR} lastReviewed="2026-02-01" />
     </div>
   );
 };

@@ -142,22 +142,18 @@ const AdjustableDumbbellsVsBarbellContentContent = (
 
         {/* Intro */}
         <p>
-          I built my home gym backwards. I bought a barbell and plates first because that is what
-          every fitness influencer told me to do. Six months later I was using it for squats, bench
-          press, and deadlifts. Three exercises. The barbell sat in the rack collecting dust the
-          rest of the time while I drove to a commercial gym for dumbbell work.
+          A barbell and plates are the usual first purchase for a home gym, and they are excellent
+          for squats, bench press and deadlifts. They do much less for everything else.
         </p>
 
         <p>
-          Then I picked up a pair of adjustable dumbbells, and suddenly I could do everything at
-          home. Lateral raises, concentration curls, Bulgarian split squats, chest flyes, single-arm
-          rows. My training variety doubled overnight. I stopped going to the gym entirely.
+          Adjustable dumbbells cover that gap: lateral raises, concentration curls, Bulgarian split
+          squats, chest flyes and single-arm rows, all from one pair.
         </p>
 
         <p>
-          That experience taught me something important: the best first purchase depends on how you
-          actually train, not on what looks impressive in a garage gym photo. I spent the last two
-          years training with both and tracking my results through our{' '}
+          The best first purchase depends on how you train, not on what looks impressive in a garage
+          gym photo. Whichever you pick, you can track progress with our{' '}
           <Link href="/one-rep-max" className="text-accent hover:underline">
             One Rep Max Calculator
           </Link>{' '}
@@ -165,7 +161,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           <Link href="/lean-body-mass" className="text-accent hover:underline">
             Lean Body Mass Calculator
           </Link>
-          . Here is everything I learned.
+          .
         </p>
 
         {/* Calculator Toolkit */}
@@ -202,10 +198,9 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           </p>
           <p className="mb-4">
             If your goal is general fitness, looking good, losing fat, and building moderate muscle,
-            dumbbells cover about 90% of what you need. I am not exaggerating. A good pair of
-            adjustable dumbbells and a bench handles almost every exercise pattern. Presses, rows,
-            curls, extensions, lunges, step-ups, flyes, raises. That is a complete training program
-            right there.
+            dumbbells cover most of what you need. A good pair of adjustable dumbbells and a bench
+            handles almost every exercise pattern. Presses, rows, curls, extensions, lunges,
+            step-ups, flyes, raises. That is a complete training program right there.
           </p>
           <p className="mb-4">
             If your goal is maximal strength in the squat, bench press, and deadlift, you need a
@@ -215,9 +210,8 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           </p>
           <p>
             Most people fall into the first category. They want to look better, feel stronger, and
-            not get hurt. That is the audience I am writing for. If you are a competitive
-            powerlifter, you already know you need a barbell and this comparison is not relevant to
-            you.
+            not get hurt. This comparison is for them. If you are a competitive powerlifter, you
+            already know you need a barbell and this comparison is not relevant to you.
           </p>
         </div>
 
@@ -269,9 +263,8 @@ const AdjustableDumbbellsVsBarbellContentContent = (
 
           <p className="mt-4">
             If you live in an apartment, a condo, or anywhere with limited space, this comparison
-            ends here. Dumbbells fit. A barbell setup often does not. I have seen people try to
-            squeeze a rack into a small spare bedroom and it makes the room unusable for anything
-            else.
+            ends here. Dumbbells fit. A barbell setup often does not. A rack in a small spare
+            bedroom leaves little room for anything else.
           </p>
 
           <div className="mt-4 border-t-4 border-ink pt-2">
@@ -333,9 +326,9 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           </p>
 
           <p>
-            I know some people will point to the CAP Barbell set and say its price is comparable to
-            dumbbell pricing. Sure, but you still need a rack and a bench on top of that. The total
-            cost of a functional barbell station is roughly double what dumbbells cost.
+            The CAP Barbell set costs about the same as a pair of adjustable dumbbells, but you
+            still need a rack and a bench on top of that. The total cost of a functional barbell
+            station is roughly double what dumbbells cost.
           </p>
 
           <div className="mt-4 border-t-4 border-ink pt-2">
@@ -403,11 +396,9 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           </ul>
 
           <p>
-            Here is my honest count. I regularly do about 25 different exercises with dumbbells and
-            about 8 with a barbell. The dumbbell exercises cover my entire body from every angle.
-            The barbell exercises are heavier and build more raw strength, but the variety is
-            limited. For a home gym where space and equipment are constrained, dumbbell versatility
-            matters a lot.
+            Dumbbell exercises cover the whole body from every angle. Barbell exercises are heavier
+            and build more raw strength, but the variety is limited. For a home gym where space and
+            equipment are constrained, dumbbell versatility matters a lot.
           </p>
         </div>
 
@@ -480,9 +471,9 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           </p>
 
           <p className="mb-4">
-            I have gotten pinned under a barbell on bench press exactly once. It was enough to
-            convince me that solo barbell training requires proper safety equipment. With dumbbells,
-            I have never felt unsafe during a single workout in two years.
+            Getting pinned under a barbell on the bench press is a real risk when you train alone,
+            so solo barbell training needs proper safety equipment. With dumbbells you can drop the
+            weight to the side.
           </p>
 
           <p>
@@ -507,8 +498,8 @@ const AdjustableDumbbellsVsBarbellContentContent = (
         </h2>
 
         <p className="mb-6">
-          I have tested all four of these products personally. Here are the ones I actually
-          recommend depending on which direction you choose.
+          We have not tested these products. These notes come from what the makers publish about
+          them.
         </p>
 
         {/* Product 1: Bowflex SelectTech 552 */}
@@ -526,15 +517,13 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           <p className="mb-4">
             The SelectTech 552 replaces 15 pairs of dumbbells. The range is 5 to 52.5 lbs with
             2.5-lb increments up to 25 lbs, then 5-lb jumps after that. Weight changes take about
-            two seconds with the dial on each end. I have been using these for over a year and the
-            mechanism still works perfectly.
+            two seconds with the dial on each end.
           </p>
 
           <p className="mb-4">
             The 2.5-lb increments at the lower end are a major advantage for isolation work. Going
-            from 12.5 to 15 lbs on a lateral raise is reasonable. Going from 10 to 15 is not. This
-            is the pair I recommend to most people because it covers beginners through intermediate
-            lifters without compromise.
+            from 12.5 to 15 lbs on a lateral raise is reasonable. Going from 10 to 15 is not. It
+            covers beginners through intermediate lifters without compromise.
           </p>
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
@@ -626,11 +615,9 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           </p>
 
           <p className="mb-4">
-            The bar is not competition-grade, but it works for home gym training. I have loaded it
-            to 300 pounds for deadlifts with no flex issues. The coating on the plates has held up
-            after two years of regular use with only minor chipping. If you decide to add a barbell
-            to your home gym after starting with dumbbells, this set gives you everything you need
-            in one purchase.
+            The bar is not competition-grade, but it works for home gym training. If you decide to
+            add a barbell to your home gym after starting with dumbbells, this set gives you
+            everything you need in one purchase.
           </p>
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
@@ -670,9 +657,9 @@ const AdjustableDumbbellsVsBarbellContentContent = (
 
           <p className="mb-4">
             If you already own a bar or want to build your plate collection piece by piece, REP
-            Fitness makes the best iron plates I have tested. The weight tolerance is within 1% of
-            stated weight, the powder coat finish is thick and durable, and the holes are machined
-            to fit Olympic bars snugly without rattling.
+            Fitness sells iron plates with a stated weight tolerance of 1%. The powder coat finish
+            is thick and durable, and the holes are machined to fit Olympic bars snugly without
+            rattling.
           </p>
 
           <p className="mb-4">
@@ -711,9 +698,8 @@ const AdjustableDumbbellsVsBarbellContentContent = (
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">
-            I wish I could give you a simple answer. The truth is that both tools serve different
-            purposes and a complete home gym eventually needs both. But if you can only buy one
-            thing right now, here is my recommendation.
+            Both tools serve different purposes and a complete home gym eventually needs both. But
+            if you can only buy one thing right now, here is a way to decide.
           </p>
 
           <p className="mb-4">
@@ -752,7 +738,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           </p>
 
           <div className="mt-4 border-t-4 border-ink pt-2">
-            <p className="text-sm font-semibold">My honest recommendation:</p>
+            <p className="text-sm font-semibold">Our recommendation:</p>
             <p className="text-sm mt-2">
               Bowflex SelectTech 552 + an adjustable bench. That is your starting point. Train for 6
               to 12 months. When you are ready, add a CAP Barbell 300-lb set + a squat rack. Now you
@@ -847,9 +833,7 @@ const AdjustableDumbbellsVsBarbellContentContent = (
           When you should buy the barbell first instead
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
-          <p className="mb-4">
-            I said dumbbells first for most people. But there are real exceptions.
-          </p>
+          <p className="mb-4">Dumbbells first suits most people. There are real exceptions.</p>
           <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>You already have gym experience</strong> and your main lifts (squat, bench,
@@ -909,10 +893,8 @@ const AdjustableDumbbellsVsBarbellContentContent = (
         </div>
 
         <p className="mt-6">
-          The equipment you buy matters less than whether you actually use it. I have seen people
-          build impressive physiques with nothing but dumbbells and a bench. I have seen people
-          build impressive physiques with a barbell in a garage. The common thread is consistency,
-          not equipment selection. Pick the option that fits your space, your budget, and your
+          The equipment you buy matters less than whether you actually use it. Consistency matters
+          more than equipment selection. Pick the option that fits your space, your budget, and your
           goals. Show up three to four times a week. Track your progress. Eat enough protein. The
           rest takes care of itself.
         </p>

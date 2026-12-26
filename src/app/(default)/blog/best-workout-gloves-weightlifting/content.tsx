@@ -102,8 +102,7 @@ const BestWorkoutGlovesWeightliftingPageContent = (
           <h2 className="text-xl font-semibold mb-4">Quick Picks</h2>
           <ul className="space-y-2">
             <li>
-              <strong>Best Overall:</strong> Harbinger Pro WristWrap - Wrist support, durable,
-              trusted by lifters
+              <strong>Best Overall:</strong> Harbinger Pro WristWrap - Wrist support, durable
             </li>
             <li>
               <strong>Best Budget:</strong> Fit Active Sports - Ventilated, comfortable, great value

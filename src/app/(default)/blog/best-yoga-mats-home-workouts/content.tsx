@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Yoga Mats for Home Workouts in 2026 | HealthCalc Blog',
   description:
-    'Compare the best yoga mats for home workouts in 2026. Honest reviews of Manduka PRO, Liforme, Gaiam, Jade Harmony, and BalanceFrom with real pros and cons.',
+    'Compare the best yoga mats for home workouts in 2026. Covers Manduka PRO, Liforme, Gaiam, Jade Harmony, and BalanceFrom with pros and cons.',
   keywords:
     'best yoga mats 2026, yoga mats for home workouts, Manduka PRO yoga mat, Liforme yoga mat, Gaiam yoga mat, Jade Harmony yoga mat, BalanceFrom GoYoga, thick yoga mat, non-slip yoga mat',
   openGraph: {
     title: 'Best Yoga Mats for Home Workouts in 2026 | HealthCalc Blog',
     description:
-      'Compare the best yoga mats for home workouts in 2026. Honest reviews of Manduka PRO, Liforme, Gaiam, Jade Harmony, and BalanceFrom.',
+      'Compare the best yoga mats for home workouts in 2026. Covers Manduka PRO, Liforme, Gaiam, Jade Harmony, and BalanceFrom.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-yoga-mats-home-workouts',
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Yoga Mats for Home Workouts in 2026 | HealthCalc Blog',
     description:
-      'Compare the best yoga mats for home workouts in 2026. Honest reviews of Manduka PRO, Liforme, Gaiam, Jade Harmony, and BalanceFrom.',
+      'Compare the best yoga mats for home workouts in 2026. Covers Manduka PRO, Liforme, Gaiam, Jade Harmony, and BalanceFrom.',
     images: ['/images/blog/best-yoga-mats-home-workouts.jpg'],
   },
 };
@@ -38,7 +38,7 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Yoga Mats for Home Workouts in 2026',
   description:
-    'Compare the best yoga mats for home workouts in 2026. Honest reviews of Manduka PRO, Liforme, Gaiam, Jade Harmony, and BalanceFrom.',
+    'Compare the best yoga mats for home workouts in 2026. Covers Manduka PRO, Liforme, Gaiam, Jade Harmony, and BalanceFrom.',
   datePublished: '2026-02-08',
   dateModified: '2026-02-08',
   author: { '@type': 'Organization', name: 'HealthCalc', url: 'https://www.healthcalc.xyz' },

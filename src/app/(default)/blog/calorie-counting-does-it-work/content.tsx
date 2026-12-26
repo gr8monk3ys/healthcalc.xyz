@@ -347,7 +347,7 @@ const CalorieCountingPageContent = (
 
       <h2 className="text-2xl font-bold mt-8 mb-4">My Recommendation: Count, Then Stop</h2>
 
-      <p>Here is what I tell people who ask whether they should count calories:</p>
+      <p>If you are deciding whether to count calories:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
         <ol className="list-decimal list-outside pl-5 space-y-3">

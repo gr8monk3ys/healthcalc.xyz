@@ -15,7 +15,7 @@ export const metadata: Metadata = {
       'A practical guide to measuring body fat at home using the Navy method, calipers, smart scales, and visual estimation. Honest accuracy comparisons and tracking tips.',
     type: 'article',
     publishedTime: '2026-02-08T00:00:00Z',
-    authors: ['HealthCalc Team'],
+    authors: ['HealthCalc'],
     images: [
       {
         url: '/images/blog/how-to-measure-body-fat-at-home.jpg',
@@ -45,7 +45,7 @@ const structuredData = {
   dateModified: '2026-02-08T00:00:00Z',
   author: {
     '@type': 'Organization',
-    name: 'HealthCalc Team',
+    name: 'HealthCalc',
   },
   publisher: {
     '@type': 'Organization',
@@ -91,9 +91,8 @@ const HowToMeasureBodyFatAtHomeContentContent = (
 
     <div className="prose prose-lg dark:prose-invert max-w-none">
       <p className="text-xl text-gray-700 dark:text-gray-300 mb-6">
-        I spent years obsessing over the number on my bathroom scale. Then I started measuring body
-        fat and realized I had been tracking the wrong thing entirely. Two people can weigh exactly
-        the same and look completely different. The difference is body composition.
+        Your scale weight leaves out most of the picture. Two people can weigh exactly the same and
+        look completely different. The difference is body composition.
       </p>
 
       <h2 className="text-3xl font-bold mt-12 mb-6 text-gray-900 dark:text-white">
@@ -123,10 +122,10 @@ const HowToMeasureBodyFatAtHomeContentContent = (
       </p>
 
       <p>
-        That said, no home method is perfectly accurate. I want to be upfront about that. Every
-        method I cover here has a margin of error. The goal is not to find your exact body fat
-        percentage down to the decimal. The goal is to pick a method, use it consistently, and track
-        the trend over time. The trend matters far more than any single measurement.
+        That said, no home method is perfectly accurate. Every method here has a margin of error.
+        The goal is not to find your exact body fat percentage down to the decimal. The goal is to
+        pick a method, use it consistently, and track the trend over time. The trend matters far
+        more than any single measurement.
       </p>
 
       <div className="my-8 border-t-4 border-ink pt-2">
@@ -144,7 +143,7 @@ const HowToMeasureBodyFatAtHomeContentContent = (
       </h2>
 
       <p>
-        This is my go-to recommendation for most people. It is free, requires only a flexible tape
+        This is the best starting point for most people. It is free, requires only a flexible tape
         measure, and takes about two minutes. The U.S. Navy developed this formula to estimate body
         fat for thousands of service members without expensive equipment, and it holds up
         surprisingly well.
@@ -393,8 +392,8 @@ const HowToMeasureBodyFatAtHomeContentContent = (
       </h3>
 
       <p>
-        I own a smart scale. I use it. But I do not trust the absolute number it gives me, and you
-        should not either. Here is why.
+        Smart scales are convenient, but do not trust the absolute number they give you. Here is
+        why.
       </p>
 
       <p>
@@ -414,8 +413,8 @@ const HowToMeasureBodyFatAtHomeContentContent = (
       <p>
         <strong>Accuracy:</strong> Smart scales have an accuracy range of roughly +/- 5 to 8 percent
         compared to DEXA. That is significantly worse than the Navy method or calipers. Some studies
-        have found individual readings off by as much as 10 percent. I have seen my own scale give
-        me readings that varied by 3 percent from morning to evening on the same day.
+        have found individual readings off by as much as 10 percent. Readings can also shift between
+        morning and evening on the same day as your hydration changes.
       </p>
 
       <div className="my-8 border-t-4 border-ink pt-2">
@@ -456,10 +455,10 @@ const HowToMeasureBodyFatAtHomeContentContent = (
       </p>
 
       <p>
-        I actually think this method gets dismissed too quickly. Yes, it is subjective. Yes, you
-        cannot put a number on it with any confidence. But here is the thing: you can tell whether
-        you are getting leaner. You know if your abs are becoming more visible. You notice when your
-        face gets more defined or your arms look more toned.
+        This method gets dismissed too quickly. It is subjective, and you cannot put a number on it
+        with any confidence. But you can tell whether you are getting leaner. You know if your abs
+        are becoming more visible. You notice when your face gets more defined or your arms look
+        more toned.
       </p>
 
       <p>
@@ -498,9 +497,8 @@ const HowToMeasureBodyFatAtHomeContentContent = (
       </h2>
 
       <p>
-        Here is an honest look at how each home method stacks up. I am comparing everything against
-        DEXA scanning, which is considered the gold standard (though even DEXA has about a 1 to 2
-        percent margin of error).
+        This is how each home method compares with DEXA scanning, which is considered the gold
+        standard (though even DEXA has about a 1 to 2 percent margin of error).
       </p>
 
       <div className="neumorph-card rounded-xl p-6 my-8">
@@ -562,9 +560,9 @@ const HowToMeasureBodyFatAtHomeContentContent = (
       </p>
 
       <p>
-        My personal approach: I use the Navy method once a month for a more reliable check, and I
-        glance at my smart scale reading daily but only track the weekly average. The combination
-        gives me both a convenient daily signal and a more accurate monthly benchmark.
+        A good combination is the Navy method once a month and a smart scale daily, tracking only
+        the weekly average. That gives you a convenient daily signal and a more accurate monthly
+        benchmark.
       </p>
 
       <div className="my-8 border-t-4 border-ink pt-2">
@@ -731,13 +729,10 @@ const HowToMeasureBodyFatAtHomeContentContent = (
       </p>
 
       <h2 className="text-3xl font-bold mt-12 mb-6 text-gray-900 dark:text-white">
-        What I Actually Recommend
+        What We Recommend
       </h2>
 
-      <p>
-        After years of measuring myself and helping others track their progress, here is the
-        approach I think works best for most people.
-      </p>
+      <p>This approach suits most people.</p>
 
       <ol className="space-y-3">
         <li>

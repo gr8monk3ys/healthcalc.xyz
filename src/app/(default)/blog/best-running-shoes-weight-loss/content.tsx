@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     'best running shoes weight loss 2026, Brooks Ghost 16, HOKA Clifton 9, Nike Pegasus 41, ASICS Gel-Kayano 31, New Balance 1080v13, running shoes for beginners',
   openGraph: {
     title: 'Best Running Shoes for Weight Loss in 2026 | HealthCalc Blog',
-    description: 'Honest reviews of the best running shoes for weight loss and beginners.',
+    description: 'A comparison of the best running shoes for weight loss and beginners.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-running-shoes-weight-loss',
     images: [

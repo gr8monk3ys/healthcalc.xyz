@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Ab Rollers for Core Training in 2026 | HealthCalc Blog',
   description:
-    'Compare the top ab rollers and ab wheels for building core strength. In-depth reviews of Perfect Fitness Ab Carver Pro, Vinsguir, FLYBIRD, and more.',
+    'Compare the top ab rollers and ab wheels for building core strength. Covers Perfect Fitness Ab Carver Pro, Vinsguir, FLYBIRD, and more.',
   keywords:
     'ab roller, ab wheel, core training, core strength, Perfect Fitness Ab Carver Pro, Vinsguir ab roller, FLYBIRD ab roller, best ab wheel 2026, core workout equipment',
   openGraph: {
     title: 'Best Ab Rollers for Core Training in 2026 | HealthCalc Blog',
     description:
-      'Compare the top ab rollers and ab wheels for building core strength. In-depth reviews of Perfect Fitness Ab Carver Pro, Vinsguir, FLYBIRD, and more.',
+      'Compare the top ab rollers and ab wheels for building core strength. Covers Perfect Fitness Ab Carver Pro, Vinsguir, FLYBIRD, and more.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-ab-rollers-core-training',
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Ab Rollers for Core Training in 2026 | HealthCalc Blog',
     description:
-      'Compare the top ab rollers and ab wheels for building core strength. In-depth reviews of Perfect Fitness Ab Carver Pro, Vinsguir, FLYBIRD, and more.',
+      'Compare the top ab rollers and ab wheels for building core strength. Covers Perfect Fitness Ab Carver Pro, Vinsguir, FLYBIRD, and more.',
     images: ['/images/blog/best-ab-rollers-core-training.jpg'],
   },
 };
@@ -38,7 +38,7 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Ab Rollers for Core Training in 2026',
   description:
-    'Compare the top ab rollers and ab wheels for building core strength. In-depth reviews of Perfect Fitness Ab Carver Pro, Vinsguir, FLYBIRD, and more.',
+    'Compare the top ab rollers and ab wheels for building core strength. Covers Perfect Fitness Ab Carver Pro, Vinsguir, FLYBIRD, and more.',
   datePublished: '2026-02-08',
   dateModified: '2026-02-08',
   author: {

@@ -84,7 +84,7 @@ const articleData = {
   imageUrl: 'https://www.healthcalc.xyz/images/blog/measuring-body-fat.jpg',
   datePublished: '2026-01-05T08:00:00Z',
   dateModified: '2026-10-01T08:00:00Z',
-  authorName: 'HealthCalc Team',
+  authorName: 'HealthCalc',
 };
 
 const MeasuringBodyFatPageContent = (

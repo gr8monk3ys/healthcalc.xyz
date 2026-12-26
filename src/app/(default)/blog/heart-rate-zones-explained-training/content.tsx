@@ -94,18 +94,14 @@ const HeartRateZonesExplainedPageContent = (
       <AdBlock format="horizontal" />
 
       <p>
-        I spent years training wrong. I’d put on my running shoes, hit the road, and run at whatever
-        pace felt “hard.” Some days I’d push. Other days I’d ease off. I figured effort was effort,
-        right? Wrong. My fitness plateaued. My race times stalled. Then I bought a heart rate
-        monitor and learned about training zones. Within three months, my 5K time dropped by two
-        minutes. Not because I trained harder. Because I trained smarter.
+        Running every session at whatever pace feels “hard” is a common way to plateau. Heart rate
+        zones give each run a job: easy days stay easy, hard days are hard, and you can check which
+        one you did.
       </p>
 
       <p>
-        Heart rate training isn’t complicated. It’s just systematic. In this article, I’ll explain
-        what heart rate zones actually are, what each zone trains, and how to apply this knowledge
-        to your own training. No pseudoscience. No hype. Just what the research says and what works
-        in practice.
+        This article explains what heart rate zones are, what each zone trains, and how to use them
+        in your own training.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">What Are Heart Rate Zones?</h2>
@@ -412,8 +408,8 @@ const HeartRateZonesExplainedPageContent = (
       <h3 className="text-xl font-semibold mt-6 mb-3">Which Method Should You Use?</h3>
 
       <p>
-        For most people, I recommend the Karvonen method because it accounts for individual fitness
-        differences. However, the simple percentage method isn’t wrong. It just represents a
+        For most people, the Karvonen method is the better choice because it accounts for individual
+        fitness differences. However, the simple percentage method isn’t wrong. It just represents a
         different reference point. What matters most is consistency. Pick one method, calculate your
         zones, and use those zones consistently.
       </p>
@@ -719,10 +715,8 @@ const HeartRateZonesExplainedPageContent = (
       </div>
 
       <p>
-        I learned this the hard way. Years of training at “moderate” intensity produced moderate
-        results. When I finally committed to polarized training, keeping my easy days truly easy and
-        my hard days genuinely hard, my fitness improved more in three months than it had in the
-        previous year.
+        Polarized training means keeping easy days truly easy and hard days genuinely hard, and
+        spending little time at the “moderate” pace in between.
       </p>
 
       <p>

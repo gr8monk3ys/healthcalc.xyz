@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   description:
     'Your go-to resource for health and fitness calculators. Calculate body fat, BMI, calorie needs, and more.',
   keywords: 'health calculator, fitness calculator, weight management, body fat, BMI, TDEE',
-  authors: [{ name: 'HealthCalc Team' }],
+  authors: [{ name: 'HealthCalc' }],
   creator: 'HealthCalc',
   publisher: 'HealthCalc',
   formatDetection: {

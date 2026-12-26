@@ -528,7 +528,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
               <strong>Pros:</strong> Professional-grade durability, wide design stops rolling, four
-              useful resistance levels, trusted by therapists
+              useful resistance levels
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Only four bands, not enough resistance for heavy strength

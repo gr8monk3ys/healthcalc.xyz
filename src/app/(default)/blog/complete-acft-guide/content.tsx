@@ -45,17 +45,15 @@ const CompleteACFTGuidePageContent = (
       <AdBlock format="horizontal" />
 
       <p>
-        I remember my first ACFT. I walked onto the field cocky because I had been crushing the old
-        APFT for years. Two hours later I was on my hands and knees after the two-mile run,
-        rethinking every training decision I had made in the previous six months. The ACFT is a
-        fundamentally different test. It demands a different kind of fitness.
+        A good score on the old APFT does not carry over to the ACFT. The older test measured
+        push-ups, sit-ups and a run. The ACFT adds a heavy deadlift, a power throw, a shuttle with a
+        sled and kettlebells, and a plank, so it demands a different kind of fitness.
       </p>
 
       <p>
-        Since then, I have coached dozens of soldiers through ACFT preparation, from fresh privates
-        barely scraping 360 to NCOs chasing 600. This guide covers everything you need to know about
-        the test: what each event involves, how scoring works, where soldiers lose points they
-        should not be losing, and how to approach test day strategically.
+        This guide covers everything you need to know about the test: what each event involves, how
+        scoring works, where soldiers lose points they should not be losing, and how to approach
+        test day strategically.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">
@@ -313,8 +311,8 @@ const CompleteACFTGuidePageContent = (
             clarity.
           </li>
           <li>
-            Pace yourself. Going all-out in the first 30 seconds and burning out is the most common
-            mistake I see. Aim for a sustainable rhythm.
+            Pace yourself. Going all-out in the first 30 seconds and burning out is a common
+            mistake. Aim for a sustainable rhythm.
           </li>
         </ul>
       </div>
@@ -694,9 +692,7 @@ const CompleteACFTGuidePageContent = (
 
       <p>
         That means you can score 100 on five events and 58 on one event, and you fail the entire
-        test. I have seen this happen. A sergeant who maxed the deadlift, crushed the push-ups, and
-        ran a 14-minute two-mile run. Failed because his plank gave out at 2:05. Fifty-seven points.
-        Two minutes and twenty seconds was the target. He missed it by fifteen seconds.
+        test. A strong total does not rescue one weak event.
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
@@ -793,17 +789,14 @@ const CompleteACFTGuidePageContent = (
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Common Mistakes That Cost Points</h2>
 
-      <p>
-        I have graded hundreds of ACFT attempts. These are the mistakes I see over and over again.
-      </p>
+      <p>These mistakes cost points on otherwise good attempts.</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
         <h3 className="text-lg font-semibold mb-3">Deadlift: Not locking out at the top</h3>
         <p>
           Soldiers rush through reps and fail to fully extend at the hip. The grader needs to see a
           clear lockout. Hips forward, shoulders back, knees straight. If any of those are missing,
-          the rep does not count. I have watched soldiers lift 300 lbs and get credit for zero reps
-          because they never fully stood up.
+          the rep does not count. A heavy lift that never reaches lockout scores nothing.
         </p>
       </div>
 
@@ -829,9 +822,8 @@ const CompleteACFTGuidePageContent = (
         <h3 className="text-lg font-semibold mb-3">SDC: Slow transitions between legs</h3>
         <p>
           The time between each shuttle phase adds up fast. Fumbling with the sled straps,
-          hesitating before picking up the kettlebells, standing around at the turnaround line. I
-          have seen soldiers lose 10-15 seconds just in transition time. Practice the full event end
-          to end and focus specifically on your transitions.
+          hesitating before picking up the kettlebells, standing around at the turnaround line.
+          Practice the full event end to end and focus specifically on your transitions.
         </p>
       </div>
 
@@ -948,8 +940,8 @@ const CompleteACFTGuidePageContent = (
         The good news is that with focused training, most soldiers can pass the ACFT comfortably
         within 8-12 weeks. The bad news is that “focused” means actually addressing your weaknesses
         instead of doing more of what you are already good at. If your deadlift is strong but your
-        run is weak, you need to run more, not deadlift more. That sounds obvious, but I watch
-        soldiers ignore it constantly.
+        run is weak, you need to run more, not deadlift more. That sounds obvious, and it is easy to
+        ignore.
       </p>
 
       <p>

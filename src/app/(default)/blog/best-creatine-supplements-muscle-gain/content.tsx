@@ -6,13 +6,12 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Creatine Supplements for Muscle Gain in 2026 | HealthCalc Blog',
   description:
-    'Honest reviews of the best creatine supplements for muscle gain. Comparing Optimum Nutrition, BulkSupplements, Thorne, MuscleTech Cell-Tech, and Transparent Labs Creatine HMB with real dosing advice.',
+    'A comparison of the best creatine supplements for muscle gain. Covers Optimum Nutrition, BulkSupplements, Thorne, MuscleTech Cell-Tech, and Transparent Labs Creatine HMB with dosing notes.',
   keywords:
     'best creatine supplements 2026, creatine monohydrate, Optimum Nutrition creatine, BulkSupplements creatine, Thorne creatine, MuscleTech Cell-Tech, Transparent Labs Creatine HMB, creatine for muscle gain, creatine loading phase',
   openGraph: {
     title: 'Best Creatine Supplements for Muscle Gain in 2026 | HealthCalc Blog',
-    description:
-      'Honest reviews of the best creatine supplements for muscle gain with real dosing advice.',
+    description: 'A comparison of the best creatine supplements for muscle gain with dosing notes.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-creatine-supplements-muscle-gain',
     images: [
@@ -27,8 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Best Creatine Supplements for Muscle Gain in 2026',
-    description:
-      'Honest reviews of the best creatine supplements for muscle gain with real dosing advice.',
+    description: 'A comparison of the best creatine supplements for muscle gain with dosing notes.',
     images: ['/images/blog/best-creatine-supplements-muscle-gain.jpg'],
   },
 };
@@ -37,8 +35,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: 'Best Creatine Supplements for Muscle Gain in 2026',
-  description:
-    'Honest reviews of the best creatine supplements for muscle gain with real dosing advice.',
+  description: 'A comparison of the best creatine supplements for muscle gain with dosing notes.',
   datePublished: '2026-02-08',
   dateModified: '2026-02-08',
   author: {
@@ -501,7 +498,6 @@ const BestCreatineSupplementsMuscleGainPageContent = (
             <li>Informed Sport approved</li>
             <li>5g per serving, unflavored</li>
             <li>No gluten, soy, dairy, or artificial flavors</li>
-            <li>Trusted by professional sports teams</li>
           </ul>
           <h4 className="font-semibold mt-4 mb-2">Who it is best for:</h4>
           <p>
@@ -515,8 +511,8 @@ const BestCreatineSupplementsMuscleGainPageContent = (
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
-              <strong>Pros:</strong> Creapure sourced, NSF and Informed Sport certified, trusted by
-              pros, exceptional purity, no fillers
+              <strong>Pros:</strong> Creapure sourced, NSF and Informed Sport certified, exceptional
+              purity, no fillers
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Nearly double the price of comparable monohydrate, fewer

@@ -46,17 +46,14 @@ const ACFTScoringStandardsPageContent = (
 
       <p>
         When the ACFT replaced the APFT, scoring went from simple to complex overnight. The old test
-        had two events with push-ups and sit-ups and a two-mile run. Three events. One scoring
-        table. Simple. The ACFT has six events, gender-normed scoring tables, age group adjustments,
-        and a tiered category system. I have spent hours studying the scoring tables, and I still
-        reference them regularly.
+        had three events: push-ups, sit-ups and a two-mile run. The ACFT has six events,
+        gender-normed scoring tables, age group adjustments, and a tiered category system.
       </p>
 
       <p>
         This guide breaks down everything you need to know about ACFT scoring: the numbers you need
         to hit, what the tiers mean, how age and gender affect your standards, and where the danger
-        zones are. I am going to give you the data straight with no padding. Bookmark this page. You
-        will come back to it.
+        zones are.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">The Basics: How ACFT Scoring Works</h2>
@@ -69,8 +66,7 @@ const ACFTScoringStandardsPageContent = (
 
       <p>
         The critical rule that soldiers miss: you must score 60 on every event. Not 60 on average.
-        Every single one. Score 100 on five events and 55 on one, and you fail. This is not
-        hypothetical. I have personally seen this happen to strong soldiers who neglected one event.
+        Every single one. Score 100 on five events and 55 on one, and you fail.
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">
@@ -701,9 +697,9 @@ const ACFTScoringStandardsPageContent = (
       </div>
 
       <p>
-        Important caveat: the scoring tables I have listed above use the baseline breakpoints from
-        the standard ACFT scoring tables. The exact point thresholds shift slightly by age group.
-        For precise scoring based on your specific age bracket, use our{' '}
+        Important caveat: the scoring tables above use the baseline breakpoints from the standard
+        ACFT scoring tables. The exact point thresholds shift slightly by age group. For precise
+        scoring based on your specific age bracket, use our{' '}
         <Link href="/acft-calculator" className="text-accent hover:underline">
           ACFT calculator
         </Link>
@@ -1219,10 +1215,9 @@ const ACFTScoringStandardsPageContent = (
       </div>
 
       <p>
-        Let me put it plainly: two soldiers with identical education, experience, and job
-        performance can have different promotion outcomes based on their ACFT scores. It is not the
-        deciding factor, but it is a tiebreaker. And in the Army promotion system, tiebreakers
-        matter.
+        Two soldiers with identical education, experience, and job performance can have different
+        promotion outcomes based on their ACFT scores. It is not the deciding factor, but it is a
+        tiebreaker. And in the Army promotion system, tiebreakers matter.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Calculate Your Score Now</h2>

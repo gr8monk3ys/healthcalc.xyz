@@ -42,9 +42,8 @@ const GLP1SideEffectsWhatToExpectPageContent = (
 
       <p>
         Every medication has side effects. What matters is whether you know what to expect, how
-        likely each one is, and what to do about it. I have seen too many people panic over things
-        that are normal and predictable, and not enough people take action on the side effects that
-        actually need attention.
+        likely each one is, and what to do about it. Some side effects are normal and predictable. A
+        few need attention quickly.
       </p>
 
       <p>

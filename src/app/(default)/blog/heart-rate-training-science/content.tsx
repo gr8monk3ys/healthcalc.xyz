@@ -503,10 +503,10 @@ const HeartRateTrainingSciencePageContent = (
       </p>
 
       <p>
-        <strong>Training too hard too often.</strong> The most common error I see is people who
-        never go truly easy. Every run is at a “moderate” pace. Every cycling session is “decent
-        effort.” They are chronically training in Zone 3, accumulating fatigue without the recovery
-        benefits of Zone 2 or the intensity benefits of Zone 4-5.
+        <strong>Training too hard too often.</strong> A common error is never going truly easy.
+        Every run is at a “moderate” pace. Every cycling session is “decent effort.” That is chronic
+        training in Zone 3, which builds fatigue without the recovery benefits of Zone 2 or the
+        intensity benefits of Zone 4-5.
       </p>
 
       <p>

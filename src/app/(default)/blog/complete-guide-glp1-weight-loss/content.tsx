@@ -530,10 +530,7 @@ const CompleteGuideGLP1WeightLossPageContent = (
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Making It Work: Practical Recommendations</h2>
 
-      <p>
-        Based on my reading of the literature and talking to clinicians who prescribe these drugs
-        daily, here is what actually matters for getting the best results.
-      </p>
+      <p>Based on the published trials, this is what matters for getting the best results.</p>
 
       <p>
         <strong>Protein first, always.</strong> Aim for 1.2 to 2.0 grams per kilogram of body weight

@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Fitness Apps for Tracking Macros and Calories in 2026 | HealthCalc Blog',
   description:
-    'Compare the top calorie and macro tracking apps. In-depth reviews of MyFitnessPal, Cronometer, MacroFactor, and Lose It for weight loss success.',
+    'Compare the top calorie and macro tracking apps. Covers MyFitnessPal, Cronometer, MacroFactor, and Lose It for weight loss success.',
   keywords:
     'calorie tracking app, macro tracking app, MyFitnessPal, Cronometer, MacroFactor, Lose It, best diet app 2026, food logging app, nutrition tracker',
   openGraph: {
     title: 'Best Fitness Apps for Tracking Macros and Calories in 2026 | HealthCalc Blog',
     description:
-      'Compare the top calorie and macro tracking apps. In-depth reviews of MyFitnessPal, Cronometer, MacroFactor, and Lose It for weight loss success.',
+      'Compare the top calorie and macro tracking apps. Covers MyFitnessPal, Cronometer, MacroFactor, and Lose It for weight loss success.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-fitness-apps-macro-tracking',
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Fitness Apps for Tracking Macros and Calories in 2026 | HealthCalc Blog',
     description:
-      'Compare the top calorie and macro tracking apps. In-depth reviews of MyFitnessPal, Cronometer, MacroFactor, and Lose It for weight loss success.',
+      'Compare the top calorie and macro tracking apps. Covers MyFitnessPal, Cronometer, MacroFactor, and Lose It for weight loss success.',
     images: ['/images/blog/best-fitness-apps-macro-tracking.jpg'],
   },
 };
@@ -38,7 +38,7 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Fitness Apps for Tracking Macros and Calories in 2026',
   description:
-    'Compare the top calorie and macro tracking apps. In-depth reviews of MyFitnessPal, Cronometer, MacroFactor, and Lose It for weight loss success.',
+    'Compare the top calorie and macro tracking apps. Covers MyFitnessPal, Cronometer, MacroFactor, and Lose It for weight loss success.',
   datePublished: '2026-02-02',
   dateModified: '2026-02-02',
   author: {

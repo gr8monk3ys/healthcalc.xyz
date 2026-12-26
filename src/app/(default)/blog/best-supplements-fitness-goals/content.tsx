@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Supplements for Your Fitness Goals in 2026 | HealthCalc Blog',
   description:
-    'Compare the best supplements for muscle building, fat loss, and overall health. In-depth reviews of Optimum Nutrition, Thorne, Nordic Naturals, and more top-rated supplements.',
+    'Compare the best supplements for muscle building, fat loss, and overall health. Covers Optimum Nutrition, Thorne, Nordic Naturals, and more top-rated supplements.',
   keywords:
     'best supplements 2026, whey protein, creatine monohydrate, multivitamin, omega-3, pre-workout, Optimum Nutrition Gold Standard, Thorne creatine, fitness supplements, muscle building supplements',
   openGraph: {
     title: 'Best Supplements for Your Fitness Goals in 2026 | HealthCalc Blog',
     description:
-      'Compare the best supplements for muscle building, fat loss, and overall health. In-depth reviews of Optimum Nutrition, Thorne, Nordic Naturals, and more top-rated supplements.',
+      'Compare the best supplements for muscle building, fat loss, and overall health. Covers Optimum Nutrition, Thorne, Nordic Naturals, and more top-rated supplements.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-supplements-fitness-goals',
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Supplements for Your Fitness Goals in 2026 | HealthCalc Blog',
     description:
-      'Compare the best supplements for muscle building, fat loss, and overall health. In-depth reviews of Optimum Nutrition, Thorne, Nordic Naturals, and more top-rated supplements.',
+      'Compare the best supplements for muscle building, fat loss, and overall health. Covers Optimum Nutrition, Thorne, Nordic Naturals, and more top-rated supplements.',
     images: ['/images/blog/best-supplements-fitness-goals.jpg'],
   },
 };
@@ -38,7 +38,7 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Supplements for Your Fitness Goals in 2026',
   description:
-    'Compare the best supplements for muscle building, fat loss, and overall health. In-depth reviews of Optimum Nutrition, Thorne, Nordic Naturals, and more top-rated supplements.',
+    'Compare the best supplements for muscle building, fat loss, and overall health. Covers Optimum Nutrition, Thorne, Nordic Naturals, and more top-rated supplements.',
   datePublished: '2026-02-08',
   dateModified: '2026-02-08',
   author: {
@@ -509,12 +509,11 @@ const BestSupplementsFitnessGoalsPageContent = (
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
             <li>5g creatine monohydrate per scoop (clinically effective dose)</li>
-            <li>NSF Certified for Sport (trusted by professional and Olympic athletes)</li>
+            <li>NSF Certified for Sport</li>
             <li>Unflavored and mixes easily into any beverage</li>
             <li>No fillers, sweeteners, or additives</li>
             <li>90 servings per container (3-month supply)</li>
             <li>Micronized for better solubility</li>
-            <li>Trusted by over 100 professional sports teams</li>
           </ul>
 
           <h4 className="font-semibold mt-4 mb-2">Who It’s Best For:</h4>

@@ -40,16 +40,14 @@ const SleepRecoverySciencePageContent = (
       </div>
 
       <p>
-        I used to think sleep was negotiable. In my twenties, I treated it like a luxury that could
-        be sacrificed for work, training, or Netflix. Turns out that was spectacularly wrong. The
+        Sleep is easy to treat as negotiable, something to trade for work, training or Netflix. The
         research on sleep and recovery is some of the most consistent in all of health science, and
-        yet most of us still get it wrong.
+        it says otherwise.
       </p>
 
       <p>
-        This is not another article telling you to put your phone away an hour before bed (though
-        you should). Instead, I want to walk through what actually happens during sleep, why it
-        matters for recovery, and what interventions have real evidence behind them.
+        This article covers what happens during sleep, why it matters for recovery, and what
+        interventions have real evidence behind them.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">
@@ -328,7 +326,7 @@ const SleepRecoverySciencePageContent = (
 
       <p>
         Consumer sleep trackers (Oura Ring, Apple Watch, Whoop, Fitbit) have become enormously
-        popular. Here is my honest assessment of what they can and cannot tell you.
+        popular. This is what they can and cannot tell you.
       </p>
 
       <div className="neumorph p-6 rounded-lg my-6">

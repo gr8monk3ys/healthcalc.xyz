@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Adjustable Dumbbells for Your Home Gym in 2026 | HealthCalc Blog',
   description:
-    'Compare the best adjustable dumbbells for home workouts in 2026. Honest reviews of Bowflex SelectTech 552, PowerBlock Elite EXP, NordicTrack Select-A-Weight, Flybird, and Amazon Basics with real pros, cons, and pricing.',
+    'Compare the best adjustable dumbbells for home workouts in 2026. Covers Bowflex SelectTech 552, PowerBlock Elite EXP, NordicTrack Select-A-Weight, Flybird, and Amazon Basics with pros, cons, and pricing.',
   keywords:
     'best adjustable dumbbells 2026, adjustable dumbbells home gym, Bowflex SelectTech 552, PowerBlock Elite EXP, NordicTrack Select-A-Weight, Flybird dumbbells, budget adjustable dumbbells, home gym dumbbells',
   openGraph: {
     title: 'Best Adjustable Dumbbells for Your Home Gym in 2026 | HealthCalc Blog',
     description:
-      'Compare the best adjustable dumbbells for home workouts in 2026. Honest reviews of Bowflex, PowerBlock, NordicTrack, Flybird, and Amazon Basics.',
+      'Compare the best adjustable dumbbells for home workouts in 2026. Covers Bowflex, PowerBlock, NordicTrack, Flybird, and Amazon Basics.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-adjustable-dumbbells-home-gym',
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Adjustable Dumbbells for Your Home Gym in 2026 | HealthCalc Blog',
     description:
-      'Compare the best adjustable dumbbells for home workouts in 2026. Honest reviews with real pros, cons, and pricing.',
+      'Compare the best adjustable dumbbells for home workouts in 2026. Pros, cons, and pricing.',
     images: ['/images/blog/best-adjustable-dumbbells-home-gym.jpg'],
   },
 };
@@ -38,7 +38,7 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Adjustable Dumbbells for Your Home Gym in 2026',
   description:
-    'Compare the best adjustable dumbbells for home workouts in 2026. Honest reviews of Bowflex SelectTech 552, PowerBlock Elite EXP, NordicTrack Select-A-Weight, Flybird, and Amazon Basics.',
+    'Compare the best adjustable dumbbells for home workouts in 2026. Covers Bowflex SelectTech 552, PowerBlock Elite EXP, NordicTrack Select-A-Weight, Flybird, and Amazon Basics.',
   datePublished: '2026-02-08',
   dateModified: '2026-02-08',
   author: {

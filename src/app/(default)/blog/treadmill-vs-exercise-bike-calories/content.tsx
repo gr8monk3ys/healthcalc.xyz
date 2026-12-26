@@ -118,17 +118,17 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
         </div>
 
         <p>
-          I spent six months testing both machines to settle this question. I tracked every workout
-          with a heart rate monitor, measured calorie burn, and documented how my joints felt the
-          next morning. I ran the numbers through our{' '}
+          Treadmills burn more calories per minute. Exercise bikes are easier on your joints, so you
+          may be able to use one more often. This guide compares the two. For your own numbers, use
+          our{' '}
           <Link href="/body-fat-burn" className="text-accent hover:underline">
             Body Fat Burn Calculator
           </Link>{' '}
-          and tracked progress with our{' '}
+          and our{' '}
           <Link href="/weight-management" className="text-accent hover:underline">
             Weight Management Calculator
           </Link>
-          . Here is what I learned.
+          .
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -238,9 +238,8 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
           </p>
           <p className="mb-4">
             The exercise bike is seated and circular. Your joints move through a smooth range of
-            motion with zero impact. I have knee problems from years of basketball, and treadmill
-            running aggravates them after about 15 minutes. I can bike for an hour without any
-            discomfort the next day.
+            motion with zero impact. If running bothers your knees, the bike is usually the more
+            comfortable of the two.
           </p>
           <p className="mb-4">
             If you are over 40, recovering from an injury, significantly overweight, or dealing with
@@ -334,7 +333,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
           <p className="mt-4">
             If you live in a small apartment or share walls with neighbors, the bike is the obvious
             choice. Treadmills are loud enough to cause friction with roommates or downstairs
-            neighbors. I learned this the hard way.
+            neighbors.
           </p>
         </div>
 
@@ -364,17 +363,15 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
           </p>
           <p className="mb-4">
             For pure calorie burn per minute, the treadmill wins. For sustainable long-term fat
-            loss, it depends on your body, your living situation, and your injury history. I lost 18
-            pounds over six months using only an exercise bike because it let me train five days per
-            week without joint pain. My friend lost 22 pounds using a treadmill in the same time
-            frame. Both worked. Both required a calorie deficit tracked with our{' '}
+            loss, it depends on your body, your living situation, and your injury history. Either
+            machine can work, and either one needs a calorie deficit, which you can plan with our{' '}
             <Link href="/weight-management" className="text-accent hover:underline">
               Weight Management Calculator
             </Link>
             .
           </p>
           <div className="mt-4 border-t-4 border-ink pt-2">
-            <p className="text-sm font-semibold">My take on weight loss:</p>
+            <p className="text-sm font-semibold">On weight loss:</p>
             <p className="text-sm mt-2">
               If you are under 35, have no joint issues, and can handle the noise, the treadmill
               burns slightly more calories. If you are over 40, have knee or hip problems, live in
@@ -413,12 +410,12 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">
-            I went into this comparison thinking I would crown one machine the winner. I cannot. The
-            treadmill burns more calories per session, creates more afterburn, and trains functional
-            movement patterns better. The bike protects your joints, costs less, fits in smaller
-            spaces, and lets you train more frequently without pain.
+            There is no single winner. The treadmill burns more calories per session, creates more
+            afterburn, and trains functional movement patterns better. The bike protects your
+            joints, costs less, fits in smaller spaces, and lets you train more frequently without
+            pain.
           </p>
-          <p className="mb-4">Here is my honest recommendation based on different situations:</p>
+          <p className="mb-4">Which one to pick, by situation:</p>
           <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <strong>Choose the treadmill if:</strong> You are under 35, have healthy joints, own a
@@ -592,8 +589,8 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
 
         <p className="mt-6">
           Calculate your target deficit, pick your machine, and get started. Both treadmills and
-          bikes work for fat loss if you put in the effort. I have seen people transform their
-          bodies with each one. The machine does not make you fit. Your consistency does.
+          bikes work for fat loss if you put in the effort. Consistency matters more than the
+          machine.
         </p>
 
         <div className="mt-8 pt-8 border-t">

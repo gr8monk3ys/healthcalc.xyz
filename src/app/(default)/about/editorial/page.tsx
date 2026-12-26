@@ -29,19 +29,15 @@ const EditorialProcessPageContent = (
 
     {/* Overview */}
     <div className="neumorph mb-10">
-      <h2 className="text-2xl font-semibold mb-4">Our Commitment to Accuracy</h2>
+      <h2 className="text-2xl font-semibold mb-4">Who Runs HealthCalc</h2>
       <p className="mb-4">
-        HealthCalc provides health and fitness calculators that people use to make decisions about
-        their wellbeing. We take that responsibility seriously. Every calculator formula, every
-        piece of educational content, and every recommendation on this site goes through a
-        structured process designed to ensure it is accurate, current, and backed by credible
-        science.
+        HealthCalc is run by one software engineer. It has no doctors, dietitians or trainers on
+        staff, and no clinician reviews these pages. Treat it as a set of calculators with their
+        sources attached, not as medical advice.
       </p>
       <p>
-        Health content is classified as “Your Money or Your Life” (YMYL) by major search engines
-        because it can directly affect a person’s health and safety. That classification drives our
-        editorial standards: we hold ourselves to the same rigor you would expect from a clinical
-        reference, while keeping the language accessible to everyone.
+        That is why every calculator names the published formula it uses, and why automated tests
+        check its results. If a page and your doctor disagree, listen to your doctor.
       </p>
     </div>
 
@@ -114,40 +110,37 @@ const EditorialProcessPageContent = (
       </p>
     </div>
 
-    {/* How We Review Content */}
+    {/* How Pages Are Checked */}
     <div id="review-process" className="neumorph mb-10">
-      <h2 className="text-2xl font-semibold mb-4">How We Review Content</h2>
+      <h2 className="text-2xl font-semibold mb-4">How Pages Are Checked</h2>
       <p className="mb-4">
-        Content review at HealthCalc is not a one-time event. It is a continuous cycle that ensures
-        our tools and articles stay accurate as science progresses. Our review process covers three
-        distinct areas:
+        Calculators, articles and product guides are checked in different ways:
       </p>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
         <div className="neumorph-inset rounded-lg p-4">
           <h3 className="font-semibold text-sm">Calculator Accuracy</h3>
           <p className="text-xs text-gray-600 dark:text-gray-400 mt-1">
-            Every calculator is tested against published reference values. Our automated test suite
-            runs 1,300+ tests across all calculators to catch regressions and edge cases.
+            Each formula is written from its published source, and automated tests check the results
+            before a change goes live.
           </p>
         </div>
         <div className="neumorph-inset rounded-lg p-4">
           <h3 className="font-semibold text-sm">Educational Content</h3>
           <p className="text-xs text-gray-600 dark:text-gray-400 mt-1">
-            Blog posts and calculator explanations are checked against current clinical guidelines.
-            We update articles when new research changes established recommendations.
+            Articles cite the studies and guidelines they use. They are corrected when an error is
+            reported or a guideline they cite changes.
           </p>
         </div>
         <div className="neumorph-inset rounded-lg p-4">
-          <h3 className="font-semibold text-sm">Product Reviews</h3>
+          <h3 className="font-semibold text-sm">Product Guides</h3>
           <p className="text-xs text-gray-600 dark:text-gray-400 mt-1">
-            Product recommendations are updated when items are discontinued, pricing changes
-            materially, or a significantly better option enters the market.
+            The products have not been tested here. The guides compare what the makers publish, and
+            HealthCalc may earn a commission from the shop links.
           </p>
         </div>
       </div>
       <p className="text-sm text-gray-600 dark:text-gray-400">
-        Each piece of reviewed content shows a “Last reviewed” date. If you believe something needs
-        updating, please{' '}
+        If you believe something needs updating, please{' '}
         <Link href="/contact" className="font-bold underline">
           let us know
         </Link>
@@ -263,81 +256,18 @@ const EditorialProcessPageContent = (
       </div>
     </div>
 
-    {/* Review Process */}
-    <div className="neumorph mb-10">
-      <h2 className="text-2xl font-semibold mb-4">Our Review Process</h2>
-      <p className="mb-4">
-        Every piece of content goes through a multi-step review before publication:
-      </p>
-
-      <ol className="space-y-4 mb-4">
-        <li className="flex gap-3">
-          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent/10 text-sm font-bold text-accent">
-            1
-          </span>
-          <div>
-            <strong>Research and Drafting</strong>
-            <p className="text-sm text-gray-600 dark:text-gray-400 mt-1">
-              Content is drafted with references to primary scientific sources. Calculator formulas
-              are implemented directly from published research papers.
-            </p>
-          </div>
-        </li>
-        <li className="flex gap-3">
-          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent/10 text-sm font-bold text-accent">
-            2
-          </span>
-          <div>
-            <strong>Technical Verification</strong>
-            <p className="text-sm text-gray-600 dark:text-gray-400 mt-1">
-              Calculator outputs are tested against known reference values from published studies.
-              Our test suite runs over 850 automated tests to verify calculation accuracy across
-              edge cases and different input ranges.
-            </p>
-          </div>
-        </li>
-        <li className="flex gap-3">
-          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent/10 text-sm font-bold text-accent">
-            3
-          </span>
-          <div>
-            <strong>Editorial Review</strong>
-            <p className="text-sm text-gray-600 dark:text-gray-400 mt-1">
-              The HealthCalc editorial team checks each page against its cited sources for factual
-              accuracy, appropriate disclaimers, and clarity.
-            </p>
-          </div>
-        </li>
-        <li className="flex gap-3">
-          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent/10 text-sm font-bold text-accent">
-            4
-          </span>
-          <div>
-            <strong>Publication and Monitoring</strong>
-            <p className="text-sm text-gray-600 dark:text-gray-400 mt-1">
-              After publication, we monitor for user feedback, new research, and updated clinical
-              guidelines that might require content revisions.
-            </p>
-          </div>
-        </li>
-      </ol>
-    </div>
-
     {/* Update Frequency */}
     <div className="neumorph mb-10">
       <h2 className="text-2xl font-semibold mb-4">How Often We Update Content</h2>
-      <p className="mb-4">
-        Health science evolves, and so does our content. We review our calculators and educational
-        articles on a regular basis:
-      </p>
+      <p className="mb-4">Pages change when there is a reason to change them:</p>
       <ul className="list-disc pl-6 space-y-2 mb-4">
         <li>
           <strong>Calculator formulas</strong> are reviewed when new research suggests improved
           methodologies or when existing formulas are updated by their original authors.
         </li>
         <li>
-          <strong>Educational content</strong> is reviewed at least annually to ensure it reflects
-          current clinical guidelines and best practices.
+          <strong>Articles</strong> are corrected when an error is reported or a guideline they cite
+          changes.
         </li>
         <li>
           <strong>Product recommendations</strong> in blog posts are updated when products are
