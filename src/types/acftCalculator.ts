@@ -1,27 +1,20 @@
 /**
- * Types for ACFT (Army Combat Fitness Test) Score Calculator
- *
- * Scientific References:
- * - U.S. Army ACFT Standards (FM 7-22, 2022)
- * - Army Regulation 350-1: Army Training and Leader Development
+ * Types for the Army Fitness Test (AFT) calculator, which replaced the ACFT.
  */
 
 export type ACFTEvent =
-  | 'deadlift'
-  | 'standingPowerThrow'
-  | 'handReleasePushups'
-  | 'sprintDragCarry'
-  | 'plank'
-  | 'twoMileRun';
+  'deadlift' | 'handReleasePushups' | 'sprintDragCarry' | 'plank' | 'twoMileRun';
 
 export type ACFTAgeGroup =
   '17-21' | '22-26' | '27-31' | '32-36' | '37-41' | '42-46' | '47-51' | '52-56' | '57-61' | '62+';
 
+export type ACFTStandard = 'general' | 'combat';
+
 export interface ACFTFormValues {
   gender: 'male' | 'female';
   ageGroup: ACFTAgeGroup;
+  standard: ACFTStandard;
   deadliftWeight: number; // lbs, 3 rep max
-  standingPowerThrow: number; // meters
   handReleasePushups: number; // reps
   sprintDragCarryTime: number; // seconds
   plankTime: number; // seconds
@@ -35,15 +28,15 @@ export interface ACFTEventScore {
   rawDisplay: string;
   points: number; // 0-100
   passing: boolean;
-  category: string;
+  passingStandard: string; // performance that earns 60 points
 }
 
 export interface ACFTResult {
   totalScore: number;
+  requiredTotal: number;
+  standardLabel: string;
   eventScores: ACFTEventScore[];
   passing: boolean;
-  minimumPassingMet: boolean;
-  overallCategory: string;
   strengths: string[];
   weaknesses: string[];
   recommendations: string[];

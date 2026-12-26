@@ -137,7 +137,7 @@ export const CALCULATOR_HUB_GUIDES: Record<string, CalculatorHubGuide> = {
         heading: 'Which calculator to use',
         paragraphs: [
           'Start with the Macro Calculator. Give it a calorie target and a goal, and it returns daily grams of protein, carbohydrate and fat. If you only care about one nutrient, the Protein Intake, Carb Intake and Fat Intake calculators each go into more detail on theirs.',
-          'The Keto Macro Calculator sets the very low carbohydrate, high fat split of a ketogenic diet. The Intermittent Fasting Calculator plans eating and fasting windows for schedules like 16:8. The GLP-1 Weight Loss Calculator shows the weight-loss ranges reported in clinical trials of GLP-1 medications, so you can see what those studies actually found.',
+          'The Keto Macro Calculator sets the very low carbohydrate, high fat split of a ketogenic diet. The Intermittent Fasting Calculator plans eating and fasting windows for schedules like 16:8. The GLP-1 Weight Loss Calculator estimates calorie and protein targets for someone taking a GLP-1 medication.',
         ],
       },
       {
@@ -174,7 +174,7 @@ export const CALCULATOR_HUB_GUIDES: Record<string, CalculatorHubGuide> = {
         heading: 'Which calculator to use',
         paragraphs: [
           'For heart rate training, start with the Max Heart Rate Calculator. It shows both the traditional 220 minus age formula and the Tanaka formula (208 minus 0.7 times age). The Heart Rate Zones and Target Heart Rate calculators turn that maximum into training ranges. If you know your resting heart rate, use the Karvonen method. It builds zones from your heart rate reserve (maximum minus resting) and fits trained people better.',
-          'The VO2 Max Calculator estimates aerobic fitness from the Rockport one-mile walk test. Walk a mile as fast as you can, then enter your time and your heart rate at the finish. The One Rep Max Calculator estimates the heaviest weight you could lift once from a set of several reps, which lets you plan loads as a percentage of that maximum. For race planning, the Running Pace Calculator converts between time, distance and pace. The ACFT Score Calculator scores the Army Combat Fitness Test events.',
+          'The VO2 Max Calculator estimates aerobic fitness from the Rockport one-mile walk test. Walk a mile as fast as you can, then enter your time and your heart rate at the finish. The One Rep Max Calculator estimates the heaviest weight you could lift once from a set of several reps, which lets you plan loads as a percentage of that maximum. For race planning, the Running Pace Calculator converts between time, distance and pace. The Army Fitness Test (AFT) Calculator scores the five events of the test that replaced the ACFT in June 2025.',
           'The Calories Burned calculators, with walking, running, cycling, swimming and steps versions, estimate the energy you use during exercise.',
           'Pace is the simplest of these numbers and one of the most useful. A 5 km run in 25 minutes is an average of 5:00 per kilometre, or about 8:03 per mile. Knowing your goal pace before a race keeps you from going out too fast, which is one of the most common reasons runners fade in the second half.',
         ],

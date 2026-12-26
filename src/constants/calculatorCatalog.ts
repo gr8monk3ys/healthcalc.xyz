@@ -735,9 +735,9 @@ export const CALCULATOR_CATALOG: CalculatorCatalogItem[] = [
   },
   {
     slug: 'acft-calculator',
-    title: 'ACFT Score Calculator',
+    title: 'Army Fitness Test (AFT) Calculator',
     description:
-      'Calculate your Army Combat Fitness Test score across all 6 events with gender-normed scoring tables.',
+      'Score all five Army Fitness Test events on the official tables, by age and sex. The AFT replaced the ACFT in June 2025.',
     category: 'Performance & Training',
     hub: 'performance',
     image: getCalculatorImage('acft'),
