@@ -538,8 +538,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
             The handle is where the quality difference shows. There is no casting seam, and the
             e-coat keeps enough natural texture to grip. The handle is also slightly wider than most
             competitors, which gives you a comfortable two-hand grip without cramping your fingers
-            together. The 40-pound version is approved for the US Army Combat Fitness Test, if that
-            tells you anything about the build quality.
+            together.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>

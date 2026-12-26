@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Treadmill vs Exercise Bike: Which Burns More Calories? | HealthCalc Blog',
   description:
-    'Compare calorie burn, joint impact, and weight loss effectiveness between treadmills and exercise bikes. Real data on which cardio machine is better for your goals.',
+    'Treadmill or exercise bike? At the same effort the two burn about the same. Compare calorie estimates, joint load, space and cost.',
   keywords:
     'treadmill vs exercise bike, calories burned treadmill, calories burned bike, best cardio for weight loss, treadmill vs bike for fat loss, low impact cardio',
   openGraph: {
     title: 'Treadmill vs Exercise Bike: Which Burns More Calories? | HealthCalc Blog',
     description:
-      'Compare calorie burn, joint impact, and weight loss effectiveness between treadmills and exercise bikes.',
+      'Treadmill or exercise bike? At the same effort the two burn about the same. Compare calorie estimates, joint load, space and cost.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/treadmill-vs-exercise-bike-calories',
     images: [
@@ -36,9 +36,9 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Treadmill vs Exercise Bike: Which Burns More Calories?',
   description:
-    'Compare calorie burn, joint impact, and weight loss effectiveness between treadmills and exercise bikes.',
+    'Treadmill or exercise bike? At the same effort the two burn about the same. Compare calorie estimates, joint load, space and cost.',
   datePublished: '2026-02-08',
-  dateModified: '2026-02-08',
+  dateModified: '2026-12-26',
   author: { '@type': 'Organization', name: 'HealthCalc', url: 'https://www.healthcalc.xyz' },
   publisher: {
     '@type': 'Organization',
@@ -58,21 +58,23 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Treadmill vs Exercise Bike: Which Burns More Calories?
         </h1>
-        <p className="text-gray-500 italic">Published: February 8, 2026 &middot; 11 min read</p>
+        <p className="text-gray-500 italic">
+          Published: February 8, 2026 &middot; Updated December 26, 2026 &middot; 8 min read
+        </p>
       </div>
 
       <div className="prose prose-lg max-w-none">
         <div className="neumorph p-6 rounded-lg mb-8">
           <h2 className="text-xl font-semibold mb-4">Quick Answer</h2>
           <p className="mb-4">
-            At the same perceived effort level, treadmills burn 15-25% more calories than exercise
-            bikes. A 160-lb person walking at 3.5 mph burns about 230 calories per 30 minutes. The
-            same person cycling at moderate intensity burns about 180 calories in the same time.
+            At the same effort, the two burn about the same. In one small study, 30 minutes at the
+            same heart rate burned about 9.5 calories a minute running on a treadmill and 9.2 on a
+            bike. Speed and resistance matter more than the machine.
           </p>
           <p>
-            But that is not the whole story. The bike wins on joint impact, consistency, and
-            long-term adherence. The right choice depends on your body, your injuries, and which one
-            you will actually use five days from now.
+            The bike has no foot strike, costs less and takes up less space. Walking and jogging
+            help bone density, and cycling does not do much for it. Pick the one you will keep
+            using.
           </p>
         </div>
 
@@ -118,9 +120,8 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
         </div>
 
         <p>
-          Treadmills burn more calories per minute. Exercise bikes are easier on your joints, so you
-          may be able to use one more often. This guide compares the two. For your own numbers, use
-          our{' '}
+          Bikes have no foot strike, which some people find more comfortable. This guide compares
+          the two. For your own numbers, use our{' '}
           <Link href="/body-fat-burn" className="text-accent hover:underline">
             Body Fat Burn Calculator
           </Link>{' '}
@@ -162,128 +163,75 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
             <Link href="/body-fat-burn" className="text-accent hover:underline">
               Body Fat Burn Calculator
             </Link>{' '}
-            for your exact numbers.
+            for an estimate. Its cycling settings are road speeds, not exercise bike settings.
           </p>
 
-          <h3 className="text-lg font-semibold mt-6 mb-3">Low intensity (conversational pace)</h3>
-          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
-            <li>
-              <strong>Treadmill (3.0 mph, flat):</strong> 200 calories per 30 minutes
-            </li>
-            <li>
-              <strong>Exercise bike (light effort):</strong> 150 calories per 30 minutes
-            </li>
-          </ul>
-          <p className="text-sm text-gray-600 mb-4">
-            Treadmill burns 33% more at low intensity. Walking naturally engages more muscle groups
-            than seated cycling at this pace.
-          </p>
-
-          <h3 className="text-lg font-semibold mt-6 mb-3">
-            Moderate intensity (can talk but not sing)
-          </h3>
-          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
-            <li>
-              <strong>Treadmill (3.5-4.0 mph, flat):</strong> 230 calories per 30 minutes
-            </li>
-            <li>
-              <strong>Exercise bike (moderate effort):</strong> 180 calories per 30 minutes
-            </li>
-          </ul>
-          <p className="text-sm text-gray-600 mb-4">
-            Treadmill burns 28% more at moderate intensity. This is where most people train for
-            general fitness and weight loss.
-          </p>
-
-          <h3 className="text-lg font-semibold mt-6 mb-3">
-            High intensity (breathing hard, minimal talking)
-          </h3>
-          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
-            <li>
-              <strong>Treadmill (5.0+ mph or incline):</strong> 340 calories per 30 minutes
-            </li>
-            <li>
-              <strong>Exercise bike (vigorous effort):</strong> 300 calories per 30 minutes
-            </li>
-          </ul>
-          <p className="text-sm text-gray-600 mb-4">
-            Treadmill burns 13% more at high intensity. The gap narrows because cycling can push
-            resistance higher without the injury risk of running faster.
-          </p>
-
-          <h3 className="text-lg font-semibold mt-6 mb-3">HIIT intervals (all-out sprints)</h3>
-          <ul className="list-disc list-outside pl-5 space-y-1 mb-4">
-            <li>
-              <strong>Treadmill (sprint intervals):</strong> 400+ calories per 30 minutes
-            </li>
-            <li>
-              <strong>Exercise bike (sprint intervals):</strong> 380+ calories per 30 minutes
-            </li>
-          </ul>
+          <div className="overflow-x-auto my-6">
+            <table className="w-full border-collapse">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="border p-3 text-left">Effort</th>
+                  <th className="border p-3 text-center">Treadmill</th>
+                  <th className="border p-3 text-center">Exercise Bike</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border p-3">Easy</td>
+                  <td className="border p-3 text-center">3.0 mph: 145 calories</td>
+                  <td className="border p-3 text-center">50 watts: 152 calories</td>
+                </tr>
+                <tr className="bg-gray-50">
+                  <td className="border p-3">Moderate</td>
+                  <td className="border p-3 text-center">3.5 mph: 183 calories</td>
+                  <td className="border p-3 text-center">90-100 watts: 229 calories</td>
+                </tr>
+                <tr>
+                  <td className="border p-3">Hard</td>
+                  <td className="border p-3 text-center">5.0 mph: 316 calories</td>
+                  <td className="border p-3 text-center">126-150 watts: 305 calories</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <p className="text-sm text-gray-600">
-            Nearly equal at max effort. Both machines can push you into Zone 5 heart rate. The
-            limiting factor here is your cardiovascular system, not the machine.
+            Estimates from the MET values in the 2024 Compendium of Physical Activities. Your own
+            burn will differ.
           </p>
         </div>
 
         <h2 id="joint-impact" className="text-2xl font-bold mt-8 mb-4">
-          Joint impact: bikes win by a mile
+          Joint impact: the bike is gentler
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">
-            This is where the bike completely dominates. Running on a treadmill subjects your knees,
-            hips, and ankles to 2-3x your body weight in impact force per step. If you weigh 180
-            pounds, your knees absorb 360-540 pounds of force every time your foot hits the belt.
-            Over a 30-minute run, that is thousands of repetitions.
+            Running pushes about 2 to 3 times your body weight through the ground each step. Walking
+            is about 1 to 1.5 times. Cycling has no foot strike and loads the knee less than
+            walking.
           </p>
           <p className="mb-4">
-            The exercise bike is seated and circular. Your joints move through a smooth range of
-            motion with zero impact. If running bothers your knees, the bike is usually the more
-            comfortable of the two.
+            If running or walking hurts, the bike is often more comfortable. CDC lists both brisk
+            walking and cycling as low-impact choices for people with arthritis. If you are
+            recovering from an injury, ask your clinician which to use.
           </p>
           <p className="mb-4">
-            If you are over 40, recovering from an injury, significantly overweight, or dealing with
-            arthritis, the bike is almost always the better choice. You can train harder and more
-            frequently without joint pain, which matters more for long-term weight loss than burning
-            an extra 50 calories per session.
+            Walking and jogging help bone density. Cycling does not do much for it.
           </p>
-          <div className="mt-4 border-t-4 border-ink pt-2">
-            <p className="text-sm font-semibold">Bottom line on joints:</p>
-            <p className="text-sm mt-2">
-              Exercise bikes let you train consistently without pain. Consistency beats intensity
-              for fat loss. If joint issues keep you from working out three days per week, the bike
-              burns more calories over time even though the treadmill burns more per session.
-            </p>
-          </div>
         </div>
 
         <h2 id="epoc" className="text-2xl font-bold mt-8 mb-4">
-          EPOC and afterburn: treadmills have a slight edge
+          EPOC and afterburn: almost no difference
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">
-            EPOC (excess post-exercise oxygen consumption) is the calories your body burns after a
-            workout while recovering. Higher intensity exercise produces more EPOC. Running on a
-            treadmill, especially with incline or speed intervals, tends to create slightly more
-            EPOC than cycling at the same heart rate.
+            EPOC (excess post-exercise oxygen consumption) is the extra energy your body uses while
+            it recovers from a workout.
           </p>
           <p className="mb-4">
-            The difference is real but small. A hard 30-minute treadmill session might burn an extra
-            30-50 calories over the next few hours compared to an equivalent bike session. That is
-            about 5-8% of the total workout calories. Not nothing, but not game-changing either.
+            In one study of ten men, running used slightly more oxygen after exercise than cycling.
+            The gap was worth roughly 10 calories. It is no reason to pick one machine over the
+            other.
           </p>
-          <p className="mb-4">
-            Both machines produce significant EPOC if you train at high intensity. The key word is
-            intensity. A leisurely walk on the treadmill produces almost no afterburn. A brutal bike
-            HIIT session produces plenty. The machine matters less than how hard you push.
-          </p>
-          <div className="mt-4 border-t-4 border-ink pt-2">
-            <p className="text-sm font-semibold">Bottom line on EPOC:</p>
-            <p className="text-sm mt-2">
-              Treadmills edge out bikes for afterburn, but only if you match intensity levels. Both
-              machines work for EPOC if you train hard enough to breathe heavy for 20+ minutes.
-            </p>
-          </div>
         </div>
 
         <h2 id="space-cost" className="text-2xl font-bold mt-8 mb-4">
@@ -347,24 +295,15 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
               Calorie Deficit Calculator
             </Link>{' '}
             to find your target. The best machine for weight loss is the one you will use
-            consistently without getting hurt.
+            consistently.
           </p>
           <p className="mb-4">
-            Here is the math. If you burn 230 calories per 30-minute treadmill session and 180
-            calories per 30-minute bike session, the treadmill burns 50 more calories. Over a week
-            (three sessions), that is 150 extra calories. Over a month, that is 600 calories. Over
-            six months, that is 3,600 calories, or roughly one pound of fat.
+            If one machine hurts, is too loud for your home or bores you, you will skip sessions.
+            The other one is then the better choice.
           </p>
           <p className="mb-4">
-            But what if knee pain from the treadmill makes you skip two workouts per month? Now the
-            bike burns more total calories because you actually did the work. What if the treadmill
-            noise causes conflicts with your partner and you stop using it entirely? The bike wins
-            again.
-          </p>
-          <p className="mb-4">
-            For pure calorie burn per minute, the treadmill wins. For sustainable long-term fat
-            loss, it depends on your body, your living situation, and your injury history. Either
-            machine can work, and either one needs a calorie deficit, which you can plan with our{' '}
+            Either machine can work, and either one needs a calorie deficit, which you can plan with
+            our{' '}
             <Link href="/weight-management" className="text-accent hover:underline">
               Weight Management Calculator
             </Link>
@@ -373,10 +312,8 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
           <div className="mt-4 border-t-4 border-ink pt-2">
             <p className="text-sm font-semibold">On weight loss:</p>
             <p className="text-sm mt-2">
-              If you are under 35, have no joint issues, and can handle the noise, the treadmill
-              burns slightly more calories. If you are over 40, have knee or hip problems, live in
-              an apartment, or want to train daily without soreness, the bike is better because it
-              lets you show up consistently. Consistency beats intensity every time.
+              Calories do not settle it. Choose by comfort, noise, space and which one you will use
+              most weeks.
             </p>
           </div>
         </div>
@@ -386,51 +323,35 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">
-            Both machines improve VO2 max, cardiovascular endurance, and heart health. The treadmill
-            forces you to move your body weight through space, which requires more total body
-            coordination and muscle recruitment. This translates to better functional fitness for
-            activities like hiking, playing sports, or running to catch a bus.
+            Both machines train your heart and lungs. A treadmill is practice for walking and
+            running. A bike works mostly the legs and lets you add resistance without impact.
           </p>
           <p className="mb-4">
-            The bike isolates your lower body more but allows you to push higher resistance without
-            impact. Cyclists develop extremely strong cardiovascular systems. Tour de France riders
-            have some of the highest VO2 max values ever recorded, and they train almost exclusively
-            on bikes.
-          </p>
-          <p className="mb-4">
-            For general fitness and real-world movement patterns, the treadmill has a slight
-            advantage. For pure cardiovascular capacity and lower body endurance, both machines are
-            equally effective if you train at the same intensity relative to your max heart rate.
-            Use both if you can. Variety prevents overuse injuries and keeps training interesting.
+            Train for the activity you care about: the treadmill if you want to walk or run better,
+            the bike if you want to ride. Use both if you can.
           </p>
         </div>
 
         <h2 id="verdict" className="text-2xl font-bold mt-8 mb-4">
-          The verdict: it depends on your body and preferences
+          The verdict: pick by comfort, space and cost
         </h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">
-            There is no single winner. The treadmill burns more calories per session, creates more
-            afterburn, and trains functional movement patterns better. The bike protects your
-            joints, costs less, fits in smaller spaces, and lets you train more frequently without
-            pain.
+            Calories do not decide it. At the same effort the two are about even.
           </p>
           <p className="mb-4">Which one to pick, by situation:</p>
           <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
-              <strong>Choose the treadmill if:</strong> You are under 35, have healthy joints, own a
-              house or have space, want maximum calorie burn per minute, and enjoy running or
-              walking.
+              <strong>Choose the treadmill if:</strong> You like walking or running, want exercise
+              that also helps bone density, and have the space and budget.
             </li>
             <li>
-              <strong>Choose the bike if:</strong> You are over 40, have knee/hip issues, live in an
-              apartment, want to train daily without soreness, prefer seated exercise, or need a
-              quiet machine.
+              <strong>Choose the bike if:</strong> Walking or running hurts, you live in an
+              apartment, you want a quiet machine, or you want to spend less.
             </li>
             <li>
-              <strong>Get both if you can:</strong> Alternate days to prevent overuse injuries and
-              keep training interesting. Use the treadmill for shorter, higher-intensity sessions
-              and the bike for longer, lower-impact endurance work.
+              <strong>Use both if you can:</strong> The bike gives you a day without foot strike
+              between runs.
             </li>
           </ul>
           <p className="mt-4">
@@ -463,22 +384,16 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
             </thead>
             <tbody>
               <tr>
-                <td className="border p-3">Calories burned (30 min, moderate)</td>
-                <td className="border p-3 text-center">230 cal</td>
-                <td className="border p-3 text-center">180 cal</td>
-                <td className="border p-3 text-center">Treadmill</td>
+                <td className="border p-3">Calories at the same effort</td>
+                <td className="border p-3 text-center">About 9.5 a minute</td>
+                <td className="border p-3 text-center">About 9.2 a minute</td>
+                <td className="border p-3 text-center">About even</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Joint impact</td>
-                <td className="border p-3 text-center">High</td>
-                <td className="border p-3 text-center">Zero</td>
+                <td className="border p-3 text-center">2-3x body weight running, 1-1.5x walking</td>
+                <td className="border p-3 text-center">No foot strike</td>
                 <td className="border p-3 text-center">Bike</td>
-              </tr>
-              <tr>
-                <td className="border p-3">EPOC/Afterburn</td>
-                <td className="border p-3 text-center">Slightly higher</td>
-                <td className="border p-3 text-center">Moderate</td>
-                <td className="border p-3 text-center">Treadmill</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Noise level</td>
@@ -504,23 +419,11 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
                 <td className="border p-3 text-center">Minimal</td>
                 <td className="border p-3 text-center">Bike</td>
               </tr>
-              <tr className="bg-gray-50">
-                <td className="border p-3">Injury risk</td>
-                <td className="border p-3 text-center">Higher</td>
-                <td className="border p-3 text-center">Lower</td>
-                <td className="border p-3 text-center">Bike</td>
-              </tr>
               <tr>
-                <td className="border p-3">Functional fitness</td>
-                <td className="border p-3 text-center">Better</td>
-                <td className="border p-3 text-center">Good</td>
+                <td className="border p-3">Helps bone density</td>
+                <td className="border p-3 text-center">Yes</td>
+                <td className="border p-3 text-center">Not much</td>
                 <td className="border p-3 text-center">Treadmill</td>
-              </tr>
-              <tr className="bg-gray-50">
-                <td className="border p-3">Training frequency</td>
-                <td className="border p-3 text-center">3-4x/week</td>
-                <td className="border p-3 text-center">5-7x/week</td>
-                <td className="border p-3 text-center">Bike</td>
               </tr>
             </tbody>
           </table>
@@ -529,8 +432,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
         <h2 className="text-2xl font-bold mt-8 mb-4">Ready to choose your equipment?</h2>
         <div className="neumorph p-6 rounded-lg my-6">
           <p className="mb-4">
-            Once you decide which machine fits your needs, check out our buying guides for specific
-            product recommendations:
+            Once you decide which machine fits your needs, see our buying guides:
           </p>
           <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
@@ -539,8 +441,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
                 className="text-accent hover:underline"
               >
                 Best Treadmills for Home Weight Loss
-              </Link>{' '}
-              (coming soon)
+              </Link>
             </li>
             <li>
               <Link
@@ -548,8 +449,7 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
                 className="text-accent hover:underline"
               >
                 Best Exercise Bikes for Weight Loss
-              </Link>{' '}
-              (coming soon)
+              </Link>
             </li>
           </ul>
         </div>
@@ -592,6 +492,98 @@ const TreadmillVsExerciseBikeCaloriesPageContent = (
           bikes work for fat loss if you put in the effort. Consistency matters more than the
           machine.
         </p>
+
+        <div className="mt-12 border-t pt-8">
+          <h3 className="text-xl font-semibold mb-4">References</h3>
+          <ul className="space-y-3 text-sm text-gray-600">
+            <li>
+              Falcone PH, et al. Caloric expenditure of aerobic, resistance, or combined
+              high-intensity interval training using a hydraulic resistance system in healthy men. J
+              Strength Cond Res. 2015;29(3):779-785.{' '}
+              <a
+                href="https://pubmed.ncbi.nlm.nih.gov/25162652/"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                pubmed.ncbi.nlm.nih.gov
+              </a>
+            </li>
+            <li>
+              2024 Compendium of Physical Activities. Walking.{' '}
+              <a
+                href="https://pacompendium.com/walking/"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                pacompendium.com
+              </a>
+            </li>
+            <li>
+              2024 Compendium of Physical Activities. Bicycling.{' '}
+              <a
+                href="https://pacompendium.com/bicycling/"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                pacompendium.com
+              </a>
+            </li>
+            <li>
+              Nilsson J, Thorstensson A. Ground reaction forces at different speeds of human walking
+              and running. Acta Physiol Scand. 1989;136(2):217-227.{' '}
+              <a
+                href="https://pubmed.ncbi.nlm.nih.gov/2782094/"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                pubmed.ncbi.nlm.nih.gov
+              </a>
+            </li>
+            <li>
+              Kutzner I, et al. Loading of the knee joint during ergometer cycling: telemetric in
+              vivo data. J Orthop Sports Phys Ther. 2012;42(12):1032-1038.{' '}
+              <a
+                href="https://pubmed.ncbi.nlm.nih.gov/23346556/"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                pubmed.ncbi.nlm.nih.gov
+              </a>
+            </li>
+            <li>
+              Centers for Disease Control and Prevention. About physical activity and arthritis.{' '}
+              <a
+                href="https://www.cdc.gov/arthritis/prevention/index.html"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                cdc.gov
+              </a>
+            </li>
+            <li>
+              MedlinePlus. Exercise, lifestyle, and your bones.{' '}
+              <a
+                href="https://medlineplus.gov/ency/patientinstructions/000492.htm"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                medlineplus.gov
+              </a>
+            </li>
+            <li>
+              Cunha FA, et al. Effect of continuous and intermittent bouts of isocaloric cycling and
+              running exercise on excess postexercise oxygen consumption. J Sci Med Sport.
+              2016;19(2):187-192.
+            </li>
+          </ul>
+        </div>
 
         <div className="mt-8 pt-8 border-t">
           <h3 className="text-xl font-semibold mb-4">Related calculators</h3>

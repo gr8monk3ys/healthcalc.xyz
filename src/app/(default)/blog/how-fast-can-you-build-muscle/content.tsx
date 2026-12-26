@@ -9,13 +9,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'How Fast Can You Build Muscle? Realistic Expectations | HealthCalc Blog',
   description:
-    'Learn realistic muscle gain rates based on the Alan Aragon model. Understand why newbie gains are real and what to expect as you advance.',
+    'Realistic muscle gain rates by training level, where the numbers come from, what affects them and how to track your own.',
   keywords:
-    'muscle building, muscle gain rate, Alan Aragon model, newbie gains, progressive overload, muscle growth timeline, hypertrophy, natural muscle building',
+    'muscle building, muscle gain rate, realistic muscle gain, newbie gains, progressive overload, muscle growth timeline, hypertrophy, natural muscle building',
   openGraph: {
     title: 'How Fast Can You Build Muscle? Realistic Expectations | HealthCalc Blog',
     description:
-      'Learn realistic muscle gain rates based on the Alan Aragon model. Understand why newbie gains are real and what to expect as you advance.',
+      'Realistic muscle gain rates by training level, where the numbers come from, what affects them and how to track your own.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/how-fast-can-you-build-muscle',
     images: [
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'How Fast Can You Build Muscle? Realistic Expectations | HealthCalc Blog',
     description:
-      'Learn realistic muscle gain rates based on the Alan Aragon model. Understand why newbie gains are real and what to expect as you advance.',
+      'Realistic muscle gain rates by training level, where the numbers come from, what affects them and how to track your own.',
     images: ['/images/blog/how-fast-can-you-build-muscle.jpg'],
   },
 };
@@ -41,7 +41,7 @@ const articleSchema = {
   '@type': 'Article',
   headline: 'How Fast Can You Build Muscle? Realistic Expectations',
   description:
-    'Learn realistic muscle gain rates based on the Alan Aragon model. Understand why newbie gains are real and what to expect as you advance.',
+    'Realistic muscle gain rates by training level, where the numbers come from, what affects them and how to track your own.',
   image: 'https://www.healthcalc.xyz/images/blog/how-fast-can-you-build-muscle.jpg',
   author: {
     '@type': 'Organization',
@@ -57,7 +57,7 @@ const articleSchema = {
     },
   },
   datePublished: '2026-02-08',
-  dateModified: '2026-02-08',
+  dateModified: '2026-12-26',
 };
 
 const HowFastCanYouBuildMusclePageContent = (
@@ -69,7 +69,9 @@ const HowFastCanYouBuildMusclePageContent = (
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           How Fast Can You Build Muscle? Realistic Expectations
         </h1>
-        <p className="text-gray-500 italic">Published: February 8, 2026 • 12 min read</p>
+        <p className="text-gray-500 italic">
+          Published: February 8, 2026 • Updated December 26, 2026 • 11 min read
+        </p>
       </div>
 
       <div className="prose prose-lg max-w-none">
@@ -77,23 +79,23 @@ const HowFastCanYouBuildMusclePageContent = (
           <h2 className="text-xl font-semibold mb-4">Key Takeaways</h2>
           <ul className="space-y-2">
             <li>
-              Beginners can gain 1-2 lbs of muscle per month (12-24 lbs in the first year) with
-              proper training and nutrition
+              Coaches’ rules of thumb put beginner men at 1-2 lbs of muscle per month. Women are
+              usually put at about half.
             </li>
             <li>
-              Intermediate lifters (1-2 years of training) see gains slow to 0.5-1 lb per month
+              The same rules of thumb drop to 0.5-1 lb per month for intermediate lifters and
+              0.25-0.5 lb for advanced lifters.
             </li>
             <li>
-              Advanced lifters are lucky to gain 0.25-0.5 lb of muscle monthly, often requiring
-              years for noticeable progress
+              In pooled studies of men, about 10 weeks of lifting added around 3 pounds of muscle.
             </li>
             <li>
-              Progressive overload is the only training principle that truly matters for muscle
-              growth
+              Progressive overload matters. So do weekly sets and training each muscle about twice a
+              week.
             </li>
             <li>
-              Most social media transformations are misleading due to lighting, angles, flexing, and
-              sometimes pharmaceuticals
+              Many social media transformations mislead through lighting, angles, flexing and
+              sometimes drugs.
             </li>
           </ul>
         </div>
@@ -110,18 +112,16 @@ const HowFastCanYouBuildMusclePageContent = (
           track your own.
         </p>
 
-        <h2 className="text-2xl font-bold mt-8 mb-4">
-          The Alan Aragon Model: What to Actually Expect
-        </h2>
+        <h2 className="text-2xl font-bold mt-8 mb-4">Rates Coaches Use: What to Expect</h2>
 
         <p>
-          Alan Aragon, one of the most respected figures in evidence-based nutrition, developed a
-          simple model for realistic muscle gain expectations. It’s based on your training
-          experience level, not your age or genetics (though those matter too, as covered below).
+          These are coaches’ rules of thumb, not study results, and they describe men. They are
+          close to rates published by the coach Lyle McDonald. Women are usually put at about half.
+          In pooled studies of men, about 10 weeks of lifting added around 3 pounds of muscle.
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <h3 className="text-xl font-semibold mb-4">The Aragon Model for Natural Muscle Gain</h3>
+          <h3 className="text-xl font-semibold mb-4">Rule-of-Thumb Rates for Men</h3>
           <table className="w-full">
             <thead>
               <tr className="border-b">
@@ -151,16 +151,13 @@ const HowFastCanYouBuildMusclePageContent = (
         </div>
 
         <p>
-          These numbers assume you’re doing everything right: training consistently with progressive
-          overload, eating adequate protein and calories, sleeping well, and recovering properly.
-          Most people aren’t doing everything right, so their actual gains will be on the lower end
-          of these ranges or below them.
+          These numbers assume consistent training, enough protein and calories, good sleep and
+          recovery. Many people gain less.
         </p>
 
         <p>
-          Notice something important: the numbers get dramatically smaller as you advance. This
-          isn’t a failure of your training program. It’s biology. Your body has a genetic ceiling
-          for muscle mass, and the closer you get to it, the harder your body fights to stay there.
+          The numbers get smaller as you advance. That is normal and does not mean your program has
+          failed.
         </p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">
@@ -169,36 +166,25 @@ const HowFastCanYouBuildMusclePageContent = (
 
         <p>
           If you’re brand new to lifting, you’re in the best position you’ll ever be in for building
-          muscle. Seriously. Your first year of proper training is a one-time opportunity that you
-          can never get back.
+          muscle.
         </p>
 
-        <p>
-          When you’re untrained, your muscles are extremely sensitive to the stimulus of resistance
-          training. Your body is so far below its genetic potential that it responds to almost any
-          reasonable program. You could probably gain muscle doing bodyweight squats in your living
-          room for the first few months.
-        </p>
+        <p>When you are new, your muscles respond to almost any reasonable program.</p>
 
         <div className="neumorph p-6 rounded-lg my-6">
-          <h3 className="text-xl font-semibold mb-2">Why Beginners Gain Muscle Faster</h3>
+          <h3 className="text-xl font-semibold mb-2">What Happens in the First Months</h3>
           <ul className="list-disc list-outside pl-5 mt-4">
             <li>
               <strong>Neural adaptations happen quickly:</strong> Your nervous system learns to
               recruit muscle fibers more efficiently, allowing you to lift heavier weights faster
             </li>
             <li>
-              <strong>Muscle protein synthesis stays elevated longer:</strong> After a workout,
-              beginners maintain elevated protein synthesis for 48+ hours versus 24-36 hours for
-              trained individuals
-            </li>
-            <li>
               <strong>You’re far from your genetic ceiling:</strong> Your body has plenty of “room”
               to grow without hitting biological resistance
             </li>
             <li>
-              <strong>Recovery is faster:</strong> You’re not generating as much muscle damage or
-              systemic fatigue as advanced lifters
+              <strong>Early soreness is normal:</strong> The first sessions cause the most muscle
+              damage. It drops within a few weeks.
             </li>
           </ul>
         </div>
@@ -224,8 +210,7 @@ const HowFastCanYouBuildMusclePageContent = (
         </p>
 
         <p>
-          During years two and three of training, you’re looking at roughly 6-12 pounds of muscle
-          gain per year if everything goes well. That’s 0.5-1 lb per month. Consider that a pound of
+          By the rule of thumb, years two and three bring 0.5-1 lb per month at best. A pound of
           muscle spread across your entire body is basically invisible. You need several months of
           consistent gains before you’ll notice a visible difference.
         </p>
@@ -265,26 +250,19 @@ const HowFastCanYouBuildMusclePageContent = (
 
         <p>
           Once you’ve been training seriously for four or more years, you enter the advanced phase.
-          At this point, you’re looking at 3-6 pounds of muscle per year. That’s 0.25-0.5 lbs per
-          month. Half a pound per month. You could go an entire quarter of the year and gain maybe
-          1.5 pounds of muscle.
+          By the rule of thumb, that means 0.25-0.5 lb of muscle per month at best.
         </p>
 
         <p>
           This is why advanced bodybuilders and powerlifters talk about “making a small improvement
           to their squat over the off-season” or “adding a bit of thickness to their back this
-          year.” They’re not being humble. They’re being realistic about what’s actually achievable.
+          year.”
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-2">The Advanced Lifter Reality</h3>
-          <p className="mt-4">
-            At this level, muscle building becomes more art than science. The general principles
-            still apply, but the margin for error is razor thin:
-          </p>
+          <p className="mt-4">The general principles still apply, but small details matter more:</p>
           <ul className="list-disc list-outside pl-5 mt-4">
-            <li>You might need to gain 10-15 pounds of body weight to add 3 pounds of muscle</li>
-            <li>A single bad week of sleep can kill weeks of potential progress</li>
             <li>
               Your training needs to be precisely periodized with attention to volume, intensity,
               and recovery
@@ -311,9 +289,8 @@ const HowFastCanYouBuildMusclePageContent = (
         </h2>
 
         <p>
-          The Aragon model gives you baseline expectations, but individual results vary widely. Some
-          people gain muscle faster than predicted. Others gain slower. Here are the main factors
-          that determine where you’ll fall:
+          Individual results vary widely. Some people gain muscle faster than these rates and others
+          slower. These are the main factors:
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -338,33 +315,27 @@ const HowFastCanYouBuildMusclePageContent = (
             hormone levels. You recover faster. You build muscle more easily.
           </p>
           <p className="mt-4">
-            That doesn’t mean you can’t build muscle after 30, 40, or 50. You absolutely can. But
-            the rate will likely be on the lower end of the ranges above. Someone starting at 45
-            might gain 8-10 pounds in their first year instead of 18-20.
+            That doesn’t mean you can’t build muscle after 30, 40, or 50. You absolutely can. The
+            rate may be on the lower end of the ranges above.
           </p>
         </div>
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-4">Sleep</h3>
-          <p>
-            This is probably the most underrated factor in muscle growth. If you’re not sleeping 7-9
-            hours per night consistently, you’re leaving gains on the table. Period.
-          </p>
+          <p>Aim for 7-9 hours a night.</p>
           <p className="mt-4">
-            Your body doesn’t build muscle in the gym. It builds muscle while you sleep.
+            In one small study, a night without sleep lowered muscle protein synthesis by 18%.
           </p>
         </div>
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-4">Protein Intake</h3>
           <p>
-            You need roughly 0.7-1.0 grams of protein per pound of body weight for optimal muscle
-            growth. Less than that and you’re limiting your progress. More than that doesn’t provide
-            additional benefits (despite what supplement companies tell you).
+            On average, gains level off near 0.7 grams of protein per pound of body weight. The
+            estimate is uncertain, so up to 1.0 is a common target.
           </p>
           <p className="mt-4">
-            At 180 pounds, that’s 125-180 grams daily. That’s not hard to hit if you’re eating whole
-            foods with decent protein content at each meal. Our{' '}
+            At 180 pounds, that’s 125-180 grams daily. Our{' '}
             <Link href="/protein" className="text-accent hover:underline">
               Protein Calculator
             </Link>{' '}
@@ -374,11 +345,7 @@ const HowFastCanYouBuildMusclePageContent = (
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-4">Training Quality</h3>
-          <p>
-            Not all training is created equal. You can spend hours in the gym and build minimal
-            muscle if your program sucks. Effective training has a few non-negotiable
-            characteristics:
-          </p>
+          <p>Effective training usually has:</p>
           <ul className="list-disc list-outside pl-5 mt-4">
             <li>Progressive overload (more on this below)</li>
             <li>Sufficient volume (generally 10-20 hard sets per muscle group per week)</li>
@@ -388,19 +355,17 @@ const HowFastCanYouBuildMusclePageContent = (
           </ul>
         </div>
 
-        <h2 className="text-2xl font-bold mt-8 mb-4">
-          Progressive Overload: The Only Principle That Actually Matters
-        </h2>
+        <h2 className="text-2xl font-bold mt-8 mb-4">Progressive Overload</h2>
 
         <p>
-          Training splits, exercise selection, tempo and time under tension all matter less than one
-          principle: progressive overload.
+          Progressive overload matters. So do weekly sets and training each muscle about twice a
+          week.
         </p>
 
         <p>
-          Progressive overload means gradually increasing the demands on your muscles over time. If
-          you’re not getting stronger (lifting more weight, doing more reps, or doing more volume)
-          over the weeks and months, you’re not building muscle. Simple as that.
+          Progressive overload means gradually increasing the demands on your muscles over time:
+          more weight, more reps or more sets. Strength can rise without visible growth, and
+          progress is uneven.
         </p>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -440,9 +405,7 @@ const HowFastCanYouBuildMusclePageContent = (
         </p>
 
         <p>
-          Over months and years, those tiny improvements compound into significant strength and
-          muscle gains. But you have to track it. If you’re just “going to the gym and lifting,”
-          you’re probably not applying progressive overload consistently.
+          Small improvements add up over months and years. A log is the easiest way to see them.
         </p>
 
         <p>
@@ -454,16 +417,12 @@ const HowFastCanYouBuildMusclePageContent = (
         </p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">
-          Why Social Media Transformations Are Mostly Bullshit
+          Why Many Social Media Transformations Mislead
         </h2>
 
-        <p>
-          Let’s talk about the elephant in the room: those 12-week transformation posts you see on
-          Instagram. The ones where someone goes from average to shredded and jacked in three
-          months. Many of them are misleading.
-        </p>
+        <p>Many 12-week transformation posts are misleading.</p>
 
-        <p>Here’s what’s usually happening in those posts:</p>
+        <p>Common reasons:</p>
 
         <div className="neumorph p-6 rounded-lg my-6">
           <h3 className="text-xl font-semibold mb-4">The Transformation Photo Playbook</h3>
@@ -494,34 +453,20 @@ const HowFastCanYouBuildMusclePageContent = (
         </div>
 
         <p>
-          Dramatic natural transformations do happen, especially for complete beginners who are also
-          overweight. Losing 20 pounds of fat while gaining 10 pounds of muscle in your first year
-          can create a striking visual change.
+          Gaining 25 pounds of muscle in 12 weeks is far beyond what studies of natural lifters
+          show.
         </p>
 
-        <p>
-          But those 12-week transformations where someone gains 25 pounds of muscle and gets
-          shredded? That’s not happening naturally. The math doesn’t work. Even a beginner with
-          perfect genetics might gain 6-8 pounds of muscle in 12 weeks, and that’s while gaining
-          some fat too.
-        </p>
-
-        <p>
-          The danger of these misleading posts is that they set unrealistic expectations. When you
-          don’t match that progress after three months of hard work, you feel like a failure. You
-          start looking for the “secret” program or supplement or technique. But there is no secret.
-          There’s just consistent training, adequate nutrition, and time.
-        </p>
+        <p>If you compare yourself with those posts, normal progress can look like failure.</p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">
           How to Track Muscle Gain Accurately (Not Just Scale Weight)
         </h2>
 
         <p>
-          If you’re trying to build muscle, stepping on the scale every day and freaking out about
-          the number is pointless. Scale weight includes muscle, fat, water, glycogen, digestive
-          contents, and more. A 2-pound increase could be entirely water retention from a high-carb
-          meal or sodium intake.
+          If you’re trying to build muscle, one scale reading tells you little. Scale weight
+          includes muscle, fat, water, glycogen, digestive contents, and more. A 2-pound increase
+          could be entirely water retention from a high-carb meal or sodium intake.
         </p>
 
         <p>A practical way to track muscle gain:</p>
@@ -536,7 +481,8 @@ const HowFastCanYouBuildMusclePageContent = (
               <Link href="/lean-body-mass" className="text-accent hover:underline">
                 Lean Body Mass Calculator
               </Link>{' '}
-              can help track these changes.
+              estimates lean mass. Enter a measured body fat percentage, or any weight gain will
+              count partly as lean mass.
             </li>
             <li>
               <strong>Progress photos:</strong> Take photos monthly in the same lighting, same pose,
@@ -554,8 +500,8 @@ const HowFastCanYouBuildMusclePageContent = (
             </li>
             <li>
               <strong>Body fat percentage estimates:</strong> Use calipers or DEXA scans (if
-              available) quarterly. Increasing scale weight with stable body fat percentage means
-              you’re gaining muscle.
+              available) quarterly. Increasing scale weight with stable body fat percentage suggests
+              you are gaining lean mass as well as fat. Lean mass includes water.
             </li>
           </ul>
         </div>
@@ -564,13 +510,6 @@ const HowFastCanYouBuildMusclePageContent = (
           Weigh yourself every morning after using the bathroom and before eating, and track the
           weekly average. Take measurements on the first of each month and progress photos every
           eight weeks.
-        </p>
-
-        <p>
-          This might sound obsessive, but it’s the only way to know if you’re actually making
-          progress or just spinning your wheels. Without data, you’re guessing. And guessing leads
-          to either eating too little (limiting muscle growth) or eating too much (gaining excessive
-          fat).
         </p>
 
         <p>
@@ -591,23 +530,11 @@ const HowFastCanYouBuildMusclePageContent = (
         </h2>
 
         <p>
-          Building muscle naturally is slow. If you’re a beginner, you might gain 15-20 pounds in
-          your first year. If you’re intermediate, maybe 6-10 pounds per year. If you’re advanced,
-          you’ll be lucky to add 3-5 pounds annually.
+          Building muscle naturally is slow. Expect the most in your first year and less each year
+          after that.
         </p>
 
-        <p>
-          Those numbers are disappointing compared to the marketing claims of supplement companies
-          and the transformation posts on social media. But they’re real. They’re achievable. And
-          over the course of several years, they add up to a significant amount of muscle.
-        </p>
-
-        <p>
-          The people who succeed at building muscle aren’t the ones with the perfect program or the
-          most expensive supplements. They’re the ones who show up consistently, apply progressive
-          overload, eat adequate protein and calories, sleep well, and stay patient through the
-          inevitable plateaus.
-        </p>
+        <p>What helps: consistent training, enough sets, enough protein and calories, and sleep.</p>
 
         <p>
           Some years will be better than others, and some will bring mostly fat that you have to
@@ -623,22 +550,19 @@ const HowFastCanYouBuildMusclePageContent = (
           <h3 className="text-xl font-semibold mb-4">
             Tools to Support Your Muscle Building Journey
           </h3>
-          <p className="mb-4">
-            HealthCalc offers several calculators to help you set realistic targets and track
-            progress:
-          </p>
+          <p className="mb-4">These calculators can help you set targets:</p>
           <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
               <Link href="/lean-body-mass" className="text-accent hover:underline">
                 Lean Body Mass Calculator
               </Link>{' '}
-              - Estimate your muscle mass and track changes over time
+              - Estimate your lean mass
             </li>
             <li>
               <Link href="/protein" className="text-accent hover:underline">
                 Protein Calculator
               </Link>{' '}
-              - Determine optimal protein intake for muscle growth
+              - Estimate a daily protein target
             </li>
             <li>
               <Link href="/one-rep-max" className="text-accent hover:underline">
@@ -670,31 +594,94 @@ const HowFastCanYouBuildMusclePageContent = (
           <h3 className="text-xl font-semibold mb-4">References</h3>
           <ul className="space-y-3 text-sm text-gray-600">
             <li>
-              Aragon AA, et al. International society of sports nutrition position stand: diets and
-              body composition. J Int Soc Sports Nutr. 2017;14:16.
+              McDonald L. Determining calorie intake for muscle gain. Bodyrecomposition.{' '}
+              <a
+                href="https://bodyrecomposition.com/muscle-gain/calories-for-muscle-gain"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                bodyrecomposition.com
+              </a>
             </li>
             <li>
               Schoenfeld BJ, et al. Effects of resistance training frequency on measures of muscle
-              hypertrophy: a systematic review and meta-analysis. Sports Med. 2016;46(11):1689-1697.
+              hypertrophy: a systematic review and meta-analysis. Sports Med. 2016;46(11):1689-1697.{' '}
+              <a
+                href="https://pubmed.ncbi.nlm.nih.gov/27102172/"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                pubmed.ncbi.nlm.nih.gov
+              </a>
             </li>
+
             <li>
               Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect
               of protein supplementation on resistance training-induced gains in muscle mass and
-              strength in healthy adults. Br J Sports Med. 2018;52(6):376-384.
+              strength in healthy adults. Br J Sports Med. 2018;52(6):376-384.{' '}
+              <a
+                href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                pmc.ncbi.nlm.nih.gov
+              </a>
             </li>
+
             <li>
               Schoenfeld BJ, et al. Dose-response relationship between weekly resistance training
               volume and increases in muscle mass: a systematic review and meta-analysis. J Sports
-              Sci. 2017;35(11):1073-1082.
+              Sci. 2017;35(11):1073-1082.{' '}
+              <a
+                href="https://pubmed.ncbi.nlm.nih.gov/27433992/"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                pubmed.ncbi.nlm.nih.gov
+              </a>
+            </li>
+
+            <li>
+              Damas F, et al. Resistance training-induced changes in integrated myofibrillar protein
+              synthesis are related to hypertrophy only after attenuation of muscle damage. J
+              Physiol. 2016;594(18):5209-5222.{' '}
+              <a
+                href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5023708/"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                pmc.ncbi.nlm.nih.gov
+              </a>
             </li>
             <li>
-              Damas F, et al. Early resistance training-induced increases in muscle cross-sectional
-              area are concomitant with edema-induced muscle swelling. Eur J Appl Physiol.
-              2016;116(1):49-56.
+              Benito PJ, et al. A systematic review with meta-analysis of the effect of resistance
+              training on whole-body muscle growth in healthy adult males. Int J Environ Res Public
+              Health. 2020;17(4):1285.{' '}
+              <a
+                href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7068252/"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                pmc.ncbi.nlm.nih.gov
+              </a>
             </li>
             <li>
-              Phillips SM, Van Loon LJ. Dietary protein for athletes: from requirements to optimum
-              adaptation. J Sports Sci. 2011;29 Suppl 1:S29-38.
+              Lamon S, et al. The effect of acute sleep deprivation on skeletal muscle protein
+              synthesis and the hormonal environment. Physiol Rep. 2021;9(1):e14660.{' '}
+              <a
+                href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7785053/"
+                className="text-accent hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                pmc.ncbi.nlm.nih.gov
+              </a>
             </li>
           </ul>
         </div>

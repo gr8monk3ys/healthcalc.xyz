@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Adjustable Dumbbells for Your Home Gym in 2026 | HealthCalc Blog',
   description:
-    'Compare the best adjustable dumbbells for home workouts in 2026. Covers Bowflex SelectTech 552, PowerBlock Elite EXP, NordicTrack Select-A-Weight, Flybird, and Amazon Basics with pros, cons, and pricing.',
+    'Compare the best adjustable dumbbells for home workouts in 2026. Covers PowerBlock Elite EXP, NordicTrack Select-A-Weight, Flybird, and Amazon Basics, plus the BowFlex 552 recall.',
   keywords:
-    'best adjustable dumbbells 2026, adjustable dumbbells home gym, Bowflex SelectTech 552, PowerBlock Elite EXP, NordicTrack Select-A-Weight, Flybird dumbbells, budget adjustable dumbbells, home gym dumbbells',
+    'best adjustable dumbbells 2026, adjustable dumbbells home gym, BowFlex 552 recall, PowerBlock Elite EXP, NordicTrack Select-A-Weight, Flybird dumbbells, budget adjustable dumbbells, home gym dumbbells',
   openGraph: {
     title: 'Best Adjustable Dumbbells for Your Home Gym in 2026 | HealthCalc Blog',
     description:
-      'Compare the best adjustable dumbbells for home workouts in 2026. Covers Bowflex, PowerBlock, NordicTrack, Flybird, and Amazon Basics.',
+      'Compare the best adjustable dumbbells for home workouts in 2026. Covers PowerBlock, NordicTrack, Flybird, and Amazon Basics, plus the BowFlex 552 recall.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-adjustable-dumbbells-home-gym',
     images: [
@@ -38,9 +38,9 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Adjustable Dumbbells for Your Home Gym in 2026',
   description:
-    'Compare the best adjustable dumbbells for home workouts in 2026. Covers Bowflex SelectTech 552, PowerBlock Elite EXP, NordicTrack Select-A-Weight, Flybird, and Amazon Basics.',
+    'Compare the best adjustable dumbbells for home workouts in 2026. Covers PowerBlock Elite EXP, NordicTrack Select-A-Weight, Flybird, and Amazon Basics, plus the BowFlex 552 recall.',
   datePublished: '2026-02-08',
-  dateModified: '2026-02-08',
+  dateModified: '2026-12-26',
   author: {
     '@type': 'Organization',
     name: 'HealthCalc',
@@ -67,26 +67,21 @@ const productListJsonLd = {
     {
       '@type': 'ListItem',
       position: 1,
-      item: { '@type': 'Product', name: 'Bowflex SelectTech 552 Adjustable Dumbbells' },
-    },
-    {
-      '@type': 'ListItem',
-      position: 2,
       item: { '@type': 'Product', name: 'PowerBlock Elite EXP Adjustable Dumbbells' },
     },
     {
       '@type': 'ListItem',
-      position: 3,
+      position: 2,
       item: { '@type': 'Product', name: 'NordicTrack Select-A-Weight Adjustable Dumbbells' },
     },
     {
       '@type': 'ListItem',
-      position: 4,
+      position: 3,
       item: { '@type': 'Product', name: 'FLYBIRD Adjustable Dumbbell Set' },
     },
     {
       '@type': 'ListItem',
-      position: 5,
+      position: 4,
       item: { '@type': 'Product', name: 'Amazon Basics Neoprene Dumbbell Hand Weight Set' },
     },
   ],
@@ -102,7 +97,9 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Adjustable Dumbbells for Your Home Gym in 2026
         </h1>
-        <p className="text-gray-500 italic">Published: February 8, 2026 &middot; 14 min read</p>
+        <p className="text-gray-500 italic">
+          Published: February 8, 2026 &middot; Updated December 26, 2026 &middot; 13 min read
+        </p>
       </div>
 
       <div className="prose prose-lg max-w-none">
@@ -110,10 +107,6 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         <div className="neumorph p-6 rounded-lg mb-8">
           <h2 className="text-xl font-semibold mb-4">Quick Picks</h2>
           <ul className="space-y-2">
-            <li>
-              <strong>Best Overall:</strong> Bowflex SelectTech 552 - Dial-based, 5-52.5 lbs,
-              replaces 15 pairs
-            </li>
             <li>
               <strong>Best for Durability:</strong> PowerBlock Elite EXP - Block design, 5-50 lbs,
               expandable to 90 lbs
@@ -138,8 +131,8 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           <h3 className="text-lg font-semibold mb-3">Top picks at a glance</h3>
           <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
-              <Link href="#bowflex" className="text-accent hover:underline">
-                Bowflex SelectTech 552 - Best Overall
+              <Link href="#bowflex-recall" className="text-accent hover:underline">
+                Recall: BowFlex 552 and 1090 dumbbells
               </Link>
             </li>
             <li>
@@ -188,7 +181,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         </p>
 
         <p>
-          This guide compares five options across a range of price points, from a budget neoprene
+          This guide compares four options across a range of price points, from a budget neoprene
           starter set to premium adjustables.
         </p>
 
@@ -260,9 +253,9 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
               prices. A good adjustable set runs $150-$350 and covers the same range.
             </li>
             <li>
-              <strong>Progressive overload:</strong> Small weight jumps (2.5 lbs on the Bowflex) let
-              you progress gradually. Fixed dumbbell sets usually jump 5 lbs at a time, which is too
-              much for isolation exercises like lateral raises.
+              <strong>Progressive overload:</strong> Small weight jumps let you progress gradually.
+              Fixed dumbbell sets usually jump 5 lbs at a time, which is too much for isolation
+              exercises like lateral raises.
             </li>
             <li>
               <strong>Resale value:</strong> Name-brand adjustable dumbbells hold their value well.
@@ -305,92 +298,34 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           </ul>
         </div>
 
-        {/* Product 1: Bowflex SelectTech 552 */}
-        <h2 id="bowflex" className="text-2xl font-bold mt-8 mb-4">
-          1. Bowflex SelectTech 552 - Best Overall
+        {/* BowFlex recall */}
+        <h2 id="bowflex-recall" className="text-2xl font-bold mt-8 mb-4">
+          Recall: BowFlex 552 and 1090 dumbbells
         </h2>
-
         <div className="neumorph p-6 rounded-lg my-6">
-          <div className="flex justify-between items-start mb-4">
-            <div>
-              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
-              <h3 className="text-xl font-semibold">Bowflex SelectTech 552</h3>
-            </div>
-            <span className="text-2xl font-bold text-accent">Premium</span>
-          </div>
-
           <p className="mb-4">
-            The SelectTech 552 is the most popular adjustable dumbbell on the market. You turn a
-            dial on each end of the handle, and the internal mechanism picks up or leaves behind the
-            weight plates you need. The whole process takes about two seconds. Going from a set of
-            heavy rows straight into light lateral raises requires zero interruption.
-          </p>
-
-          <p className="mb-4">
-            The weight range is 5 to 52.5 lbs per dumbbell with 2.5-lb increments for the first 25
-            lbs, then 5-lb jumps after that. Those small increments at the lower end are a big deal.
-            Going from 10 to 12.5 lbs on a lateral raise is a reasonable jump. Going from 10 to 15
-            is not, and that is what you are stuck with if you use fixed dumbbells.
-          </p>
-
-          <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-outside pl-5 space-y-1">
-            <li>Weight range: 5 to 52.5 lbs per dumbbell (pair included)</li>
-            <li>2.5 lb increments up to 25 lbs, 5 lb increments after</li>
-            <li>Replaces 15 sets of dumbbells</li>
-            <li>Dial-based selection system with fast two-second changes</li>
-            <li>Durable metal plates with molded exterior</li>
-            <li>Compatible with Bowflex SelectTech app for guided workouts</li>
-          </ul>
-
-          <h4 className="font-semibold mt-4 mb-2">Who it is best for:</h4>
-          <p>
-            Lifters who want the widest weight range and finest increments in a single pair. If you
-            do both light isolation work and heavier compound movements, the 552 covers everything
-            without needing a second set. The 5-lb starting weight also works for complete beginners
-            and rehab exercises.
-          </p>
-
-          <h4 className="font-semibold mt-4 mb-2">Calculator relevance:</h4>
-          <p>
-            Use our{' '}
-            <Link href="/body-fat-burn" className="text-accent hover:underline">
-              Body Fat Burn Calculator
-            </Link>{' '}
-            to see how dumbbell strength sessions contribute to your calorie burn, and check your{' '}
-            <Link href="/tdee" className="text-accent hover:underline">
-              TDEE
-            </Link>{' '}
-            to match your nutrition to your training volume.
-          </p>
-
-          <div className="mt-4 p-3 bg-gray-50 rounded-lg">
-            <p className="text-sm">
-              <strong>Pros:</strong> Widest weight range in this list, fine 2.5-lb increments, fast
-              dial changes, proven design with millions sold, good app integration
-            </p>
-            <p className="text-sm mt-2">
-              <strong>Cons:</strong> Long and bulky at lower weight settings (the handle stays the
-              same size regardless), plastic cradle feels cheap compared to the dumbbells
-              themselves, cannot be dropped or the mechanism will break
-            </p>
-          </div>
-
-          <div className="mt-4">
+            BowFlex 552 and 1090 dumbbells sold from about 2004 to May 2025 were recalled in June
+            2025 because plates can come off the handle. If you own a pair, stop using them and
+            check the serial number at bowflex.com/recalls. See the{' '}
             <a
-              href="https://www.amazon.com/s?k=Bowflex+SelectTech+552&tag=gr8monk3ys-20"
+              href="https://www.cpsc.gov/Recalls/2025/Johnson-Health-Tech-Trading-Recalls-BowFlex-Adjustable-Dumbbells-Due-to-Impact-Hazard-Including-3-7-Million-Sold-by-Nautilus-Inc"
+              className="text-accent hover:underline"
               target="_blank"
-              rel="noopener noreferrer sponsored"
-              className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
+              rel="noopener noreferrer"
             >
-              Check Price on Amazon
+              CPSC recall notice
             </a>
-          </div>
+            .
+          </p>
+          <p>
+            The company offers a refund or a replacement. The recall covers about 3.8 million units,
+            with 349 reports of plates coming off, 111 of them with injuries.
+          </p>
         </div>
 
-        {/* Product 2: PowerBlock Elite EXP */}
+        {/* Product 1: PowerBlock Elite EXP */}
         <h2 id="powerblock" className="text-2xl font-bold mt-8 mb-4">
-          2. PowerBlock Elite EXP - Best for Durability
+          1. PowerBlock Elite EXP - Best for Durability
         </h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -404,10 +339,9 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
 
           <p className="mb-4">
             The PowerBlock design looks odd at first: a stack of nested metal rectangles that does
-            not resemble a traditional dumbbell at all. The steel construction is more solid than
-            the Bowflex, with no plastic parts in the weight selection mechanism. The block design
-            also keeps the weight close to your hand, which can feel more natural during curls and
-            presses than a long-bar design.
+            not resemble a traditional dumbbell at all. It has a steel construction, with no plastic
+            parts in the weight selection mechanism. The block design also keeps the weight close to
+            your hand, which can feel more natural during curls and presses than a long-bar design.
           </p>
 
           <p className="mb-4">
@@ -415,7 +349,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
             You can buy Stage 2 and Stage 3 kits that push the weight up to 70 lbs and then 90 lbs.
             That kind of growth potential means you will not outgrow these even if you get seriously
             strong. You change weight by pulling a magnetic pin and reinserting it at the desired
-            setting. It is not as fast as the Bowflex dial, but it only takes a few seconds.
+            setting. It only takes a few seconds.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -432,8 +366,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           <p>
             Anyone who plans to get strong and wants dumbbells that will keep up. If you are
             currently pressing 30s and expect to be pressing 60s or 70s within a year or two, the
-            PowerBlock is the only option here that can grow with you to 90 lbs. The steel
-            construction also handles rougher treatment than the Bowflex.
+            PowerBlock is the only option here that can grow with you to 90 lbs.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Calculator relevance:</h4>
@@ -473,9 +406,9 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           </div>
         </div>
 
-        {/* Product 3: NordicTrack Select-A-Weight */}
+        {/* Product 2: NordicTrack Select-A-Weight */}
         <h2 id="nordictrack" className="text-2xl font-bold mt-8 mb-4">
-          3. NordicTrack Select-A-Weight - Best Feel
+          2. NordicTrack Select-A-Weight - Best Feel
         </h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -489,18 +422,16 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
 
           <p className="mb-4">
             The NordicTrack is the closest thing to a traditional dumbbell feel in the adjustable
-            category. It has a more compact form factor than the Bowflex, and the shape actually
-            changes as you add or remove weight. At lower settings, you are not carrying around a
-            bunch of empty plate slots like you do with the SelectTech. That makes a noticeable
-            difference during exercises where the dumbbell is close to your body, like concentration
-            curls or hammer curls.
+            category. The shape changes as you add or remove weight, so it is shorter at lower
+            settings. That can help during exercises where the dumbbell is close to your body, like
+            concentration curls or hammer curls.
           </p>
 
           <p className="mb-4">
             The range is 10 to 55 lbs with 5-lb increments, adjusted by a smooth dial on each end.
-            The 10-lb minimum is higher than the Bowflex, which starts at 5. That is a real drawback
-            if you need lighter weights for warm-ups or rehabilitation. But the 55-lb top end gives
-            you a bit more room than the PowerBlock Stage 1.
+            The 10-lb minimum is a drawback if you need lighter weights for warm-ups or
+            rehabilitation. But the 55-lb top end gives you a bit more room than the PowerBlock
+            Stage 1.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
@@ -537,7 +468,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
               <strong>Pros:</strong> Most natural dumbbell feel of the group, compact shape changes
-              with weight, smooth dial, slightly higher max weight than Bowflex, good build quality
+              with weight, smooth dial, 55-lb maximum
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Starts at 10 lbs (too heavy for some isolation work and rehab),
@@ -558,9 +489,9 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           </div>
         </div>
 
-        {/* Product 4: FLYBIRD */}
+        {/* Product 3: FLYBIRD */}
         <h2 id="flybird" className="text-2xl font-bold mt-8 mb-4">
-          4. FLYBIRD Adjustable Dumbbell Set - Best Budget
+          3. FLYBIRD Adjustable Dumbbell Set - Best Budget
         </h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -573,10 +504,9 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           </div>
 
           <p className="mb-4">
-            Here is the honest truth about the FLYBIRD: it does about 80% of what the Bowflex does
-            for less than half the price. The set covers 5 to 25 lbs per hand across five weight
-            options, and you change settings by turning the handle. The adjustment is quick, and the
-            anti-slip metal handle gives a secure grip.
+            The FLYBIRD is the lowest-priced adjustable pair here. The set covers 5 to 25 lbs per
+            hand across five weight options, and you change settings by turning the handle. The
+            adjustment is quick, and the anti-slip metal handle gives a secure grip.
           </p>
 
           <p className="mb-4">
@@ -603,7 +533,7 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
             Beginners, people with smaller living spaces, and anyone who wants to try adjustable
             dumbbells without a large investment. Also a solid option for someone who primarily does
             bodyweight training and just needs dumbbells for accessory work. If you already bench
-            40-lb dumbbells, skip this and go for the Bowflex or PowerBlock.
+            40-lb dumbbells, skip this and look at the PowerBlock or NordicTrack.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Calculator relevance:</h4>
@@ -643,9 +573,9 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           </div>
         </div>
 
-        {/* Product 5: Amazon Basics Neoprene */}
+        {/* Product 4: Amazon Basics Neoprene */}
         <h2 id="amazon-basics" className="text-2xl font-bold mt-8 mb-4">
-          5. Amazon Basics Neoprene Dumbbell Hand Weight Set - Best Starter
+          4. Amazon Basics Neoprene Dumbbell Hand Weight Set - Best Starter
         </h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -660,9 +590,9 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
           <p className="mb-4">
             This is not an adjustable dumbbell. It is on this list because sometimes the right
             answer is the simplest one. If you have never lifted a weight in your life, spending
-            premium money on a Bowflex before you know whether you will stick with it is a gamble.
-            The Amazon Basics neoprene set gives you three pairs of color-coded dumbbells on a small
-            stand, and you can start building the habit at a budget price.
+            premium money before you know whether you will stick with it is a gamble. The Amazon
+            Basics neoprene set gives you three pairs of color-coded dumbbells on a small stand, and
+            you can start building the habit at a budget price.
           </p>
 
           <p className="mb-4">
@@ -747,34 +677,27 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
             </thead>
             <tbody>
               <tr>
-                <td className="border p-3">Bowflex SelectTech 552</td>
-                <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">5-52.5 lbs</td>
-                <td className="border p-3 text-center">2.5 / 5 lbs</td>
-                <td className="border p-3 text-center">Overall</td>
-              </tr>
-              <tr className="bg-gray-50">
                 <td className="border p-3">PowerBlock Elite EXP</td>
                 <td className="border p-3 text-center">Premium</td>
                 <td className="border p-3 text-center">5-50 lbs*</td>
                 <td className="border p-3 text-center">2.5 / 5 lbs</td>
                 <td className="border p-3 text-center">Durability</td>
               </tr>
-              <tr>
+              <tr className="bg-gray-50">
                 <td className="border p-3">NordicTrack Select-A-Weight</td>
                 <td className="border p-3 text-center">Premium</td>
                 <td className="border p-3 text-center">10-55 lbs</td>
                 <td className="border p-3 text-center">5 lbs</td>
                 <td className="border p-3 text-center">Feel</td>
               </tr>
-              <tr className="bg-gray-50">
+              <tr>
                 <td className="border p-3">FLYBIRD Adjustable Set</td>
                 <td className="border p-3 text-center">Budget</td>
                 <td className="border p-3 text-center">5-25 lbs</td>
                 <td className="border p-3 text-center">5 lbs</td>
                 <td className="border p-3 text-center">Budget</td>
               </tr>
-              <tr>
+              <tr className="bg-gray-50">
                 <td className="border p-3">Amazon Basics Neoprene</td>
                 <td className="border p-3 text-center">Budget</td>
                 <td className="border p-3 text-center">2-5 lbs</td>
@@ -833,11 +756,6 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
 
         <ul className="list-disc list-outside pl-5 space-y-2 my-6">
           <li>
-            <strong>Best for most people:</strong> The <strong>Bowflex SelectTech 552</strong> hits
-            the sweet spot of weight range, increment precision, and adjustment speed. It works for
-            beginners through intermediate lifters without compromise.
-          </li>
-          <li>
             <strong>Best for long-term growth:</strong> The <strong>PowerBlock Elite EXP</strong>{' '}
             wins if you plan to get very strong. The expansion to 90 lbs and all-steel construction
             means these could be the last dumbbells you ever buy.
@@ -862,8 +780,8 @@ const BestAdjustableDumbbellsHomeGymPageContent = (
         <p>
           The pair that matters most is the pair you will actually pick up and use three or four
           times a week. Do not overthink it. If budget is tight, start with the FLYBIRD or even the
-          Amazon Basics set and upgrade when you are ready. If you can invest upfront, the Bowflex
-          or PowerBlock will serve you for years.
+          Amazon Basics set and upgrade when you are ready. If you plan to lift heavier, the
+          PowerBlock can expand to 90 lbs.
         </p>
 
         <p className="mt-4">

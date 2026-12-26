@@ -9,20 +9,19 @@ const CalorieCountingPageContent = (
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         Does Calorie Counting Actually Work? A Look at the Evidence
       </h1>
-      <p className="text-gray-500 italic">Published: January 30, 2026 • 13 min read</p>
+      <p className="text-gray-500 italic">
+        Published: January 30, 2026 • Updated December 26, 2026 • 11 min read
+      </p>
     </div>
 
     <div className="prose prose-lg max-w-none">
       <div className="neumorph p-6 rounded-lg mb-8">
         <h2 className="text-xl font-semibold mb-4">Key Takeaways</h2>
         <ul className="space-y-2">
+          <li>Energy balance (calories in vs. calories out) determines weight change.</li>
           <li>
-            Energy balance (calories in vs. calories out) is the fundamental mechanism of weight
-            change. This is not debated in serious nutrition science.
-          </li>
-          <li>
-            However, the execution of calorie counting is where it falls apart. Food labels can be
-            off by 20%, and most people underreport intake by 30-50%.
+            The hard part is counting accurately. A packaged food can test up to 20% above the
+            calories on its label, and people commonly underreport intake by about 15-30%.
           </li>
           <li>
             Protein has a thermic effect of 20-30%, meaning your body burns more calories digesting
@@ -33,32 +32,23 @@ const CalorieCountingPageContent = (
             awareness, not as a permanent lifestyle.
           </li>
           <li>
-            For people with a history of disordered eating, calorie counting can trigger obsessive
-            behavior and should be avoided.
+            If you have or have had an eating disorder, do not count calories unless your care team
+            advises it.
           </li>
         </ul>
       </div>
 
       <p>
-        Few topics in nutrition generate as much argument as calorie counting. On one side, you have
-        the “calories are all that matter” crowd who treat energy balance like a religion. On the
-        other, you have people insisting that calories are irrelevant and it is all about food
-        quality, hormones, or timing.
-      </p>
-
-      <p>
-        Both positions are wrong, but for different reasons. The truth is that calorie counting is a
-        useful tool that is almost impossible to do accurately, works well for some people in some
-        contexts, and causes genuine harm in others. That is a harder story to tell than “just track
-        your macros,” but it is the honest one.
+        Calorie counting is a useful tool that is hard to do accurately. It helps some people and
+        harms others.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">The Energy Balance Model Is Correct</h2>
 
       <p>
-        Let me be direct about this: the first law of thermodynamics applies to human bodies. If you
-        consume more energy than you expend, the excess gets stored. If you consume less, your body
-        taps into stored energy. This is not controversial in physics or physiology.
+        The first law of thermodynamics applies to human bodies. If you consume more energy than you
+        expend, the excess gets stored. If you consume less, your body taps into stored energy. This
+        is not controversial in physics or physiology.
       </p>
 
       <p>
@@ -81,18 +71,16 @@ const CalorieCountingPageContent = (
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Problem 1: Food Labels Are Inaccurate</h3>
       <p>
-        The FDA allows food labels to be off by up to 20% for stated calorie values. That means a
-        food labeled as 200 calories could legally contain anywhere from 160 to 240 calories. A 2010
-        study by Urban et al. in the Journal of the American Dietetic Association tested 269 food
-        items from restaurants and grocery stores and found that measured calorie content exceeded
-        stated values by an average of 8%, with some items off by more than 100%.
+        Under FDA rules, a packaged food can test up to 20% above the calories on its label. A
+        200-calorie label could mean up to 240.
       </p>
 
       <p>
-        The foods most likely to be underreported were restaurant meals and prepared foods. Packaged
-        foods tended to be more accurate, but still within that 20% tolerance. If you are tracking
-        2,000 calories per day and everything is off by just 10%, that is a 200-calorie daily error,
-        enough to completely negate a moderate fat loss deficit.
+        A 2010 study by Urban et al. tested 29 restaurant foods and 10 frozen meals. The restaurant
+        foods averaged 18% more calories than stated and the frozen meals 8% more, though the
+        averages were not statistically significant. A larger 2011 study of 269 restaurant foods
+        found the average was close to the stated value, but 19% of items had at least 100 calories
+        more.
       </p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">
@@ -106,17 +94,14 @@ const CalorieCountingPageContent = (
       </p>
 
       <p>
-        Rachel Carmody and colleagues at Harvard published a series of studies between 2011 and 2013
-        showing that cooking significantly increases the calories your body absorbs from food. Mice
-        fed cooked sweet potatoes gained more weight than mice fed raw sweet potatoes with identical
-        calorie content (measured by bomb calorimetry). The same pattern held for meat. Cooking
-        denatures proteins and gelatinizes starches, making them easier to digest and absorb.
+        A 2011 study by Rachel Carmody and colleagues found that cooking raises the energy mice get
+        from food. Mice fed cooked sweet potato held their weight while mice fed raw sweet potato
+        lost weight. On meat, all the mice lost weight, but they lost less when the meat was cooked.
       </p>
 
       <p>
-        Similarly, whole almonds deliver about 20% fewer calories than predicted by Atwater factors,
-        because much of the fat is trapped in intact cell walls that survive digestion. A 2012 study
-        by Novotny, Gebauer, and Baer in the American Journal of Clinical Nutrition found that
+        Similarly, whole almonds deliver about 24% fewer calories than their label suggests. A 2012
+        study by Novotny, Gebauer, and Baer in the American Journal of Clinical Nutrition found that
         almonds provide only 129 calories per serving, not the 170 listed on the label.
       </p>
 
@@ -154,13 +139,12 @@ const CalorieCountingPageContent = (
       <p>
         This means two diets with identical calorie counts but different macronutrient ratios will
         produce different net energy availability. A high-protein diet at 2,000 calories provides
-        less usable energy than a high-fat diet at 2,000 calories. This is one reason high-protein
-        diets consistently outperform other approaches in weight loss trials, even when calories are
-        supposedly matched.
+        less usable energy than a high-fat diet at 2,000 calories. In trials that matched calories,
+        higher-protein diets led to slightly more weight loss.
       </p>
 
       <p>
-        You can estimate your own thermic effect and total energy expenditure with our{' '}
+        You can estimate your total energy expenditure with our{' '}
         <Link href="/tdee" className="text-accent hover:underline">
           TDEE calculator
         </Link>{' '}
@@ -171,38 +155,29 @@ const CalorieCountingPageContent = (
         .
       </p>
 
-      <h3 className="text-xl font-semibold mt-6 mb-3">
-        Problem 4: People Are Terrible at Tracking
-      </h3>
+      <h3 className="text-xl font-semibold mt-6 mb-3">Problem 4: Tracking Is Hard</h3>
       <p>
-        This is the most damning problem, and the research is remarkably consistent. In a famous
-        1992 study by Lichtman et al. published in the New England Journal of Medicine,
-        self-described “diet-resistant” obese subjects who claimed to eat only 1,200 calories per
-        day were found, through doubly labeled water analysis, to actually be consuming an average
-        of 2,081 calories. They underreported intake by 47% and overreported physical activity by
-        51%.
+        In validation studies, people commonly underreport intake by about 15-30%. The gap can be
+        larger. In a 1992 study by Lichtman et al. in the New England Journal of Medicine, 10 people
+        with obesity who described themselves as “diet-resistant” and claimed to eat only
+        1,200 calories per day were found, through doubly labeled water analysis, to actually be
+        consuming an average of 2,081 calories. They underreported intake by 47% and overreported
+        physical activity by 51%.
       </p>
 
       <p>
-        These were not dishonest people. They genuinely believed they were eating 1,200 calories.
-        The errors came from underestimating portion sizes, forgetting about snacks and drinks, and
-        not accounting for cooking oils and condiments. Even registered dietitians underreport by
-        about 10% in controlled studies.
+        Common reasons are misjudged portion sizes, forgotten snacks and drinks, and uncounted
+        cooking oils and condiments.
       </p>
 
       <p>
-        A 2008 study by Champagne et al. in the Journal of the American Dietetic Association found
-        that trained nutrition professionals, using food logs, underestimated their energy intake by
-        223 calories per day. If the experts cannot do it accurately, expecting the general
-        population to manage better is unrealistic.
+        Training helps but does not fix it. A 2002 study by Champagne et al. found that even
+        dietitians underreported what they ate. It included 10 dietitians.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">When Calorie Counting Helps</h2>
 
-      <p>
-        Despite all these problems, calorie counting does have genuine value in specific contexts. I
-        want to be fair about this.
-      </p>
+      <p>Calorie counting still has value in some situations.</p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Short-Term Education</h3>
       <p>
@@ -218,34 +193,30 @@ const CalorieCountingPageContent = (
         For some people, the act of recording food intake provides structure and accountability that
         prevents mindless eating. A 2008 study by Hollis et al. in the American Journal of
         Preventive Medicine followed 1,685 adults and found that those who kept daily food records
-        lost twice as much weight as those who did not. The act of recording, independent of the
-        accuracy, seemed to promote awareness and self-regulation.
+        lost about twice as much weight as those who kept no records. This was not a randomized
+        comparison. A 2011 review also linked self-monitoring to weight loss, though it called the
+        evidence weak.
       </p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Specific Goals with Deadlines</h3>
       <p>
-        Bodybuilders preparing for competitions, athletes making weight for a sport, or people with
-        specific medical goals may benefit from closer tracking. These are contexts where the extra
-        effort and potential inaccuracy are worth the tradeoff because the goals are specific,
-        time-bound, and the stakes are clear.
+        Bodybuilders preparing for competitions, athletes making weight for a sport with a
+        dietitian’s help, or people with specific medical goals may benefit from closer tracking for
+        a limited time.
       </p>
 
       <AdBlock format="horizontal" />
 
       <h2 className="text-2xl font-bold mt-8 mb-4">When Calorie Counting Hurts</h2>
 
-      <p>
-        This is the part that fitness culture often ignores, and I think it is important to take
-        seriously.
-      </p>
+      <p>For some people the harm outweighs the benefit.</p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Eating Disorders and Orthorexia</h3>
       <p>
         Calorie counting can become compulsive. A 2017 study by Simpson and Mazzeo in Eating
         Behaviors found that calorie tracking app usage was significantly associated with eating
         disorder symptoms, including restraint and concern with eating, in a sample of college
-        students. The relationship was particularly strong among users who tracked “all or almost
-        all” of their food.
+        students.
       </p>
 
       <p>
@@ -258,24 +229,13 @@ const CalorieCountingPageContent = (
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Long-Term Sustainability</h3>
       <p>
-        Most people who start calorie counting stop within 3-6 months. A 2019 study in the Journal
-        of Medical Internet Research found that only 14.8% of food tracking app users maintained
-        consistent use beyond 6 months. This means any weight management strategy that depends on
-        indefinite calorie counting is, for the vast majority of people, a strategy that will fail.
-      </p>
-
-      <p>
-        The question is not “can calorie counting produce weight loss?” (it can), but “can the
-        average person sustain calorie counting long enough for it to matter?” For most people, the
-        answer is no.
+        Few people keep it up. In two app-based weight loss trials, fewer than half of participants
+        were still tracking after week 10.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Alternatives to Calorie Counting</h2>
 
-      <p>
-        If calorie counting is so flawed, what should you do instead? Here are evidence-based
-        alternatives, ranked by what I consider practicality for most people.
-      </p>
+      <p>These methods need less tracking.</p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">The Hand Portion Method</h3>
       <p>
@@ -285,22 +245,22 @@ const CalorieCountingPageContent = (
       <div className="neumorph p-6 rounded-lg my-6">
         <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
-            <strong>Protein:</strong> 1 palm-sized portion per meal (roughly 20-30g of protein)
+            <strong>Protein:</strong> 1 palm-sized portion (roughly 20-30g of protein)
           </li>
           <li>
-            <strong>Vegetables:</strong> 1 fist-sized portion per meal
+            <strong>Vegetables:</strong> 1 fist-sized portion
           </li>
           <li>
-            <strong>Carbohydrates:</strong> 1 cupped-hand portion per meal (roughly 20-30g of carbs)
+            <strong>Carbohydrates:</strong> 1 cupped-hand portion (roughly 20-30g of carbs)
           </li>
           <li>
-            <strong>Fats:</strong> 1 thumb-sized portion per meal (roughly 7-12g of fat)
+            <strong>Fats:</strong> 1 thumb-sized portion (roughly 7-12g of fat)
           </li>
         </ul>
         <p className="mt-4">
-          For most men, 2 of each per meal across 3-4 meals gets you in a reasonable calorie range.
-          For most women, 1 of each per meal is a good starting point. It is not precise, but it
-          does not need to be. The point is directional guidance, not laboratory accuracy.
+          Precision Nutrition suggests 1 to 2 of each portion per meal. One of each at three meals
+          is only about 1,100 calories, which is too little for most adults. Add portions or meals
+          to reach your calorie target.
         </p>
       </div>
 
@@ -308,17 +268,15 @@ const CalorieCountingPageContent = (
       <p>
         Used by the American Diabetes Association and many dietitians, this is even simpler: fill
         half your plate with non-starchy vegetables, a quarter with protein, and a quarter with
-        complex carbohydrates. Add a small amount of healthy fat. This approach automatically
-        controls calorie density because vegetables are voluminous but low in calories.
+        complex carbohydrates. Add a small amount of healthy fat. Vegetables take up space on the
+        plate and are low in calories.
       </p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Protein-First Approach</h3>
       <p>
-        I think this is underrated. Given that protein has the highest thermic effect, the strongest
-        satiety response, and is the hardest macronutrient to overeat, simply prioritizing protein
-        at every meal can regulate calorie intake without any counting at all. Research by Weigle et
-        al. (2005) showed that increasing protein from 15% to 30% of calories spontaneously reduced
-        daily intake by 441 calories, without any deliberate restriction.
+        Protein has the highest thermic effect and is filling. In a 2005 study by Weigle et al. in
+        19 people, raising protein from 15% to 30% of calories cut daily intake by 441 calories
+        without deliberate restriction.
       </p>
 
       <p>
@@ -331,33 +289,31 @@ const CalorieCountingPageContent = (
 
       <h3 className="text-xl font-semibold mt-6 mb-3">Intuitive Eating</h3>
       <p>
-        Intuitive eating gets dismissed by the fitness community, but the research is better than
-        most people realize. A 2020 systematic review by Linardon et al. in the International
-        Journal of Eating Disorders found that intuitive eating was consistently associated with
-        lower BMI, less disordered eating, and better psychological health. It does not produce the
-        rapid weight loss of aggressive calorie restriction, but the outcomes are more sustainable
-        and carry less psychological risk.
+        A 2021 meta-analysis by Linardon et al. linked intuitive eating to fewer eating disorder
+        symptoms and better wellbeing. Most of the studies were snapshots, so they cannot show
+        cause. It is not a proven weight loss method.
       </p>
 
       <p>
-        The caveat: intuitive eating works best for people whose hunger and satiety cues are
-        functioning normally. If years of dieting have disrupted these signals (which is common),
-        rebuilding that awareness may require professional guidance from a registered dietitian.
+        If years of dieting have blurred your hunger and fullness signals, a registered dietitian
+        can help.
       </p>
 
-      <h2 className="text-2xl font-bold mt-8 mb-4">My Recommendation: Count, Then Stop</h2>
+      <h2 className="text-2xl font-bold mt-8 mb-4">Count, Then Stop</h2>
 
       <p>If you are deciding whether to count calories:</p>
 
       <div className="neumorph p-6 rounded-lg my-6">
         <ol className="list-decimal list-outside pl-5 space-y-3">
           <li>
-            <strong>Track everything for 2-4 weeks.</strong> Use an app like MyFitnessPal or
-            Cronometer. Be as accurate as you can. The point is not precision, it is education.
+            <strong>
+              If you have no history of disordered eating, track everything for 2-4 weeks.
+            </strong>{' '}
+            Use an app like MyFitnessPal or Cronometer. The point is to learn, not to be exact.
           </li>
           <li>
-            <strong>Learn the big lessons.</strong> Most people discover 4-5 major calorie sources
-            they were not aware of. These insights are valuable permanently.
+            <strong>Learn the big lessons.</strong> Look for the foods that add more calories than
+            you expected.
           </li>
           <li>
             <strong>Transition to a simpler method.</strong> Switch to the hand portion method or
@@ -377,33 +333,23 @@ const CalorieCountingPageContent = (
         </ol>
       </div>
 
-      <p>
-        This approach gives you the educational benefit of calorie counting without the long-term
-        burden and psychological risk. It treats tracking as a diagnostic tool, not a permanent
-        requirement.
-      </p>
+      <p>This gives you what calorie counting teaches without making it permanent.</p>
 
       <AdBlock format="horizontal" />
 
       <h2 className="text-2xl font-bold mt-8 mb-4">The Bottom Line</h2>
 
       <p>
-        Calorie counting is a flawed tool applied to a real problem. The energy balance equation is
-        valid, but our ability to measure both sides of it is poor. Labels are inaccurate. Human
-        self-reporting is worse. The thermic effect of food and individual absorption differences
-        add further noise.
+        Energy balance is real, but both sides of it are hard to measure. Labels can be off. People
+        underreport what they eat. Absorption varies.
       </p>
 
       <p>
-        None of this means calories do not matter. They do. But it does mean that treating calorie
-        counting as a precise accounting exercise is misguided. Use it as a learning tool. Build
-        awareness. Then move on to something sustainable.
+        Calories still matter. Use counting to learn what is in your food, then move to something
+        you can keep doing.
       </p>
 
-      <p>
-        The best diet is the one you can follow without it taking over your life. For most people,
-        that is not a diet built on indefinite calorie counting.
-      </p>
+      <p>The best diet is the one you can follow without it taking over your life.</p>
 
       <div className="neumorph p-6 rounded-lg mt-8">
         <h3 className="text-xl font-semibold mb-4">Tools for Understanding Your Calorie Needs</h3>
@@ -450,17 +396,43 @@ const CalorieCountingPageContent = (
         <ul className="space-y-3 text-sm text-gray-600">
           <li>
             Urban LE, et al. The accuracy of stated energy contents of reduced-energy, commercially
-            prepared foods. J Am Diet Assoc. 2010;110(1):116-123.
+            prepared foods. J Am Diet Assoc. 2010;110(1):116-123.{' '}
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2838242/"
+              className="text-accent hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              pmc.ncbi.nlm.nih.gov
+            </a>
           </li>
+
           <li>
-            Carmody RN, Wrangham RW. The energetic significance of cooking. J Hum Evol.
-            2009;57(4):379-391.
+            Carmody RN, Weintraub GS, Wrangham RW. Energetic consequences of thermal and nonthermal
+            food processing. Proc Natl Acad Sci USA. 2011;108(48):19199-19203.{' '}
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3228431/"
+              className="text-accent hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              pmc.ncbi.nlm.nih.gov
+            </a>
           </li>
           <li>
             Novotny JA, Gebauer SK, Baer DJ. Discrepancy between the Atwater factor predicted and
             empirically measured energy values of almonds in human diets. Am J Clin Nutr.
-            2012;96(2):296-301.
+            2012;96(2):296-301.{' '}
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3396444/"
+              className="text-accent hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              pmc.ncbi.nlm.nih.gov
+            </a>
           </li>
+
           <li>
             Lichtman SW, et al. Discrepancy between self-reported and actual caloric intake and
             exercise in obese subjects. N Engl J Med. 1992;327(27):1893-1898.
@@ -471,8 +443,17 @@ const CalorieCountingPageContent = (
           </li>
           <li>
             Hollis JF, et al. Weight loss during the intensive intervention phase of the weight-loss
-            maintenance trial. Am J Prev Med. 2008;35(2):118-126.
+            maintenance trial. Am J Prev Med. 2008;35(2):118-126.{' '}
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2515566/"
+              className="text-accent hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              pmc.ncbi.nlm.nih.gov
+            </a>
           </li>
+
           <li>
             Simpson CC, Mazzeo SE. Calorie counting and fitness tracking technology: Associations
             with eating disorder symptomatology. Eat Behav. 2017;26:89-92.
@@ -484,9 +465,114 @@ const CalorieCountingPageContent = (
           </li>
           <li>
             Linardon J, et al. Intuitive eating and its psychological correlates: A meta-analysis.
-            Int J Eat Disord. 2021;54(7):1073-1098.
+            Int J Eat Disord. 2021;54(7):1073-1098.{' '}
+            <a
+              href="https://pubmed.ncbi.nlm.nih.gov/33786858/"
+              className="text-accent hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              pubmed.ncbi.nlm.nih.gov
+            </a>
           </li>
+
           <li>Westerterp KR. Diet induced thermogenesis. Nutr Metab (Lond). 2004;1(1):5.</li>
+          <li>
+            Urban LE, et al. Accuracy of stated energy contents of restaurant foods. JAMA.
+            2011;306(3):287-293.{' '}
+            <a
+              href="https://jamanetwork.com/journals/jama/fullarticle/306/3/287"
+              className="text-accent hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              jamanetwork.com
+            </a>
+          </li>
+          <li>
+            U.S. Code of Federal Regulations. 21 CFR 101.9(g), nutrition labeling of food.{' '}
+            <a
+              href="https://www.law.cornell.edu/cfr/text/21/101.9"
+              className="text-accent hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              law.cornell.edu
+            </a>
+          </li>
+          <li>
+            Freedman LS, et al. Pooled results from 5 validation studies of dietary self-report
+            instruments using recovery biomarkers for energy and protein intake. Am J Epidemiol.
+            2014;180(2):172-188.{' '}
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4082341/"
+              className="text-accent hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              pmc.ncbi.nlm.nih.gov
+            </a>
+          </li>
+          <li>
+            Wycherley TP, et al. Effects of energy-restricted high-protein, low-fat compared with
+            standard-protein, low-fat diets: a meta-analysis of randomized controlled trials. Am J
+            Clin Nutr. 2012;96(6):1281-1298.{' '}
+            <a
+              href="https://pubmed.ncbi.nlm.nih.gov/23097268/"
+              className="text-accent hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              pubmed.ncbi.nlm.nih.gov
+            </a>
+          </li>
+          <li>
+            Burke LE, Wang J, Sevick MA. Self-monitoring in weight loss: a systematic review of the
+            literature. J Am Diet Assoc. 2011;111(1):92-102.{' '}
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3268700/"
+              className="text-accent hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              pmc.ncbi.nlm.nih.gov
+            </a>
+          </li>
+          <li>
+            Defining adherence to mobile dietary self-monitoring and assessing tracking over time. J
+            Acad Nutr Diet. 2019;119(9):1516-1524.{' '}
+            <a
+              href="https://pubmed.ncbi.nlm.nih.gov/31155473/"
+              className="text-accent hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              pubmed.ncbi.nlm.nih.gov
+            </a>
+          </li>
+          <li>
+            Levinson CA, Fewell L, Brosof LC. My Fitness Pal calorie tracker usage in the eating
+            disorders. Eat Behav. 2017;27:14-16.{' '}
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5700836/"
+              className="text-accent hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              pmc.ncbi.nlm.nih.gov
+            </a>
+          </li>
+          <li>
+            Precision Nutrition. How to do hand portion math to track your macros.{' '}
+            <a
+              href="https://www.precisionnutrition.com/hand-portion-math-to-track-macros"
+              className="text-accent hover:underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              precisionnutrition.com
+            </a>
+          </li>
         </ul>
       </div>
     </div>
