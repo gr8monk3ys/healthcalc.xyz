@@ -604,8 +604,8 @@ const HeartRateZonesExplainedPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Study of how endurance athletes split their training between easy, moderate and hard
-              work.
+              Stöggl TL, Sperlich B. The training intensity distribution among well-trained and
+              elite endurance athletes. Front Physiol. 2015;6:295.
             </a>
           </li>
           <li>
@@ -615,7 +615,9 @@ const HeartRateZonesExplainedPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Review of easy and hard training and their effects on mitochondria and capillaries.
+              Mølmen KS, Almquist NW, Skattebo Ø. Effects of exercise training on mitochondrial and
+              capillary growth in human skeletal muscle: a systematic review and meta-regression.
+              Sports Med. 2025;55(1):115-144.
             </a>
           </li>
           <li>
@@ -625,7 +627,7 @@ const HeartRateZonesExplainedPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Review of Zone 2 training.
+              Much ado about Zone 2: a narrative review. Sports Med. 2025;55(7):1611-1624.
             </a>
           </li>
           <li>
@@ -646,8 +648,8 @@ const HeartRateZonesExplainedPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Riebe D, et al. Updated ACSM recommendations for health screening before exercise.
-              2015.
+              Riebe D, et al. Updating ACSM’s recommendations for exercise preparticipation health
+              screening. Med Sci Sports Exerc. 2015;47(11):2473-2479.
             </a>
           </li>
           <li>
@@ -667,7 +669,8 @@ const HeartRateZonesExplainedPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              2020 study comparing formulas for maximum heart rate.
+              Shookster D, et al. Accuracy of commonly used age-predicted maximal heart rate
+              equations. Int J Exerc Sci. 2020;13(7):1242-1250.
             </a>
           </li>
           <li>

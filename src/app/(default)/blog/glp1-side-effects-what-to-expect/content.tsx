@@ -594,7 +594,8 @@ const GLP1SideEffectsWhatToExpectPageContent = (
               rel="noopener noreferrer"
               className="text-blue-600 dark:text-blue-400 hover:underline"
             >
-              Meta-analysis of pancreatitis risk with GLP-1 drugs in 62 randomized trials, 2025
+              Wen J, et al. Meta-analysis of pancreatitis risk with GLP-1 drugs in 62 randomized
+              trials. Endocrinol Diabetes Metab, 2025
             </a>
           </li>
           <li>
@@ -635,7 +636,7 @@ const GLP1SideEffectsWhatToExpectPageContent = (
               rel="noopener noreferrer"
               className="text-blue-600 dark:text-blue-400 hover:underline"
             >
-              Body composition substudy of SURMOUNT-1
+              Look M, et al. Body composition substudy of SURMOUNT-1. Diabetes Obes Metab, 2025
             </a>
           </li>
           <li>
@@ -645,7 +646,8 @@ const GLP1SideEffectsWhatToExpectPageContent = (
               rel="noopener noreferrer"
               className="text-blue-600 dark:text-blue-400 hover:underline"
             >
-              Review of resistance training with GLP-1 drugs, 2024
+              Tinsley GM, Heymsfield SB. Review of lean mass loss with GLP-1 drugs, protein and
+              resistance training. J Endocr Soc, 2024
             </a>
           </li>
           <li>

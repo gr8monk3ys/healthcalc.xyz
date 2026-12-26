@@ -861,7 +861,8 @@ const BestCreatineSupplementsMuscleGainPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Creatine and hair loss: 12-week randomized trial, 2025
+              Lak M, et al. Does creatine cause hair loss? A 12-week randomized controlled trial. J
+              Int Soc Sports Nutr, 2025
             </a>
           </li>
           <li>

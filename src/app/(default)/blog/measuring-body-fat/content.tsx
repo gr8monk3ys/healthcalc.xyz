@@ -882,8 +882,8 @@ const MeasuringBodyFatPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Tinsley GM, et al. Study comparing body composition methods. British Journal of
-              Nutrition, 2021.
+              Tinsley GM. Five-component model validation of reference, laboratory and field methods
+              of body composition assessment. Br J Nutr. 2021;125(11):1246-1259.
             </a>
           </li>
           <li>
@@ -893,7 +893,9 @@ const MeasuringBodyFatPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Study of how closely DEXA matches other lab methods for body fat.
+              Santos DA, et al. Accuracy of DXA in estimating body composition changes in elite
+              athletes using a four compartment model as the reference method. Nutr Metab (Lond).
+              2010;7:22.
             </a>
           </li>
           <li>
@@ -903,8 +905,8 @@ const MeasuringBodyFatPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Potter AW, et al. Study of tape-measure body fat estimates. Frontiers in Physiology,
-              2022.
+              Potter AW, et al. Circumference-based predictions of body fat revisited. Front
+              Physiol. 2022;13:868627.
             </a>
           </li>
           <li>
@@ -914,7 +916,9 @@ const MeasuringBodyFatPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Foulis SA, et al. Study of tape measurement sites and body fat. 2023.
+              Foulis SA, et al. Body composition changes during 8 weeks of military training are not
+              accurately captured by circumference-based assessments. Front Physiol.
+              2023;14:1183836.
             </a>
           </li>
           <li>
@@ -924,7 +928,8 @@ const MeasuringBodyFatPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Study of skinfold caliper estimates of body fat.
+              O’Connor DP, et al. Generalized equations for estimating DXA percent fat of diverse
+              young women and men: the TIGER study. Med Sci Sports Exerc. 2010;42(10):1959-1965.
             </a>
           </li>
           <li>
@@ -934,7 +939,8 @@ const MeasuringBodyFatPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Study of three smart scales compared with DEXA.
+              Frija-Masson J, et al. Accuracy of smart scales on weight and body composition:
+              observational study. JMIR Mhealth Uhealth. 2021;9(4):e22487.
             </a>
           </li>
           <li>
@@ -944,8 +950,9 @@ const MeasuringBodyFatPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Combest TM, et al. Study of circumference body fat estimates. Military Medicine,
-              2017;182(7):e1908.
+              Combest TM, Howard RS, Andrews AM. Comparison of circumference body composition
+              measurements and eight-point bioelectrical impedance analysis to dual energy X-ray
+              absorptiometry to measure body fat percentage. Mil Med. 2017;182(7):e1908-e1912.
             </a>
           </li>
           <li>
@@ -955,7 +962,9 @@ const MeasuringBodyFatPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Study of drinking water and body fat scale readings.
+              Tinsley GM, et al. Influence of acute water ingestion and prolonged standing on raw
+              bioimpedance and subsequent body fluid and composition estimates. J Electr
+              Bioimpedance. 2022;13(1):10-20.
             </a>
           </li>
           <li>
@@ -965,7 +974,8 @@ const MeasuringBodyFatPageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Study of food, water, exercise and body fat scale readings.
+              Randhawa AK, et al. No differences in the body fat after violating core bioelectrical
+              impedance measurement assumptions. BMC Public Health. 2021;21:495.
             </a>
           </li>
           <li>

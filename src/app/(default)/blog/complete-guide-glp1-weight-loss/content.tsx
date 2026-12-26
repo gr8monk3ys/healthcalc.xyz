@@ -558,13 +558,13 @@ const CompleteGuideGLP1WeightLossPageContent = (
           </li>
           <li>
             <a
-              href="https://pubmed.ncbi.nlm.nih.gov/38914124"
+              href="https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2024/05/29/17/23/flow"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 dark:text-blue-400 hover:underline"
             >
-              Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes.
-              NEJM, 2024
+              Perkovic V, et al. Effects of Semaglutide on Chronic Kidney Disease in Patients with
+              Type 2 Diabetes. NEJM, 2024. American College of Cardiology summary
             </a>{' '}
             (FLOW)
           </li>
@@ -575,7 +575,7 @@ const CompleteGuideGLP1WeightLossPageContent = (
               rel="noopener noreferrer"
               className="text-blue-600 dark:text-blue-400 hover:underline"
             >
-              Early response analysis of STEP 4
+              Mosenzon O, et al. Early response analysis of STEP 4. J Endocr Soc, 2021
             </a>
           </li>
           <li>
@@ -595,7 +595,7 @@ const CompleteGuideGLP1WeightLossPageContent = (
               rel="noopener noreferrer"
               className="text-blue-600 dark:text-blue-400 hover:underline"
             >
-              Body composition substudy of SURMOUNT-1
+              Look M, et al. Body composition substudy of SURMOUNT-1. Diabetes Obes Metab, 2025
             </a>
           </li>
           <li>
@@ -605,7 +605,8 @@ const CompleteGuideGLP1WeightLossPageContent = (
               rel="noopener noreferrer"
               className="text-blue-600 dark:text-blue-400 hover:underline"
             >
-              Review of resistance training with GLP-1 drugs, 2024
+              Tinsley GM, Heymsfield SB. Review of lean mass loss with GLP-1 drugs, protein and
+              resistance training. J Endocr Soc, 2024
             </a>
           </li>
 

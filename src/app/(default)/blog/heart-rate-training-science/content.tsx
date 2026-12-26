@@ -450,8 +450,8 @@ const HeartRateTrainingSciencePageContent = (
             rel="noopener noreferrer"
             className="text-blue-600 dark:text-blue-400 hover:underline"
           >
-            Study of how endurance athletes split their training between easy, moderate and hard
-            work.
+            Stöggl TL, Sperlich B. The training intensity distribution among well-trained and elite
+            endurance athletes. Front Physiol. 2015;6:295.
           </a>
         </li>
         <li>
@@ -472,7 +472,9 @@ const HeartRateTrainingSciencePageContent = (
             rel="noopener noreferrer"
             className="text-blue-600 dark:text-blue-400 hover:underline"
           >
-            2024 meta-analysis of polarized training.
+            Oliveira PS, Boppre G, Fonseca H. Comparison of polarized versus other types of
+            endurance training intensity distribution on athletes’ endurance performance: a
+            systematic review with meta-analysis. Sports Med. 2024;54(8):2071-2095.
           </a>
         </li>
         <li>
@@ -482,7 +484,9 @@ const HeartRateTrainingSciencePageContent = (
             rel="noopener noreferrer"
             className="text-blue-600 dark:text-blue-400 hover:underline"
           >
-            Review of easy and hard training and their effects on mitochondria and capillaries.
+            Mølmen KS, Almquist NW, Skattebo Ø. Effects of exercise training on mitochondrial and
+            capillary growth in human skeletal muscle: a systematic review and meta-regression.
+            Sports Med. 2025;55(1):115-144.
           </a>
         </li>
         <li>
@@ -492,7 +496,7 @@ const HeartRateTrainingSciencePageContent = (
             rel="noopener noreferrer"
             className="text-blue-600 dark:text-blue-400 hover:underline"
           >
-            Review of Zone 2 training.
+            Much ado about Zone 2: a narrative review. Sports Med. 2025;55(7):1611-1624.
           </a>
         </li>
         <li>
@@ -502,7 +506,8 @@ const HeartRateTrainingSciencePageContent = (
             rel="noopener noreferrer"
             className="text-blue-600 dark:text-blue-400 hover:underline"
           >
-            Study of heart rate drift during long exercise.
+            Wingo JE, et al. Cardiovascular drift is related to reduced maximal oxygen uptake during
+            heat stress. Med Sci Sports Exerc. 2005.
           </a>
         </li>
         <li>
@@ -512,7 +517,8 @@ const HeartRateTrainingSciencePageContent = (
             rel="noopener noreferrer"
             className="text-blue-600 dark:text-blue-400 hover:underline"
           >
-            2020 study comparing formulas for maximum heart rate.
+            Shookster D, et al. Accuracy of commonly used age-predicted maximal heart rate
+            equations. Int J Exerc Sci. 2020;13(7):1242-1250.
           </a>
         </li>
         <li>
@@ -522,7 +528,8 @@ const HeartRateTrainingSciencePageContent = (
             rel="noopener noreferrer"
             className="text-blue-600 dark:text-blue-400 hover:underline"
           >
-            Riebe D, et al. Updated ACSM recommendations for health screening before exercise. 2015.
+            Riebe D, et al. Updating ACSM’s recommendations for exercise preparticipation health
+            screening. Med Sci Sports Exerc. 2015;47(11):2473-2479.
           </a>
         </li>
         <li>
@@ -542,7 +549,9 @@ const HeartRateTrainingSciencePageContent = (
             rel="noopener noreferrer"
             className="text-blue-600 dark:text-blue-400 hover:underline"
           >
-            Review of HRV-guided training.
+            Manresa-Rocamora A, et al. Heart rate variability-guided training for enhancing
+            cardiac-vagal modulation, aerobic fitness, and endurance performance. Int J Environ Res
+            Public Health. 2021;18(19):10299.
           </a>
         </li>
         <li>
@@ -552,7 +561,8 @@ const HeartRateTrainingSciencePageContent = (
             rel="noopener noreferrer"
             className="text-blue-600 dark:text-blue-400 hover:underline"
           >
-            Zhang D, et al. Meta-analysis of resting heart rate and risk of death. CMAJ, 2016.
+            Zhang D, Shen X, Qi X. Resting heart rate and all-cause and cardiovascular mortality in
+            the general population: a meta-analysis. CMAJ. 2016;188(3):E53-E63.
           </a>
         </li>
         <li>

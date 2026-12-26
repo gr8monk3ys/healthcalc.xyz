@@ -297,7 +297,8 @@ const SleepRecoverySciencePageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Review of sleep and motor learning.
+              Laventure S, et al. NREM2 and sleep spindles are instrumental to the consolidation of
+              motor sequence memories. PLoS Biol. 2016;14(3):e1002429.
             </a>
           </li>
           <li>
@@ -328,7 +329,8 @@ const SleepRecoverySciencePageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Review of sleep, appetite hormones and food intake.
+              Chaput JP, St-Onge MP. Increased food intake by insufficient sleep in humans: are we
+              jumping the gun on the hormonal explanation? Front Endocrinol. 2014;5:116.
             </a>
           </li>
           <li>
@@ -349,7 +351,8 @@ const SleepRecoverySciencePageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Study of growth hormone release over 24 hours during sleep loss.
+              Effect of sleep deprivation on overall 24 h growth-hormone secretion. Lancet.
+              2000;356(9239):1408.
             </a>
           </li>
           <li>
@@ -359,7 +362,8 @@ const SleepRecoverySciencePageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Study of one night without sleep and muscle protein synthesis.
+              Lamon S, et al. The effect of acute sleep deprivation on skeletal muscle protein
+              synthesis and the hormonal environment. Physiol Rep. 2021;9(1):e14660.
             </a>
           </li>
           <li>
@@ -380,7 +384,8 @@ const SleepRecoverySciencePageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Study of bedroom temperature and sleep in older adults.
+              Baniassadi A, et al. Nighttime ambient temperature and sleep in community-dwelling
+              older adults. Sci Total Environ. 2023;899:165623.
             </a>
           </li>
           <li>
@@ -390,8 +395,9 @@ const SleepRecoverySciencePageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Boubekri M, et al. Study of workplace windows, daylight and sleep in office workers. J
-              Clin Sleep Med. 2014.
+              Boubekri M, et al. Impact of windows and daylight exposure on overall health and sleep
+              quality of office workers: a case-control pilot study. J Clin Sleep Med.
+              2014;10(6):603-611.
             </a>
           </li>
           <li>
@@ -401,8 +407,8 @@ const SleepRecoverySciencePageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Gooley JJ, et al. Study of room light before bedtime and melatonin. J Clin Endocrinol
-              Metab. 2011.
+              Gooley JJ, et al. Exposure to room light before bedtime suppresses melatonin onset and
+              shortens melatonin duration in humans. J Clin Endocrinol Metab. 2011;96(3):E463-E472.
             </a>
           </li>
           <li>
@@ -423,7 +429,9 @@ const SleepRecoverySciencePageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Review of caffeine and what changes its half-life.
+              Antonio J, et al. Common questions and misconceptions about caffeine supplementation:
+              what does the scientific evidence really show? J Int Soc Sports Nutr.
+              2024;21(1):2323919.
             </a>
           </li>
           <li>
@@ -465,8 +473,9 @@ const SleepRecoverySciencePageContent = (
               rel="noopener noreferrer"
               className="text-accent hover:underline"
             >
-              Waterhouse J, et al. Study of a short nap after a night of partial sleep loss. J
-              Sports Sci. 2007.
+              Waterhouse J, et al. The role of a short post-lunch nap in improving cognitive, motor,
+              and sprint performance in participants with partial sleep deprivation. J Sports Sci.
+              2007;25(14):1557-1566.
             </a>
           </li>
           <li>
