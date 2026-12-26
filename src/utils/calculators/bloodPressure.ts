@@ -5,7 +5,7 @@ import {
 import type { BloodPressureResult } from '@/types/bloodPressure';
 
 export function getBloodPressureCategory(systolic: number, diastolic: number) {
-  const isCrisis = systolic >= 180 || diastolic >= 120;
+  const isCrisis = systolic > 180 || diastolic > 120;
   if (isCrisis) {
     return BLOOD_PRESSURE_CATEGORIES.crisis;
   }

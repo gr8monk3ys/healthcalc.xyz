@@ -107,11 +107,11 @@ describe('FFMI Calculator - Core Functions', () => {
 
       // Shorter than reference (1.7m) gets adjustment added
       const adjusted170 = calculateAdjustedFFMI(ffmi, 1.7);
-      expect(adjusted170).toBeCloseTo(20.61, 2);
+      expect(adjusted170).toBeCloseTo(20.63, 2); // 20 + 6.3 × 0.1
 
       // Taller than reference (1.9m) gets adjustment subtracted
       const adjusted190 = calculateAdjustedFFMI(ffmi, 1.9);
-      expect(adjusted190).toBeCloseTo(19.39, 2);
+      expect(adjusted190).toBeCloseTo(19.37, 2); // 20 - 6.3 × 0.1
     });
 
     it('should handle extreme height differences', () => {
@@ -119,11 +119,11 @@ describe('FFMI Calculator - Core Functions', () => {
 
       // Very short person (1.5m)
       const adjustedShort = calculateAdjustedFFMI(ffmi, 1.5);
-      expect(adjustedShort).toBeCloseTo(23.83, 2);
+      expect(adjustedShort).toBeCloseTo(23.89, 2); // 22 + 6.3 × 0.3
 
       // Very tall person (2.1m)
       const adjustedTall = calculateAdjustedFFMI(ffmi, 2.1);
-      expect(adjustedTall).toBeCloseTo(20.17, 2);
+      expect(adjustedTall).toBeCloseTo(20.11, 2); // 22 - 6.3 × 0.3
     });
 
     it('should throw error for invalid inputs', () => {

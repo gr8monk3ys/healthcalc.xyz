@@ -1,28 +1,10 @@
 import { convertLength } from '@/utils/conversions';
 import type { StepsToCaloriesResult } from '@/types/stepsToCalories';
-import { interpolateMET, type MetTable } from './metInterpolation';
+import { RUNNING_MET_TABLE } from './caloriesBurnedRunning';
+import { WALKING_MET_TABLE } from './caloriesBurnedWalking';
+import { interpolateMET } from './metInterpolation';
 
 type StrideUnit = 'in' | 'cm';
-
-const WALKING_MET_TABLE: MetTable = [
-  { speed: 2.0, met: 2.8 },
-  { speed: 2.5, met: 3.0 },
-  { speed: 3.0, met: 3.3 },
-  { speed: 3.5, met: 3.8 },
-  { speed: 4.0, met: 5.0 },
-  { speed: 4.5, met: 6.3 },
-];
-
-const RUNNING_MET_TABLE: MetTable = [
-  { speed: 5.0, met: 8.3 },
-  { speed: 6.0, met: 9.8 },
-  { speed: 7.0, met: 11.5 },
-  { speed: 8.0, met: 11.8 },
-  { speed: 9.0, met: 12.8 },
-  { speed: 10.0, met: 14.5 },
-  { speed: 11.0, met: 16.0 },
-  { speed: 12.0, met: 19.0 },
-];
 
 export function calculateStepsToCalories(
   steps: number,

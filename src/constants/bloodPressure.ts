@@ -49,7 +49,7 @@ export const BLOOD_PRESSURE_CATEGORIES: Record<BloodPressureCategoryId, BloodPre
   crisis: {
     id: 'crisis',
     label: 'Hypertensive Crisis',
-    range: 'Systolic 180+ or diastolic 120+',
+    range: 'Systolic above 180 or diastolic above 120',
     description:
       'This reading may require urgent care. If symptoms are present, seek immediate medical attention.',
     colorClass: 'text-red-700',

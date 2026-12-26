@@ -1,9 +1,10 @@
 import { BodyFatCategory } from '@/types/bodyFat';
+import type { NonEmptyArray } from '@/utils/nonEmpty';
 
 /**
  * Body fat categories with ranges for males and females
  */
-export const BODY_FAT_CATEGORIES: BodyFatCategory[] = [
+export const BODY_FAT_CATEGORIES: NonEmptyArray<BodyFatCategory> = [
   {
     name: 'Essential Fat',
     color: '#3B82F6', // blue

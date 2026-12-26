@@ -3,8 +3,10 @@
  */
 import { describe, it, expect } from 'vitest';
 import { NextRequest } from 'next/server';
+import { defined } from '@/test-utils/defined';
 import { GET } from './route';
 import { MIFFLIN_BMR_JS } from './mifflinBmrJs';
+import { calculateNavyMethodBodyFat } from '@/utils/calculators/bodyFat';
 import { calculateBMR } from '@/utils/calculators/tdee';
 
 function makeRequest(path: string): NextRequest {
@@ -82,4 +84,29 @@ describe('GET /api/embed/[calculator]', () => {
       );
     }
   });
+
+  it.each([
+    // 90 cm waist, 38 cm neck, 175 cm tall: 495 / 1.05172 - 450 = 20.7
+    { gender: 'male', waist: 90, neck: 38, height: 175, hip: undefined, expected: 20.7 },
+    // 76 cm waist, 33 cm neck, 98 cm hips, 165 cm tall: 495 / 1.03354 - 450 = 28.9
+    { gender: 'female', waist: 76, neck: 33, height: 165, hip: 98, expected: 28.9 },
+  ] as const)(
+    'gives the same Navy body fat as the site for a $gender',
+    async ({ gender, waist, neck, height, hip, expected }) => {
+      const res = await GET(makeRequest('/api/embed/body-fat'), makeParams('body-fat'));
+      const html = await res.text();
+      document.documentElement.innerHTML = html;
+      const fields = { gender, waist, neck, height, hip: hip ?? '' };
+      for (const [id, value] of Object.entries(fields)) {
+        document.querySelector<HTMLInputElement | HTMLSelectElement>(`#${id}`)!.value =
+          String(value);
+      }
+
+      const script = defined(/<script>([\s\S]*?)<\/script>/.exec(html)?.[1]);
+      const result = new Function(`${script}\nreturn calculate();`)() as { value: string };
+
+      expect(result.value).toBe(`${expected}%`);
+      expect(calculateNavyMethodBodyFat(gender, waist, neck, height, hip)).toBeCloseTo(expected, 1);
+    }
+  );
 });

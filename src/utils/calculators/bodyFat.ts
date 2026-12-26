@@ -10,7 +10,7 @@
  *   Deurenberg et al. (1991). "Body mass index as a measure of body fatness"
  *   British Journal of Nutrition, 65(2), 105-114
  *
- * Formulas:
+ * Formulas (Navy measurements in centimeters):
  * - Navy Method (Male): 495 / (1.0324 - 0.19077 × log10(waist - neck) + 0.15456 × log10(height)) - 450
  * - Navy Method (Female): 495 / (1.29579 - 0.35004 × log10(waist + hip - neck) + 0.22100 × log10(height)) - 450
  * - BMI Method (Male): (1.20 × BMI) + (0.23 × Age) - 16.2
@@ -61,17 +61,14 @@ export function calculateNavyMethodBodyFat(
     throw new Error('All measurements must be valid numbers');
   }
 
-  // Convert cm to inches for the formula
-  const waistIn = waistCm / 2.54;
-  const neckIn = neckCm / 2.54;
-  const heightIn = heightCm / 2.54;
-
+  // These coefficients are for centimeters. The inch version of the method is a
+  // different equation (see armyBodyFat.ts); do not convert before using them.
   let bodyFatPercentage: number;
 
   if (gender === 'male') {
     // Men: %BF = 495 / (1.0324 - 0.19077 * log10(waist - neck) + 0.15456 * log10(height)) - 450
     bodyFatPercentage =
-      495 / (1.0324 - 0.19077 * Math.log10(waistIn - neckIn) + 0.15456 * Math.log10(heightIn)) -
+      495 / (1.0324 - 0.19077 * Math.log10(waistCm - neckCm) + 0.15456 * Math.log10(heightCm)) -
       450;
   } else {
     // Women: %BF = 495 / (1.29579 - 0.35004 * log10(waist + hip - neck) + 0.22100 * log10(height)) - 450
@@ -79,10 +76,9 @@ export function calculateNavyMethodBodyFat(
       throw new Error('Hip measurement is required for women using the Navy method');
     }
 
-    const hipsIn = hipsCm / 2.54;
     bodyFatPercentage =
       495 /
-        (1.29579 - 0.35004 * Math.log10(waistIn + hipsIn - neckIn) + 0.221 * Math.log10(heightIn)) -
+        (1.29579 - 0.35004 * Math.log10(waistCm + hipsCm - neckCm) + 0.221 * Math.log10(heightCm)) -
       450;
   }
 
@@ -122,20 +118,15 @@ export function getBodyFatCategory(
   gender: Gender,
   bodyFatPercentage: number
 ): { name: string; color: string } {
-  for (const category of BODY_FAT_CATEGORIES) {
-    const range = gender === 'male' ? category.ranges.male : category.ranges.female;
-
-    if (range.max === undefined) {
-      if (bodyFatPercentage >= range.min) {
-        return { name: category.name, color: category.color };
-      }
-    } else if (bodyFatPercentage >= range.min && bodyFatPercentage <= range.max) {
-      return { name: category.name, color: category.color };
-    }
+  // The published ranges are whole numbers (14-17, then 18-24). A category runs up
+  // to the start of the next one, so 17.5 is still in the 14-17 range, and anything
+  // below the first range counts as the first.
+  const [lowest, ...higher] = BODY_FAT_CATEGORIES;
+  let match = lowest;
+  for (const category of higher) {
+    if (bodyFatPercentage >= category.ranges[gender].min) match = category;
   }
-
-  // Default fallback (should not reach here if categories are properly defined)
-  return { name: 'Unknown', color: '#6B7280' };
+  return { name: match.name, color: match.color };
 }
 
 /**

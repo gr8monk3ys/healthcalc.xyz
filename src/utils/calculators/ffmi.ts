@@ -11,7 +11,7 @@
  * Formulas:
  * - Lean Mass (kg) = Weight (kg) × (1 - Body Fat % / 100)
  * - FFMI = Lean Mass (kg) / (Height (m))²
- * - Adjusted FFMI = FFMI + 6.1 × (1.8 - Height (m))
+ * - Adjusted FFMI = FFMI + 6.3 × (1.8 - Height (m))
  *
  * The adjusted FFMI normalizes for height differences, as taller individuals tend to have lower FFMI.
  *
@@ -105,7 +105,7 @@ export function calculateAdjustedFFMI(ffmi: number, heightM: number): number {
     throw new Error('Height must be greater than 0');
   }
 
-  const adjustedFFMI = ffmi + 6.1 * (1.8 - heightM);
+  const adjustedFFMI = ffmi + 6.3 * (1.8 - heightM);
   return adjustedFFMI;
 }
 

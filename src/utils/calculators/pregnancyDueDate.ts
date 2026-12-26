@@ -1,19 +1,15 @@
 import type { PregnancyDueDateMethod, PregnancyDueDateResult } from '@/types/pregnancyDueDate';
+import { addCalendarDays, calendarDaysBetween, parseCalendarDate } from '@/utils/calendarDate';
 
-const MS_PER_DAY = 24 * 60 * 60 * 1000;
 const LMP_DUE_DAYS = 280;
 const CONCEPTION_DUE_DAYS = 266;
 
 function parseDate(value: string): Date {
-  const date = new Date(`${value}T00:00:00`);
+  const date = parseCalendarDate(value);
   if (Number.isNaN(date.getTime())) {
     throw new Error('Invalid date');
   }
   return date;
-}
-
-function addDays(date: Date, days: number): Date {
-  return new Date(date.getTime() + days * MS_PER_DAY);
 }
 
 function formatDate(date: Date): string {
@@ -24,10 +20,9 @@ function formatDate(date: Date): string {
   });
 }
 
+/** Completed weeks: 10 weeks 6 days is still 10 weeks. */
 function calculateGestationalWeeks(lmpDate: Date): number {
-  const now = new Date();
-  const diffDays = Math.floor((now.getTime() - lmpDate.getTime()) / MS_PER_DAY);
-  return Math.max(0, Math.round(diffDays / 7));
+  return Math.max(0, Math.floor(calendarDaysBetween(lmpDate, new Date()) / 7));
 }
 
 export function calculatePregnancyDueDate(
@@ -36,11 +31,14 @@ export function calculatePregnancyDueDate(
 ): PregnancyDueDateResult {
   const baseDate = parseDate(inputDate);
   const dueDays = method === 'lmp' ? LMP_DUE_DAYS : CONCEPTION_DUE_DAYS;
-  const dueDate = addDays(baseDate, dueDays);
+  const dueDate = addCalendarDays(baseDate, dueDays);
 
-  const firstTrimesterEnd = addDays(baseDate, 13 * 7);
-  const secondTrimesterEnd = addDays(baseDate, 27 * 7);
-  const thirdTrimesterStart = addDays(baseDate, 28 * 7);
+  // Weeks of pregnancy count from the last period, about 14 days before conception.
+  // ACOG: trimesters end at 13 weeks 6 days and 27 weeks 6 days.
+  const pregnancyStart = addCalendarDays(baseDate, dueDays - LMP_DUE_DAYS);
+  const firstTrimesterEnd = addCalendarDays(pregnancyStart, 13 * 7 + 6);
+  const secondTrimesterEnd = addCalendarDays(pregnancyStart, 27 * 7 + 6);
+  const thirdTrimesterStart = addCalendarDays(pregnancyStart, 28 * 7);
 
   return {
     method,

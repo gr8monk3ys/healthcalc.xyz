@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import { addCalendarDays, toCalendarDateString } from '@/utils/calendarDate';
 import { calculatePregnancyDueDate } from './pregnancyDueDate';
 
 describe('Pregnancy Due Date Calculator', () => {
@@ -19,12 +20,12 @@ describe('Pregnancy Due Date Calculator', () => {
   });
 
   it('computes trimester milestones from the base date', () => {
-    // first trimester end = Jan 1 + 13×7 = 91 days → Apr 2, 2025
-    // second trimester end = Jan 1 + 27×7 = 189 days → Jul 9, 2025
-    // third trimester start = Jan 1 + 28×7 = 196 days → Jul 16, 2025
+    // ACOG: first trimester through 13w6d = Jan 1 + 97 days → Apr 8, 2025
+    // second trimester through 27w6d = Jan 1 + 195 days → Jul 15, 2025
+    // third trimester from 28w0d = Jan 1 + 196 days → Jul 16, 2025
     const result = calculatePregnancyDueDate('2025-01-01', 'lmp');
-    expect(result.milestones.firstTrimesterEnd).toBe('April 2, 2025');
-    expect(result.milestones.secondTrimesterEnd).toBe('July 9, 2025');
+    expect(result.milestones.firstTrimesterEnd).toBe('April 8, 2025');
+    expect(result.milestones.secondTrimesterEnd).toBe('July 15, 2025');
     expect(result.milestones.thirdTrimesterStart).toBe('July 16, 2025');
   });
 
@@ -33,6 +34,13 @@ describe('Pregnancy Due Date Calculator', () => {
     const result = calculatePregnancyDueDate('2025-01-01', 'lmp');
     expect(typeof result.gestationalWeeks).toBe('number');
     expect(result.gestationalWeeks).toBeGreaterThanOrEqual(0);
+  });
+
+  it('reports completed weeks, not the nearest week', () => {
+    // 76 days ago = 10 weeks 6 days, which is still week 10
+    const lmp = addCalendarDays(new Date(), -76);
+    const result = calculatePregnancyDueDate(toCalendarDateString(lmp), 'lmp');
+    expect(result.gestationalWeeks).toBe(10);
   });
 
   it('throws on an invalid date string', () => {

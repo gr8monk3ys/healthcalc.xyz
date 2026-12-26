@@ -164,15 +164,11 @@ const EMBEDDABLE_CALCULATORS: Record<string, EmbedCalculatorConfig> = {
         if (waist <= neck) {
           return { error: 'Waist must be larger than neck circumference.' };
         }
-        var waistIn = waist / 2.54;
-        var neckIn = neck / 2.54;
-        var heightIn = height / 2.54;
-        var hipIn = hip / 2.54;
         var bf;
         if (gender === 'male') {
-          bf = 495 / (1.0324 - 0.19077 * Math.log10(waistIn - neckIn) + 0.15456 * Math.log10(heightIn)) - 450;
+          bf = 495 / (1.0324 - 0.19077 * Math.log10(waist - neck) + 0.15456 * Math.log10(height)) - 450;
         } else {
-          bf = 495 / (1.29579 - 0.35004 * Math.log10(waistIn + hipIn - neckIn) + 0.22100 * Math.log10(heightIn)) - 450;
+          bf = 495 / (1.29579 - 0.35004 * Math.log10(waist + hip - neck) + 0.22100 * Math.log10(height)) - 450;
         }
         bf = Math.round(bf * 10) / 10;
         var category = '';
