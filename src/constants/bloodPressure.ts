@@ -51,7 +51,7 @@ export const BLOOD_PRESSURE_CATEGORIES: Record<BloodPressureCategoryId, BloodPre
     label: 'Hypertensive Crisis',
     range: 'Systolic above 180 or diastolic above 120',
     description:
-      'This reading may require urgent care. If symptoms are present, seek immediate medical attention.',
+      'Call 911 or your local emergency number now if you have chest pain, shortness of breath, back pain, numbness, weakness, a change in vision or difficulty speaking. If you have none of these, wait at least one minute and measure again. If it is still this high, contact a healthcare professional right away.',
     colorClass: 'text-red-700',
     status: 'danger',
   },
