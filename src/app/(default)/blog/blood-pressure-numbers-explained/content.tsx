@@ -308,12 +308,11 @@ const BloodPressureNumbersExplainedPageContent = (
       <h2 className="text-2xl font-bold mt-8 mb-4">When a Reading Is an Emergency</h2>
 
       <p>
-        A reading above 180/120 is in the crisis range. The American Heart Association
-        advises waiting a minute and measuring again. If it is still that high and you have no
-        symptoms, contact your healthcare provider promptly. If you have symptoms such as chest
-        pain, shortness of breath, back pain, numbness or weakness, a change in vision, or
-        difficulty speaking, call emergency services rather than waiting to see whether it comes
-        down.
+        A reading above 180/120 is in the crisis range. The American Heart Association advises
+        waiting a minute and measuring again. If it is still that high and you have no symptoms,
+        contact your healthcare provider promptly. If you have symptoms such as chest pain,
+        shortness of breath, back pain, numbness or weakness, a change in vision, or difficulty
+        speaking, call emergency services rather than waiting to see whether it comes down.
       </p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">What Moves the Numbers</h2>
