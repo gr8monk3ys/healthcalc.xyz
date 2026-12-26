@@ -6,7 +6,7 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Massage Guns for Muscle Recovery in 2026 | HealthCalc Blog',
   description:
-    'Compare the best percussion massage guns for post-workout recovery and muscle soreness. Reviews of Theragun Elite, Hypervolt 2, RENPHO R3, and more.',
+    'Compare the best percussion massage guns for post-workout recovery and muscle soreness. Covers Theragun Elite, Hypervolt 2, RENPHO R3, and more.',
   keywords:
     'best massage gun 2026, Theragun Elite, Hypervolt 2, RENPHO R3, Ekrin B37, Bob and Brad Q2 Mini, percussion massager, muscle recovery, workout recovery, deep tissue massage',
   openGraph: {
@@ -71,7 +71,7 @@ const BestMassageGunsRecoveryPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Massage Guns for Muscle Recovery in 2026
         </h1>

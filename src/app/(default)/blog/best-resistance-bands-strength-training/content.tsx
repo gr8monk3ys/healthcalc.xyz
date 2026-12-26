@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Resistance Bands for Strength Training in 2026 | HealthCalc Blog',
   description:
-    'Compare the best resistance bands for home workouts, strength training, and rehab. Reviews of Fit Simplify, WHATAFIT, Undersun, and more with honest pros and cons.',
+    'Compare the best resistance bands for home workouts, strength training, and rehab. Covers Fit Simplify, WHATAFIT, Undersun, and more with pros and cons.',
   keywords:
     'best resistance bands 2026, resistance bands for strength training, loop bands, tube bands, exercise bands, home workout bands, Fit Simplify, WHATAFIT, Undersun',
   openGraph: {
     title: 'Best Resistance Bands for Strength Training in 2026 | HealthCalc Blog',
     description:
-      'Compare the best resistance bands for home workouts, strength training, and rehab. Reviews of Fit Simplify, WHATAFIT, Undersun, and more.',
+      'Compare the best resistance bands for home workouts, strength training, and rehab. Covers Fit Simplify, WHATAFIT, Undersun, and more.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-resistance-bands-strength-training',
     images: [
@@ -90,7 +90,7 @@ const BestResistanceBandsStrengthTrainingPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Resistance Bands for Strength Training in 2026
         </h1>

@@ -40,7 +40,7 @@ function getBlogStrings(locale: SupportedLocale): BlogStrings {
         emptyBody: 'Prueba ajustando tu búsqueda o seleccionando otra categoría.',
         clearAllFilters: 'Limpiar filtros',
         guidesTitle: 'Guías e Investigación',
-        reviewsTitle: 'Reseñas de Productos',
+        reviewsTitle: 'Guías de Productos',
       };
     case 'fr':
       return {
@@ -56,7 +56,7 @@ function getBlogStrings(locale: SupportedLocale): BlogStrings {
         emptyBody: 'Essayez de modifier votre recherche ou de choisir une autre catégorie.',
         clearAllFilters: 'Réinitialiser les filtres',
         guidesTitle: 'Guides et Recherche',
-        reviewsTitle: 'Avis sur les Produits',
+        reviewsTitle: 'Guides de Produits',
       };
     case 'de':
       return {
@@ -72,7 +72,7 @@ function getBlogStrings(locale: SupportedLocale): BlogStrings {
         emptyBody: 'Versuchen Sie eine andere Suche oder wählen Sie eine andere Kategorie.',
         clearAllFilters: 'Alle Filter zurücksetzen',
         guidesTitle: 'Ratgeber und Forschung',
-        reviewsTitle: 'Produktbewertungen',
+        reviewsTitle: 'Produktratgeber',
       };
     case 'pt':
       return {
@@ -88,7 +88,7 @@ function getBlogStrings(locale: SupportedLocale): BlogStrings {
         emptyBody: 'Tente ajustar a busca ou selecionar outra categoria.',
         clearAllFilters: 'Limpar filtros',
         guidesTitle: 'Guias e Pesquisa',
-        reviewsTitle: 'Avaliações de Produtos',
+        reviewsTitle: 'Guias de Produtos',
       };
     case 'zh':
       return {
@@ -104,7 +104,7 @@ function getBlogStrings(locale: SupportedLocale): BlogStrings {
         emptyBody: '请调整搜索关键词或选择其他分类。',
         clearAllFilters: '清除筛选',
         guidesTitle: '指南与研究',
-        reviewsTitle: '产品评测',
+        reviewsTitle: '产品指南',
       };
     case 'en':
     default:
@@ -121,7 +121,7 @@ function getBlogStrings(locale: SupportedLocale): BlogStrings {
         emptyBody: 'Try adjusting your search or selecting a different category.',
         clearAllFilters: 'Clear all filters',
         guidesTitle: 'Guides & Research',
-        reviewsTitle: 'Product Reviews',
+        reviewsTitle: 'Product Guides',
       };
   }
 }

@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Pull-Up Bars for Home Fitness in 2026 | HealthCalc Blog',
   description:
-    'Compare the best pull-up bars for home workouts. Reviews of doorway, wall-mount, and freestanding options from Iron Gym, Yes4All, Sportsroyals, and more.',
+    'Compare the best pull-up bars for home workouts. Covers doorway, wall-mount, and freestanding options from Iron Gym, Yes4All, Sportsroyals, and more.',
   keywords:
     'best pull up bar 2026, doorway pull up bar, home pull up bar, wall mount pull up bar, power tower, home fitness equipment',
   openGraph: {
     title: 'Best Pull-Up Bars for Home Fitness in 2026 | HealthCalc Blog',
     description:
-      'Compare the best pull-up bars for home workouts. Reviews of doorway, wall-mount, and freestanding options from Iron Gym, Yes4All, Sportsroyals, and more.',
+      'Compare the best pull-up bars for home workouts. Covers doorway, wall-mount, and freestanding options from Iron Gym, Yes4All, Sportsroyals, and more.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-pull-up-bars-home-fitness',
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Pull-Up Bars for Home Fitness in 2026 | HealthCalc Blog',
     description:
-      'Compare the best pull-up bars for home workouts. Reviews of doorway, wall-mount, and freestanding options.',
+      'Compare the best pull-up bars for home workouts. Covers doorway, wall-mount, and freestanding options.',
     images: ['/images/blog/best-pull-up-bars-home-fitness.jpg'],
   },
 };
@@ -38,7 +38,7 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Pull-Up Bars for Home Fitness in 2026',
   description:
-    'Compare the best pull-up bars for home workouts. Reviews of doorway, wall-mount, and freestanding options from Iron Gym, Yes4All, Sportsroyals, and more.',
+    'Compare the best pull-up bars for home workouts. Covers doorway, wall-mount, and freestanding options from Iron Gym, Yes4All, Sportsroyals, and more.',
   datePublished: '2026-02-08',
   dateModified: '2026-02-08',
   author: {
@@ -98,7 +98,7 @@ const BestPullUpBarsHomeFitnessPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Pull-Up Bars for Home Fitness in 2026
         </h1>

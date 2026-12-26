@@ -105,7 +105,7 @@ const BestSmartScalesPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Smart Scales for Body Composition Tracking in 2026
         </h1>
@@ -193,7 +193,7 @@ const BestSmartScalesPageContent = (
         </div>
 
         <p>
-          In this comprehensive guide, we’ll review the best smart scales for body composition
+          In this comprehensive guide, we’ll compare the best smart scales for body composition
           tracking, comparing their features and value to help you make an informed decision.
         </p>
 
