@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Home Gym Equipment for Beginners in 2026 | HealthCalc Blog',
   description:
-    'Discover the best home gym equipment for beginners in 2026. Reviews of resistance bands, yoga mats, adjustable dumbbells, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
+    'Discover the best home gym equipment for beginners in 2026. Reviews of resistance bands, yoga mats, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
   keywords:
-    'home gym equipment, beginner home gym, resistance bands, yoga mat, adjustable dumbbells, pull-up bar, kettlebell, jump rope, best home gym 2026, budget home gym',
+    'home gym equipment, beginner home gym, resistance bands, yoga mat, pull-up bar, kettlebell, jump rope, best home gym 2026, budget home gym',
   openGraph: {
     title: 'Best Home Gym Equipment for Beginners in 2026 | HealthCalc Blog',
     description:
-      'Discover the best home gym equipment for beginners in 2026. Reviews of resistance bands, yoga mats, adjustable dumbbells, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
+      'Discover the best home gym equipment for beginners in 2026. Reviews of resistance bands, yoga mats, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-home-gym-equipment-beginners',
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Home Gym Equipment for Beginners in 2026 | HealthCalc Blog',
     description:
-      'Discover the best home gym equipment for beginners in 2026. Reviews of resistance bands, yoga mats, adjustable dumbbells, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
+      'Discover the best home gym equipment for beginners in 2026. Reviews of resistance bands, yoga mats, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
     images: ['/images/blog/best-home-gym-equipment-beginners.jpg'],
   },
 };
@@ -38,9 +38,9 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Home Gym Equipment for Beginners in 2026',
   description:
-    'Discover the best home gym equipment for beginners in 2026. Reviews of resistance bands, yoga mats, adjustable dumbbells, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
+    'Discover the best home gym equipment for beginners in 2026. Reviews of resistance bands, yoga mats, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
   datePublished: '2026-02-08',
-  dateModified: '2026-02-08',
+  dateModified: '2026-12-26',
   author: {
     '@type': 'Organization',
     name: 'HealthCalc',
@@ -85,7 +85,7 @@ const productListJsonLd = {
       position: 3,
       item: {
         '@type': 'Product',
-        name: 'Bowflex SelectTech 552 Adjustable Dumbbells',
+        name: 'Iron Age Pull Up Bar',
       },
     },
     {
@@ -93,20 +93,12 @@ const productListJsonLd = {
       position: 4,
       item: {
         '@type': 'Product',
-        name: 'Iron Age Pull Up Bar',
-      },
-    },
-    {
-      '@type': 'ListItem',
-      position: 5,
-      item: {
-        '@type': 'Product',
         name: 'Amazon Basics Cast Iron Kettlebell',
       },
     },
     {
       '@type': 'ListItem',
-      position: 6,
+      position: 5,
       item: {
         '@type': 'Product',
         name: 'Crossrope Get Lean Jump Rope Set',
@@ -125,7 +117,9 @@ const BestHomeGymEquipmentPageContent = (
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Home Gym Equipment for Beginners in 2026
         </h1>
-        <p className="text-gray-500 italic">Published: February 8, 2026 &bull; 12 min read</p>
+        <p className="text-gray-500 italic">
+          Published: February 8, 2026 &bull; Updated December 26, 2026 &bull; 11 min read
+        </p>
       </div>
 
       <div className="prose prose-lg max-w-none">
@@ -139,10 +133,6 @@ const BestHomeGymEquipmentPageContent = (
             <li>
               <strong>Best Yoga Mat:</strong> Manduka PRO Yoga Mat - Lifetime guarantee, unmatched
               durability
-            </li>
-            <li>
-              <strong>Best Adjustable Dumbbells:</strong> Bowflex SelectTech 552 - Replace 15 pairs
-              of dumbbells
             </li>
             <li>
               <strong>Best Pull-Up Bar:</strong> Iron Age Pull Up Bar - No screws, fits most
@@ -173,8 +163,8 @@ const BestHomeGymEquipmentPageContent = (
               </Link>
             </li>
             <li>
-              <Link href="#bowflex-selecttech-552" className="text-accent hover:underline">
-                Best Adjustable Dumbbells: Bowflex SelectTech 552
+              <Link href="#bowflex-recall" className="text-accent hover:underline">
+                Recall: BowFlex 552 and 1090 dumbbells
               </Link>
             </li>
             <li>
@@ -275,9 +265,9 @@ const BestHomeGymEquipmentPageContent = (
         </div>
 
         <p>
-          In this guide, we’ll review six essential pieces of home gym equipment that cover every
-          major movement pattern - pushing, pulling, hinging, squatting, and cardio. The focus is on
-          beginner-friendly gear that is good value for money.
+          This guide lists five pieces of home gym equipment that cover every major movement pattern
+          - pushing, pulling, hinging, squatting, and cardio. The focus is on beginner-friendly gear
+          that is good value for money.
         </p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">Why Build a Home Gym?</h2>
@@ -301,7 +291,7 @@ const BestHomeGymEquipmentPageContent = (
               routine
             </li>
             <li>
-              <strong>Versatility:</strong> The six items in this guide cover full-body strength,
+              <strong>Versatility:</strong> The five items in this guide cover full-body strength,
               flexibility, and cardio
             </li>
           </ul>
@@ -454,85 +444,42 @@ const BestHomeGymEquipmentPageContent = (
           </div>
         </div>
 
-        {/* Product 3: Adjustable Dumbbells */}
-        <h2 id="bowflex-selecttech-552" className="text-2xl font-bold mt-8 mb-4">
-          3. Bowflex SelectTech 552 - Best Adjustable Dumbbells
+        {/* BowFlex recall */}
+        <h2 id="bowflex-recall" className="text-2xl font-bold mt-8 mb-4">
+          Recall: BowFlex 552 and 1090 dumbbells
         </h2>
-
         <div className="neumorph p-6 rounded-lg my-6">
-          <div className="flex justify-between items-start mb-4">
-            <div>
-              <span className="facts-mark mb-2 inline-block text-sm">Editor’s Choice</span>
-              <h3 className="text-xl font-semibold">Bowflex SelectTech 552 Adjustable Dumbbells</h3>
-            </div>
-            <span className="text-2xl font-bold text-accent">Premium</span>
-          </div>
-
           <p className="mb-4">
-            If you could only buy one piece of serious strength equipment, adjustable dumbbells
-            would be it. The Bowflex SelectTech 552 replaces 15 sets of weights with a single pair
-            that adjusts from 5 to 52.5 pounds in 2.5-pound increments. A simple dial mechanism lets
-            you switch weights in seconds, making drop sets and progressive overload straightforward
-            without cluttering your space with a full rack.
-          </p>
-
-          <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
-          <ul className="list-disc list-outside pl-5 space-y-1">
-            <li>Weight range: 5 to 52.5 lbs per dumbbell (pair included)</li>
-            <li>2.5 lb increments up to the first 25 lbs for fine-tuned progression</li>
-            <li>Replaces 15 sets of dumbbells, saving massive floor space</li>
-            <li>Smooth dial selection mechanism for fast weight changes</li>
-            <li>Durable molding around metal plates for quiet operation</li>
-            <li>Compatible with the Bowflex SelectTech app for guided workouts</li>
-          </ul>
-
-          <h4 className="font-semibold mt-4 mb-2">Who It’s Best For:</h4>
-          <p>
-            Beginners who want room to grow in strength without buying new equipment every few
-            months. The 5-pound starting weight is approachable for total beginners, while the
-            52.5-pound upper range will serve most lifters for years of progressive overload.
-          </p>
-
-          <h4 className="font-semibold mt-4 mb-2">Calculator Relevance:</h4>
-          <p>
-            Use our{' '}
-            <Link href="/one-rep-max" className="text-accent hover:underline">
-              One Rep Max Calculator
-            </Link>{' '}
-            to estimate your max for exercises like dumbbell bench press and shoulder press, then
-            program your working sets accordingly. Track your{' '}
-            <Link href="/calories-burned" className="text-accent hover:underline">
-              calories burned
-            </Link>{' '}
-            during dumbbell strength sessions to fine-tune your nutrition plan.
-          </p>
-
-          <div className="mt-4 p-3 bg-gray-50 rounded-lg">
-            <p className="text-sm">
-              <strong>Pros:</strong> Massive weight range in one compact pair, smooth adjustment
-              dial, excellent build quality, long-term investment
-            </p>
-            <p className="text-sm mt-2">
-              <strong>Cons:</strong> Higher upfront cost, bulkier than traditional dumbbells at
-              lower weights, mechanism requires care (not drop-proof)
-            </p>
-          </div>
-
-          <div className="mt-4">
+            BowFlex 552 and 1090 dumbbells sold from about 2004 to May 2025 were recalled in June
+            2025 because plates can come off the handle. If you own a pair, stop using them and
+            check the serial number at bowflex.com/recalls. See the{' '}
             <a
-              href="https://www.amazon.com/s?k=Bowflex+SelectTech+552+Adjustable+Dumbbells&tag=gr8monk3ys-20"
+              href="https://www.cpsc.gov/Recalls/2025/Johnson-Health-Tech-Trading-Recalls-BowFlex-Adjustable-Dumbbells-Due-to-Impact-Hazard-Including-3-7-Million-Sold-by-Nautilus-Inc"
+              className="text-accent hover:underline"
               target="_blank"
-              rel="noopener noreferrer sponsored"
-              className="inline-block bg-accent text-white px-6 py-3 rounded-lg hover:bg-accent/90 transition-colors"
+              rel="noopener noreferrer"
             >
-              Check Price on Amazon
+              CPSC recall notice
             </a>
-          </div>
+            .
+          </p>
+          <p>
+            The company offers a refund or a replacement. The recall covers about 3.8 million units,
+            with 349 reports of plates coming off, 111 of them with injuries. For other models, see
+            our{' '}
+            <Link
+              href="/blog/best-adjustable-dumbbells-home-gym"
+              className="text-accent hover:underline"
+            >
+              adjustable dumbbell guide
+            </Link>
+            .
+          </p>
         </div>
 
-        {/* Product 4: Pull-Up Bar */}
+        {/* Product 3: Pull-Up Bar */}
         <h2 id="iron-age-pull-up-bar" className="text-2xl font-bold mt-8 mb-4">
-          4. Iron Age Pull Up Bar - Best Pull-Up Bar
+          3. Iron Age Pull Up Bar - Best Pull-Up Bar
         </h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -603,9 +550,9 @@ const BestHomeGymEquipmentPageContent = (
           </div>
         </div>
 
-        {/* Product 5: Kettlebell */}
+        {/* Product 4: Kettlebell */}
         <h2 id="amazon-basics-kettlebell" className="text-2xl font-bold mt-8 mb-4">
-          5. Amazon Basics Cast Iron Kettlebell - Best Kettlebell
+          4. Amazon Basics Cast Iron Kettlebell - Best Kettlebell
         </h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -683,9 +630,9 @@ const BestHomeGymEquipmentPageContent = (
           </div>
         </div>
 
-        {/* Product 6: Jump Rope */}
+        {/* Product 5: Jump Rope */}
         <h2 id="crossrope-get-lean" className="text-2xl font-bold mt-8 mb-4">
-          6. Crossrope Get Lean Set - Best Jump Rope
+          5. Crossrope Get Lean Set - Best Jump Rope
         </h2>
 
         <div className="neumorph p-6 rounded-lg my-6">
@@ -788,24 +735,18 @@ const BestHomeGymEquipmentPageContent = (
                 <td className="border p-3 text-center">Yoga & bodyweight</td>
               </tr>
               <tr>
-                <td className="border p-3">Bowflex SelectTech 552</td>
-                <td className="border p-3 text-center">Premium</td>
-                <td className="border p-3 text-center">Strength training</td>
-                <td className="border p-3 text-center">Serious lifters</td>
-              </tr>
-              <tr className="bg-gray-50">
                 <td className="border p-3">Iron Age Pull Up Bar</td>
                 <td className="border p-3 text-center">Budget</td>
                 <td className="border p-3 text-center">Upper body / Back</td>
                 <td className="border p-3 text-center">Back strength</td>
               </tr>
-              <tr>
+              <tr className="bg-gray-50">
                 <td className="border p-3">Amazon Basics Kettlebell</td>
                 <td className="border p-3 text-center">Budget</td>
                 <td className="border p-3 text-center">Strength + Cardio</td>
                 <td className="border p-3 text-center">All-in-one training</td>
               </tr>
-              <tr className="bg-gray-50">
+              <tr>
                 <td className="border p-3">Crossrope Get Lean Set</td>
                 <td className="border p-3 text-center">Mid-range</td>
                 <td className="border p-3 text-center">Cardio / HIIT</td>
@@ -832,12 +773,12 @@ const BestHomeGymEquipmentPageContent = (
             </li>
 
             <li>
-              <strong>Space Efficiency:</strong> All six items can fit in a closet or small corner
+              <strong>Space Efficiency:</strong> All five items can fit in a closet or small corner
               of a room - no dedicated gym space required
             </li>
             <li>
               <strong>Value:</strong> Prioritize products where the cost-to-benefit ratio is
-              highest, from the budget resistance bands to the space-saving Bowflex dumbbells
+              highest, starting with the budget resistance bands
             </li>
             <li>
               <strong>Longevity:</strong> Buy durable products that will last years with normal use,
@@ -863,13 +804,6 @@ const BestHomeGymEquipmentPageContent = (
             Adds premium floor comfort and high-efficiency cardio. This setup rivals most gym
             memberships in training variety.
           </p>
-
-          <h3 className="font-semibold mb-3">Complete Home Gym:</h3>
-          <p className="mb-2">All six items</p>
-          <p className="text-gray-600 dark:text-gray-400 text-sm">
-            The Bowflex dumbbells add serious progressive overload potential. This complete setup
-            will serve a beginner for 2-3+ years of training without needing additional equipment.
-          </p>
         </div>
 
         {/* Final Recommendations */}
@@ -882,11 +816,6 @@ const BestHomeGymEquipmentPageContent = (
             workout arsenal
           </li>
           <li>
-            <strong>For strength training:</strong> The{' '}
-            <strong>Bowflex SelectTech 552 dumbbells</strong> are a long-term investment that
-            replaces an entire dumbbell rack
-          </li>
-          <li>
             <strong>For cardio focus:</strong> The <strong>Crossrope Get Lean Set</strong> burns
             more calories per minute than almost any other exercise
           </li>
@@ -895,8 +824,8 @@ const BestHomeGymEquipmentPageContent = (
             king of bodyweight exercises at an unbeatable price
           </li>
           <li>
-            <strong>For the complete package:</strong> All six items together cost less than a year
-            at most gyms and give you everything needed for a well-rounded program
+            <strong>For the complete package:</strong> All five items cover strength, floor work and
+            cardio
           </li>
         </ul>
 

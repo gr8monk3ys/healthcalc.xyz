@@ -19,6 +19,10 @@ export default function SleepResult({ result }: SleepResultProps) {
     <div className="neumorph p-6 rounded-lg" id="sleep-result">
       <h2 className="text-xl font-semibold mb-2">Sleep Schedule</h2>
       <p className="text-sm text-gray-600">{result.note}</p>
+      <p className="text-sm text-gray-600 mt-2">
+        Adults are advised to get 7 or more hours a night. Any option under 7 hours is less than
+        that.
+      </p>
 
       <div className="mt-4 space-y-3">
         {result.recommendations.map(item => (

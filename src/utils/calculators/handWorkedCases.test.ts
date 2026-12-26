@@ -182,8 +182,8 @@ const acftPoints = (gender: 'male' | 'female', deadliftWeight: number, twoMileRu
   const { eventScores } = calculateACFT({
     gender,
     ageGroup: '22-26',
+    standard: 'general',
     deadliftWeight,
-    standingPowerThrow: 10,
     handReleasePushups: 40,
     sprintDragCarryTime: 110,
     plankTime: 180,
@@ -283,8 +283,8 @@ const HAND_WORKED: Record<string, HandWorkedCalculator> = {
         actual: () => getBodyFatCategory('female', 32).name,
       },
       {
-        working: 'women: 9% is below the lowest range, 10–13% → Essential Fat',
-        expected: 'Essential Fat',
+        working: 'women: 9% is below the lowest range, 10–13% → Below Essential Fat',
+        expected: 'Below Essential Fat',
         actual: () => getBodyFatCategory('female', 9).name,
       },
     ],
@@ -1478,8 +1478,8 @@ const HAND_WORKED: Record<string, HandWorkedCalculator> = {
         actual: () => glp1({ weight: 90, height: 178, age: 40 }).adjustedCalories,
       },
       {
-        working: '90 kg × 1.6 g = 144',
-        expected: 144,
+        working: '90 kg × 1.6 g = 144, over the advisory’s 120 g a day → 120',
+        expected: 120,
         actual: () => glp1({ weight: 90, height: 178, age: 40 }).proteinMaxGrams,
       },
       {
@@ -1627,24 +1627,24 @@ const HAND_WORKED: Record<string, HandWorkedCalculator> = {
     ],
   },
   'acft-calculator': {
-    basis: 'site',
+    basis: 'published',
     source:
-      'The site’s simplified point tables, which ignore age. They are NOT the Army’s: on the official 2022–2025 scale 140 lb was 60 points for a man of 22–26',
+      'Army Fitness Test Score Tables effective 1 June 2025, ages 22–26, https://www.army.mil/e2/downloads/rv7/aft/AFT_Scoring_Scales_250601.pdf',
     cases: [
       {
-        working: 'man, 320 lb: halfway from 300 (90) to 340 (100) → 95',
-        expected: 95,
-        actual: () => acftPoints('male', 320).deadlift,
+        working: 'man, 350 lb is the top row of the deadlift table → 100',
+        expected: 100,
+        actual: () => acftPoints('male', 350).deadlift,
       },
       {
-        working: 'woman, 130 lb is the 60-point row → 60',
+        working: 'woman, 120 lb is the passing row, 60 points → 60',
         expected: 60,
-        actual: () => acftPoints('female', 130).deadlift,
+        actual: () => acftPoints('female', 120).deadlift,
       },
       {
-        working: 'man, 16:30 is 990 s: halfway from 960 (70) to 1020 (60) → 65',
-        expected: 65,
-        actual: () => acftPoints('male', 200, 990).run,
+        working: 'man, 19:45 (19 × 60 + 45 = 1185 s) is the passing row of the two-mile run → 60',
+        expected: 60,
+        actual: () => acftPoints('male', 200, 1185).run,
       },
     ],
   },

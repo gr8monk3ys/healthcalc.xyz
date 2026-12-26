@@ -41,7 +41,7 @@ export default async function BlogPostLayout({
     url: toAbsoluteUrl(`/blog/${slug}`),
     imageUrl: toAbsoluteUrl(`/images/blog/${slug}.jpg`),
     datePublished: '2025-01-01',
-    authorName: 'HealthCalc Editorial Team',
+    authorName: 'HealthCalc',
   });
 
   const breadcrumbSchema = createBreadcrumbSchema([

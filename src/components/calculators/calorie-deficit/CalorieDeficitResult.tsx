@@ -8,7 +8,7 @@ import { CalorieDeficitResult } from '@/types/calorieDeficit';
 import { formatTargetDate, getDeficitSafetyMessage } from '@/app/api/calorieDeficit';
 import NextSteps from '@/components/calculators/NextSteps';
 import ReviewedBy from '@/components/ReviewedBy';
-import { EDITORIAL_TEAM } from '@/constants/reviewers';
+import { SITE_AUTHOR } from '@/constants/reviewers';
 import { formatNumber } from '@/utils/formatNumber';
 
 const DEFICIT_LEVEL_LABELS: Record<CalorieDeficitResult['deficitLevel'], string> = {
@@ -182,7 +182,7 @@ export default function CalorieDeficitResultDisplay({
         ]}
       />
 
-      <ReviewedBy reviewer={EDITORIAL_TEAM} lastReviewed="2026-02-01" />
+      <ReviewedBy reviewer={SITE_AUTHOR} lastReviewed="2026-02-01" />
     </div>
   );
 }

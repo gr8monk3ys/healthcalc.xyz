@@ -10,7 +10,7 @@
  *   Deurenberg et al. (1991). "Body mass index as a measure of body fatness"
  *   British Journal of Nutrition, 65(2), 105-114
  *
- * Formulas (Navy measurements in centimeters):
+ * Formulas (all lengths in centimeters):
  * - Navy Method (Male): 495 / (1.0324 - 0.19077 × log10(waist - neck) + 0.15456 × log10(height)) - 450
  * - Navy Method (Female): 495 / (1.29579 - 0.35004 × log10(waist + hip - neck) + 0.22100 × log10(height)) - 450
  * - BMI Method (Male): (1.20 × BMI) + (0.23 × Age) - 16.2
@@ -61,8 +61,8 @@ export function calculateNavyMethodBodyFat(
     throw new Error('All measurements must be valid numbers');
   }
 
-  // These coefficients are for centimeters. The inch version of the method is a
-  // different equation (see armyBodyFat.ts); do not convert before using them.
+  // These body-density coefficients take centimeters. The published inch version
+  // is a different equation (86.010 x log10(waist - neck) - ...), so do not convert.
   let bodyFatPercentage: number;
 
   if (gender === 'male') {
@@ -118,33 +118,22 @@ export function getBodyFatCategory(
   gender: Gender,
   bodyFatPercentage: number
 ): { name: string; color: string } {
-  // The published ranges are whole numbers (14-17, then 18-24). A category runs up
-  // to the start of the next one, so 17.5 is still in the 14-17 range, and anything
-  // below the first range counts as the first.
-  const [lowest, ...higher] = BODY_FAT_CATEGORIES;
-  let match = lowest;
-  for (const category of higher) {
-    if (bodyFatPercentage >= category.ranges[gender].min) match = category;
-  }
-  return { name: match.name, color: match.color };
+  // A row runs until the next one starts, so 24.5% stays in the 21-24 row.
+  const category = BODY_FAT_CATEGORIES.findLast(
+    ({ ranges }) => bodyFatPercentage >= ranges[gender].min
+  );
+
+  return category
+    ? { name: category.name, color: category.color }
+    : { name: 'Below Essential Fat', color: '#6B7280' };
 }
 
 /**
- * Get the healthy body fat range for a given gender
- * @param gender Gender ('male' or 'female')
- * @returns Healthy range object with min and max values
+ * The Fitness and Average rows of the chart together. Average is not linked to
+ * extra health risk, so it must not read as too high.
  */
 export function getHealthyBodyFatRange(gender: Gender): { min: number; max: number } {
-  // Find the "Fitness" category
-  const fitnessCategory = BODY_FAT_CATEGORIES.find(cat => cat.name === 'Fitness');
-
-  if (fitnessCategory) {
-    const range = gender === 'male' ? fitnessCategory.ranges.male : fitnessCategory.ranges.female;
-    return { min: range.min, max: range.max || range.min };
-  }
-
-  // Default fallback values if category not found
-  return gender === 'male' ? { min: 14, max: 17 } : { min: 21, max: 24 };
+  return gender === 'male' ? { min: 14, max: 24 } : { min: 21, max: 31 };
 }
 
 /**

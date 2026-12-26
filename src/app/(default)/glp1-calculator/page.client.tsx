@@ -22,32 +22,32 @@ const faqs = [
   {
     question: 'How many calories should I eat on Ozempic or Wegovy?',
     answer:
-      'Most people on semaglutide (Ozempic/Wegovy) naturally eat 20-35% fewer calories due to reduced appetite. For safe weight loss, women should not go below 1,200 calories per day and men should not go below 1,500 calories per day. This calculator factors in your medication, body stats, and activity level to give you a personalized calorie target. Work with your healthcare provider to find the right balance between weight loss pace and adequate nutrition.',
+      'No single number suits everyone. This calculator starts from your estimated maintenance calories. For weight loss it takes off 20%, 25% or 30%, depending on the medication. Those percentages are assumptions. A 2025 joint advisory from four nutrition and obesity groups reports calorie reductions of 16% to 39% on these drugs. The calculator warns you when the result is a low intake: 1,200 calories or less for women, 1,500 or less for men. For the maintenance goal it shows maintenance calories.',
   },
   {
     question: 'Why is protein so important on GLP-1 medications?',
     answer:
-      'Research shows that 25-40% of weight lost on GLP-1 medications can be lean muscle mass rather than fat. Eating adequate protein (1.2-2.0g per kg body weight, depending on your goal) helps preserve muscle during weight loss. Muscle preservation is critical for maintaining your metabolic rate, functional strength, and long-term weight maintenance. Aim for 30-40g of protein at each meal and prioritize protein-rich foods first when your appetite is reduced.',
+      'Some of the weight people lose is lean mass, which includes muscle, water and organs. In a SURMOUNT-1 substudy, about a quarter of the weight lost on tirzepatide was lean mass, the same share as with placebo. A 2025 joint advisory reports proposed targets of 1.2 to 1.6 g of protein per kg a day during weight loss, or 80 to 120 g a day. This calculator stays within 1.6 g per kg and 120 g a day. If you have kidney disease, ask your clinician before you raise your protein.',
   },
   {
     question: 'What is the difference between semaglutide and tirzepatide?',
     answer:
-      'Semaglutide (Ozempic, Wegovy) is a GLP-1 receptor agonist that reduces appetite by ~25%. Tirzepatide (Mounjaro, Zepbound) is a dual GIP/GLP-1 receptor agonist that reduces appetite by ~30% and typically produces greater weight loss in clinical trials. Both medications are weekly injections. Tirzepatide showed average weight loss of 15-22.5% of body weight in the SURMOUNT-1 trial, compared to about 15% with semaglutide in the STEP 1 trial. Your doctor will recommend the best option based on your health profile.',
+      'Semaglutide (Ozempic, Wegovy) acts on the GLP-1 receptor. Tirzepatide (Mounjaro, Zepbound) acts on the GIP and GLP-1 receptors. Both come as weekly injections, and semaglutide also comes as a daily tablet. In SURMOUNT-5, an open-label trial of 751 adults with obesity and without diabetes, mean weight loss at 72 weeks was 20.2% with tirzepatide and 13.7% with semaglutide. Your prescriber can tell you which one fits your health history.',
   },
   {
     question: 'How much water should I drink on GLP-1 medications?',
     answer:
-      'You should drink at least 2 liters (about 8 cups) of water daily, and ideally 0.033 liters per kilogram of body weight. GLP-1 medications can cause nausea, vomiting, and diarrhea, all of which increase dehydration risk. Adequate hydration also supports kidney function, helps manage constipation (a common side effect), and can reduce nausea severity. Sip water throughout the day rather than drinking large amounts at once, which can worsen nausea.',
+      'There is no agreed amount for people on these medications. This calculator shows a rough guide of 0.033 liters per kilogram of body weight, and at least 2 liters. Vomiting and diarrhea can cause dehydration, so contact your prescriber if you cannot keep fluids down. Follow your doctor’s advice on fluids if you have heart or kidney disease.',
   },
   {
     question: 'Should I exercise while taking GLP-1 medications?',
     answer:
-      'Yes, resistance training 2-3 times per week is strongly recommended while on GLP-1 therapy. Because these medications can cause muscle loss alongside fat loss, strength training is one of the most effective strategies to preserve lean mass. Combine resistance exercise with adequate protein intake for the best results. Start with moderate intensity and increase gradually, especially during the dose titration phase when side effects may be more prominent. Walking and light cardio are also beneficial for overall health.',
+      'For most people, yes. Resistance training may help limit muscle loss while you lose weight. Research on resistance training together with GLP-1 medications is still limited. Ask your doctor first if you have a health condition or have not exercised for a while.',
   },
   {
     question: 'Is this calculator a substitute for medical advice?',
     answer:
-      'No. This calculator provides general nutrition guidance based on published research and clinical trial data. It does not replace advice from your prescribing physician, endocrinologist, or registered dietitian. Every individual responds differently to GLP-1 medications, and your specific health conditions, other medications, and medical history all affect the right nutrition plan for you. Use these results as a starting point for conversations with your healthcare team.',
+      'No. It gives general estimates from standard formulas and stated assumptions. It does not know your health conditions, other medications or medical history. Take the results to your prescriber or a registered dietitian.',
   },
 ];
 
@@ -263,7 +263,7 @@ function renderGLP1CalculatorView({
     <CalculatorPageLayout
       serverHeader={serverHeader}
       title="GLP-1 Weight Loss Calculator"
-      description="Calculate personalized calorie, protein, and hydration targets while on GLP-1 medications like Ozempic, Wegovy, Mounjaro, or Zepbound. Get evidence-based nutrition recommendations to maximize fat loss and preserve muscle."
+      description="Calculate personalized calorie, protein, and hydration targets while on GLP-1 medications like Ozempic, Wegovy, Mounjaro, or Zepbound. The results are estimates to discuss with your prescriber or dietitian."
       calculatorSlug="glp1-calculator"
       shareTitle="GLP-1 Weight Loss Calculator | Nutrition Targets for Ozempic, Wegovy & Mounjaro"
       shareDescription="Calculate personalized nutrition targets while on GLP-1 medications. Get protein, calorie, and hydration recommendations based on your medication and goals."
@@ -530,26 +530,34 @@ function renderGLP1CalculatorView({
             <h2>Understanding Your Results</h2>
             <div className="space-y-3">
               <p>
-                <strong>Adjusted Calories:</strong> Your baseline TDEE (Total Daily Energy
-                Expenditure) reduced by the typical appetite suppression effect of your GLP-1
-                medication. This represents what you are likely eating naturally while on the
-                medication, and serves as a target to ensure adequate nutrition.
+                <strong>Adjusted Calories:</strong> Your estimated maintenance calories (TDEE), less
+                20% for liraglutide, 25% for semaglutide or 30% for tirzepatide. Those percentages
+                are assumptions, not measurements of what you eat. If you choose Weight Maintenance,
+                nothing is taken off.
               </p>
               <p>
-                <strong>Protein Target:</strong> The recommended protein range is based on published
-                guidelines for GLP-1 therapy patients. Higher protein intake helps preserve lean
-                muscle mass during weight loss. Aim to distribute protein evenly across meals
-                (30-40g per meal).
+                <strong>Protein Target:</strong> The range is based on proposed targets, not settled
+                guidelines. A{' '}
+                <a
+                  href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12125019/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent hover:underline"
+                >
+                  2025 joint advisory
+                </a>{' '}
+                reports 1.2 to 1.6 g per kg a day during weight loss, or 80 to 120 g a day. The
+                calculator caps protein at 120 g a day because body weight can overestimate what you
+                need if you have obesity. Ask your clinician first if you have kidney disease.
               </p>
               <p>
-                <strong>Hydration:</strong> GLP-1 medications commonly cause gastrointestinal side
-                effects that increase fluid loss. Meeting your hydration target helps manage nausea,
-                prevent constipation, and support kidney function.
+                <strong>Fluids:</strong> A rough guide, not a minimum. Follow your doctor’s advice
+                if you have heart or kidney disease.
               </p>
               <p>
-                <strong>Expected Weight Loss:</strong> The range shown is based on clinical trial
-                data for your medication. Individual results vary significantly based on dosage,
-                adherence, diet quality, exercise habits, and genetic factors.
+                <strong>Expected Weight Loss:</strong> A rough estimate from your calorie deficit,
+                at 7,700 kcal per kg of fat. It is not a trial result, and weight loss usually slows
+                over time.
               </p>
             </div>
           </div>

@@ -92,7 +92,7 @@ Each is a page at `/<slug>`. Page requested for all 56; the page answered 200 ev
 | Body Shape Calculator               | `/body-shape-calculator`       | Body Composition hub, or search         | Enter values and submit: a result appears. Classify your body shape (apple, pear, hourglass, rectangle) and somatotype with personalized fitness tips.       |
 | Life Expectancy Calculator          | `/life-expectancy-calculator`  | Wellness & Recovery hub, or search      | Enter values and submit: a result appears. Estimate your life expectancy based on lifestyle factors including diet, exercise, sleep, and social connections. |
 | Alcohol & Smoking Impact Calculator | `/substance-impact-calculator` | Wellness & Recovery hub, or search      | Enter values and submit: a result appears. Calculate the health, financial, and lifespan impact of alcohol consumption and tobacco use.                      |
-| ACFT Score Calculator               | `/acft-calculator`             | Performance & Training hub, or search   | Enter values and submit: a result appears. Calculate your Army Combat Fitness Test score across all 6 events with gender-normed scoring tables.              |
+| Army Fitness Test (AFT) Calculator  | `/acft-calculator`             | Performance & Training hub, or search   | Enter values and submit: a result appears. Score all five Army Fitness Test events on the official tables, by age and sex.                                   |
 
 ## Not mapped
 

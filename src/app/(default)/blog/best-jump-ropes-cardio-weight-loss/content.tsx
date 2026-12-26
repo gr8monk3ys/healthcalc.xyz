@@ -11,8 +11,7 @@ export const metadata: Metadata = {
     'best jump rope 2026, jump rope weight loss, Crossrope, WOD Nation, speed rope, weighted jump rope, cardio jump rope',
   openGraph: {
     title: 'Best Jump Ropes for Cardio and Weight Loss in 2026 | HealthCalc Blog',
-    description:
-      'Honest reviews of the best jump ropes for cardio, weight loss, and HIIT workouts.',
+    description: 'A comparison of the best jump ropes for cardio, weight loss, and HIIT workouts.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-jump-ropes-cardio-weight-loss',
     images: [

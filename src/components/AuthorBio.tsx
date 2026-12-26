@@ -2,7 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import type { Reviewer } from '@/constants/reviewers';
-import { EDITORIAL_TEAM } from '@/constants/reviewers';
+import { SITE_AUTHOR } from '@/constants/reviewers';
 
 interface AuthorBioProps {
   variant?: 'compact' | 'full';
@@ -12,7 +12,7 @@ interface AuthorBioProps {
 
 export function AuthorBio({
   variant = 'compact',
-  reviewer = EDITORIAL_TEAM,
+  reviewer = SITE_AUTHOR,
   className = '',
 }: AuthorBioProps): React.JSX.Element {
   const displayName = reviewer.credentials

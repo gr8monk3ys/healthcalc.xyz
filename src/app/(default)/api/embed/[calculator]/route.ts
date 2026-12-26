@@ -164,6 +164,7 @@ const EMBEDDABLE_CALCULATORS: Record<string, EmbedCalculatorConfig> = {
         if (waist <= neck) {
           return { error: 'Waist must be larger than neck circumference.' };
         }
+        // These coefficients take centimeters; do not convert to inches.
         var bf;
         if (gender === 'male') {
           bf = 495 / (1.0324 - 0.19077 * Math.log10(waist - neck) + 0.15456 * Math.log10(height)) - 450;

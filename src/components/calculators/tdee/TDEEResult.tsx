@@ -3,7 +3,7 @@
 import React from 'react';
 import NextSteps from '@/components/calculators/NextSteps';
 import ReviewedBy from '@/components/ReviewedBy';
-import { EDITORIAL_TEAM } from '@/constants/reviewers';
+import { SITE_AUTHOR } from '@/constants/reviewers';
 
 interface TDEEResultProps {
   result: {
@@ -221,7 +221,7 @@ const TDEEResult: React.FC<TDEEResultProps> = ({ result }) => {
         ]}
       />
 
-      <ReviewedBy reviewer={EDITORIAL_TEAM} lastReviewed="2026-02-01" />
+      <ReviewedBy reviewer={SITE_AUTHOR} lastReviewed="2026-02-01" />
     </div>
   );
 };

@@ -11,8 +11,7 @@ export const metadata: Metadata = {
     'best compression gear 2026, 2XU compression tights, CEP compression socks, Under Armour HeatGear, CW-X Stabilyx, compression leggings recovery',
   openGraph: {
     title: 'Best Compression Gear for Recovery in 2026 | HealthCalc Blog',
-    description:
-      'Honest reviews of the best compression tights and socks for post-workout recovery.',
+    description: 'A comparison of the best compression tights and socks for post-workout recovery.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-compression-gear-recovery',
     images: [

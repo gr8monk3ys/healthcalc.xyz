@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     'best foam roller 2026, TriggerPoint GRID, LuxFit foam roller, TheraGun Mini, recovery tools, muscle recovery, foam rolling, massage gun, Chirp Wheel',
   openGraph: {
     title: 'Best Foam Rollers and Recovery Tools in 2026 | HealthCalc Blog',
-    description: 'Honest reviews of the best foam rollers and recovery tools.',
+    description: 'A comparison of the best foam rollers and recovery tools.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-foam-rollers-recovery',
     images: [

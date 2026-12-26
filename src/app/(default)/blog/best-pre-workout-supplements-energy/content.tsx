@@ -11,8 +11,7 @@ export const metadata: Metadata = {
     'best pre-workout supplements 2026, C4 pre-workout, Optimum Nutrition pre-workout, Legion Pulse, Transparent Labs BULK, Ghost Legend, caffeine pre-workout, natural pre-workout, energy supplements',
   openGraph: {
     title: 'Best Pre-Workout Supplements for Energy in 2026 | HealthCalc Blog',
-    description:
-      'Compare the best pre-workout supplements for energy and performance with honest reviews.',
+    description: 'Compare the best pre-workout supplements for energy and performance.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-pre-workout-supplements-energy',
     images: [
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Best Pre-Workout Supplements for Energy in 2026',
-    description: 'Honest reviews of the best pre-workout supplements for energy and performance.',
+    description: 'A comparison of the best pre-workout supplements for energy and performance.',
     images: ['/images/blog/best-pre-workout-supplements-energy.jpg'],
   },
 };

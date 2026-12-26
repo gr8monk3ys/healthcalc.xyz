@@ -5,6 +5,8 @@
 import { ActivityLevel } from '@/types/common';
 import { GLP1Medication, GLP1Goal } from '@/types/glp1Calculator';
 
+// Assumptions, not trial results. A 2025 joint advisory (Mozaffarian et al.)
+// reports calorie reductions of 16-39% on GLP-1 drugs; these sit inside that range.
 export const MEDICATION_INFO: Record<
   GLP1Medication,
   { name: string; brandNames: string[]; appetiteReduction: number; description: string }
@@ -12,19 +14,19 @@ export const MEDICATION_INFO: Record<
   semaglutide: {
     name: 'Semaglutide',
     brandNames: ['Ozempic', 'Wegovy', 'Rybelsus'],
-    appetiteReduction: 0.25, // ~25% calorie reduction
+    appetiteReduction: 0.25,
     description: 'GLP-1 receptor agonist. Most commonly prescribed for weight management.',
   },
   tirzepatide: {
     name: 'Tirzepatide',
     brandNames: ['Mounjaro', 'Zepbound'],
-    appetiteReduction: 0.3, // ~30% calorie reduction
+    appetiteReduction: 0.3,
     description: 'Dual GIP/GLP-1 receptor agonist. May produce greater weight loss.',
   },
   liraglutide: {
     name: 'Liraglutide',
     brandNames: ['Victoza', 'Saxenda'],
-    appetiteReduction: 0.2, // ~20% calorie reduction
+    appetiteReduction: 0.2,
     description: 'First-generation GLP-1 agonist. Daily injection.',
   },
 };
@@ -37,12 +39,17 @@ export const ACTIVITY_MULTIPLIERS: Record<ActivityLevel, number> = {
   extremely_active: 1.9,
 };
 
+// The 2025 joint advisory reports proposed targets of 1.2-1.6 g/kg a day during
+// weight loss, or 80-120 g a day, because body weight overestimates needs in obesity.
 export const PROTEIN_TARGETS: Record<GLP1Goal, { min: number; max: number }> = {
   'weight-loss': { min: 1.2, max: 1.6 }, // g per kg body weight
   maintenance: { min: 1.0, max: 1.4 },
-  'muscle-preservation': { min: 1.4, max: 2.0 },
+  'muscle-preservation': { min: 1.4, max: 1.6 },
 };
 
+export const MAX_PROTEIN_GRAMS = 120;
+
+// Low-intake markers, not safe minimums.
 export const MINIMUM_CALORIES = {
   male: 1500,
   female: 1200,
@@ -51,24 +58,21 @@ export const MINIMUM_CALORIES = {
 export const FIBER_RANGE = { min: 25, max: 35 }; // grams per day
 
 export const NUTRIENT_PRIORITIES = [
-  'Protein at every meal (30-40g per meal minimum)',
+  'Protein at every meal',
   'Fiber-rich vegetables and whole grains',
   'Healthy fats from nuts, avocado, olive oil',
-  'Calcium and vitamin D supplementation',
-  'Iron-rich foods or supplementation',
-  'B12 monitoring (especially with reduced food intake)',
-  'Adequate hydration (water, not sugary drinks)',
+  'Foods with calcium, vitamin D, iron and B12',
+  'Water rather than sugary drinks',
 ];
 
 export const GLP1_WARNINGS = {
   lowCalorie:
-    'Your adjusted calories are at the minimum safe threshold. Monitor energy levels closely and consult your healthcare provider.',
+    'This is a low calorie intake. Eating this little makes it harder to get enough protein, vitamins and minerals. Talk to your prescriber or a dietitian.',
   highProtein:
-    'High protein intake is critical on GLP-1 medications to preserve muscle mass during weight loss.',
+    'The protein range is a proposed target, not a settled guideline. Ask your clinician first if you have kidney disease.',
   hydration:
-    'GLP-1 medications can cause nausea and vomiting. Stay well hydrated to prevent dehydration.',
-  exercise:
-    'Resistance training 2-3 times per week is strongly recommended to preserve muscle mass on GLP-1 therapy.',
+    'Vomiting and diarrhea on GLP-1 medications can cause dehydration. Contact your prescriber if you cannot keep fluids down.',
+  exercise: 'Resistance training may help limit muscle loss while you lose weight.',
   medical:
     'This calculator provides general guidance. Always follow your prescribing physician’s recommendations.',
 };

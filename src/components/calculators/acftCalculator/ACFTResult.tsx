@@ -16,12 +16,12 @@ const LISTS = [
 const ACFTResultDisplay: React.FC<ACFTResultDisplayProps> = ({ result }) => {
   return (
     <div id="acft-result" className="neumorph p-6 rounded-lg animate-fade-in">
-      <h2>Your ACFT Results</h2>
+      <h2>Your AFT Results</h2>
 
       <div className="facts-row facts-row--figure">
         <span>
           Total Score
-          <span className="block text-sm font-normal">out of 600</span>
+          <span className="block text-sm font-normal">out of 500</span>
         </span>
         <span>{result.totalScore}</span>
       </div>
@@ -29,12 +29,10 @@ const ACFTResultDisplay: React.FC<ACFTResultDisplayProps> = ({ result }) => {
         <span>Result</span>
         <span className="facts-mark">{result.passing ? 'Pass' : 'Fail'}</span>
       </div>
-      {result.passing && (
-        <div className="facts-row">
-          <span>Category</span>
-          <span>{result.overallCategory}</span>
-        </div>
-      )}
+      <div className="facts-row">
+        <span>{result.standardLabel}</span>
+        <span>{result.requiredTotal} needed</span>
+      </div>
 
       <h3 className="mt-6 border-t-4 border-ink pt-2">Event Scores</h3>
       <ul className="mt-2">
@@ -52,7 +50,7 @@ const ACFTResultDisplay: React.FC<ACFTResultDisplayProps> = ({ result }) => {
             <p className="mt-1.5 flex justify-between gap-4 text-sm">
               <span>{event.rawDisplay}</span>
               <span className="font-bold">
-                {event.passing ? event.category : 'Fail, 60 needed to pass'}
+                {event.passing ? 'Pass' : `Fail, 60 points is ${event.passingStandard}`}
               </span>
             </p>
           </li>
@@ -74,10 +72,8 @@ const ACFTResultDisplay: React.FC<ACFTResultDisplayProps> = ({ result }) => {
 
       <div className="facts-note mt-6">
         <p>
-          <strong>Note:</strong> Scores are based on the ACFT scoring tables effective April 2023
-          (FM 7-22). Actual official scores may vary slightly based on age-group-specific standards.
-          This calculator uses gender-based scoring as a general reference. Consult your unit
-          fitness leader for official scoring.
+          <strong>Note:</strong> Points come from the Army’s AFT score tables, effective June 1,
+          2025. This is a practice score. Your unit’s graders record the official one.
         </p>
       </div>
     </div>

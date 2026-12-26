@@ -9,7 +9,9 @@ const GLP1SideEffectsWhatToExpectPageContent = (
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         GLP-1 Side Effects: What Actually Happens and How to Manage Them
       </h1>
-      <p className="text-gray-500 italic">Published: January 12, 2026 &bull; 16 min read</p>
+      <p className="text-gray-500 italic">
+        Published: January 12, 2026 &bull; Updated December 26, 2026 &bull; 11 min read
+      </p>
     </div>
 
     <div className="prose prose-lg max-w-none">
@@ -17,114 +19,89 @@ const GLP1SideEffectsWhatToExpectPageContent = (
         <h2 className="text-xl font-semibold mb-4">Key Takeaways</h2>
         <ul className="space-y-2">
           <li>
-            Nausea affects 40-44% of people starting semaglutide and typically peaks during dose
-            escalation, then improves significantly after 4-8 weeks at each dose level
+            Nausea was the most common side effect. In STEP 1 it affected 44% of people on
+            semaglutide 2.4 mg and 17% on placebo.
           </li>
           <li>
-            Most GI side effects are dose-dependent and can be managed with slower titration,
-            smaller meals, and specific dietary adjustments
+            Stomach side effects are most common while the dose is rising. Smaller meals may help.
           </li>
           <li>
             “Ozempic face” is not a drug side effect per se. It is what rapid weight loss looks like
             on anyone’s face, especially over age 40.
           </li>
           <li>
-            The thyroid cancer signal seen in rodent studies has not been confirmed in human data
-            after millions of patient-years of exposure. But certain people with family history
-            should still avoid these drugs.
+            The labels warn about thyroid tumors seen in rodents. Human studies so far have not
+            shown a substantial increase in thyroid cancer, but a small one cannot be ruled out.
           </li>
           <li>
-            Muscle loss is perhaps the most underappreciated concern, affecting 25-40% of total
-            weight lost, and it is largely preventable with protein and resistance training
+            In November 2026 the FDA required a warning about a potential risk of sudden vision
+            loss. Get care right away if your vision changes suddenly.
           </li>
         </ul>
       </div>
 
       <p>
-        Every medication has side effects. What matters is whether you know what to expect, how
-        likely each one is, and what to do about it. I have seen too many people panic over things
-        that are normal and predictable, and not enough people take action on the side effects that
-        actually need attention.
+        Every medication has side effects. Some are common and usually mild. A few need attention
+        quickly.
       </p>
 
-      <p>
-        This is a side-effect-by-side-effect breakdown based on the clinical trial data, the FDA
-        prescribing information, and what clinicians report seeing in practice. No sugarcoating, no
-        fear-mongering.
-      </p>
+      <p>This breakdown uses clinical trial data and the FDA prescribing information.</p>
 
       <AdBlock format="horizontal" />
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Nausea: The Most Common Side Effect</h2>
 
       <p>
-        Nausea is the side effect everyone asks about first, and for good reason. It is the most
-        commonly reported adverse event in every major GLP-1 trial.
+        Nausea was the most common side effect in the main semaglutide and tirzepatide weight loss
+        trials.
       </p>
 
       <p>
-        In the STEP 1 trial (semaglutide 2.4 mg), 44.2% of participants in the drug group reported
-        nausea, compared to 17.4% on placebo. In SURMOUNT-1 (tirzepatide), the rates were 24-33%
-        depending on the dose, somewhat lower than semaglutide.
+        In STEP 1 (semaglutide 2.4 mg), 44.2% of people in the drug group reported nausea, compared
+        to 17.4% on placebo. In SURMOUNT-1 (tirzepatide), it was 25% to 33% depending on the dose,
+        and 9.5% on placebo.
       </p>
 
       <p>
-        Here is what the numbers do not tell you: intensity and duration. Most nausea is mild to
-        moderate. In STEP 1, only 1.6% of participants discontinued the drug due to nausea. That
-        means for the vast majority of people who experience it, the nausea is tolerable.
+        Most nausea was mild to moderate. In STEP 1, 4.5% of people on semaglutide stopped because
+        of GI side effects, versus 0.8% on placebo.
       </p>
 
-      <p>
-        Nausea follows a predictable pattern. It typically appears within the first few days of
-        starting the medication or increasing the dose. It peaks during week 1-2 at each new dose
-        level. It gradually fades over 4-8 weeks as your body adjusts. Then it comes back when you
-        titrate up to the next dose. And the cycle repeats.
-      </p>
+      <p>Nausea was reported most often while the dose was being raised.</p>
 
-      <p>
-        By the time you reach your maintenance dose and have been there for a month or two, most
-        people find the nausea has resolved almost completely. The dose escalation period is the
-        worst of it.
-      </p>
-
-      <h3 className="text-xl font-semibold mt-8 mb-3">What Actually Helps</h3>
+      <h3 className="text-xl font-semibold mt-8 mb-3">What May Help</h3>
 
       <ul className="space-y-2 mb-6">
         <li>
-          <strong>Eat smaller meals.</strong> This is the most effective single intervention. Your
-          stomach is emptying slower now. If you put a full-size meal into a stomach that is
-          operating at half speed, you will feel sick. Eat half of what you used to eat, twice as
-          often.
+          <strong>Eat smaller meals.</strong> Your stomach empties more slowly on these drugs, so a
+          full-size meal can make you feel sick.
         </li>
         <li>
-          <strong>Avoid high-fat foods.</strong> Fat delays gastric emptying further. Combining a
-          GLP-1 drug that slows your stomach with a greasy meal is a recipe for misery.
+          <strong>Avoid high-fat foods.</strong> Fat delays gastric emptying further.
         </li>
         <li>
-          <strong>Do not lie down after eating.</strong> Stay upright for at least 30 minutes. This
-          is simple gravity helping food move in the right direction.
+          <strong>Do not lie down after eating.</strong> Staying upright for a while can help with
+          nausea and reflux.
         </li>
         <li>
-          <strong>Ginger, real ginger.</strong> Ginger tea, ginger chews, or ginger supplements (250
-          mg four times daily) have evidence supporting their anti-nausea effect, originally studied
-          for pregnancy-related nausea but applicable here too.
+          <strong>Ginger is unproven here.</strong> Ginger may help nausea in pregnancy. No good
+          evidence was found for GLP-1 nausea. Check with your doctor if you take other medicines.
         </li>
         <li>
-          <strong>Stay hydrated.</strong> Dehydration worsens nausea. Sip water throughout the day
-          rather than drinking large amounts at once.
+          <strong>Stay hydrated.</strong> Sip water throughout the day rather than drinking large
+          amounts at once.
         </li>
         <li>
-          <strong>Talk to your doctor about slower titration.</strong> There is no rule that says
-          you must follow the standard dose escalation timeline. Many prescribers will extend each
-          dose level from 4 weeks to 6 or 8 weeks if side effects are significant.
+          <strong>Tell your prescriber.</strong> If side effects are hard to live with, ask about
+          the dose schedule. Do not change it yourself.
         </li>
       </ul>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">The Full GI Side Effect Spectrum</h2>
 
       <p>
-        Nausea gets the attention, but GLP-1 medications affect the entire gastrointestinal tract.
-        Here is the full picture from the clinical trial data.
+        GLP-1 medications affect the whole gut. These rates are from the main weight loss trial of
+        each drug. Each cell shows the drug first, then placebo.
       </p>
 
       <div className="overflow-x-auto my-8">
@@ -132,102 +109,74 @@ const GLP1SideEffectsWhatToExpectPageContent = (
           <thead>
             <tr className="bg-gray-50 dark:bg-gray-800">
               <th className="px-4 py-3 text-left font-semibold">Side Effect</th>
-              <th className="px-4 py-3 text-left font-semibold">Semaglutide 2.4 mg (STEP 1)</th>
-              <th className="px-4 py-3 text-left font-semibold">Tirzepatide 15 mg (SURMOUNT-1)</th>
-              <th className="px-4 py-3 text-left font-semibold">Placebo</th>
+              <th className="px-4 py-3 text-left font-semibold">
+                Semaglutide 2.4 mg / placebo (STEP 1)
+              </th>
+              <th className="px-4 py-3 text-left font-semibold">
+                Tirzepatide 15 mg / placebo (SURMOUNT-1)
+              </th>
             </tr>
           </thead>
           <tbody className="divide-y divide-gray-200 dark:divide-gray-700">
             <tr>
               <td className="px-4 py-3">Nausea</td>
-              <td className="px-4 py-3">44.2%</td>
-              <td className="px-4 py-3">33.3%</td>
-              <td className="px-4 py-3">17.4%</td>
+              <td className="px-4 py-3">44.2% / 17.4%</td>
+              <td className="px-4 py-3">31.0% / 9.5%</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Diarrhea</td>
-              <td className="px-4 py-3">30.0%</td>
-              <td className="px-4 py-3">25.4%</td>
-              <td className="px-4 py-3">15.7%</td>
+              <td className="px-4 py-3">31.5% / 15.9%</td>
+              <td className="px-4 py-3">23.0% / 7.3%</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Vomiting</td>
-              <td className="px-4 py-3">24.8%</td>
-              <td className="px-4 py-3">12.2%</td>
-              <td className="px-4 py-3">6.2%</td>
+              <td className="px-4 py-3">24.8% / 6.6%</td>
+              <td className="px-4 py-3">12.2% / 1.7%</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Constipation</td>
-              <td className="px-4 py-3">24.2%</td>
-              <td className="px-4 py-3">20.9%</td>
-              <td className="px-4 py-3">10.5%</td>
+              <td className="px-4 py-3">23.4% / 9.5%</td>
+              <td className="px-4 py-3">11.7% / 5.8%</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Abdominal pain</td>
-              <td className="px-4 py-3">15.2%</td>
-              <td className="px-4 py-3">14.0%</td>
-              <td className="px-4 py-3">10.2%</td>
+              <td className="px-4 py-3">10.0% / 5.5%</td>
+              <td className="px-4 py-3">4.9% / 3.3%</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Dyspepsia (indigestion)</td>
-              <td className="px-4 py-3">8.6%</td>
-              <td className="px-4 py-3">9.2%</td>
-              <td className="px-4 py-3">3.8%</td>
-            </tr>
-            <tr>
-              <td className="px-4 py-3">GERD/acid reflux</td>
-              <td className="px-4 py-3">5.0%</td>
-              <td className="px-4 py-3">5.6%</td>
-              <td className="px-4 py-3">1.8%</td>
-            </tr>
-            <tr>
-              <td className="px-4 py-3">Flatulence</td>
-              <td className="px-4 py-3">4.2%</td>
-              <td className="px-4 py-3">4.1%</td>
-              <td className="px-4 py-3">2.8%</td>
+              <td className="px-4 py-3">10.3% / 3.5%</td>
+              <td className="px-4 py-3">11.3% / 4.2%</td>
             </tr>
           </tbody>
         </table>
       </div>
 
       <p>
-        A few things stand out. First, notice the placebo rates. Nausea was reported by 17% of
-        people taking a placebo. That is partly because GI complaints are incredibly common in
-        general, and partly the nocebo effect (expecting side effects makes you more likely to
-        experience them).
+        Some people on placebo had these symptoms too, because stomach complaints are common in
+        general.
       </p>
 
       <p>
-        Second, diarrhea and constipation are nearly equally common, which seems contradictory until
-        you understand that GLP-1 medications alter gut motility in complex ways. Some people
-        experience one, some the other, and some alternate between the two, especially during dose
-        changes.
-      </p>
-
-      <p>
-        Third, vomiting rates are notably lower with tirzepatide (12.2%) than semaglutide (24.8%).
-        If nausea and vomiting are your primary concern, this is worth discussing with your
-        prescriber.
+        The two columns come from different trials, so compare them with care. In SURMOUNT-5, which
+        compared the two drugs directly, nausea was similar (44% each). Vomiting was lower with
+        tirzepatide (15% vs 21%), and fewer people stopped because of GI effects (2.7% vs 5.6%).
       </p>
 
       <h3 className="text-xl font-semibold mt-8 mb-3">Managing Constipation</h3>
 
+      <p>GLP-1 medications slow the gut, which can cause constipation.</p>
+
       <p>
-        Constipation on GLP-1 medications is a direct result of slowed gastric emptying extending
-        into slower transit throughout the entire GI tract. If food moves through your stomach more
-        slowly, everything downstream slows too.
+        Add fiber gradually, drink enough, and walk after meals. If that does not work, ask a doctor
+        or pharmacist about an over-the-counter laxative. The MiraLAX label says not to use it for
+        more than 7 days, and to ask a doctor first if you have nausea, vomiting, abdominal pain or
+        kidney disease.
       </p>
 
       <p>
-        Practical fixes: increase fiber intake gradually (too much too fast will make things worse),
-        drink at least 2 liters of water daily, and walk for 15-20 minutes after meals. If those do
-        not work, an over-the-counter osmotic laxative like polyethylene glycol (Miralax) is safe
-        for daily use. Stool softeners like docusate (Colace) are another option.
-      </p>
-
-      <p>
-        Do not ignore constipation for weeks. Severe cases can progress to bowel obstruction, which
-        is a medical emergency. If you have not had a bowel movement in 3-4 days, call your doctor.
+        Call your doctor if constipation does not improve. Get care right away if it comes with
+        severe belly pain or vomiting.
       </p>
 
       <AdBlock format="horizontal" />
@@ -235,11 +184,10 @@ const GLP1SideEffectsWhatToExpectPageContent = (
       <h2 className="text-2xl font-bold mt-10 mb-4">“Ozempic Face” and Muscle Loss</h2>
 
       <p>
-        The term “Ozempic face” went viral in 2023 and has caused more anxiety than it probably
-        should have. What people call “Ozempic face” is not a drug-specific side effect. It is what
-        happens when anyone loses 15-25% of their body weight relatively quickly: the fat pads in
-        the face deflate, and the skin (especially in people over 40 whose skin has less elasticity)
-        sags.
+        The term “Ozempic face” went viral in 2023 and has caused a lot of worry. What people call
+        “Ozempic face” is not a drug-specific side effect. It is what happens when anyone loses
+        15-25% of their body weight relatively quickly: the fat pads in the face deflate, and the
+        skin (especially in people over 40 whose skin has less elasticity) sags.
       </p>
 
       <p>
@@ -249,60 +197,31 @@ const GLP1SideEffectsWhatToExpectPageContent = (
       </p>
 
       <p>
-        The real concern is not the cosmetic facial change. It is what that facial change
-        represents: overall lean mass loss. When you see dramatic facial wasting, the person has
-        lost significant muscle mass throughout their body, not just facial fat.
+        In SURMOUNT-1, about a quarter of the weight lost on tirzepatide was lean mass, the same
+        share as with placebo. Lean mass includes water and organs as well as muscle.
       </p>
 
       <p>
-        Data from STEP trials and body composition substudy analyses consistently show that
-        approximately 25-40% of weight lost on semaglutide is lean body mass. In a person who loses
-        40 pounds, that means 10-16 pounds of muscle gone along with the fat.
-      </p>
-
-      <p>
-        This is not inevitable. A 2024 study in JAMA Network Open found that participants who
-        combined semaglutide with a structured resistance training program and high-protein diet
-        (1.6 g/kg/day) lost significantly less lean mass than those on medication alone. The
-        resistance training group preserved roughly 80% of their lean mass compared to about 65% in
-        the medication-only group.
-      </p>
-
-      <p>
-        The prescription is clear: lift weights and eat protein. It will not fully prevent lean mass
-        loss, but it dramatically reduces it. If you want to figure out exactly how much protein you
-        should be targeting, our{' '}
+        Protein and resistance training may help limit muscle loss. Research on resistance training
+        together with GLP-1 drugs is still limited. Our{' '}
         <Link href="/glp1-calculator" className="text-blue-600 dark:text-blue-400 hover:underline">
-          GLP-1 nutrition calculator
+          GLP-1 calculator
         </Link>{' '}
-        personalizes recommendations based on your weight, activity level, and specific medication.
+        gives a rough protein range to discuss with your prescriber or dietitian.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Gallbladder Issues</h2>
 
       <p>
-        This one is real and underappreciated. Rapid weight loss increases the risk of gallstones,
-        and GLP-1 medications may add to that risk through their effects on gallbladder motility.
+        Rapid weight loss raises the risk of gallstones, and GLP-1 medications may add to that risk.
       </p>
 
       <p>
         In the STEP 1 trial, gallbladder-related disorders (gallstones, cholecystitis, biliary
-        colic) occurred in 2.6% of the semaglutide group versus 1.2% in the placebo group. In
-        SURMOUNT-1, rates were similar, around 0.6-1.7% depending on the dose.
+        colic) occurred in 2.6% of the semaglutide group versus 1.2% in the placebo group.
       </p>
 
-      <p>
-        Those percentages sound small, but in a population of millions of people taking these drugs,
-        that translates to tens of thousands of gallbladder events. Some require surgery
-        (cholecystectomy).
-      </p>
-
-      <p>
-        The mechanism is straightforward. When you lose weight rapidly, your liver secretes more
-        cholesterol into bile. Simultaneously, the gallbladder is not emptying as efficiently
-        because of the GLP-1 effect on smooth muscle motility. More cholesterol plus slower emptying
-        equals higher gallstone risk.
-      </p>
+      <p>Some cases need surgery to remove the gallbladder.</p>
 
       <p>
         Warning signs include: sudden sharp pain in the right upper abdomen (especially after eating
@@ -312,90 +231,52 @@ const GLP1SideEffectsWhatToExpectPageContent = (
       </p>
 
       <p>
-        Risk factors that increase your chances: being female (gallstones are 2-3 times more common
-        in women), rapid weight loss (more than 1.5 kg per week), history of gallstones, and being
-        over age 40.
+        The risk is higher if you are female, over 40, losing weight quickly, or have had gallstones
+        before.
       </p>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">Pancreatitis: Separating Fact from Fear</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">Pancreatitis</h2>
 
       <p>
-        The pancreatitis concern has been debated since the early days of GLP-1 medications. It is a
-        legitimate topic. But the data is far more nuanced than the fear-mongering suggests.
+        A 2025 meta-analysis of 62 randomized trials found a slightly higher risk of pancreatitis
+        with GLP-1 drugs. The authors said the difference is likely small. FDA labels carry a
+        warning about acute pancreatitis, including fatal cases.
       </p>
 
-      <p>
-        First, the background. GLP-1 receptors exist on pancreatic cells. Early animal studies
-        showed potential changes in pancreatic tissue. Some case reports of pancreatitis in patients
-        taking liraglutide (an older GLP-1 drug) raised alarm.
-      </p>
+      <p>In STEP 1, 3 people on semaglutide (0.2%) and none on placebo had acute pancreatitis.</p>
 
       <p>
-        Here is what the large-scale human data shows. In the STEP trials, acute pancreatitis
-        occurred in about 0.2% of participants on semaglutide versus 0.1% on placebo. In the LEADER
-        cardiovascular outcomes trial (liraglutide, over 9,000 patients followed for nearly 4
-        years), there was no statistically significant increase in pancreatitis risk.
+        Tell your prescriber if you have ever had pancreatitis. It is not a listed contraindication,
+        but it matters to the decision.
       </p>
 
       <p>
-        A 2023 meta-analysis published in Diabetes Care that pooled data from multiple GLP-1 trials
-        covering more than 150,000 patient-years of exposure found no statistically significant
-        increase in pancreatitis risk compared to placebo.
-      </p>
-
-      <p>
-        My read: there is likely a very small increase in risk that is difficult to detect even in
-        large trials because pancreatitis is uncommon at baseline. The risk does not approach the
-        level that should prevent people from taking these medications, unless they have a history
-        of pancreatitis, which is listed as a contraindication.
-      </p>
-
-      <p>
-        If you experience severe abdominal pain that radiates to your back, does not improve with
-        position changes, and is accompanied by nausea and vomiting, stop the medication and go to
-        the emergency room. Acute pancreatitis requires immediate medical evaluation.
+        If you have severe abdominal pain that does not go away, go to the emergency room and say
+        that you take a GLP-1 drug. The pain may spread to your back and may come with vomiting.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">The Thyroid Cancer Question</h2>
 
       <p>
-        Every GLP-1 medication carries a black box warning about thyroid C-cell tumors. This is the
-        scariest-sounding thing in the prescribing information, and it deserves a careful look.
+        The weight loss drugs semaglutide, tirzepatide and liraglutide carry a boxed warning about
+        thyroid C-cell tumors.
       </p>
 
       <p>
-        The background: in rodent studies, semaglutide and tirzepatide caused dose-dependent
-        increases in thyroid C-cell tumors, including medullary thyroid carcinoma (MTC). The doses
-        used were significantly higher relative to body weight than human doses, and rodents were
-        exposed for their entire lifetimes (2 years, which is roughly equivalent to a human
-        lifetime).
+        In rodents, these drugs caused thyroid C-cell tumors, including medullary thyroid carcinoma
+        (MTC). The Wegovy label says these tumors occurred in rodents at clinically relevant
+        exposures. It is not known whether the drugs cause them in people.
       </p>
 
       <p>
-        Rodents have far more GLP-1 receptors on their thyroid C-cells than humans do. This is a
-        well-documented species difference. It means the rat findings may not translate to humans at
-        all.
+        A 2024 Scandinavian study in The BMJ followed 145,410 GLP-1 users for a mean of 3.9 years.
+        It found no substantial increase in thyroid cancer (hazard ratio 0.93, 95% CI 0.66 to 1.31).
+        The authors could not rule out a small increase. Most users took liraglutide, and medullary
+        cancers were too few to judge (1.19, 0.37 to 3.86).
       </p>
 
       <p>
-        What does the human data show? A 2024 analysis published in The BMJ looked at semaglutide
-        use in over 300,000 patients with a median follow-up of about 3 years and found no signal
-        for increased thyroid cancer risk. A separate Scandinavian study using national registry
-        data from Denmark, Norway, and Sweden that tracked GLP-1 use over multiple years also found
-        no increased risk of MTC.
-      </p>
-
-      <p>
-        But there is a critical caveat. MTC is extremely rare (about 500-1,000 new cases per year in
-        the US). Even a doubling of risk might take decades to become detectable in epidemiological
-        studies. We simply do not have 20-year data on semaglutide use in humans.
-      </p>
-
-      <p>
-        This is why the contraindication for personal or family history of MTC or MEN2 exists. If
-        you are already at elevated risk for MTC, the theoretical concern warrants avoiding these
-        drugs. For everyone else, the current evidence is reassuring but not yet definitive. This is
-        one of those situations where the honest answer is that we are still watching.
+        People with a personal or family history of MTC, or with MEN2, should not take these drugs.
       </p>
 
       <AdBlock format="horizontal" />
@@ -405,137 +286,142 @@ const GLP1SideEffectsWhatToExpectPageContent = (
       <h3 className="text-xl font-semibold mt-8 mb-3">Injection Site Reactions</h3>
 
       <p>
-        Redness, swelling, or itching at the injection site occurred in about 3-5% of trial
-        participants. These are almost always mild and self-limiting. Rotating injection sites
-        (abdomen, thigh, upper arm) minimizes recurrence.
+        Reported by 1.4% of people on Wegovy 2.4 mg and 6% to 8% on Zepbound in trials. Changing
+        where you inject each week can help.
       </p>
 
       <h3 className="text-xl font-semibold mt-8 mb-3">Headache</h3>
 
       <p>
-        Reported in about 14% of semaglutide users versus 10% on placebo. Often related to
-        dehydration or reduced caloric intake. If you went from eating 2,500 calories to 1,400
-        calories in a week because your appetite vanished, a headache is not surprising. Ensure
-        adequate hydration and do not let your calorie intake drop below 1,200 (women) or 1,500
-        (men) without medical supervision.
+        In STEP 1, 15.2% of people on semaglutide reported headaches, versus 12.2% on placebo.
+        Drinking or eating too little can cause headaches.
       </p>
 
       <h3 className="text-xl font-semibold mt-8 mb-3">Fatigue</h3>
 
       <p>
-        Fatigue is common in the first few weeks and again during dose increases. It is partly
-        metabolic (your body is adjusting to lower caloric intake) and partly because nausea is
-        draining. It typically resolves as side effects stabilize.
+        Some people feel tired, especially when they are eating much less or feeling sick. Tell your
+        prescriber if it does not improve.
       </p>
 
       <h3 className="text-xl font-semibold mt-8 mb-3">Hair Loss</h3>
 
       <p>
-        This has been widely reported anecdotally, though clinical trial data is limited. Rapid
-        weight loss of any kind can trigger telogen effluvium, a temporary shedding caused by the
-        physiological stress of significant calorie restriction. It typically begins 2-4 months
-        after starting the medication and resolves within 6-12 months as the body adjusts to its new
-        weight. Ensuring adequate protein, iron, zinc, and biotin intake can help.
+        In trials it was reported by 3.3% on Wegovy 2.4 mg (1% on placebo), 5.8% on 7.2 mg, and 7.1%
+        of women on Zepbound (1.3% on placebo). Rapid weight loss of any kind can cause temporary
+        shedding. Talk to your doctor if it worries you.
       </p>
 
       <h3 className="text-xl font-semibold mt-8 mb-3">Mental Health Effects</h3>
 
       <p>
-        The European Medicines Agency reviewed reports of suicidal ideation and self-harm in GLP-1
-        users in 2023. Their conclusion: no causal link was established. The FDA conducted a similar
-        review and reached the same conclusion in 2024. However, ongoing monitoring continues. If
-        you notice new or worsening depression, anxiety, or suicidal thoughts while taking a GLP-1
-        medication, report it to your doctor immediately.
+        In January 2026 the FDA reviewed 91 trials, found no increased risk of suicidal thoughts or
+        behavior, and asked companies to remove the warning from Saxenda, Wegovy and Zepbound. If
+        you notice new or worsening depression, anxiety, or suicidal thoughts, tell a doctor right
+        away.
       </p>
 
-      <h3 className="text-xl font-semibold mt-8 mb-3">Gastroparesis Concerns</h3>
+      <h3 className="text-xl font-semibold mt-8 mb-3">Slow Stomach Emptying and Anesthesia</h3>
 
       <p>
-        GLP-1 medications slow gastric emptying by design. In rare cases, this can become
-        pathologically slow (gastroparesis). Reports of severe gastroparesis requiring
-        hospitalization have emerged in post-marketing surveillance. The risk appears to be higher
-        in people who already have some degree of impaired gastric motility (common in long-standing
-        diabetes) and in those taking the highest doses.
+        GLP-1 medications slow stomach emptying by design. In rare cases it becomes severe
+        (gastroparesis). A 2023 study in JAMA linked GLP-1 drugs used for weight loss to a higher
+        risk of gastroparesis than another weight loss drug.
       </p>
 
       <p>
-        There have also been concerns about food retained in the stomach during general anesthesia
-        in patients taking GLP-1s. The American Society of Anesthesiologists released guidance in
-        2023 recommending that patients hold their GLP-1 medication for at least one week before any
-        elective surgery requiring general anesthesia. Tell your anesthesiologist that you are
-        taking a GLP-1 drug before any procedure.
+        Food can stay in the stomach during anesthesia. Guidance from several medical societies in
+        2024 says most patients can keep taking their GLP-1 drug before elective surgery. Some need
+        a liquid diet for 24 hours, or a delay while the dose is still rising. Do not decide this
+        yourself. Tell your surgeon, anesthesiologist and prescriber well before any procedure with
+        anesthesia or deep sedation.
       </p>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">Quick Reference: Side Effect Management</h2>
+      <h3 className="text-xl font-semibold mt-8 mb-3">Sudden Vision Loss</h3>
+      <p>
+        In November 2026 the FDA required GLP-1 labels to warn about a rare eye condition called
+        NAION. The risk is described as potential, and a causal link has not been established. It
+        can cause sudden, painless vision loss in one eye, often noticed on waking. Contact a health
+        care professional right away if this happens. People with type 2 diabetes can also have
+        worsening diabetic retinopathy.
+      </p>
+      <h3 className="text-xl font-semibold mt-8 mb-3">Low Blood Sugar</h3>
+      <p>
+        The risk is higher if you also take insulin or a sulfonylurea. Your prescriber may need to
+        lower those doses. Do not change them yourself.
+      </p>
+      <h3 className="text-xl font-semibold mt-8 mb-3">Birth Control Pills</h3>
+      <p>
+        Tirzepatide may make birth control pills less reliable. The Zepbound label says to switch to
+        a non-oral method, or add a barrier method, for 4 weeks after starting and 4 weeks after
+        each dose increase.
+      </p>
+      <h2 className="text-2xl font-bold mt-10 mb-4">Quick Reference: What May Help</h2>
 
       <div className="overflow-x-auto my-8">
         <table className="min-w-full text-sm border border-gray-200 dark:border-gray-700">
           <thead>
             <tr className="bg-gray-50 dark:bg-gray-800">
               <th className="px-4 py-3 text-left font-semibold">Side Effect</th>
-              <th className="px-4 py-3 text-left font-semibold">When It Peaks</th>
+
               <th className="px-4 py-3 text-left font-semibold">What Helps</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-gray-200 dark:divide-gray-700">
             <tr>
               <td className="px-4 py-3">Nausea</td>
-              <td className="px-4 py-3">Week 1-2 of each new dose</td>
+
               <td className="px-4 py-3">
-                Small meals, avoid fatty foods, ginger, stay upright after eating
+                Small meals, less fatty food, staying upright after eating
               </td>
             </tr>
             <tr>
               <td className="px-4 py-3">Vomiting</td>
-              <td className="px-4 py-3">Week 1-2 of each new dose</td>
+
               <td className="px-4 py-3">
-                Smaller portions, bland foods, slow titration, ondansetron if prescribed
+                Smaller portions, bland foods. Call your prescriber if you cannot keep fluids down
               </td>
             </tr>
             <tr>
               <td className="px-4 py-3">Constipation</td>
-              <td className="px-4 py-3">Ongoing, especially at higher doses</td>
+
               <td className="px-4 py-3">
-                Fiber, 2+ liters water daily, walking, Miralax if needed
+                Fiber, fluids, walking, and a laxative if your doctor or pharmacist agrees
               </td>
             </tr>
             <tr>
               <td className="px-4 py-3">Diarrhea</td>
-              <td className="px-4 py-3">First 4-6 weeks</td>
+
               <td className="px-4 py-3">
-                Avoid sugar alcohols and high-fat foods, stay hydrated, usually self-resolving
+                Fluids, less fatty food. Call your doctor if it does not stop
               </td>
             </tr>
             <tr>
               <td className="px-4 py-3">Headache</td>
-              <td className="px-4 py-3">First 2-4 weeks</td>
-              <td className="px-4 py-3">Hydration, adequate calorie intake, OTC pain relief</td>
+
+              <td className="px-4 py-3">
+                Drinking and eating enough. Ask a pharmacist about pain relief
+              </td>
             </tr>
             <tr>
               <td className="px-4 py-3">Fatigue</td>
-              <td className="px-4 py-3">First 2-4 weeks and during dose increases</td>
-              <td className="px-4 py-3">
-                Ensure adequate calories and protein, prioritize sleep, usually temporary
-              </td>
+
+              <td className="px-4 py-3">Eating enough, rest</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Hair loss</td>
-              <td className="px-4 py-3">Months 2-4 of treatment</td>
-              <td className="px-4 py-3">
-                Adequate protein, iron, zinc, biotin; temporary and self-resolving
-              </td>
+
+              <td className="px-4 py-3">Often temporary. Talk to your doctor if it worries you</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Injection site reactions</td>
-              <td className="px-4 py-3">First few injections</td>
-              <td className="px-4 py-3">Rotate sites, inject at room temperature</td>
+
+              <td className="px-4 py-3">Changing where you inject</td>
             </tr>
             <tr>
               <td className="px-4 py-3">GERD/reflux</td>
-              <td className="px-4 py-3">Ongoing</td>
-              <td className="px-4 py-3">
-                Small meals, avoid eating before bed, elevate head of bed, antacids if needed
-              </td>
+
+              <td className="px-4 py-3">Small meals, not eating close to bedtime</td>
             </tr>
           </tbody>
         </table>
@@ -543,10 +429,7 @@ const GLP1SideEffectsWhatToExpectPageContent = (
 
       <h2 className="text-2xl font-bold mt-10 mb-4">When to Call Your Doctor</h2>
 
-      <p>
-        Most GLP-1 side effects are manageable at home. But some situations require prompt medical
-        attention. Do not wait on these.
-      </p>
+      <p>Many side effects are mild. These situations need medical attention quickly.</p>
 
       <div className="neumorph-card rounded-xl p-6 my-8 bg-red-50 dark:bg-red-900/20">
         <h3 className="text-xl font-semibold mb-3 text-gray-900 dark:text-white">
@@ -559,7 +442,7 @@ const GLP1SideEffectsWhatToExpectPageContent = (
           </li>
           <li>
             <strong>Persistent vomiting for more than 24 hours</strong> or inability to keep fluids
-            down. Dehydration risk is real.
+            down. This can cause dehydration.
           </li>
           <li>
             <strong>Signs of allergic reaction:</strong> difficulty breathing, facial swelling,
@@ -570,15 +453,19 @@ const GLP1SideEffectsWhatToExpectPageContent = (
             Could indicate gallbladder problems.
           </li>
           <li>
-            <strong>Vision changes.</strong> Rarely, rapid blood sugar improvements in diabetic
-            patients can worsen diabetic retinopathy temporarily.
+            <strong>Sudden vision loss or change,</strong> often painless and in one eye. Contact a
+            health care professional right away.
           </li>
           <li>
             <strong>Signs of severe dehydration:</strong> dark urine, dizziness when standing, rapid
             heartbeat, confusion.
           </li>
           <li>
-            <strong>New or worsening depression, anxiety, or suicidal thoughts.</strong>
+            <strong>Signs of low blood sugar:</strong> shaking, sweating, confusion, fast heartbeat.
+          </li>
+          <li>
+            <strong>New or worsening depression, anxiety, or suicidal thoughts.</strong> In the US
+            you can call or text 988 at any time.
           </li>
           <li>
             <strong>A lump or swelling in your neck,</strong> difficulty swallowing, or persistent
@@ -587,108 +474,216 @@ const GLP1SideEffectsWhatToExpectPageContent = (
         </ul>
       </div>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">The Side Effects Nobody Warns You About</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">Other Changes People Report</h2>
+
+      <p>These come up in daily life more than in trial tables.</p>
 
       <p>
-        There are a few things that do not show up in clinical trial adverse event tables but matter
-        in real life.
+        <strong>Your relationship with food may change.</strong> Eating can be a source of pleasure,
+        comfort or company. Some people miss that when the drug takes away their appetite.
       </p>
 
       <p>
-        <strong>Your relationship with food will change.</strong> For many people, eating was a
-        source of pleasure, comfort, or social connection. When the medication removes the drive to
-        eat, some people experience a form of grief. Food stops being exciting. Meals become
-        obligatory. This is not depression in the clinical sense, but it is an adjustment that
-        catches people off guard.
+        <strong>Eating with others may feel different.</strong> You may finish much less than the
+        people you eat with.
       </p>
 
       <p>
-        <strong>Social eating becomes awkward.</strong> When your friends order full entrees and you
-        can barely finish an appetizer, it changes the dynamic. When you cannot have that second
-        drink because your stomach cannot handle it, people notice. Some people find this isolating.
-      </p>
-
-      <p>
-        <strong>Alcohol tolerance drops significantly.</strong> Multiple patient reports and
-        emerging research suggest that GLP-1 medications reduce alcohol cravings and tolerance. A
-        2023 study in The Journal of Clinical Endocrinology &amp; Metabolism confirmed that
-        semaglutide reduces alcohol intake in people with alcohol use disorder. Even without a
-        formal diagnosis, many patients report needing significantly less alcohol to feel its
-        effects, and hangovers become worse. Be cautious with alcohol, especially in the early
-        months.
-      </p>
-
-      <p>
-        <strong>The “last meal” phenomenon.</strong> Some people find that their ability to enjoy
-        certain foods disappears entirely. Foods they used to love become nauseating. This is
-        usually temporary, but in some cases, specific food aversions persist for the duration of
-        treatment.
+        <strong>Alcohol.</strong> In a 9-week trial of 48 adults with alcohol use disorder, low-dose
+        semaglutide reduced craving and drinks per drinking day, but not the number of drinking
+        days. Larger trials are needed.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Putting It All in Context</h2>
 
       <p>
-        Side effects are the cost of entry with any medication. The question is always whether the
-        benefits justify the costs. For GLP-1 medications, the calculus looks like this: you are
-        trading GI discomfort (mostly temporary) and the ongoing costs of the medication for 15-22%
-        weight loss, significant cardiometabolic improvement, and a 20% reduction in cardiovascular
-        events.
+        The question is whether the benefits are worth it for you. In adults without diabetes,
+        average weight loss was about 15% with semaglutide 2.4 mg and 15% to 21% with tirzepatide.
+        In people with existing cardiovascular disease, semaglutide cut major cardiovascular events
+        by 20%. Talk it through with your prescriber.
       </p>
 
       <p>
-        For most people with clinically significant obesity, that trade-off is favorable. But it is
-        a trade-off, and you should go in with realistic expectations about what the first few
-        months will feel like.
-      </p>
-
-      <p>
-        The single most important thing you can do to reduce side effects and improve outcomes is to
-        titrate slowly, eat adequate protein, stay hydrated, and do resistance training. If you want
-        personalized nutrition targets for your specific medication, use our{' '}
+        For a rough idea of calorie and protein targets on your medication, use our{' '}
         <Link href="/glp1-calculator" className="text-blue-600 dark:text-blue-400 hover:underline">
-          GLP-1 nutrition calculator
-        </Link>{' '}
-        to get started.
+          GLP-1 calculator
+        </Link>
+        .
       </p>
 
       <p>
-        And if side effects become unmanageable, tell your doctor. Slower titration, dose
-        adjustment, or switching to a different medication in the class are all valid options.
-        Suffering in silence is not required.
+        If side effects become hard to live with, tell your prescriber. There may be other options.
+        Do not change or stop a dose on your own.
       </p>
 
       <div className="neumorph p-6 rounded-lg mt-8">
         <h2 className="text-xl font-semibold mb-4">Sources</h2>
         <ul className="space-y-1 text-sm text-gray-600 dark:text-gray-400">
           <li>
-            Wilding JPH, et al. “Once-Weekly Semaglutide in Adults with Overweight or Obesity.”
-            NEJM, 2021. (STEP 1 safety data)
+            <a
+              href="https://discovery.ucl.ac.uk/id/eprint/10127569/1/nejmoa2032183.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Wilding JPH, et al. Once-Weekly Semaglutide in Adults with Overweight or Obesity.
+              NEJM, 2021
+            </a>{' '}
+            (STEP 1)
           </li>
           <li>
             Jastreboff AM, et al. “Tirzepatide Once Weekly for the Treatment of Obesity.” NEJM,
             2022. (SURMOUNT-1 safety data)
           </li>
-          <li>Wegovy (semaglutide) Prescribing Information. Novo Nordisk, 2024 revision.</li>
-          <li>Zepbound (tirzepatide) Prescribing Information. Eli Lilly, 2024 revision.</li>
           <li>
-            Sodhi M, et al. “Risk of Gastrointestinal Adverse Events Associated With Glucagon-Like
-            Peptide-1 Receptor Agonists for Weight Loss.” JAMA, 2023.
+            <a
+              href="https://pubmed.ncbi.nlm.nih.gov/40353578/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Tirzepatide as Compared with Semaglutide for the Treatment of Obesity. NEJM, 2025
+            </a>{' '}
+            (SURMOUNT-5)
           </li>
           <li>
-            European Medicines Agency. “GLP-1 receptor agonists: reports of suicidal ideation and
-            self-harm.” EMA Review, 2023.
+            <a
+              href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Wegovy (semaglutide) prescribing information, DailyMed
+            </a>
           </li>
           <li>
-            FDA. “Update on FDA’s ongoing evaluation of reports of suicidal thoughts or actions in
-            patients taking GLP-1 receptor agonists.” 2024.
+            <a
+              href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Zepbound (tirzepatide) prescribing information, DailyMed
+            </a>
           </li>
           <li>
-            American Society of Anesthesiologists. “Consensus-Based Guidance on Preoperative
-            Management of Patients on GLP-1 Receptor Agonists.” 2023.
+            <a
+              href="https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              FDA. Safety labeling changes for GLP-1 receptor agonists (NAION), November 2026
+            </a>
           </li>
           <li>
-            Wharton S, et al. “Semaglutide, Alcohol Consumption, and Alcohol Use Disorder.” JCEM,
-            2023.
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10557026/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Sodhi M, et al. Risk of Gastrointestinal Adverse Events Associated With GLP-1 Receptor
+              Agonists for Weight Loss. JAMA, 2023
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12457091/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Wen J, et al. Meta-analysis of pancreatitis risk with GLP-1 drugs in 62 randomized
+              trials. Endocrinol Diabetes Metab, 2025
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11004669/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              GLP-1 receptor agonist use and risk of thyroid cancer: Scandinavian cohort study. BMJ,
+              2024
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              FDA. Request to remove the suicidal behavior and ideation warning, January 2026
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.eurekalert.org/news-releases/1063110"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Multi-society guidance on GLP-1 drugs before surgery, 2024
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11965027/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Look M, et al. Body composition substudy of SURMOUNT-1. Diabetes Obes Metab, 2025
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11450469/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Tinsley GM, Heymsfield SB. Review of lean mass loss with GLP-1 drugs, protein and
+              resistance training. J Endocr Soc, 2024
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11822619/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Hendershot CS, et al. Once-weekly semaglutide in adults with alcohol use disorder.
+              JAMA Psychiatry, 2025
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.nccih.nih.gov/health/ginger"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              NCCIH. Ginger
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1771d3bf-954d-49ea-b260-3d356e5dcfa5"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              MiraLAX label, DailyMed
+            </a>
+          </li>
+          <li>
+            Lincoff AM, et al. “Semaglutide and Cardiovascular Outcomes in Obesity without
+            Diabetes.” NEJM, 2023. (SELECT)
           </li>
         </ul>
       </div>

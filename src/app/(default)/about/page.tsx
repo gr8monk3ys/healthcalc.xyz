@@ -57,12 +57,12 @@ export default function AboutPage() {
       <div className="neumorph mb-10">
         <h2 className="text-2xl font-semibold mb-4">Who Writes the Content</h2>
         <p className="mb-4 text-gray-600 dark:text-gray-400">
-          HealthCalc is written and maintained by the HealthCalc editorial team. Each calculator is
-          checked against the published formula it cites, and its results are tested against
-          hand-computed reference values.
+          HealthCalc is built and written by one software engineer, not a medical team. Each
+          calculator is checked against the published formula it cites, and its results are tested
+          against hand-computed reference values.
         </p>
         <p className="text-gray-600 dark:text-gray-400">
-          You can read more about our review process on the{' '}
+          You can read more about how pages are checked on the{' '}
           <Link href="/about/editorial" className="font-bold underline">
             editorial standards
           </Link>{' '}

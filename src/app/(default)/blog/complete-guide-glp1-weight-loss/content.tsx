@@ -9,7 +9,9 @@ const CompleteGuideGLP1WeightLossPageContent = (
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
         GLP-1 Medications for Weight Loss: What the Research Actually Shows
       </h1>
-      <p className="text-gray-500 italic">Published: January 5, 2026 &bull; 18 min read</p>
+      <p className="text-gray-500 italic">
+        Published: January 5, 2026 &bull; Updated December 26, 2026 &bull; 12 min read
+      </p>
     </div>
 
     <div className="prose prose-lg max-w-none">
@@ -21,35 +23,26 @@ const CompleteGuideGLP1WeightLossPageContent = (
             brain, slowing gastric emptying, and reducing appetite at a neurological level
           </li>
           <li>
-            Semaglutide (Wegovy) produces average weight loss of about 15% of body weight over 68
-            weeks. Tirzepatide (Zepbound) averages 20-22% in the same timeframe.
+            Semaglutide 2.4 mg (Wegovy) averaged about 15% weight loss over 68 weeks in STEP 1.
+            Tirzepatide (Zepbound) averaged 15% to 21% over 72 weeks in SURMOUNT-1, depending on the
+            dose.
           </li>
           <li>
             Weight regain is real: the STEP 1 extension trial showed participants regained roughly
             two-thirds of lost weight within one year of stopping the medication
           </li>
           <li>
-            Monthly costs without insurance range from $900 to $1,350, though manufacturer discount
-            programs and compounding pharmacies have changed the pricing picture
+            The makers’ self-pay prices for Wegovy and Zepbound start at $149 to $299 a month for
+            the lowest doses (December 2026)
           </li>
-          <li>
-            These medications work best when combined with a high-protein diet and resistance
-            training to preserve lean muscle mass
-          </li>
+          <li>Protein and resistance training may help limit muscle loss</li>
         </ul>
       </div>
 
       <p>
-        I want to be upfront about something. GLP-1 medications produce weight loss that no pill or
-        injection could before. They are also wildly overhyped, poorly understood by most people
-        taking them, and surrounded by misinformation from every direction. Pharma companies
-        oversell the benefits. Social media undersells the risks. And most coverage glosses over the
-        single biggest question: what happens when you stop?
-      </p>
-
-      <p>
-        This guide is my attempt to lay out what the clinical data actually shows. Not the
-        marketing. Not the TikTok testimonials. The research.
+        GLP-1 medications can produce a lot of weight loss. They also cause side effects, cost a
+        lot, and much of the weight tends to come back when people stop. This guide covers what the
+        trials found.
       </p>
 
       <AdBlock format="horizontal" />
@@ -85,9 +78,8 @@ const CompleteGuideGLP1WeightLossPageContent = (
       </p>
 
       <p>
-        This is not a willpower drug. It is changing the hormonal signaling in your brain. People on
-        these medications consistently report that “food noise,” the constant background chatter
-        about what to eat next, goes quiet. That is a neurological effect, not a psychological one.
+        Some people on these medications report that “food noise,” the constant background thoughts
+        about what to eat next, goes quiet.
       </p>
 
       <div className="my-8 border-t-4 border-ink pt-2">
@@ -131,27 +123,23 @@ const CompleteGuideGLP1WeightLossPageContent = (
 
       <p>
         But averages hide a lot of variation. Roughly one-third of participants lost more than 20%
-        of their body weight. About 10% lost less than 5%. Individual response varies enormously,
-        and nobody fully understands why yet.
+        of their body weight. About 14% lost less than 5%.
       </p>
 
       <p>
         STEP 2 looked at semaglutide in people with type 2 diabetes. Weight loss was lower (about
-        9.6% at 68 weeks), which tells us something important: diabetes changes the metabolic
-        equation. People with insulin resistance tend to lose less weight on these medications.
+        9.6% at 68 weeks), and other trials show the same pattern in people with diabetes.
       </p>
 
       <p>
         STEP 3 combined semaglutide with intensive behavioral therapy (meal replacements, exercise
         coaching, 30 counseling sessions). Weight loss was 16%, slightly better than medication
-        alone. The takeaway: the drug does most of the heavy lifting, but lifestyle intervention
-        adds a real but modest benefit.
+        alone.
       </p>
 
       <p>
-        STEP 5 extended the treatment to 104 weeks (2 years). Average weight loss was 15.2%, and it
-        held for the duration of treatment. The medication keeps working as long as you keep taking
-        it.
+        STEP 5 extended the treatment to 104 weeks (2 years). Average weight loss at two years was
+        15.2%.
       </p>
 
       <h3 className="text-xl font-semibold mt-8 mb-3">Tirzepatide: The SURMOUNT Trial Program</h3>
@@ -163,15 +151,8 @@ const CompleteGuideGLP1WeightLossPageContent = (
       </p>
 
       <p>
-        The results stood out. At the highest dose (15 mg), participants lost an average of 22.5% of
-        their body weight over 72 weeks. At the middle dose (10 mg), it was 21.4%. At the lowest
-        dose (5 mg), 15%.
-      </p>
-
-      <p>
-        To put those numbers in context: bariatric surgery, which is the most effective weight loss
-        intervention we have, typically produces 25-30% weight loss. Tirzepatide at the highest dose
-        is getting within striking distance of surgical results without surgery.
+        At the highest dose (15 mg), participants lost an average of 20.9% of their body weight over
+        72 weeks. At 10 mg it was 19.5%. At 5 mg it was 15.0%.
       </p>
 
       <p>
@@ -224,14 +205,14 @@ const CompleteGuideGLP1WeightLossPageContent = (
               <td className="px-4 py-3">Tirzepatide 15 mg</td>
               <td className="px-4 py-3">Non-diabetic, BMI 30+</td>
               <td className="px-4 py-3">72 weeks</td>
-              <td className="px-4 py-3 font-semibold">22.5%</td>
+              <td className="px-4 py-3 font-semibold">20.9%</td>
             </tr>
             <tr>
               <td className="px-4 py-3">SURMOUNT-1</td>
               <td className="px-4 py-3">Tirzepatide 10 mg</td>
               <td className="px-4 py-3">Non-diabetic, BMI 30+</td>
               <td className="px-4 py-3">72 weeks</td>
-              <td className="px-4 py-3 font-semibold">21.4%</td>
+              <td className="px-4 py-3 font-semibold">19.5%</td>
             </tr>
             <tr>
               <td className="px-4 py-3">SURMOUNT-2</td>
@@ -246,60 +227,32 @@ const CompleteGuideGLP1WeightLossPageContent = (
 
       <AdBlock format="horizontal" />
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">Who Responds Best (and Who Doesn’t)</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">How Much Response Varies</h2>
 
       <p>
-        Not everyone loses the same amount. Post-hoc analyses from the STEP trials have identified
-        some patterns worth knowing about.
+        Not everyone loses the same amount. In the trials above, people with type 2 diabetes lost
+        less on average.
       </p>
 
       <p>
-        People without type 2 diabetes tend to lose more weight. This is consistent across every
-        major trial. Younger participants generally respond better than older ones, though the
-        difference is modest. Women tend to lose a slightly higher percentage of body weight than
-        men, possibly because women start with higher body fat percentages.
+        Early response is a clue. In a STEP 4 analysis, 96% of people who had lost at least 5% by
+        week 20 and stayed on semaglutide were at or above 5% at week 68. Missing that mark early
+        did not reliably predict failure.
       </p>
 
-      <p>
-        Higher starting BMI does not necessarily predict greater percentage weight loss, which
-        surprises a lot of people. Someone with a BMI of 32 might lose 18% of their body weight
-        while someone with a BMI of 45 loses 12%. The absolute pounds lost may be higher at higher
-        weights, but the percentage can go either way.
-      </p>
-
-      <p>
-        One strong predictor: early response. A 2023 analysis published in Lancet Diabetes &amp;
-        Endocrinology found that weight loss at 12 weeks was a reliable predictor of weight loss at
-        68 weeks. If you have lost at least 5% of your body weight by week 12, you are likely to be
-        a strong responder. If you have lost less than 2%, your long-term results are likely to be
-        modest.
-      </p>
-
-      <p>
-        This matters for practical decision-making. If after 3 months at a therapeutic dose you are
-        seeing minimal results, it may be worth discussing alternatives with your doctor rather than
-        assuming the drug just needs more time.
-      </p>
-
-      <h2 className="text-2xl font-bold mt-10 mb-4">
-        The Weight Regain Problem Nobody Wants to Talk About
-      </h2>
-
-      <p>Here is where the conversation gets uncomfortable.</p>
+      <h2 className="text-2xl font-bold mt-10 mb-4">Weight Regain After Stopping</h2>
 
       <p>
         The STEP 1 trial extension study, published in the journal Diabetes, Obesity and Metabolism
-        in 2022, followed participants for one year after they stopped taking semaglutide. The
-        results were sobering. Participants regained approximately two-thirds of the weight they had
-        lost within 52 weeks of discontinuation. They also lost the cardiometabolic improvements
-        they had achieved (improvements in blood pressure, blood sugar, and lipids partially
-        reversed).
+        in 2022, followed participants for one year after they stopped taking semaglutide.
+        Participants regained approximately two-thirds of the weight they had lost within 52 weeks
+        of discontinuation. They also lost the cardiometabolic improvements they had achieved
+        (improvements in blood pressure, blood sugar, and lipids partially reversed).
       </p>
 
       <p>
-        SURMOUNT-4 showed a nearly identical pattern with tirzepatide. Participants who switched
-        from tirzepatide to placebo regained about half their lost weight in 52 weeks, and the
-        trajectory suggested further regain would continue.
+        SURMOUNT-4 showed a similar pattern with tirzepatide. Participants who switched from
+        tirzepatide to placebo regained about half their lost weight in 52 weeks.
       </p>
 
       <p>
@@ -311,13 +264,14 @@ const CompleteGuideGLP1WeightLossPageContent = (
 
       <p>
         For most people, GLP-1 medications work best as a long-term treatment, not a short course.
-        That changes the math on cost and access entirely.
+        Ask your prescriber before you stop.
       </p>
 
       <p>
-        Some researchers are exploring whether lower maintenance doses might prevent full regain. A
-        2024 Obesity study examined using half-doses after initial weight loss was achieved and
-        found partial maintenance of weight loss, but the data is still preliminary.
+        SURMOUNT-MAINTAIN tested lower doses after a year of treatment. People who stayed on
+        tirzepatide 10 or 15 mg kept about 97% of their weight loss a year later. Those cut to 5 mg
+        kept 68%, and those switched to placebo kept 43%. Your prescriber decides whether to change
+        a dose.
       </p>
 
       <div className="my-8 border-t-4 border-ink pt-2">
@@ -325,181 +279,167 @@ const CompleteGuideGLP1WeightLossPageContent = (
           Plan for the Long Term
         </h3>
         <p className="text-gray-700 dark:text-gray-300 mb-4">
-          If you are starting a GLP-1 medication, building sustainable nutrition habits from the
-          beginning is critical. Our{' '}
+          Our{' '}
           <Link
             href="/glp1-calculator"
             className="text-blue-600 dark:text-blue-400 hover:underline"
           >
             GLP-1 calculator
           </Link>{' '}
-          helps you set protein and calorie targets that support muscle preservation, which is one
-          of the most important factors in long-term weight maintenance.
+          gives rough calorie and protein targets to discuss with your prescriber or dietitian.
         </p>
       </div>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">The Muscle Loss Problem</h2>
 
       <p>
-        When you lose weight rapidly, you do not just lose fat. You lose muscle too. This is true
-        regardless of how you lose the weight, but GLP-1 medications create a specific challenge:
-        they suppress appetite so aggressively that many people struggle to eat enough protein.
+        When you lose weight, you lose lean mass as well as fat, however you do it. A low appetite
+        can also make it hard to eat enough protein.
       </p>
 
       <p>
-        Data from the STEP trials showed that about 25-40% of total weight lost was lean body mass
-        rather than fat. That is a higher ratio than what you would expect from a well-managed diet
-        with adequate protein and resistance training.
+        In SURMOUNT-1, about a quarter of the weight lost on tirzepatide was lean mass, the same
+        share as with placebo. Lean mass includes water and organs as well as muscle.
       </p>
 
-      <p>
-        Why does this matter? Muscle mass is your metabolic engine. It determines how many calories
-        you burn at rest, it protects your joints, it keeps you functional as you age. Losing 30
-        pounds of fat and 15 pounds of muscle leaves you lighter but metabolically worse off than
-        losing 40 pounds of fat and 5 pounds of muscle.
-      </p>
+      <p>Muscle helps you stay strong and mobile as you age, so it is worth protecting.</p>
 
       <p>
-        The fix is straightforward in theory: eat enough protein (at least 1.2 grams per kilogram of
-        body weight, ideally 1.6-2.0 g/kg) and do resistance training at least twice a week. In
-        practice, when nausea is making it hard to eat a full meal, hitting 120+ grams of protein
-        daily feels like a second job.
+        A 2025 joint advisory reports proposed protein targets of 1.2 to 1.6 g/kg a day during
+        weight loss, or 80 to 120 g a day. It says extra protein is probably not enough without
+        strength training. Ask your clinician first if you have kidney disease.
       </p>
 
-      <p>
-        Prioritize protein at every meal. Eat your protein first before anything else on the plate.
-        Consider protein supplements if whole food is not realistic. This is not optional advice if
-        you want to come out of GLP-1 treatment in good shape.
-      </p>
+      <p>If you fill up quickly, eating the protein on your plate first can help.</p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Who Should Consider GLP-1 Medications</h2>
 
       <p>
-        The FDA-approved criteria for Wegovy (semaglutide for weight loss) are: BMI of 30 or
-        greater, or BMI of 27 or greater with at least one weight-related comorbidity (type 2
-        diabetes, high blood pressure, high cholesterol, or obstructive sleep apnea).
+        For weight loss in adults, the FDA-approved criteria for Wegovy are: BMI of 30 or greater,
+        or BMI of 27 or greater with at least one weight-related comorbidity (type 2 diabetes, high
+        blood pressure, high cholesterol, or obstructive sleep apnea).
       </p>
 
       <p>
-        In my view, the people who benefit most have already tried lifestyle changes and hit a
-        biological wall. Someone who has been eating well and exercising consistently for years but
-        cannot get their weight below a certain threshold. Someone whose hunger signals are
-        dysregulated at a hormonal level, not someone who skips breakfast and eats fast food and has
-        never seriously tried.
+        Wegovy is also approved to lower the risk of major cardiovascular events in adults with
+        heart disease and obesity or overweight, and for a liver disease called MASH with moderate
+        to advanced scarring. Zepbound is also approved for moderate to severe obstructive sleep
+        apnea in adults with obesity.
       </p>
 
-      <p>
-        I know that last sentence will be controversial. But these drugs have real side effects and
-        cost a fortune. You may need to take them indefinitely. Starting them before exhausting
-        simpler approaches does not make sense to me.
-      </p>
-
-      <h3 className="text-xl font-semibold mt-8 mb-3">Who Should Not Take GLP-1 Medications</h3>
+      <h3 className="text-xl font-semibold mt-8 mb-3">
+        Who Should Not Take Them, or Should Ask First
+      </h3>
 
       <ul className="space-y-2 mb-6">
         <li>
-          <strong>Personal or family history of medullary thyroid carcinoma (MTC).</strong> This is
-          an absolute contraindication. Semaglutide and tirzepatide caused thyroid C-cell tumors in
-          rodent studies. More on what this means for humans below.
+          <strong>Personal or family history of medullary thyroid carcinoma (MTC).</strong> People
+          with this history should not take these drugs. Semaglutide and tirzepatide caused thyroid
+          C-cell tumors in rodents. It is not known whether they cause them in people.
         </li>
         <li>
           <strong>
             Personal or family history of Multiple Endocrine Neoplasia syndrome type 2 (MEN2).
           </strong>{' '}
-          Same thyroid concern.
+          The same warning applies.
         </li>
         <li>
           <strong>History of pancreatitis.</strong> GLP-1 medications can increase the risk of
-          pancreatitis, so a prior history is a relative contraindication.
+          pancreatitis, so tell your prescriber about any prior history.
         </li>
         <li>
-          <strong>Pregnancy or planning pregnancy.</strong> These medications should be stopped at
-          least 2 months before trying to conceive, given semaglutide’s long half-life.
+          <strong>Pregnancy or planning pregnancy.</strong> Semaglutide labels say to stop at least
+          2 months before a planned pregnancy. The Zepbound label gives no set time, so ask your
+          prescriber. If you become pregnant, contact your prescriber right away.
         </li>
         <li>
           <strong>Severe gastroparesis.</strong> Since GLP-1s slow gastric emptying, they can worsen
           pre-existing motility disorders.
         </li>
         <li>
-          <strong>Active eating disorders.</strong> The appetite suppression can mask and worsen
-          disordered eating patterns. This one does not get discussed enough.
+          <strong>Active eating disorders.</strong> Appetite suppression can mask or worsen
+          disordered eating. Tell your prescriber.
+        </li>
+      </ul>
+
+      <h3 className="text-xl font-semibold mt-8 mb-3">Warnings to Know Before You Start</h3>
+      <ul className="space-y-2 mb-6">
+        <li>
+          <strong>Sudden vision loss.</strong> In November 2026 the FDA required GLP-1 labels to
+          warn about a potential risk of NAION, a rare eye condition. A causal link has not been
+          established. If you have sudden vision loss or change, contact a health care professional
+          right away.
+        </li>
+        <li>
+          <strong>Low blood sugar.</strong> The risk is higher if you also take insulin or a
+          sulfonylurea. Your prescriber may need to lower those doses. Do not change them yourself.
+        </li>
+        <li>
+          <strong>Birth control pills.</strong> Tirzepatide may make them less reliable. The
+          Zepbound label says to switch to a non-oral method, or add a barrier method, for 4 weeks
+          after starting and 4 weeks after each dose increase.
         </li>
       </ul>
 
       <AdBlock format="horizontal" />
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">The Cost Reality</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">What It Costs</h2>
 
-      <p>Let’s talk money, because this is where the rubber meets the road for most people.</p>
-
+      <p>
+        Prices change often. These are the makers’ own self-pay prices, checked on December 26,
+        2026. They apply when you buy without insurance.
+      </p>
       <div className="overflow-x-auto my-8">
         <table className="min-w-full text-sm border border-gray-200 dark:border-gray-700">
           <thead>
             <tr className="bg-gray-50 dark:bg-gray-800">
               <th className="px-4 py-3 text-left font-semibold">Medication</th>
-              <th className="px-4 py-3 text-left font-semibold">List Price/Month</th>
-              <th className="px-4 py-3 text-left font-semibold">With Manufacturer Savings</th>
-              <th className="px-4 py-3 text-left font-semibold">With Good Insurance</th>
+              <th className="px-4 py-3 text-left font-semibold">
+                Self-pay price per month from the maker
+              </th>
             </tr>
           </thead>
           <tbody className="divide-y divide-gray-200 dark:divide-gray-700">
             <tr>
-              <td className="px-4 py-3">Wegovy (semaglutide)</td>
-              <td className="px-4 py-3">~$1,350/month</td>
-              <td className="px-4 py-3">Varies, often $0-$500</td>
-              <td className="px-4 py-3">$25-$150 copay</td>
+              <td className="px-4 py-3">Wegovy tablets</td>
+              <td className="px-4 py-3">$149 (1.5 mg), $199 (4 mg), $299 (9 mg and 25 mg)</td>
             </tr>
             <tr>
-              <td className="px-4 py-3">Zepbound (tirzepatide)</td>
-              <td className="px-4 py-3">~$1,060/month</td>
-              <td className="px-4 py-3">$550 savings card available</td>
-              <td className="px-4 py-3">$25-$150 copay</td>
+              <td className="px-4 py-3">Wegovy pens</td>
+              <td className="px-4 py-3">$349 (up to 2.4 mg), $399 (7.2 mg)</td>
             </tr>
             <tr>
-              <td className="px-4 py-3">Ozempic (semaglutide, off-label)</td>
-              <td className="px-4 py-3">~$935/month</td>
-              <td className="px-4 py-3">Diabetes savings programs</td>
-              <td className="px-4 py-3">$25-$100 copay</td>
-            </tr>
-            <tr>
-              <td className="px-4 py-3">Compounded semaglutide</td>
-              <td className="px-4 py-3">$200-$500/month</td>
-              <td className="px-4 py-3">N/A</td>
-              <td className="px-4 py-3">Not covered</td>
+              <td className="px-4 py-3">Zepbound</td>
+              <td className="px-4 py-3">
+                $299 (2.5 mg), $399 (5 mg), $449 (7.5 mg to 15 mg, if you refill within 45 days)
+              </td>
             </tr>
           </tbody>
         </table>
       </div>
-
       <p>
-        Insurance coverage is wildly inconsistent. Medicare does not cover weight loss medications
-        (though legislation to change this has been introduced). Many private insurers cover Wegovy
-        or Zepbound but require prior authorization and evidence of failed lifestyle interventions.
-        Some employers explicitly exclude obesity medications from their plans.
+        Insurance coverage varies. Since July 1, 2026, the temporary Medicare GLP-1 Bridge covers
+        Wegovy, Foundayo and the Zepbound KwikPen for $50 a month for people who qualify. Many
+        private insurers cover Wegovy or Zepbound but require prior authorization and evidence of
+        failed lifestyle interventions. Some employers explicitly exclude obesity medications from
+        their plans.
       </p>
 
       <p>
-        The compounded semaglutide market exploded in 2023-2024 while brand-name drugs were in
-        shortage. Compounding pharmacies were legally allowed to produce semaglutide because the FDA
-        had listed it as “in shortage.” As shortages resolve, the FDA has moved to restrict
-        compounding, creating a gray area. Compounded versions are cheaper but come with questions
-        about quality control, dosing accuracy, and legal status that change month to month.
+        Compounded versions are not FDA-approved. The FDA declared both shortages over by February
+        2025. By October 31, 2026 it had received more than 1,150 adverse event reports for
+        compounded semaglutide and more than 900 for compounded tirzepatide. Dosing errors have put
+        people in the hospital.
       </p>
 
       <p>
-        If you are paying out of pocket, you are looking at a minimum of $10,000-$16,000 per year
-        for brand-name medications. That is a significant financial commitment, especially for a
-        drug you may need to take indefinitely.
+        At $299 to $449 a month, a year costs about $3,600 to $5,400. Weigh that before you start,
+        since you may need the drug for a long time.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">
         Beyond Weight: Other Benefits the Trials Found
       </h2>
-
-      <p>
-        The weight loss gets all the headlines. But the metabolic improvements may matter more in
-        the long run.
-      </p>
 
       <p>
         The SELECT trial, published in the New England Journal of Medicine in 2023, studied
@@ -510,11 +450,6 @@ const CompleteGuideGLP1WeightLossPageContent = (
       </p>
 
       <p>
-        That is a big number. For comparison, statins typically reduce cardiovascular events by
-        about 25-30%. Semaglutide is in the same neighborhood.
-      </p>
-
-      <p>
         The trials also documented: lower hemoglobin A1c (even in non-diabetic patients), blood
         pressure reductions averaging 4-6 mmHg systolic, better triglycerides and HDL cholesterol,
         lower C-reactive protein (a marker of systemic inflammation), and reduced liver fat content
@@ -522,66 +457,51 @@ const CompleteGuideGLP1WeightLossPageContent = (
       </p>
 
       <p>
-        Research on kidney outcomes, sleep apnea, and heart failure is ongoing. Early results from
-        the FLOW trial showed a 24% reduction in kidney disease progression with semaglutide. The
-        trial was stopped early because the benefit was large enough that continuing the placebo arm
-        was considered unethical.
+        In FLOW, semaglutide 1 mg cut major kidney events by 24% in people with type 2 diabetes and
+        chronic kidney disease.
       </p>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">Making It Work: Practical Recommendations</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">Practical Points</h2>
 
       <p>
-        Based on my reading of the literature and talking to clinicians who prescribe these drugs
-        daily, here is what actually matters for getting the best results.
-      </p>
-
-      <p>
-        <strong>Protein first, always.</strong> Aim for 1.2 to 2.0 grams per kilogram of body weight
-        daily. At every meal, eat your protein source before anything else. When your appetite is
-        suppressed and you can only eat 1,200 calories, those calories need to be mostly protein.
-        Use our{' '}
+        <strong>Protein.</strong> Our{' '}
         <Link href="/glp1-calculator" className="text-blue-600 dark:text-blue-400 hover:underline">
-          GLP-1 nutrition calculator
+          GLP-1 calculator
         </Link>{' '}
-        to get personalized targets based on your specific medication and goals.
+        estimates a protein range within the 2025 advisory’s proposed targets.
       </p>
 
       <p>
-        <strong>Resistance train consistently.</strong> Two to three sessions per week. Compound
-        movements: squats, deadlifts, rows, presses. This is the single most important thing you can
-        do to preserve muscle mass while losing weight on GLP-1s.
+        <strong>Resistance training.</strong> Two to three sessions a week may help limit muscle
+        loss. Research on training together with GLP-1 drugs is still limited.
       </p>
 
       <p>
-        <strong>Drink more water than you think you need.</strong> Nausea, constipation, and
-        headaches all get worse when you are dehydrated. At least 2 liters daily. More if you are
-        exercising.
+        <strong>Fluids.</strong> Vomiting and diarrhea can dehydrate you. Contact your prescriber if
+        you cannot keep fluids down. Follow your doctor’s advice on fluids if you have heart or
+        kidney disease.
       </p>
 
       <p>
-        <strong>Titrate slowly.</strong> Every GLP-1 medication has a dose escalation schedule for a
-        reason. Rushing to the highest dose increases side effects without meaningfully accelerating
-        weight loss. If your provider wants to jump you straight to a maintenance dose, push back.
+        <strong>Dose schedule.</strong> The labels raise the dose in steps to limit side effects.
+        Take questions about timing to your prescriber, and do not change the dose yourself.
       </p>
 
       <p>
-        <strong>Track more than the scale number.</strong> Body measurements, progress photos, how
-        your clothes fit, energy levels, blood work. The scale alone tells you almost nothing about
-        whether you are losing fat or muscle.
+        <strong>More than the scale.</strong> The scale does not show whether you are losing fat or
+        muscle. Waist measurements and how strong you feel can add to the picture.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">The Bottom Line</h2>
 
       <p>
-        GLP-1 medications work. They produce weight loss that was previously only achievable through
-        surgery, and they improve cardiovascular outcomes and metabolic markers along the way.
+        GLP-1 medications can produce large weight loss. In people with existing cardiovascular
+        disease, semaglutide also lowered the risk of major cardiovascular events.
       </p>
 
       <p>
         They are also expensive, require long-term use, and cause real side effects in many people.
-        They do not replace good nutrition and exercise. The best outcomes come from treating them
-        as one piece of a plan that includes adequate protein, resistance training, and realistic
-        expectations about what happens when you stop.
+        They do not replace good nutrition and exercise.
       </p>
 
       <p>
@@ -590,20 +510,23 @@ const CompleteGuideGLP1WeightLossPageContent = (
         <Link href="/glp1-calculator" className="text-blue-600 dark:text-blue-400 hover:underline">
           GLP-1 calculator
         </Link>{' '}
-        to understand what your nutritional needs will look like on treatment. And go in with your
-        eyes open about both the benefits and the limitations.
-      </p>
-
-      <p>
-        These medications work. How well they work for you depends on everything you do around them.
+        for a rough idea of calorie and protein targets.
       </p>
 
       <div className="neumorph p-6 rounded-lg mt-8">
         <h2 className="text-xl font-semibold mb-4">Sources</h2>
         <ul className="space-y-1 text-sm text-gray-600 dark:text-gray-400">
           <li>
-            Wilding JPH, et al. “Once-Weekly Semaglutide in Adults with Overweight or Obesity.”
-            NEJM, 2021. (STEP 1)
+            <a
+              href="https://discovery.ucl.ac.uk/id/eprint/10127569/1/nejmoa2032183.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Wilding JPH, et al. Once-Weekly Semaglutide in Adults with Overweight or Obesity.
+              NEJM, 2021
+            </a>{' '}
+            (STEP 1)
           </li>
           <li>
             Davies M, et al. “Semaglutide 2.4 mg once a week in adults with overweight or obesity,
@@ -622,8 +545,8 @@ const CompleteGuideGLP1WeightLossPageContent = (
             2022. (SURMOUNT-1)
           </li>
           <li>
-            Garvey WT, et al. “Tirzepatide Once Weekly for the Treatment of Obesity in People with
-            Type 2 Diabetes.” NEJM, 2023. (SURMOUNT-2)
+            Garvey WT, et al. “Tirzepatide once weekly for the treatment of obesity in people with
+            type 2 diabetes.” Lancet, 2023. (SURMOUNT-2)
           </li>
           <li>
             Wilding JPH, et al. “Weight regain and cardiometabolic effects after withdrawal of
@@ -634,8 +557,151 @@ const CompleteGuideGLP1WeightLossPageContent = (
             Diabetes.” NEJM, 2023. (SELECT)
           </li>
           <li>
-            Perkovic V, et al. “Effects of Semaglutide on Chronic Kidney Disease in Patients with
-            Type 2 Diabetes.” NEJM, 2024. (FLOW)
+            <a
+              href="https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2024/05/29/17/23/flow"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Perkovic V, et al. Effects of Semaglutide on Chronic Kidney Disease in Patients with
+              Type 2 Diabetes. NEJM, 2024. American College of Cardiology summary
+            </a>{' '}
+            (FLOW)
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8265765/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Mosenzon O, et al. Early response analysis of STEP 4. J Endocr Soc, 2021
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.eurekalert.org/news-releases/1127798"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              SURMOUNT-MAINTAIN results, research news release, 2026
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11965027/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Look M, et al. Body composition substudy of SURMOUNT-1. Diabetes Obes Metab, 2025
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11450469/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Tinsley GM, Heymsfield SB. Review of lean mass loss with GLP-1 drugs, protein and
+              resistance training. J Endocr Soc, 2024
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12125019/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Mozaffarian D, et al. Nutritional priorities to support GLP-1 therapy for obesity: a
+              joint advisory. 2025
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              FDA. Safety labeling changes for GLP-1 receptor agonists (NAION), November 2026
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Wegovy (semaglutide) prescribing information, DailyMed
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Zepbound (tirzepatide) prescribing information, DailyMed
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.novocare.com/delivery/wegovy.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Wegovy self-pay prices, NovoCare
+            </a>{' '}
+            (checked December 26, 2026)
+          </li>
+          <li>
+            <a
+              href="https://www.lilly.com/lillydirect/medicines/zepbound"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Zepbound self-pay prices, LillyDirect
+            </a>{' '}
+            (checked December 26, 2026)
+          </li>
+          <li>
+            <a
+              href="https://www.medicare.gov/publications/12234-medicare-glp-1-bridge-glp-1-drugs-for-50-a-month.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Medicare GLP-1 Bridge fact sheet
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              FDA. Concerns with unapproved GLP-1 drugs used for weight loss
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.fda.gov/drugs/drug-alerts-and-statements/fda-clarifies-policies-compounders-national-glp-1-supply-begins-stabilize"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              FDA. Policies for compounders as the GLP-1 supply stabilizes
+            </a>
           </li>
         </ul>
       </div>

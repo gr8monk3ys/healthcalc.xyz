@@ -16,7 +16,7 @@ const ACRONYMS: Record<string, string> = {
   whr: 'WHR',
   absi: 'ABSI',
   ffmi: 'FFMI',
-  acft: 'ACFT',
+  acft: 'Army Fitness Test',
   vo2: 'VO2',
   glp1: 'GLP-1',
   hiit: 'HIIT',
