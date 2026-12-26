@@ -10,21 +10,41 @@ import {
 
 describe('Body Fat Calculation', () => {
   describe('calculateNavyMethodBodyFat', () => {
+    // Published inch form of the same Navy equations, as printed in
+    // Foulis et al. 2023 (PMC10282178). It is an independent check on the units:
+    // feeding inches to the centimeter equation reads up to 23 points low.
+    const inches = (cm: number) => cm / 2.54;
+    const publishedMale = (waist: number, neck: number, height: number) =>
+      86.01 * Math.log10(inches(waist - neck)) - 70.041 * Math.log10(inches(height)) + 36.76;
+    const publishedFemale = (waist: number, neck: number, height: number, hips: number) =>
+      163.205 * Math.log10(inches(waist + hips - neck)) -
+      97.684 * Math.log10(inches(height)) -
+      78.387;
+
+    it.each([
+      [90, 40, 178],
+      [85, 38, 180],
+      [110, 38, 175],
+      [78, 38, 183],
+    ])('matches the published male equation for waist %d, neck %d, height %d', (w, n, h) => {
+      const difference = calculateNavyMethodBodyFat('male', w, n, h) - publishedMale(w, n, h);
+      expect(Math.abs(difference)).toBeLessThan(1);
+    });
+
+    it.each([
+      [75, 33, 165, 100],
+      [90, 32, 165, 105],
+      [68, 31, 170, 92],
+    ])(
+      'matches the published female equation for waist %d, neck %d, height %d, hips %d',
+      (w, n, h, hips) => {
+        const difference =
+          calculateNavyMethodBodyFat('female', w, n, h, hips) - publishedFemale(w, n, h, hips);
+        expect(Math.abs(difference)).toBeLessThan(1);
+      }
+    );
+
     describe('Male calculations', () => {
-      it('should calculate body fat for average male', () => {
-        // Average male: 90cm waist, 38cm neck, 178cm height
-        const bodyFat = calculateNavyMethodBodyFat('male', 90, 38, 178);
-        expect(bodyFat).toBeGreaterThan(10);
-        expect(bodyFat).toBeLessThan(25);
-      });
-
-      it('should calculate body fat for fit male', () => {
-        // Fit male: 85cm waist, 38cm neck, 180cm height
-        const bodyFat = calculateNavyMethodBodyFat('male', 85, 38, 180);
-        expect(bodyFat).toBeGreaterThan(5);
-        expect(bodyFat).toBeLessThan(15);
-      });
-
       it('should calculate body fat for obese male', () => {
         // Larger waist, smaller neck
         const bodyFat = calculateNavyMethodBodyFat('male', 110, 38, 175);
@@ -45,27 +65,6 @@ describe('Body Fat Calculation', () => {
     });
 
     describe('Female calculations', () => {
-      it('should calculate body fat for average female', () => {
-        // Average female with higher body fat: 90cm waist, 32cm neck, 105cm hips, 165cm height
-        const bodyFat = calculateNavyMethodBodyFat('female', 90, 32, 165, 105);
-        expect(bodyFat).toBeGreaterThan(10);
-        expect(bodyFat).toBeLessThan(40);
-      });
-
-      it('should calculate body fat for fit female', () => {
-        // Fit female: 85cm waist, 33cm neck, 100cm hips, 168cm height
-        const bodyFat = calculateNavyMethodBodyFat('female', 85, 33, 168, 100);
-        expect(bodyFat).toBeGreaterThan(5);
-        expect(bodyFat).toBeLessThan(30);
-      });
-
-      it('should calculate body fat for athletic female', () => {
-        // Athletic female: 82cm waist, 34cm neck, 98cm hips, 170cm height
-        const bodyFat = calculateNavyMethodBodyFat('female', 82, 34, 170, 98);
-        expect(bodyFat).toBeGreaterThan(2);
-        expect(bodyFat).toBeLessThan(25);
-      });
-
       it('should throw error if hips not provided for female', () => {
         expect(() => calculateNavyMethodBodyFat('female', 71, 33, 165)).toThrow(
           'Hip measurement is required for women and must be positive'
@@ -490,8 +489,7 @@ describe('Body Fat Real-World Examples', () => {
   it('should calculate body fat for athlete male using Navy method', () => {
     // Athletic male: 85cm waist, 39cm neck, 180cm height
     const bodyFat = calculateNavyMethodBodyFat('male', 85, 39, 180);
-    expect(bodyFat).toBeGreaterThan(5);
-    expect(bodyFat).toBeLessThan(15);
+    expect(bodyFat).toBeCloseTo(15.3, 1);
     const category = getBodyFatCategory('male', bodyFat);
     expect(['Athletic', 'Fitness']).toContain(category.name);
   });

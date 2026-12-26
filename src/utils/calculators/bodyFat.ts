@@ -10,7 +10,7 @@
  *   Deurenberg et al. (1991). "Body mass index as a measure of body fatness"
  *   British Journal of Nutrition, 65(2), 105-114
  *
- * Formulas:
+ * Formulas (all lengths in centimeters):
  * - Navy Method (Male): 495 / (1.0324 - 0.19077 × log10(waist - neck) + 0.15456 × log10(height)) - 450
  * - Navy Method (Female): 495 / (1.29579 - 0.35004 × log10(waist + hip - neck) + 0.22100 × log10(height)) - 450
  * - BMI Method (Male): (1.20 × BMI) + (0.23 × Age) - 16.2
@@ -61,17 +61,14 @@ export function calculateNavyMethodBodyFat(
     throw new Error('All measurements must be valid numbers');
   }
 
-  // Convert cm to inches for the formula
-  const waistIn = waistCm / 2.54;
-  const neckIn = neckCm / 2.54;
-  const heightIn = heightCm / 2.54;
-
+  // These body-density coefficients take centimeters. The published inch version
+  // is a different equation (86.010 x log10(waist - neck) - ...), so do not convert.
   let bodyFatPercentage: number;
 
   if (gender === 'male') {
     // Men: %BF = 495 / (1.0324 - 0.19077 * log10(waist - neck) + 0.15456 * log10(height)) - 450
     bodyFatPercentage =
-      495 / (1.0324 - 0.19077 * Math.log10(waistIn - neckIn) + 0.15456 * Math.log10(heightIn)) -
+      495 / (1.0324 - 0.19077 * Math.log10(waistCm - neckCm) + 0.15456 * Math.log10(heightCm)) -
       450;
   } else {
     // Women: %BF = 495 / (1.29579 - 0.35004 * log10(waist + hip - neck) + 0.22100 * log10(height)) - 450
@@ -79,10 +76,9 @@ export function calculateNavyMethodBodyFat(
       throw new Error('Hip measurement is required for women using the Navy method');
     }
 
-    const hipsIn = hipsCm / 2.54;
     bodyFatPercentage =
       495 /
-        (1.29579 - 0.35004 * Math.log10(waistIn + hipsIn - neckIn) + 0.221 * Math.log10(heightIn)) -
+        (1.29579 - 0.35004 * Math.log10(waistCm + hipsCm - neckCm) + 0.221 * Math.log10(heightCm)) -
       450;
   }
 
