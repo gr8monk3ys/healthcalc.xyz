@@ -160,9 +160,9 @@ const BloodPressureNumbersExplainedPageContent = (
             </tr>
             <tr>
               <td className="py-2 pr-4 font-semibold">Hypertensive crisis</td>
-              <td className="py-2 pr-4">180 or higher</td>
+              <td className="py-2 pr-4">Above 180</td>
               <td className="py-2 pr-4">or</td>
-              <td className="py-2">120 or higher</td>
+              <td className="py-2">Above 120</td>
             </tr>
           </tbody>
         </table>
@@ -199,7 +199,7 @@ const BloodPressureNumbersExplainedPageContent = (
             systolic.
           </li>
           <li>
-            <strong>185/100</strong>: Hypertensive crisis - systolic is 180 or higher.
+            <strong>185/100</strong>: Hypertensive crisis - systolic is above 180.
           </li>
         </ul>
       </div>
@@ -308,7 +308,7 @@ const BloodPressureNumbersExplainedPageContent = (
       <h2 className="text-2xl font-bold mt-8 mb-4">When a Reading Is an Emergency</h2>
 
       <p>
-        A reading of 180/120 or higher is in the crisis range. The American Heart Association
+        A reading above 180/120 is in the crisis range. The American Heart Association
         advises waiting a minute and measuring again. If it is still that high and you have no
         symptoms, contact your healthcare provider promptly. If you have symptoms such as chest
         pain, shortness of breath, back pain, numbness or weakness, a change in vision, or
