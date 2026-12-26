@@ -1,7 +1,12 @@
 import { ActivityLevel, Gender } from '@/types/common';
 import { MacroGoal } from '@/types/macro';
 import { BodyFatMethod } from '@/types/bodyFat';
-import { calculateBMI, getBMICategory } from '@/utils/calculators/bmi';
+import {
+  calculateBMI,
+  calculateBMIPercentile,
+  getBMICategory,
+  getBMIPercentileCategory,
+} from '@/utils/calculators/bmi';
 import { calculateBMR, calculateTDEE, getActivityMultiplier } from '@/utils/calculators/tdee';
 import { calculateCalorieDeficit } from '@/utils/calculators/calorieDeficit';
 import { calculateBodyFat, getBodyFatCategory } from '@/utils/calculators/bodyFat';
@@ -46,6 +51,8 @@ interface BaseSharedInputs {
 }
 
 export interface SharedBmiInputs extends BaseSharedInputs {
+  /** Months since the last birthday, for a child. */
+  ageMonths?: number;
   heightCm: number;
   weightKg: number;
 }
@@ -223,6 +230,8 @@ function validateBmiInputs(input: unknown): input is SharedBmiInputs {
 
   return (
     validateBaseInputs(candidate) &&
+    (candidate.ageMonths === undefined ||
+      (Number.isInteger(candidate.ageMonths) && isInRange(candidate.ageMonths as number, 0, 11))) &&
     isFiniteNumber(candidate.heightCm) &&
     isFiniteNumber(candidate.weightKg) &&
     isInRange(candidate.heightCm, 50, 260) &&
@@ -429,8 +438,14 @@ function formatGender(gender: Gender): string {
 }
 
 function buildBmiSummary(input: SharedBmiInputs): SharedResultSummary {
-  const bmi = roundToOne(calculateBMI(input.heightCm, input.weightKg));
-  const category = getBMICategory(bmi).name;
+  const exactBmi = calculateBMI(input.heightCm, input.weightKg);
+  const bmi = roundToOne(exactBmi);
+  const isChild = input.age >= 2 && input.age < 20;
+  const category = isChild
+    ? getBMIPercentileCategory(
+        calculateBMIPercentile(exactBmi, input.age + (input.ageMonths ?? 0) / 12, input.gender)
+      ).name
+    : getBMICategory(bmi).name;
 
   return {
     calculator: 'bmi',
@@ -440,7 +455,11 @@ function buildBmiSummary(input: SharedBmiInputs): SharedResultSummary {
     secondaryValue: category,
     detail: `${input.heightCm} cm • ${roundToOne(input.weightKg)} kg`,
     accentColor:
-      category === 'Normal' ? '#10B981' : category === 'Underweight' ? '#3B82F6' : '#F59E0B',
+      category === 'Normal' || category === 'Healthy weight'
+        ? '#10B981'
+        : category === 'Underweight'
+          ? '#3B82F6'
+          : '#F59E0B',
   };
 }
 

@@ -215,6 +215,33 @@ describe('resultSharing', () => {
     }
   });
 
+  it('names a shared child BMI by percentile, not by the adult cut-offs', () => {
+    // Boy of 10, 138 cm, 31.6 kg: BMI 16.6, the median for his age.
+    const summary = (ageMonths?: number, weightKg = 31.6) =>
+      buildSharedResultSummary({
+        v: 1,
+        c: 'bmi',
+        i: { age: 10, ageMonths, gender: 'male', heightCm: 138, weightKg },
+      });
+
+    expect(summary().title).toBe('BMI 16.6 (Healthy weight)');
+    expect(summary().accentColor).toBe('#10B981');
+    expect(summary(0, 42.5).secondaryValue).toBe('Obese');
+    expect(summary(11, 42.5).secondaryValue).toBe('Overweight');
+  });
+
+  it('keeps the months in a shared child link and refuses impossible ones', () => {
+    const inputs = { age: 10, ageMonths: 7, gender: 'male', heightCm: 138, weightKg: 32 } as const;
+    const decode = (ageMonths: number) =>
+      decodeSharedResultToken(
+        buildSharedResultToken({ calculator: 'bmi', inputs: { ...inputs, ageMonths } })
+      );
+
+    expect(decode(7)?.i).toEqual(inputs);
+    expect(decode(12)).toBeNull();
+    expect(decode(1.5)).toBeNull();
+  });
+
   it('builds summary metadata for every supported payload', () => {
     const summaries = SUPPORTED_PAYLOADS.map(buildSharedResultSummary);
     const summaryAt = (index: number) => defined(summaries[index], `summary ${index}`);

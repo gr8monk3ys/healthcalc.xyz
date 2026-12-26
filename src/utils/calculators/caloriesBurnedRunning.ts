@@ -1,10 +1,11 @@
 import type { CaloriesBurnedRunningResult } from '@/types/caloriesBurnedRunning';
 import { interpolateMET, type MetTable } from './metInterpolation';
 
-const RUNNING_MET_TABLE: MetTable = [
+/** 2011 Compendium of Physical Activities, running, codes 12030 to 12132. */
+export const RUNNING_MET_TABLE: MetTable = [
   { speed: 5.0, met: 8.3 },
   { speed: 6.0, met: 9.8 },
-  { speed: 7.0, met: 11.5 },
+  { speed: 7.0, met: 11.0 },
   { speed: 8.0, met: 11.8 },
   { speed: 9.0, met: 12.8 },
   { speed: 10.0, met: 14.5 },

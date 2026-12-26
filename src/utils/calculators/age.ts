@@ -1,8 +1,5 @@
 import type { AgeResult } from '@/types/age';
-
-function parseDate(dateString: string): Date {
-  return new Date(`${dateString}T00:00:00`);
-}
+import { calendarDaysBetween, parseCalendarDate } from '@/utils/calendarDate';
 
 function daysInMonth(year: number, monthIndex: number): number {
   return new Date(year, monthIndex + 1, 0).getDate();
@@ -13,8 +10,8 @@ export function calculateAge(birthDate: string, referenceDate?: string): AgeResu
     throw new Error('Birth date is required');
   }
 
-  const birth = parseDate(birthDate);
-  const ref = referenceDate ? parseDate(referenceDate) : new Date();
+  const birth = parseCalendarDate(birthDate);
+  const ref = referenceDate ? parseCalendarDate(referenceDate) : new Date();
 
   if (Number.isNaN(birth.getTime()) || Number.isNaN(ref.getTime())) {
     throw new Error('Invalid date');
@@ -32,7 +29,9 @@ export function calculateAge(birthDate: string, referenceDate?: string): AgeResu
     months -= 1;
     const prevMonthIndex = (ref.getMonth() - 1 + 12) % 12;
     const prevMonthYear = prevMonthIndex === 11 ? ref.getFullYear() - 1 : ref.getFullYear();
-    days += daysInMonth(prevMonthYear, prevMonthIndex);
+    const prevMonthDays = daysInMonth(prevMonthYear, prevMonthIndex);
+    // Born on the 31st, the last whole month ends on the last day of a shorter month.
+    days = prevMonthDays - Math.min(birth.getDate(), prevMonthDays) + ref.getDate();
   }
 
   if (months < 0) {
@@ -40,7 +39,7 @@ export function calculateAge(birthDate: string, referenceDate?: string): AgeResu
     months += 12;
   }
 
-  const totalDays = Math.floor((ref.getTime() - birth.getTime()) / (1000 * 60 * 60 * 24));
+  const totalDays = calendarDaysBetween(birth, ref);
 
   return {
     years,

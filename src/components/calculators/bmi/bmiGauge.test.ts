@@ -1,5 +1,9 @@
 import { describe, it, expect } from 'vitest';
-import { BMI_GAUGE_SEGMENTS, getBMIGaugePosition } from './bmiGauge';
+import {
+  BMI_GAUGE_SEGMENTS,
+  CHILD_PERCENTILE_GAUGE_SEGMENTS,
+  getBMIGaugePosition,
+} from './bmiGauge';
 import { defined } from '@/test-utils/defined';
 
 describe('getBMIGaugePosition', () => {
@@ -8,6 +12,16 @@ describe('getBMIGaugePosition', () => {
 
     expect(position.segment).toBe('normal');
     expect(position.offset).toBeCloseTo(((24 - 18.5) / 6.5) * 100, 5);
+  });
+
+  it.each([
+    [4, 'underweight'],
+    [5, 'normal'],
+    [84, 'normal'],
+    [85, 'overweight'],
+    [95, 'obese'],
+  ] as const)('places a child at percentile %s in %s', (percentile, segment) => {
+    expect(getBMIGaugePosition(percentile, CHILD_PERCENTILE_GAUGE_SEGMENTS).segment).toBe(segment);
   });
 
   it.each([

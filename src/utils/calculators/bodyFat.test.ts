@@ -45,6 +45,21 @@ describe('Body Fat Calculation', () => {
     );
 
     describe('Male calculations', () => {
+      it('should calculate body fat for average male', () => {
+        // Average male: 90cm waist, 38cm neck, 178cm height
+        const bodyFat = calculateNavyMethodBodyFat('male', 90, 38, 178);
+        expect(bodyFat).toBeGreaterThan(10);
+        expect(bodyFat).toBeLessThan(25);
+      });
+
+      it('should calculate body fat for fit male', () => {
+        // Fit male: 85cm waist, 38cm neck, 180cm height
+        // density 1.0324 - 0.19077 × log(47) + 0.15456 × log(180)
+        //   = 1.0324 - 0.31899 + 0.34857 = 1.06199; 495 / 1.06199 - 450 = 16.1
+        const bodyFat = calculateNavyMethodBodyFat('male', 85, 38, 180);
+        expect(bodyFat).toBeCloseTo(16.1, 1);
+      });
+
       it('should calculate body fat for obese male', () => {
         // Larger waist, smaller neck
         const bodyFat = calculateNavyMethodBodyFat('male', 110, 38, 175);
@@ -65,6 +80,29 @@ describe('Body Fat Calculation', () => {
     });
 
     describe('Female calculations', () => {
+      it('should calculate body fat for average female', () => {
+        // Average female with higher body fat: 90cm waist, 32cm neck, 105cm hips, 165cm height
+        const bodyFat = calculateNavyMethodBodyFat('female', 90, 32, 165, 105);
+        expect(bodyFat).toBeGreaterThan(10);
+        expect(bodyFat).toBeLessThan(40);
+      });
+
+      it('should calculate body fat for a female with an 85cm waist', () => {
+        // 85cm waist, 33cm neck, 100cm hips, 168cm height
+        // density 1.29579 - 0.35004 × log(152) + 0.221 × log(168)
+        //   = 1.29579 - 0.76373 + 0.49179 = 1.02385; 495 / 1.02385 - 450 = 33.5
+        const bodyFat = calculateNavyMethodBodyFat('female', 85, 33, 168, 100);
+        expect(bodyFat).toBeCloseTo(33.5, 1);
+      });
+
+      it('should calculate body fat for a female with an 82cm waist', () => {
+        // 82cm waist, 34cm neck, 98cm hips, 170cm height
+        // density 1.29579 - 0.35004 × log(146) + 0.221 × log(170)
+        //   = 1.29579 - 0.75761 + 0.49293 = 1.03111; 495 / 1.03111 - 450 = 30.1
+        const bodyFat = calculateNavyMethodBodyFat('female', 82, 34, 170, 98);
+        expect(bodyFat).toBeCloseTo(30.1, 1);
+      });
+
       it('should throw error if hips not provided for female', () => {
         expect(() => calculateNavyMethodBodyFat('female', 71, 33, 165)).toThrow(
           'Hip measurement is required for women and must be positive'
@@ -516,10 +554,11 @@ describe('Body Fat Real-World Examples', () => {
 
   it('should calculate body fat for athlete male using Navy method', () => {
     // Athletic male: 85cm waist, 39cm neck, 180cm height
+    // density 1.0324 - 0.19077 × log(46) + 0.15456 × log(180)
+    //   = 1.0324 - 0.31721 + 0.34857 = 1.06376; 495 / 1.06376 - 450 = 15.3
     const bodyFat = calculateNavyMethodBodyFat('male', 85, 39, 180);
     expect(bodyFat).toBeCloseTo(15.3, 1);
-    const category = getBodyFatCategory('male', bodyFat);
-    expect(['Athletic', 'Fitness']).toContain(category.name);
+    expect(getBodyFatCategory('male', bodyFat).name).toBe('Fitness');
   });
 
   it('should calculate body fat for average female using Navy method', () => {

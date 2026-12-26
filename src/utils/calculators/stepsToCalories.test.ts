@@ -19,9 +19,10 @@ describe('Steps to Calories Calculator', () => {
 
   it('uses walking MET values for speeds below 5 mph', () => {
     const result = calculateStepsToCalories(6336, 30, 'in', 60, 70); // ~3 mph
+    // 3 mph is MET 3.5: 3.5 × 3.5 × 70 / 200 × 60 = 257.25
     expect(result.speedMph).toBe(3);
-    expect(result.calories).toBe(243);
-    expect(result.caloriesPerHour).toBe(243);
+    expect(result.calories).toBe(257);
+    expect(result.caloriesPerHour).toBe(257);
     expect(result.distanceMiles).toBe(3);
   });
 
@@ -34,9 +35,10 @@ describe('Steps to Calories Calculator', () => {
 
   it('interpolates MET between running table values', () => {
     const result = calculateStepsToCalories(13728, 30, 'in', 60, 70); // ~6.5 mph
+    // halfway between MET 9.8 and 11.0: 10.4 × 3.5 × 70 / 200 × 60 = 764.4
     expect(result.speedMph).toBe(6.5);
-    expect(result.calories).toBe(783);
-    expect(result.caloriesPerHour).toBe(783);
+    expect(result.calories).toBe(764);
+    expect(result.caloriesPerHour).toBe(764);
   });
 
   it('clamps to the slowest walking MET for very low speeds', () => {

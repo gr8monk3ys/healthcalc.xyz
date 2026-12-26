@@ -130,7 +130,7 @@ export function calculateMaximumFatLoss(formData: MaximumFatLossFormData): Maxim
     const biWeeklyDeficit = safeDeficit * 14;
     const fatLostKg = biWeeklyDeficit / CALORIES_PER_KG_FAT;
     currentWeight -= fatLostKg;
-    currentBodyFat = (((currentWeight * currentBodyFat) / 100 - fatLostKg) / currentWeight) * 100;
+    currentBodyFat = ((currentFatMass - fatLostKg) / currentWeight) * 100;
 
     // Ensure body fat doesn't go below minimum
     if (currentBodyFat < minBodyFat) {

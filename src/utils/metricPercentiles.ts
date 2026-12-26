@@ -31,7 +31,7 @@ const METRIC_DISTRIBUTIONS: Record<string, MetricDistribution> = {
  * Approximate the standard normal cumulative distribution function.
  * Abramowitz and Stegun approximation.
  */
-function normalCdf(z: number): number {
+export function normalCdf(z: number): number {
   const t = 1 / (1 + 0.2316419 * Math.abs(z));
   const d = 0.3989423 * Math.exp((-z * z) / 2);
   let prob =

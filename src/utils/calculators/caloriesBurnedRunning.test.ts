@@ -12,14 +12,13 @@ describe('Calories Burned Running Calculator', () => {
   });
 
   it('linearly interpolates MET between table speeds (6.5 mph)', () => {
-    // 6.5 mph is halfway between 6 mph (MET 9.8) and 7 mph (MET 11.5) → MET 10.65
-    // reported MET is rounded to 1 decimal: 10.65 → 10.7
-    // calories/min = (10.65 × 3.5 × 80) / 200 = 14.91 → 670.95 kcal over 45 min → 671
-    // per hour = 14.91 × 60 = 894.6 → 895
+    // 6.5 mph is halfway between 6 mph (MET 9.8) and 7 mph (MET 11.0) → MET 10.4
+    // calories/min = (10.4 × 3.5 × 80) / 200 = 14.56 → 655.2 kcal over 45 min → 655
+    // per hour = 14.56 × 60 = 873.6 → 874
     const result = calculateCaloriesBurnedRunning(80, 45, 6.5);
-    expect(result.met).toBe(10.7);
-    expect(result.calories).toBe(671);
-    expect(result.caloriesPerHour).toBe(895);
+    expect(result.met).toBe(10.4);
+    expect(result.calories).toBe(655);
+    expect(result.caloriesPerHour).toBe(874);
   });
 
   it('clamps MET below and above the table range', () => {

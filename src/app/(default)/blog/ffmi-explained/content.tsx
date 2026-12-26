@@ -101,7 +101,7 @@ const FFMIExplainedPageContent = (
         </p>
         <p className="font-mono text-sm mb-2">FFMI = fat-free mass (kg) / height (m)&sup2;</p>
         <p className="font-mono text-sm mb-2">
-          Adjusted FFMI = FFMI + 6.1 &times; (1.8 - height (m))
+          Adjusted FFMI = FFMI + 6.3 &times; (1.8 - height (m))
         </p>
       </div>
 
@@ -139,7 +139,7 @@ const FFMIExplainedPageContent = (
             <strong>1.80 m</strong>: FFMI 20.1, adjusted <strong>20.1</strong>
           </li>
           <li>
-            <strong>1.95 m</strong>: FFMI 17.1, adjusted <strong>16.2</strong>
+            <strong>1.95 m</strong>: FFMI 17.1, adjusted <strong>16.1</strong>
           </li>
         </ul>
         <p className="mt-3">
@@ -162,7 +162,7 @@ const FFMIExplainedPageContent = (
           <li>Fat-free mass: 80 &times; 0.85 = 68.0 kg</li>
           <li>FFMI: 68.0 / 1.80&sup2; = 21.0</li>
           <li>
-            Adjusted FFMI: 21.0 + 6.1 &times; (1.8 - 1.8) = <strong>21.0</strong> (Above Average)
+            Adjusted FFMI: 21.0 + 6.3 &times; (1.8 - 1.8) = <strong>21.0</strong> (Above Average)
           </li>
         </ul>
       </div>
@@ -173,7 +173,7 @@ const FFMIExplainedPageContent = (
           <li>Fat-free mass: 68.0 kg</li>
           <li>FFMI: 68.0 / 1.70&sup2; = 23.5</li>
           <li>
-            Adjusted FFMI: 23.5 + 6.1 &times; 0.1 = <strong>24.1</strong> (Superior)
+            Adjusted FFMI: 23.5 + 6.3 &times; 0.1 = <strong>24.2</strong> (Superior)
           </li>
         </ul>
         <p className="mt-3">

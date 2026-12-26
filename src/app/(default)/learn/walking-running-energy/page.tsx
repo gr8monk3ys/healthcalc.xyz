@@ -41,14 +41,14 @@ export default function WalkingRunningEnergyGuide() {
           <li>Calories per minute = MET × 3.5 × body weight (kg) ÷ 200</li>
         </ul>
         <p className="text-gray-600 mb-3">
-          Worked example: a 70 kg person walking for 30 minutes at 3 mph (3.3 METs, the value our
-          walking calculator uses) burns 3.3 × 3.5 × 70 ÷ 200 = 4.0 calories per minute, or about
-          121 calories in total.
+          Worked example: a 70 kg person walking for 30 minutes at 3 mph (3.5 METs, the value our
+          walking calculator uses) burns 3.5 × 3.5 × 70 ÷ 200 = 4.3 calories per minute, or about
+          129 calories in total.
         </p>
         <p className="text-gray-600 mb-3">
           That figure is the gross energy cost, which includes the energy you would have burned
           anyway sitting still. To estimate only the extra calories from the walk, subtract one MET:
-          2.3 × 3.5 × 70 ÷ 200 × 30 = about 85 calories. The difference matters if you are adding
+          2.5 × 3.5 × 70 ÷ 200 × 30 = about 92 calories. The difference matters if you are adding
           exercise calories on top of a daily calorie target.
         </p>
         <p className="text-gray-600 mb-3">
