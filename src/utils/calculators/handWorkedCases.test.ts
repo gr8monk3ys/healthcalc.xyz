@@ -33,7 +33,7 @@ import { calculateAdjustedBodyWeight } from './adjustedBodyWeight';
 import { calculateAge } from './age';
 import { calculateArmyBodyFat } from './armyBodyFat';
 import { calculateBloodPressure } from './bloodPressure';
-import { calculateBMI, getBMICategory } from './bmi';
+import { calculateBMI, calculateBMIPercentile, getBMICategory } from './bmi';
 import { calculateBMRResult } from './bmr';
 import { calculateNavyMethodBodyFat, getBodyFatCategory } from './bodyFat';
 import { calculateBodyFatBurn } from './bodyFatBurn';
@@ -205,7 +205,7 @@ const HAND_WORKED: Record<string, HandWorkedCalculator> = {
   bmi: {
     basis: 'published',
     source:
-      'WHO adult classification: weight ÷ height²; cut-offs 18.5, 25, 30. Adults only: the child percentile is a rough estimate, not the CDC charts',
+      'WHO adult classification: weight ÷ height²; cut-offs 18.5, 25, 30. Children: CDC 2000 BMI-for-age L, M, S, and the 2022 extension above the 95th percentile',
     cases: [
       {
         working: '70 ÷ 1.75² = 70 ÷ 3.0625 = 22.857 → 22.9',
@@ -236,6 +236,18 @@ const HAND_WORKED: Record<string, HandWorkedCalculator> = {
         working: '119.9 ÷ 2² = 29.975, below 30 → Overweight',
         expected: 'Overweight',
         actual: () => getBMICategory(calculateBMI(200, 119.9)).name,
+      },
+      {
+        working:
+          'Boy, 24 months, L −2.01118, M 16.57503, S 0.0805925. BMI 18: z = ((18 ÷ 16.57503)^−2.01118 − 1) ÷ (−2.01118 × 0.0805925) = (0.84716 − 1) ÷ −0.16209 = 0.943 → 82.7',
+        expected: 82.7,
+        actual: () => round(calculateBMIPercentile(18, 2, 'male'), 1),
+      },
+      {
+        working:
+          'Boy, 24 months, P95 19.338, σ = 0.3728 + 0.5196 × 2 − 0.0091 × 4 = 1.3756. BMI 21: 90 + 10 × Φ((21 − 19.338) ÷ 1.3756) = 90 + 10 × Φ(1.208) = 98.9',
+        expected: 98.9,
+        actual: () => round(calculateBMIPercentile(21, 2, 'male'), 1),
       },
       {
         working: '120 ÷ 2² = 30, on the cut-off → Obese',

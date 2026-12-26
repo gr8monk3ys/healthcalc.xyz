@@ -266,14 +266,14 @@ function ReportPageClientContent(): React.JSX.Element {
   const [pdfError, setPdfError] = useState('');
 
   const reportRowsBySection = useMemo<ReportSection[]>(() => {
-    const groupedBySlug = new Map<string, { value: number; date: string }[]>();
+    const groupedBySlug = new Map<string, { value: number; date: string; isChild: boolean }[]>();
 
     for (const result of savedResults) {
       const value = extractMetricValue(result.calculatorType, result.data);
       if (value === undefined) continue;
 
       const current = groupedBySlug.get(result.calculatorType) ?? [];
-      current.push({ value, date: result.date });
+      current.push({ value, date: result.date, isChild: result.data.isChild === true });
       groupedBySlug.set(result.calculatorType, current);
     }
 
@@ -295,8 +295,11 @@ function ReportPageClientContent(): React.JSX.Element {
           latestValue: latest.value,
           previousValue: previous?.value,
           trendDelta: previous ? latest.value - previous.value : undefined,
-          percentile: estimateMetricPercentile(slug, latest.value),
-          healthyRangeText: toHealthyRangeText(slug, latest.value),
+          // The population figures and target ranges here are for adults.
+          percentile: latest.isChild ? undefined : estimateMetricPercentile(slug, latest.value),
+          healthyRangeText: latest.isChild
+            ? 'Judged by age percentile'
+            : toHealthyRangeText(slug, latest.value),
           lastUpdated: latest.date,
         });
       }

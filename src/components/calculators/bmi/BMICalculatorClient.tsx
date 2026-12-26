@@ -6,8 +6,10 @@ import {
   calculateBMI,
   getBMICategory,
   calculateHealthyWeightRange,
-  estimateBMIPercentile,
+  calculateBMIPercentile,
+  calculateChildHealthyWeightRange,
   getBMIPercentileCategory,
+  toDisplayPercentile,
 } from '@/utils/calculators/bmi';
 import { BMIResult } from '@/types/bmi';
 import { Gender } from '@/types/common';
@@ -89,24 +91,33 @@ function localizeBmiCategory(category: string, copy: BMIPageCopy): string {
 
 type BMIFormErrors = Record<string, string>;
 
+/** Ages the CDC growth charts cover, where the months change the percentile. */
+function usesChildCharts(age: number | ''): age is number {
+  return typeof age === 'number' && age >= 2 && age < 20;
+}
+
 type BMIFormFieldsArgs = {
   age: number | '';
+  ageMonths: number | '';
   copy: BMIPageCopy;
   errors: BMIFormErrors;
   gender: Gender;
   height: ReturnType<typeof useHeight>;
   setAge: (value: number | '') => void;
+  setAgeMonths: (value: number | '') => void;
   setGender: (value: Gender) => void;
   weight: ReturnType<typeof useWeight>;
 };
 
 function createBMIFormFields({
   age,
+  ageMonths,
   copy,
   errors,
   gender,
   height,
   setAge,
+  setAgeMonths,
   setGender,
   weight,
 }: BMIFormFieldsArgs): React.ComponentProps<typeof CalculatorForm>['fields'] {
@@ -120,6 +131,20 @@ function createBMIFormFields({
       error: errors.age,
       placeholder: copy.form.agePlaceholder,
     },
+    ...(usesChildCharts(age)
+      ? [
+          {
+            name: 'ageMonths',
+            label: copy.form.ageMonthsLabel,
+            type: 'number' as const,
+            value: ageMonths,
+            onChange: setAgeMonths,
+            error: errors.ageMonths,
+            placeholder: '0',
+            step: '1',
+          },
+        ]
+      : []),
     {
       name: 'gender',
       label: copy.form.genderLabel,
@@ -211,11 +236,13 @@ function BMIResultPanel({
 
 function validateBMIForm({
   age,
+  ageMonths,
   copy,
   height,
   weight,
 }: {
   age: number | '';
+  ageMonths: number | '';
   copy: BMIPageCopy;
   height: ReturnType<typeof useHeight>;
   weight: ReturnType<typeof useWeight>;
@@ -229,6 +256,11 @@ function validateBMIForm({
     if (!ageValidation.isValid) {
       newErrors.age = ageValidation.error!;
     }
+  }
+
+  const months = Number(ageMonths);
+  if (usesChildCharts(age) && !(Number.isInteger(months) && months >= 0 && months <= 11)) {
+    newErrors.ageMonths = copy.form.errors.ageMonthsRange;
   }
 
   if (isEmpty(height.value)) {
@@ -256,19 +288,25 @@ function validateBMIForm({
 
 function computeBMIResult({
   age,
+  ageMonths,
   gender,
   heightCm,
   weightKg,
   weightUnit,
 }: {
   age: number;
+  ageMonths: number;
   gender: Gender;
   heightCm: number;
   weightKg: number;
   weightUnit: ReturnType<typeof useWeight>['unit'];
 }): BMIResult {
   const bmi = calculateBMI(heightCm, weightKg);
-  const healthyWeightRange = calculateHealthyWeightRange(heightCm);
+  const isChild = age < 20;
+  const exactAge = age + ageMonths / 12;
+  const healthyWeightRange = isChild
+    ? calculateChildHealthyWeightRange(heightCm, exactAge, gender)
+    : calculateHealthyWeightRange(heightCm);
   const displayHealthyWeightRange = {
     min:
       weightUnit === 'kg'
@@ -280,8 +318,8 @@ function computeBMIResult({
         : convertWeight(healthyWeightRange.max, 'kg', 'lb'),
   };
 
-  if (age < 20) {
-    const percentile = estimateBMIPercentile(bmi, age, gender);
+  if (isChild) {
+    const percentile = calculateBMIPercentile(bmi, exactAge, gender);
     const { name: category, color } = getBMIPercentileCategory(percentile);
 
     return {
@@ -289,7 +327,7 @@ function computeBMIResult({
       category,
       color,
       healthyWeightRange: displayHealthyWeightRange,
-      percentile,
+      percentile: toDisplayPercentile(percentile),
     };
   }
 
@@ -314,6 +352,7 @@ export default function BMICalculatorClient({
 }) {
   const { localizePath } = useLocale();
   const [age, setAge] = useState<number | ''>('');
+  const [ageMonths, setAgeMonths] = useState<number | ''>('');
   const [gender, setGender] = useState<Gender>('male');
   const height = useHeight();
   const weight = useWeight();
@@ -325,10 +364,11 @@ export default function BMICalculatorClient({
   const { result, showResult, calculationError, errors, handleSubmit, handleReset } =
     useCalculatorForm<BMIResult>({
       calculationErrorMessage: copy.form.calculationErrorGeneric,
-      validate: () => validateBMIForm({ age, copy, height, weight }),
+      validate: () => validateBMIForm({ age, ageMonths, copy, height, weight }),
       calculate: () => {
         const computed = computeBMIResult({
           age: age as number,
+          ageMonths: Number(ageMonths),
           gender,
           heightCm: height.toCm() as number,
           weightKg: weight.toKg() as number,
@@ -354,6 +394,7 @@ export default function BMICalculatorClient({
   const onReset = () => {
     handleReset(() => {
       setAge('');
+      setAgeMonths('');
       setGender('male');
       height.setValue('');
       weight.setValue('');
@@ -378,6 +419,7 @@ export default function BMICalculatorClient({
 
     hasAppliedSharedPrefill.current = true;
     setAge(sharedPrefill.age);
+    setAgeMonths(sharedPrefill.ageMonths ?? '');
     setGender(sharedPrefill.gender);
     height.setValue(sharedPrefill.heightCm);
     weight.setValue(sharedPrefill.weightKg);
@@ -407,12 +449,13 @@ export default function BMICalculatorClient({
       calculator: 'bmi' as const,
       inputs: {
         age,
+        ...(usesChildCharts(age) && ageMonths ? { ageMonths } : {}),
         gender,
         heightCm,
         weightKg,
       },
     };
-  }, [age, gender, height, showResult, weight]);
+  }, [age, ageMonths, gender, height, showResult, weight]);
 
   const relatedArticles =
     copy.relatedArticles.length > 0 ? copy.relatedArticles : FALLBACK_RELATED_ARTICLES;
@@ -431,15 +474,17 @@ export default function BMICalculatorClient({
     () =>
       createBMIFormFields({
         age,
+        ageMonths,
         copy,
         errors,
         gender,
         height,
         setAge,
+        setAgeMonths,
         setGender,
         weight,
       }),
-    [age, copy, errors, gender, height, weight]
+    [age, ageMonths, copy, errors, gender, height, weight]
   );
 
   return (

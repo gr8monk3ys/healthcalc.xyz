@@ -9,7 +9,11 @@ import BodyCompositionVisual from '@/components/calculators/BodyCompositionVisua
 import ReviewedBy from '@/components/ReviewedBy';
 import { SITE_AUTHOR } from '@/constants/reviewers';
 import { formatNumber, formatOrdinal } from '@/utils/formatNumber';
-import { BMI_GAUGE_SEGMENTS, getBMIGaugePosition } from './bmiGauge';
+import {
+  BMI_GAUGE_SEGMENTS,
+  CHILD_PERCENTILE_GAUGE_SEGMENTS,
+  getBMIGaugePosition,
+} from './bmiGauge';
 
 interface BMIResultDisplayProps {
   result: BMIResult;
@@ -33,8 +37,10 @@ const FALLBACK_COPY: BMIPageCopy['result'] = {
   classificationChild: 'BMI Percentile Classification',
   percentileTemplate: '{ordinal} Percentile - {category}',
   healthyWeightRangeTitle: 'Healthy Weight Range for Your Height',
+  healthyWeightRangeChildTitle: 'Healthy Weight Range for This Height and Age',
   whatThisMeansTitle: 'What This Means',
-  childIntroTemplate: 'Your child’s BMI is at the {ordinal} percentile for their age and sex.',
+  childIntroTemplate:
+    'Your child’s BMI is at the {ordinal} percentile for their age and sex on the CDC growth charts.',
   childUnderweight:
     'This is considered underweight. Consult with a healthcare provider to ensure proper growth and nutrition.',
   childHealthy: 'This is within the healthy weight range.',
@@ -52,10 +58,6 @@ const FALLBACK_COPY: BMIPageCopy['result'] = {
     'Obesity is associated with higher risks for serious health conditions including heart disease, stroke, type 2 diabetes, and certain cancers.',
   note: 'Note: BMI is a screening tool but does not diagnose body fatness or health. Athletes may have a high BMI due to muscle mass. Consult a healthcare provider for a complete health assessment.',
 };
-
-const GAUGE_COLUMNS = BMI_GAUGE_SEGMENTS.map(
-  ({ from, to }) => `minmax(min-content, ${to - from}fr)`
-).join(' ');
 
 function formatTemplate(template: string, vars: Record<string, string | number>): string {
   let output = template;
@@ -198,7 +200,8 @@ const BMIResultDisplay: React.FC<BMIResultDisplayProps> = ({
   const content = copy ?? FALLBACK_COPY;
 
   const nextStepsData = useMemo(() => getBMINextSteps(result.bmi, isChild), [result.bmi, isChild]);
-  const gauge = getBMIGaugePosition(result.bmi);
+  const gaugeSegments = isChild ? CHILD_PERCENTILE_GAUGE_SEGMENTS : BMI_GAUGE_SEGMENTS;
+  const gauge = getBMIGaugePosition(isChild ? (result.percentile ?? 0) : result.bmi, gaugeSegments);
   const classificationLabel = isChild ? content.classificationChild : content.classificationAdult;
   const classificationValue =
     isChild && result.percentile !== undefined
@@ -233,9 +236,13 @@ const BMIResultDisplay: React.FC<BMIResultDisplayProps> = ({
           segment, so it cannot land over a neighbouring one. */}
       <div
         className="mb-4 mt-3 grid text-center text-[0.6875rem] font-semibold"
-        style={{ gridTemplateColumns: GAUGE_COLUMNS }}
+        style={{
+          gridTemplateColumns: gaugeSegments
+            .map(({ from, to }) => `minmax(min-content, ${to - from}fr)`)
+            .join(' '),
+        }}
       >
-        {BMI_GAUGE_SEGMENTS.map((segment, index) => (
+        {gaugeSegments.map((segment, index) => (
           <div
             key={segment.key}
             className={`relative h-3 border border-ink ${index > 0 ? 'border-l-0' : ''} ${
@@ -250,7 +257,7 @@ const BMIResultDisplay: React.FC<BMIResultDisplayProps> = ({
             )}
           </div>
         ))}
-        {BMI_GAUGE_SEGMENTS.map(segment => (
+        {gaugeSegments.map(segment => (
           <span key={segment.key} className="px-0.5 pt-1.5">
             {content.gaugeLabels[segment.key]}
           </span>
@@ -258,7 +265,9 @@ const BMIResultDisplay: React.FC<BMIResultDisplayProps> = ({
       </div>
 
       <div className="facts-row mb-6">
-        <span>{content.healthyWeightRangeTitle}</span>
+        <span>
+          {isChild ? content.healthyWeightRangeChildTitle : content.healthyWeightRangeTitle}
+        </span>
         <span className="shrink-0 font-bold">
           {formatNumber(result.healthyWeightRange.min, 1)} -{' '}
           {formatNumber(result.healthyWeightRange.max, 1)}{' '}
@@ -266,7 +275,10 @@ const BMIResultDisplay: React.FC<BMIResultDisplayProps> = ({
         </span>
       </div>
 
-      <BodyCompositionVisual bmi={result.bmi} age={age} gender={gender} className="mb-6" />
+      {/* Its body fat estimate and reference figure are for adults. */}
+      {!isChild && (
+        <BodyCompositionVisual bmi={result.bmi} age={age} gender={gender} className="mb-6" />
+      )}
 
       <h3 className="border-t-4 border-ink pt-2">{content.whatThisMeansTitle}</h3>
       <p className="mt-2">

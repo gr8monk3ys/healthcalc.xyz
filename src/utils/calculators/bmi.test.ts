@@ -3,7 +3,7 @@ import {
   calculateBMI,
   getBMICategory,
   calculateHealthyWeightRange,
-  estimateBMIPercentile,
+  calculateBMIPercentile,
   getBMIPercentileCategory,
   processBMICalculation,
 } from './bmi';
@@ -135,52 +135,52 @@ describe('BMI Calculation', () => {
     });
   });
 
-  describe('estimateBMIPercentile', () => {
+  describe('calculateBMIPercentile', () => {
     it('should estimate percentile for boys', () => {
-      const percentile = estimateBMIPercentile(17, 10, 'male');
+      const percentile = calculateBMIPercentile(17, 10, 'male');
       expect(percentile).toBeGreaterThanOrEqual(0);
       expect(percentile).toBeLessThanOrEqual(100);
     });
 
     it('should estimate percentile for girls', () => {
-      const percentile = estimateBMIPercentile(17, 10, 'female');
+      const percentile = calculateBMIPercentile(17, 10, 'female');
       expect(percentile).toBeGreaterThanOrEqual(0);
       expect(percentile).toBeLessThanOrEqual(100);
     });
 
     it('should return lower percentile for lower BMI', () => {
-      const low = estimateBMIPercentile(15, 10, 'male');
-      const high = estimateBMIPercentile(20, 10, 'male');
+      const low = calculateBMIPercentile(15, 10, 'male');
+      const high = calculateBMIPercentile(20, 10, 'male');
       expect(low).toBeLessThan(high);
     });
 
     it('should handle minimum age (2 years)', () => {
-      const percentile = estimateBMIPercentile(15, 2, 'male');
+      const percentile = calculateBMIPercentile(15, 2, 'male');
       expect(percentile).toBeGreaterThanOrEqual(0);
       expect(percentile).toBeLessThanOrEqual(100);
     });
 
     it('should handle maximum age (20 years)', () => {
-      const percentile = estimateBMIPercentile(22, 20, 'male');
+      const percentile = calculateBMIPercentile(22, 20, 'male');
       expect(percentile).toBeGreaterThanOrEqual(0);
       expect(percentile).toBeLessThanOrEqual(100);
     });
 
     it('should throw error for age below 2', () => {
-      expect(() => estimateBMIPercentile(15, 1, 'male')).toThrow(
+      expect(() => calculateBMIPercentile(15, 1, 'male')).toThrow(
         'Age must be between 2 and 20 for percentile calculation'
       );
     });
 
     it('should throw error for age above 20', () => {
-      expect(() => estimateBMIPercentile(22, 21, 'male')).toThrow(
+      expect(() => calculateBMIPercentile(22, 21, 'male')).toThrow(
         'Age must be between 2 and 20 for percentile calculation'
       );
     });
 
     it('should throw error for zero or negative BMI', () => {
-      expect(() => estimateBMIPercentile(0, 10, 'male')).toThrow('BMI must be greater than 0');
-      expect(() => estimateBMIPercentile(-5, 10, 'male')).toThrow('BMI must be greater than 0');
+      expect(() => calculateBMIPercentile(0, 10, 'male')).toThrow('BMI must be greater than 0');
+      expect(() => calculateBMIPercentile(-5, 10, 'male')).toThrow('BMI must be greater than 0');
     });
   });
 
@@ -287,7 +287,7 @@ describe('BMI Real-World Examples', () => {
     const bmi = calculateBMI(137.2, 31.8);
     expect(bmi).toBeCloseTo(16.9, 1);
     // For children, BMI alone isn't enough - need percentile
-    const percentile = estimateBMIPercentile(bmi, 10, 'female');
+    const percentile = calculateBMIPercentile(bmi, 10, 'female');
     expect(percentile).toBeGreaterThan(0);
     expect(percentile).toBeLessThan(100);
   });
@@ -421,11 +421,10 @@ describe('processBMICalculation', () => {
       const result = processBMICalculation(values);
 
       expect(result.bmi).toBeCloseTo(17.9, 1);
-      expect(result.percentile).toBeDefined();
-      expect(result.percentile).toBeGreaterThanOrEqual(0);
-      expect(result.percentile).toBeLessThanOrEqual(100);
-      expect(result.category).toBeDefined();
-      expect(result.healthyWeightRange).toBeDefined();
+      // A boy of 10: the 50th percentile is 16.6 and the 85th 19.4.
+      expect(result.percentile).toBe(70);
+      expect(result.category).toBe('Healthy weight');
+      expect(result.healthyWeightRange).toEqual({ min: 27.9, max: 37.9 });
     });
 
     it('should process BMI for female child', () => {

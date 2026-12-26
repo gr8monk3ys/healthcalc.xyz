@@ -35,6 +35,7 @@ export type BMIPageCopy = {
   form: {
     title: string;
     ageLabel: string;
+    ageMonthsLabel: string;
     agePlaceholder: string;
     genderLabel: string;
     genderMale: string;
@@ -45,6 +46,7 @@ export type BMIPageCopy = {
       ageRequired: string;
       heightRequired: string;
       weightRequired: string;
+      ageMonthsRange: string;
     };
   };
   result: {
@@ -60,6 +62,7 @@ export type BMIPageCopy = {
     classificationChild: string;
     percentileTemplate: string;
     healthyWeightRangeTitle: string;
+    healthyWeightRangeChildTitle: string;
     whatThisMeansTitle: string;
     childIntroTemplate: string;
     childUnderweight: string;
@@ -128,6 +131,7 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
     form: {
       title: 'Enter Your Details',
       ageLabel: 'Age',
+      ageMonthsLabel: 'Months since last birthday',
       agePlaceholder: 'e.g. 35…',
       genderLabel: 'Gender',
       genderMale: 'Male',
@@ -139,6 +143,7 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
         ageRequired: 'Age is required',
         heightRequired: 'Height is required',
         weightRequired: 'Weight is required',
+        ageMonthsRange: 'Months must be a whole number from 0 to 11',
       },
     },
     result: {
@@ -154,8 +159,10 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
       classificationChild: 'BMI Percentile Classification',
       percentileTemplate: '{ordinal} Percentile - {category}',
       healthyWeightRangeTitle: 'Healthy Weight Range for Your Height',
+      healthyWeightRangeChildTitle: 'Healthy Weight Range for This Height and Age',
       whatThisMeansTitle: 'What This Means',
-      childIntroTemplate: 'Your child’s BMI is at the {ordinal} percentile for their age and sex.',
+      childIntroTemplate:
+        'Your child’s BMI is at the {ordinal} percentile for their age and sex on the CDC growth charts.',
       childUnderweight:
         'This is considered underweight. Consult with a healthcare provider to ensure proper growth and nutrition.',
       childHealthy: 'This is within the healthy weight range.',
@@ -314,6 +321,7 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
     form: {
       title: 'Introduce tus datos',
       ageLabel: 'Edad',
+      ageMonthsLabel: 'Meses desde el último cumpleaños',
       agePlaceholder: 'Años',
       genderLabel: 'Género',
       genderMale: 'Hombre',
@@ -325,6 +333,7 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
         ageRequired: 'La edad es obligatoria',
         heightRequired: 'La altura es obligatoria',
         weightRequired: 'El peso es obligatorio',
+        ageMonthsRange: 'Los meses deben ser un número entero de 0 a 11',
       },
     },
     result: {
@@ -340,9 +349,10 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
       classificationChild: 'Clasificación por percentiles',
       percentileTemplate: 'Percentil {percentile} - {category}',
       healthyWeightRangeTitle: 'Rango de peso saludable para tu altura',
+      healthyWeightRangeChildTitle: 'Rango de peso saludable para esta altura y edad',
       whatThisMeansTitle: 'Qué significa',
       childIntroTemplate:
-        'El IMC de tu hijo/a está en el percentil {percentile} para su edad y sexo.',
+        'El IMC de tu hijo/a está en el percentil {percentile} para su edad y sexo en las tablas de crecimiento de los CDC.',
       childUnderweight:
         'Se considera bajo peso. Consulta con un profesional de salud para asegurar un crecimiento y nutrición adecuados.',
       childHealthy: 'Está dentro del rango de peso saludable.',
@@ -466,6 +476,7 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
     form: {
       title: 'Entrez vos informations',
       ageLabel: 'Âge',
+      ageMonthsLabel: 'Mois depuis le dernier anniversaire',
       agePlaceholder: 'Années',
       genderLabel: 'Sexe',
       genderMale: 'Homme',
@@ -477,6 +488,7 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
         ageRequired: 'L’âge est requis',
         heightRequired: 'La taille est requise',
         weightRequired: 'Le poids est requis',
+        ageMonthsRange: 'Les mois doivent être un nombre entier de 0 à 11',
       },
     },
     result: {
@@ -492,9 +504,10 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
       classificationChild: 'Classification par percentile',
       percentileTemplate: 'Percentile {percentile} - {category}',
       healthyWeightRangeTitle: 'Fourchette de poids santé pour votre taille',
+      healthyWeightRangeChildTitle: 'Fourchette de poids santé pour cette taille et cet âge',
       whatThisMeansTitle: 'Ce que cela signifie',
       childIntroTemplate:
-        'L’IMC de votre enfant se situe au {percentile}e percentile pour son âge et son sexe.',
+        'L’IMC de votre enfant se situe au {percentile}e percentile pour son âge et son sexe sur les courbes de croissance des CDC.',
       childUnderweight:
         'Cela correspond à une insuffisance pondérale. Consultez un professionnel de santé pour assurer une croissance et une nutrition adaptées.',
       childHealthy: 'Cela se situe dans la plage de poids santé.',
@@ -616,6 +629,7 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
     form: {
       title: 'Geben Sie Ihre Daten ein',
       ageLabel: 'Alter',
+      ageMonthsLabel: 'Monate seit dem letzten Geburtstag',
       agePlaceholder: 'Jahre',
       genderLabel: 'Geschlecht',
       genderMale: 'Mann',
@@ -627,6 +641,7 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
         ageRequired: 'Alter ist erforderlich',
         heightRequired: 'Größe ist erforderlich',
         weightRequired: 'Gewicht ist erforderlich',
+        ageMonthsRange: 'Monate müssen eine ganze Zahl von 0 bis 11 sein',
       },
     },
     result: {
@@ -642,9 +657,10 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
       classificationChild: 'Perzentil-Klassifikation',
       percentileTemplate: 'Perzentil {percentile} - {category}',
       healthyWeightRangeTitle: 'Gesunder Gewichtsbereich für Ihre Größe',
+      healthyWeightRangeChildTitle: 'Gesunder Gewichtsbereich für diese Größe und dieses Alter',
       whatThisMeansTitle: 'Bedeutung',
       childIntroTemplate:
-        'Der BMI Ihres Kindes liegt im {percentile}. Perzentil für Alter und Geschlecht.',
+        'Der BMI Ihres Kindes liegt im {percentile}. Perzentil für Alter und Geschlecht der CDC-Wachstumskurven.',
       childUnderweight:
         'Das gilt als Untergewicht. Sprechen Sie mit einer Fachperson, um Wachstum und Ernährung zu beurteilen.',
       childHealthy: 'Das liegt im gesunden Bereich.',
@@ -767,6 +783,7 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
     form: {
       title: 'Informe seus dados',
       ageLabel: 'Idade',
+      ageMonthsLabel: 'Meses desde o último aniversário',
       agePlaceholder: 'Anos',
       genderLabel: 'Sexo',
       genderMale: 'Homem',
@@ -778,6 +795,7 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
         ageRequired: 'A idade é obrigatória',
         heightRequired: 'A altura é obrigatória',
         weightRequired: 'O peso é obrigatório',
+        ageMonthsRange: 'Os meses devem ser um número inteiro de 0 a 11',
       },
     },
     result: {
@@ -793,8 +811,10 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
       classificationChild: 'Classificação por percentil',
       percentileTemplate: 'Percentil {percentile} - {category}',
       healthyWeightRangeTitle: 'Faixa de peso saudável para sua altura',
+      healthyWeightRangeChildTitle: 'Faixa de peso saudável para esta altura e idade',
       whatThisMeansTitle: 'O que significa',
-      childIntroTemplate: 'O IMC da criança está no percentil {percentile} para idade e sexo.',
+      childIntroTemplate:
+        'O IMC da criança está no percentil {percentile} para idade e sexo nas curvas de crescimento do CDC.',
       childUnderweight:
         'Isso é considerado abaixo do peso. Procure um profissional de saúde para avaliar crescimento e nutrição.',
       childHealthy: 'Está dentro da faixa de peso saudável.',
@@ -913,6 +933,7 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
     form: {
       title: '填写信息',
       ageLabel: '年龄',
+      ageMonthsLabel: '距上次生日的月数',
       agePlaceholder: '岁',
       genderLabel: '性别',
       genderMale: '男',
@@ -923,6 +944,7 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
         ageRequired: '请填写年龄',
         heightRequired: '请填写身高',
         weightRequired: '请填写体重',
+        ageMonthsRange: '月数须为 0 到 11 的整数',
       },
     },
     result: {
@@ -938,8 +960,10 @@ const COPY: Record<SupportedLocale, BMIPageCopy> = {
       classificationChild: '按百分位分类',
       percentileTemplate: '第 {percentile} 百分位 - {category}',
       healthyWeightRangeTitle: '适合你身高的健康体重范围',
+      healthyWeightRangeChildTitle: '该身高和年龄的健康体重范围',
       whatThisMeansTitle: '这意味着什么',
-      childIntroTemplate: '孩子的 BMI 在同年龄与性别人群中处于第 {percentile} 百分位。',
+      childIntroTemplate:
+        '按美国 CDC 生长曲线，孩子的 BMI 在同年龄与性别人群中处于第 {percentile} 百分位。',
       childUnderweight: '偏瘦。建议咨询专业人士，评估生长与营养是否合适。',
       childHealthy: '处于健康体重范围内。',
       childOverweight: '超重。可以与专业人士讨论更健康的生活方式。',

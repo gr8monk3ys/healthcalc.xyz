@@ -118,6 +118,43 @@ describe('BMICalculatorClient', () => {
     expect(screen.getAllByText(/percentile/i).length).toBeGreaterThan(0);
   });
 
+  it('judges a child by the CDC chart for their age, not by the adult cut-offs', async () => {
+    renderBMI();
+    fill('Age', '10');
+    fill('Height', '138');
+    fill('Weight', '31.6');
+    calculate();
+
+    // BMI 16.6 is the median for a boy of 10; for an adult it is underweight.
+    expect(await screen.findByText('49th Percentile - Healthy weight')).toBeInTheDocument();
+    expect(screen.getByText(/on the CDC growth charts/)).toBeInTheDocument();
+    expect(screen.getByText(copy.result.healthyWeightRangeChildTitle)).toBeInTheDocument();
+    expect(screen.getByText(/27\.1 - 36\.8/)).toBeInTheDocument();
+    expect(screen.queryByText('Body Composition Visual')).toBeNull();
+  });
+
+  it('counts the months since the last birthday, and asks for them only for a child', async () => {
+    renderBMI();
+    fill('Age', '30');
+    expect(screen.queryByLabelText(copy.form.ageMonthsLabel)).toBeNull();
+
+    fill('Age', '10');
+    fill('Height', '138');
+    fill('Weight', '42.5');
+    calculate();
+    expect(await screen.findByText('95th Percentile - Obese')).toBeInTheDocument();
+
+    fill(copy.form.ageMonthsLabel, '11');
+    calculate();
+    expect(
+      await screen.findByText(/^9\d(st|nd|rd|th) Percentile - Overweight$/)
+    ).toBeInTheDocument();
+
+    fill(copy.form.ageMonthsLabel, '12');
+    calculate();
+    expect(screen.getByText(copy.form.errors.ageMonthsRange)).toBeInTheDocument();
+  });
+
   it('switches height and weight units on toggle', () => {
     renderBMI();
     const heightInput = screen.getByLabelText('Height', { exact: true });
