@@ -7,9 +7,11 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
     <div className="mb-8">
       <span className="text-sm font-bold">GLP-1 &amp; Weight Loss</span>
       <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
-        Ozempic vs Wegovy vs Mounjaro: An Honest Comparison
+        Ozempic vs Wegovy vs Mounjaro: How They Compare
       </h1>
-      <p className="text-gray-500 italic">Published: January 19, 2026 &bull; 17 min read</p>
+      <p className="text-gray-500 italic">
+        Published: January 19, 2026 &bull; Updated December 26, 2026 &bull; 11 min read
+      </p>
     </div>
 
     <div className="prose prose-lg max-w-none">
@@ -22,20 +24,20 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
             one.
           </li>
           <li>
-            Head-to-head, tirzepatide (Mounjaro/Zepbound) produces roughly 5-7 percentage points
-            more weight loss than semaglutide (Wegovy/Ozempic) at maximal doses
+            In SURMOUNT-5, a direct comparison in adults with obesity, average weight loss at 72
+            weeks was 20.2% with tirzepatide and 13.7% with semaglutide
           </li>
           <li>
-            Ozempic is FDA-approved only for type 2 diabetes. Using it for weight loss is off-label,
-            which matters for insurance coverage.
+            Ozempic is approved for type 2 diabetes, not for weight loss. Using it for weight loss
+            is off-label, which matters for insurance coverage.
           </li>
           <li>
-            Monthly costs range from $935 to $1,350 at list price. Insurance coverage varies
-            enormously by plan, indication, and employer.
+            The makers’ self-pay prices for Wegovy and Zepbound start at $149 to $299 a month for
+            the lowest doses (December 2026). Insurance coverage varies.
           </li>
           <li>
-            Compounded versions are cheaper but exist in a legal gray area that is shifting as FDA
-            shortage designations change
+            Compounded versions are not FDA-approved. The FDA has received reports of dosing errors
+            that put people in the hospital.
           </li>
         </ul>
       </div>
@@ -47,9 +49,8 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
       </p>
 
       <p>
-        This comparison is based on clinical trial data, FDA labeling, and the current (as of early
-        2026) pricing and coverage landscape. I will be specific about what the data shows and where
-        the data has gaps.
+        This comparison uses clinical trial data, FDA labels, and prices checked on December 26,
+        2026.
       </p>
 
       <AdBlock format="horizontal" />
@@ -69,23 +70,23 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
       <p>The differences are dosing and FDA-approved indication.</p>
 
       <p>
-        Ozempic is approved for type 2 diabetes management. Its maximum dose is 2.0 mg per week (a
-        1.0 mg dose is also available). Wegovy is approved for chronic weight management. Its target
-        maintenance dose is 2.4 mg per week, which is 20% higher than Ozempic’s maximum.
+        Ozempic is approved for type 2 diabetes management. It is also approved to lower
+        cardiovascular and kidney risk in some adults with type 2 diabetes. Its maximum dose is 2.0
+        mg per week (a 1.0 mg dose is also available). Wegovy is approved for weight loss, to lower
+        cardiovascular risk in adults with heart disease and obesity or overweight, and for a liver
+        disease called MASH with moderate to advanced scarring. Its recommended maintenance dose is
+        2.4 mg a week. For weight loss, adults who tolerate that may go up to 7.2 mg. In trials, 22%
+        of people on 7.2 mg reported abnormal skin sensations, versus 6% on 2.4 mg.
       </p>
 
       <p>
-        In practice, many doctors prescribe Ozempic off-label for weight loss. Sometimes this is
-        because it is easier to get covered by insurance (diabetes medications generally have better
-        coverage than weight loss medications). Sometimes it is because Wegovy has been in and out
-        of shortage since its launch.
+        Some doctors prescribe Ozempic off-label for weight loss. One reason is that diabetes drugs
+        are often easier to get covered by insurance.
       </p>
 
       <p>
-        The practical consequence: someone taking Ozempic at 1.0 mg for weight loss is getting less
-        than half the weight-loss dose studied in the STEP trials. They will still lose some weight,
-        but likely less than someone on Wegovy 2.4 mg. If you are using Ozempic for weight loss and
-        have plateaued, the dose difference may be part of the reason.
+        The doses differ, so results from the Wegovy trials do not carry over directly to Ozempic at
+        1.0 mg.
       </p>
 
       <h3 className="text-xl font-semibold mt-8 mb-3">
@@ -95,8 +96,8 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
       <p>
         Mounjaro and Zepbound both contain tirzepatide, manufactured by Eli Lilly. Like the
         Ozempic/Wegovy split, these are the same molecule with different approved indications.
-        Mounjaro is approved for type 2 diabetes. Zepbound is approved for chronic weight
-        management.
+        Mounjaro is approved for type 2 diabetes. Zepbound is approved for weight loss and for
+        moderate to severe obstructive sleep apnea in adults with obesity.
       </p>
 
       <p>
@@ -148,30 +149,23 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
             <tr>
               <td className="px-4 py-3 font-semibold">FDA indication</td>
               <td className="px-4 py-3">Type 2 diabetes</td>
-              <td className="px-4 py-3">Weight management</td>
+              <td className="px-4 py-3">Weight loss, heart risk, MASH</td>
               <td className="px-4 py-3">Type 2 diabetes</td>
-              <td className="px-4 py-3">Weight management</td>
+              <td className="px-4 py-3">Weight loss, sleep apnea</td>
             </tr>
             <tr>
               <td className="px-4 py-3 font-semibold">Max dose</td>
-              <td className="px-4 py-3">2.0 mg/week</td>
-              <td className="px-4 py-3">2.4 mg/week</td>
-              <td className="px-4 py-3">15 mg/week</td>
-              <td className="px-4 py-3">15 mg/week</td>
+              <td className="px-4 py-3">2.0 mg/week</td>
+              <td className="px-4 py-3">7.2 mg/week</td>
+              <td className="px-4 py-3">15 mg/week</td>
+              <td className="px-4 py-3">15 mg/week</td>
             </tr>
             <tr>
               <td className="px-4 py-3 font-semibold">Administration</td>
               <td className="px-4 py-3">Weekly injection</td>
+              <td className="px-4 py-3">Weekly injection or daily tablet</td>
               <td className="px-4 py-3">Weekly injection</td>
               <td className="px-4 py-3">Weekly injection</td>
-              <td className="px-4 py-3">Weekly injection</td>
-            </tr>
-            <tr>
-              <td className="px-4 py-3 font-semibold">Pen type</td>
-              <td className="px-4 py-3">Multi-dose pen</td>
-              <td className="px-4 py-3">Single-dose pen</td>
-              <td className="px-4 py-3">Single-dose pen</td>
-              <td className="px-4 py-3">Single-dose pen</td>
             </tr>
           </tbody>
         </table>
@@ -180,27 +174,23 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
       <h2 className="text-2xl font-bold mt-10 mb-4">Head-to-Head Efficacy: What the Data Shows</h2>
 
       <p>
-        We do not have a direct randomized trial comparing Wegovy 2.4 mg against Zepbound 15 mg in a
-        weight loss population. That is the comparison everyone wants, and it does not exist yet.
+        SURMOUNT-5 (NEJM, 2025) compared maximum tolerated doses of both drugs in 751 adults with
+        obesity and without diabetes. It was open-label. At 72 weeks, mean weight loss was 20.2%
+        with tirzepatide and 13.7% with semaglutide.
       </p>
 
       <p>
-        What we do have is the SURPASS-2 trial (published in the NEJM in 2021), which compared
-        tirzepatide against semaglutide 1.0 mg in patients with type 2 diabetes. This is not a
-        perfect comparison because the semaglutide dose was 1.0 mg (the diabetes dose, not the 2.4
-        mg weight loss dose), but it is the closest head-to-head data available.
+        An older trial, SURPASS-2 (NEJM, 2021), compared tirzepatide with semaglutide 1.0 mg, a
+        diabetes dose, in people with type 2 diabetes.
       </p>
 
       <p>
         At 40 weeks, tirzepatide 15 mg produced 12.4 kg of weight loss versus 6.2 kg with
-        semaglutide 1.0 mg. Tirzepatide at 10 mg produced 11.2 kg. Even tirzepatide at its lowest
+        semaglutide 1.0 mg. Tirzepatide at 10 mg produced 10.3 kg. Even tirzepatide at its lowest
         dose (5 mg) beat semaglutide 1.0 mg: 7.8 kg versus 6.2 kg.
       </p>
 
-      <p>
-        When we compare across trials (understanding that cross-trial comparisons have significant
-        methodological limitations), the picture looks like this:
-      </p>
+      <p>These are the results from each drug’s own main trial:</p>
 
       <div className="overflow-x-auto my-8">
         <table className="min-w-full text-sm border border-gray-200 dark:border-gray-700">
@@ -226,14 +216,14 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
               <td className="px-4 py-3">SURMOUNT-1, 72 wks</td>
               <td className="px-4 py-3">Non-diabetic</td>
               <td className="px-4 py-3 font-semibold">15.0%</td>
-              <td className="px-4 py-3">27%</td>
+              <td className="px-4 py-3">30%</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Tirzepatide 10 mg (Mounjaro/Zepbound)</td>
               <td className="px-4 py-3">SURMOUNT-1, 72 wks</td>
               <td className="px-4 py-3">Non-diabetic</td>
               <td className="px-4 py-3 font-semibold">19.5%</td>
-              <td className="px-4 py-3">46%</td>
+              <td className="px-4 py-3">50%</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Tirzepatide 15 mg (Mounjaro/Zepbound)</td>
@@ -248,16 +238,13 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
 
       <p>
         At the highest tirzepatide dose, more than half of participants lost over 20% of their body
-        weight. With semaglutide, about a third did. For a 250-pound person, that is roughly 37
-        pounds versus 52 pounds.
+        weight. With semaglutide, about a third did. For a 250-pound person, the averages work out
+        to about 52 pounds with tirzepatide and 37 pounds with semaglutide.
       </p>
 
       <p>
-        A caveat: these are different trials with different patient populations, different sites,
-        and slightly different timeframes. The gold-standard comparison (randomized, double-blind,
-        same patients) is being done in the ongoing SURMOUNT-5 trial, which directly compares
-        tirzepatide 15 mg against semaglutide 2.4 mg. Initial results announced in late 2024
-        confirmed tirzepatide’s superiority, with a roughly 5 percentage point greater weight loss.
+        These trials had different participants and lengths, so the table is not a direct
+        comparison. SURMOUNT-5 is.
       </p>
 
       <AdBlock format="horizontal" />
@@ -265,9 +252,8 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
       <h2 className="text-2xl font-bold mt-10 mb-4">Dosing Schedules Compared</h2>
 
       <p>
-        All three medications are weekly subcutaneous injections. But their titration schedules
-        differ, and this matters because the ramp-up period determines how long it takes to reach a
-        therapeutic dose and how much time you spend dealing with dose-escalation side effects.
+        The doses rise in steps to limit side effects. This table follows the labels for the weekly
+        injections.
       </p>
 
       <div className="overflow-x-auto my-8">
@@ -295,136 +281,89 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
             </tr>
             <tr>
               <td className="px-4 py-3">Weeks 9-12</td>
-              <td className="px-4 py-3">0.5 mg or 1.0 mg</td>
-              <td className="px-4 py-3">1.0 mg</td>
-              <td className="px-4 py-3">7.5 mg</td>
+              <td className="px-4 py-3">0.5 mg or 1.0 mg</td>
+              <td className="px-4 py-3">1.0 mg</td>
+              <td className="px-4 py-3">5 mg or 7.5 mg</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Weeks 13-16</td>
-              <td className="px-4 py-3">1.0 mg (may stay)</td>
-              <td className="px-4 py-3">1.7 mg</td>
-              <td className="px-4 py-3">10 mg</td>
+              <td className="px-4 py-3">0.5 mg to 2.0 mg</td>
+              <td className="px-4 py-3">1.7 mg</td>
+              <td className="px-4 py-3">5 mg to 10 mg</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Week 17+</td>
-              <td className="px-4 py-3">1.0 mg or 2.0 mg</td>
-              <td className="px-4 py-3">2.4 mg (maintenance)</td>
-              <td className="px-4 py-3">12.5 mg or 15 mg</td>
+              <td className="px-4 py-3">0.5 mg to 2.0 mg</td>
+              <td className="px-4 py-3">2.4 mg, or up to 7.2 mg for weight loss</td>
+              <td className="px-4 py-3">5 mg to 15 mg</td>
             </tr>
             <tr>
               <td className="px-4 py-3 font-semibold">Time to full dose</td>
-              <td className="px-4 py-3 font-semibold">8-16 weeks</td>
-              <td className="px-4 py-3 font-semibold">16 weeks</td>
-              <td className="px-4 py-3 font-semibold">16-20 weeks</td>
+              <td className="px-4 py-3 font-semibold">At least 12 weeks to reach 2.0 mg</td>
+              <td className="px-4 py-3 font-semibold">16 weeks to reach 2.4 mg</td>
+              <td className="px-4 py-3 font-semibold">At least 20 weeks to reach 15 mg</td>
             </tr>
           </tbody>
         </table>
       </div>
 
       <p>
-        A few practical notes. The Wegovy and Mounjaro/Zepbound titration schedules are designed to
-        be followed as written. Each step gives your body time to adapt before increasing the dose.
-        Rushing this process leads to worse side effects without meaningfully faster weight loss.
+        For tirzepatide, only the first step (2.5 mg to 5 mg) is set. After that, the prescriber may
+        raise the dose by 2.5 mg after at least 4 weeks, based on how it works and how well it is
+        tolerated.
       </p>
 
       <p>
-        Ozempic’s titration is somewhat more flexible because it is a diabetes drug where dosing is
-        titrated based on blood sugar response, not weight loss. Many people on Ozempic for weight
-        loss stay at 1.0 mg and never go to 2.0 mg, which means they are getting less than half the
-        dose that was studied for weight loss in the STEP trials.
+        Not everyone needs the maximum dose. Your prescriber sets the dose. Do not change it
+        yourself.
       </p>
+
+      <h2 className="text-2xl font-bold mt-10 mb-4">What They Cost</h2>
 
       <p>
-        Not everyone needs the maximum dose. Some people achieve excellent results at lower doses
-        with fewer side effects. Discuss with your prescriber whether the maximum dose is right for
-        you.
+        Prices change often. These are the makers’ own self-pay prices, checked on December 26,
+        2026. They apply when you buy without insurance.
       </p>
-
-      <h2 className="text-2xl font-bold mt-10 mb-4">Cost Comparison: The Real Numbers</h2>
-
-      <p>
-        Drug pricing in the US is a mess. List prices, negotiated insurance rates, manufacturer
-        coupons, and compounding pharmacy prices all overlap. Here is my best attempt at what you
-        will actually pay, as of early 2026.
-      </p>
-
       <div className="overflow-x-auto my-8">
         <table className="min-w-full text-sm border border-gray-200 dark:border-gray-700">
           <thead>
             <tr className="bg-gray-50 dark:bg-gray-800">
-              <th className="px-4 py-3 text-left font-semibold">Scenario</th>
-              <th className="px-4 py-3 text-left font-semibold">Ozempic</th>
-              <th className="px-4 py-3 text-left font-semibold">Wegovy</th>
-              <th className="px-4 py-3 text-left font-semibold">Mounjaro</th>
-              <th className="px-4 py-3 text-left font-semibold">Zepbound</th>
+              <th className="px-4 py-3 text-left font-semibold">Medication</th>
+              <th className="px-4 py-3 text-left font-semibold">
+                Self-pay price per month from the maker
+              </th>
             </tr>
           </thead>
           <tbody className="divide-y divide-gray-200 dark:divide-gray-700">
             <tr>
-              <td className="px-4 py-3 font-semibold">List price (monthly)</td>
-              <td className="px-4 py-3">~$935</td>
-              <td className="px-4 py-3">~$1,350</td>
-              <td className="px-4 py-3">~$1,023</td>
-              <td className="px-4 py-3">~$1,060</td>
+              <td className="px-4 py-3">Wegovy tablets</td>
+              <td className="px-4 py-3">$149 (1.5 mg), $199 (4 mg), $299 (9 mg and 25 mg)</td>
             </tr>
             <tr>
-              <td className="px-4 py-3 font-semibold">With commercial insurance (typical copay)</td>
-              <td className="px-4 py-3">$25-$100</td>
-              <td className="px-4 py-3">$25-$150</td>
-              <td className="px-4 py-3">$25-$100</td>
-              <td className="px-4 py-3">$25-$150</td>
+              <td className="px-4 py-3">Wegovy pens</td>
+              <td className="px-4 py-3">$349 (up to 2.4 mg), $399 (7.2 mg)</td>
             </tr>
             <tr>
-              <td className="px-4 py-3 font-semibold">Cash pay with GoodRx</td>
-              <td className="px-4 py-3">$800-$900</td>
-              <td className="px-4 py-3">$1,200-$1,350</td>
-              <td className="px-4 py-3">$900-$1,000</td>
-              <td className="px-4 py-3">$950-$1,060</td>
-            </tr>
-            <tr>
-              <td className="px-4 py-3 font-semibold">Eli Lilly direct (LillyDirect)</td>
-              <td className="px-4 py-3">N/A</td>
-              <td className="px-4 py-3">N/A</td>
-              <td className="px-4 py-3">$549/month</td>
-              <td className="px-4 py-3">$549/month</td>
-            </tr>
-            <tr>
-              <td className="px-4 py-3 font-semibold">Compounded version</td>
-              <td className="px-4 py-3">$200-$500</td>
-              <td className="px-4 py-3">$200-$500</td>
-              <td className="px-4 py-3">$250-$600</td>
-              <td className="px-4 py-3">$250-$600</td>
-            </tr>
-            <tr>
-              <td className="px-4 py-3 font-semibold">Annual cost (list price)</td>
-              <td className="px-4 py-3">~$11,220</td>
-              <td className="px-4 py-3">~$16,200</td>
-              <td className="px-4 py-3">~$12,276</td>
-              <td className="px-4 py-3">~$12,720</td>
+              <td className="px-4 py-3">Zepbound</td>
+              <td className="px-4 py-3">
+                $299 (2.5 mg), $399 (5 mg), $449 (7.5 mg to 15 mg, if you refill within 45 days)
+              </td>
             </tr>
           </tbody>
         </table>
       </div>
-
       <p>
-        A few things that complicate this picture. Eli Lilly launched LillyDirect in early 2024,
-        letting patients buy single-dose vials of tirzepatide at $549/month directly from the
-        company, bypassing pharmacies and insurance entirely. That undercut the brand-name price by
-        nearly half.
+        Lilly sells Zepbound directly through LillyDirect, and Novo Nordisk sells Wegovy directly
+        through NovoCare. NovoCare says these purchases do not count toward your deductible or
+        out-of-pocket maximum.
       </p>
 
       <p>
-        Novo Nordisk has not offered a similar direct-to-consumer program for semaglutide, though
-        manufacturer savings cards can reduce costs for commercially insured patients.
+        Since July 1, 2026, the temporary Medicare GLP-1 Bridge covers Wegovy, Foundayo and the
+        Zepbound KwikPen for $50 a month for people who qualify.
       </p>
 
-      <p>
-        Medicare does not cover weight loss medications. That shuts out a large population of older
-        adults with obesity. The Treat and Reduce Obesity Act has been introduced to change this,
-        but as of early 2026, it has not passed.
-      </p>
-
-      <h2 className="text-2xl font-bold mt-10 mb-4">Insurance Coverage: The Obstacle Course</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">Insurance Coverage</h2>
 
       <p>
         Getting insurance to cover a GLP-1 medication for weight loss is often a multi-step process.
@@ -453,77 +392,25 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
         weight loss threshold).
       </p>
 
-      <p>
-        Many people who would benefit from these medications cannot access them because of cost and
-        coverage barriers. If your insurance denies coverage, ask your doctor about the appeals
-        process. First-level denials are often overturned.
-      </p>
+      <p>If your insurance denies coverage, ask your doctor about the appeals process.</p>
 
       <AdBlock format="horizontal" />
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">
-        Compounded GLP-1 Medications: The Gray Market
-      </h2>
-
+      <h2 className="text-2xl font-bold mt-10 mb-4">Compounded GLP-1 Medications</h2>
       <p>
-        Compounding pharmacies have become a big part of the GLP-1 market. This deserves a direct
-        discussion.
+        Compounded versions are not FDA-approved. The FDA declared both shortages over by February
+        2025. By October 31, 2026 it had received more than 1,150 adverse event reports for
+        compounded semaglutide and more than 900 for compounded tirzepatide. Dosing errors have put
+        people in the hospital.
       </p>
-
       <p>
-        Under the Federal Food, Drug, and Cosmetic Act, compounding pharmacies can produce copies of
-        FDA-approved drugs when those drugs are listed on the FDA Drug Shortage List. Semaglutide
-        was on the shortage list from March 2022 through early 2024. During that period, compounding
-        pharmacies legally produced and sold semaglutide at a fraction of the brand-name price.
-      </p>
-
-      <p>
-        As Novo Nordisk ramped up production and the FDA resolved the shortage designation, the
-        legal basis for compounding semaglutide started to disappear. Novo Nordisk filed lawsuits.
-        The FDA issued guidance restricting compounding. Some pharmacies have continued to operate
-        in legal gray areas, arguing various exemptions.
-      </p>
-
-      <p>
-        Tirzepatide went through a similar cycle: shortage designation, legal compounding, then
-        resolution of shortage and legal challenges.
-      </p>
-
-      <p>If you are considering a compounded version, here is what you should know.</p>
-
-      <p>
-        <strong>Quality is variable.</strong> Brand-name drugs undergo rigorous FDA manufacturing
-        oversight. Compounding pharmacies are regulated by state boards of pharmacy, with varying
-        levels of oversight. Testing by independent labs has found that some compounded semaglutide
-        products contain less active ingredient than labeled, and some have contained impurities.
-        Others have tested accurately. You are relying on the specific pharmacy’s quality control.
-      </p>
-
-      <p>
-        <strong>Legal status is uncertain.</strong> What is legal today may not be tomorrow. Several
-        compounding pharmacies have received cease-and-desist letters. If you are on a compounded
-        version and the pharmacy is forced to stop producing it, you need a backup plan.
-      </p>
-
-      <p>
-        <strong>Dosing may differ.</strong> Compounded versions may come in vials that require you
-        to draw up your own injection, rather than pre-filled pens. This introduces the possibility
-        of dosing errors. Make sure you are comfortable with the injection process and have been
-        properly trained.
-      </p>
-
-      <p>
-        I am not going to tell you whether compounded GLP-1s are right for you. Brand-name pricing
-        makes compounded versions the only option for many people. Just understand the trade-offs
-        before you start.
+        Some compounded versions come in vials, so you draw up each dose yourself. That makes dosing
+        errors easier. Ask your prescriber about an approved version first.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Side Effect Comparison</h2>
 
-      <p>
-        GI side effects are common with all GLP-1 medications, but the rates differ enough to be
-        worth comparing.
-      </p>
+      <p>These rates come from the main weight loss trial of each drug, STEP 1 and SURMOUNT-1.</p>
 
       <div className="overflow-x-auto my-8">
         <table className="min-w-full text-sm border border-gray-200 dark:border-gray-700">
@@ -538,7 +425,7 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
             <tr>
               <td className="px-4 py-3">Nausea</td>
               <td className="px-4 py-3">44%</td>
-              <td className="px-4 py-3">33%</td>
+              <td className="px-4 py-3">31%</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Vomiting</td>
@@ -547,13 +434,13 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
             </tr>
             <tr>
               <td className="px-4 py-3">Diarrhea</td>
-              <td className="px-4 py-3">30%</td>
-              <td className="px-4 py-3">25%</td>
+              <td className="px-4 py-3">32%</td>
+              <td className="px-4 py-3">23%</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Constipation</td>
-              <td className="px-4 py-3">24%</td>
-              <td className="px-4 py-3">21%</td>
+              <td className="px-4 py-3">23%</td>
+              <td className="px-4 py-3">12%</td>
             </tr>
             <tr>
               <td className="px-4 py-3">Discontinuation due to side effects</td>
@@ -565,14 +452,9 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
       </div>
 
       <p>
-        Tirzepatide has lower GI side effect rates across the board, despite producing more weight
-        loss. The vomiting gap stands out: 25% versus 12%. If GI tolerance is a concern for you,
-        tirzepatide may be the easier drug to stay on.
-      </p>
-
-      <p>
-        Discontinuation rates are similar between the two drugs (roughly 6-7%). Semaglutide causes
-        more GI symptoms, but most people can tolerate them well enough to stay on the drug.
+        Those are separate trials, so the gap can mislead. In SURMOUNT-5, which compared the two
+        drugs directly, nausea was similar (44% each). Vomiting was lower with tirzepatide (15% vs
+        21%), and fewer people stopped because of GI effects (2.7% vs 5.6%).
       </p>
 
       <p>
@@ -586,160 +468,174 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
         .
       </p>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">The Decision Framework</h2>
+      <h3 className="text-xl font-semibold mt-8 mb-3">Warnings to Know Before You Start</h3>
+      <ul className="space-y-2 mb-6">
+        <li>
+          <strong>Sudden vision loss.</strong> In November 2026 the FDA required GLP-1 labels to
+          warn about a potential risk of NAION, a rare eye condition. A causal link has not been
+          established. If you have sudden vision loss or change, contact a health care professional
+          right away.
+        </li>
+        <li>
+          <strong>Low blood sugar.</strong> The risk is higher if you also take insulin or a
+          sulfonylurea. Your prescriber may need to lower those doses. Do not change them yourself.
+        </li>
+        <li>
+          <strong>Birth control pills.</strong> Tirzepatide may make them less reliable. The
+          Zepbound label says to switch to a non-oral method, or add a barrier method, for 4 weeks
+          after starting and 4 weeks after each dose increase.
+        </li>
+        <li>
+          <strong>Pregnancy.</strong> Semaglutide labels say to stop at least 2 months before a
+          planned pregnancy. The Zepbound label gives no set time, so ask your prescriber. If you
+          become pregnant, contact your prescriber right away.
+        </li>
+        <li>
+          <strong>Thyroid cancer.</strong> People with a personal or family history of medullary
+          thyroid cancer, or with MEN2, should not take these drugs.
+        </li>
+      </ul>
+
+      <h2 className="text-2xl font-bold mt-10 mb-4">What the Data Says for Common Situations</h2>
 
       <p>
-        No single medication is “best” for everyone. But the data points toward some reasonably
-        clear recommendations depending on your situation.
+        No single medication is best for everyone. Your prescriber can weigh these points against
+        your health history.
       </p>
 
       <div className="my-8 border-t-4 border-ink pt-2">
         <h3 className="text-xl font-semibold mb-4 text-gray-900 dark:text-white">
-          Which Medication Might Be Right for You
+          Points to Raise With Your Prescriber
         </h3>
 
         <div className="space-y-4 text-gray-700 dark:text-gray-300">
           <div>
-            <p className="font-semibold">
-              If your primary goal is maximum weight loss and you can access it:
-            </p>
-            <p>
-              Tirzepatide (Zepbound or Mounjaro) produces the most weight loss in clinical trials,
-              with lower GI side effect rates. If insurance covers it or you can manage the cost, it
-              is the strongest option based on current data.
-            </p>
+            <p className="font-semibold">If weight loss is the main goal:</p>
+            <p>Tirzepatide led to more weight loss than semaglutide in SURMOUNT-5.</p>
           </div>
 
           <div>
             <p className="font-semibold">If you have type 2 diabetes and want weight loss:</p>
             <p>
               Both Mounjaro and Ozempic are FDA-approved for diabetes and produce significant weight
-              loss. Mounjaro produces more weight loss and better A1c reduction in head-to-head data
-              (SURPASS-2). Insurance coverage for the diabetes indication is typically better than
-              for weight loss.
+              loss. In SURPASS-2, Mounjaro led to more weight loss and lower A1c than semaglutide
+              1.0 mg.
             </p>
           </div>
 
           <div>
             <p className="font-semibold">If cardiovascular risk reduction is important:</p>
             <p>
-              Semaglutide (Wegovy) has the strongest cardiovascular outcomes data, with the SELECT
-              trial showing a 20% reduction in MACE events. Tirzepatide cardiovascular outcomes data
-              (SURPASS-CVOT) is expected but not yet published.
+              In SELECT, semaglutide 2.4 mg cut major cardiovascular events by 20% in people with
+              existing cardiovascular disease and no diabetes. In SURPASS-CVOT, tirzepatide was
+              non-inferior to dulaglutide but not proven superior (hazard ratio 0.92). In August
+              2026 the FDA approved Mounjaro to lower cardiovascular risk in adults with type 2
+              diabetes at high risk.
             </p>
           </div>
 
           <div>
             <p className="font-semibold">If cost is the primary barrier:</p>
             <p>
-              LillyDirect offers tirzepatide at $549/month (no insurance needed). Compounded
-              semaglutide, where legally available, can run $200-500/month. Some patients get
-              Ozempic covered through diabetes insurance pathways even when their primary goal is
-              weight loss.
+              Compare the makers’ self-pay prices above. Ask whether your insurance or Medicare
+              covers one of these drugs for you.
             </p>
           </div>
 
           <div>
             <p className="font-semibold">If you are very sensitive to GI side effects:</p>
             <p>
-              Tirzepatide has consistently lower nausea and vomiting rates. Starting at the lowest
-              dose (2.5 mg) and titrating slowly over 20+ weeks may also help. Slower titration of
-              semaglutide is another option.
+              In SURMOUNT-5, nausea was similar with both drugs. Vomiting was less common with
+              tirzepatide. Ask your prescriber what to do if side effects are hard to live with.
             </p>
           </div>
         </div>
       </div>
 
-      <h2 className="text-2xl font-bold mt-10 mb-4">What About Oral Semaglutide?</h2>
+      <h2 className="text-2xl font-bold mt-10 mb-4">What About Pills?</h2>
+
+      <p>Rybelsus is a semaglutide tablet approved for type 2 diabetes, not for weight loss.</p>
 
       <p>
-        Rybelsus is an oral formulation of semaglutide, currently approved only for type 2 diabetes
-        at doses up to 14 mg daily. It is taken as a pill rather than an injection, which some
-        people prefer.
+        The FDA approved Wegovy tablets (25 mg daily) in December 2025. In OASIS 4, mean weight loss
+        was 13.7% at 64 weeks, versus 2.4% with placebo.
       </p>
 
       <p>
-        However, oral semaglutide at the 14 mg dose produces significantly less weight loss than the
-        injectable 2.4 mg dose. Oral bioavailability of semaglutide is only about 1%, meaning most
-        of the pill is destroyed in the GI tract before it gets absorbed. You need a much larger
-        dose orally to achieve the same blood levels.
+        In April 2026 the FDA approved Foundayo (orforglipron), another daily pill, for weight loss
+        in adults with obesity, or with overweight and a weight-related condition.
       </p>
 
-      <p>
-        Novo Nordisk is developing a higher-dose oral semaglutide (25 mg and 50 mg) specifically for
-        weight loss. Phase 3 trials (the OASIS program) showed the 50 mg oral dose produced about
-        15.1% weight loss at 68 weeks, which is comparable to injectable Wegovy 2.4 mg. An FDA
-        application has been submitted, with potential approval in 2026.
-      </p>
-
-      <p>
-        If you hate needles, this might eventually be your best option. But it is not available for
-        weight loss yet.
-      </p>
-
-      <h2 className="text-2xl font-bold mt-10 mb-4">The Next Generation: What Is Coming</h2>
-
-      <p>Several next-generation GLP-1 drugs are in late-stage development.</p>
+      <h2 className="text-2xl font-bold mt-10 mb-4">Newer Drugs</h2>
 
       <p>
         <strong>Retatrutide</strong> (Eli Lilly) is a triple agonist hitting GLP-1, GIP, and
         glucagon receptors. Phase 2 data published in the NEJM in 2023 showed up to 24.2% weight
-        loss at 48 weeks. Phase 3 trials are ongoing.
+        loss at 48 weeks.
       </p>
 
       <p>
-        <strong>Orforglipron</strong> (Eli Lilly) is a non-peptide oral GLP-1 agonist. Unlike
-        Rybelsus (which is a peptide squeezed into a pill), orforglipron is a small molecule with
-        much better oral bioavailability. Phase 2 data showed up to 14.7% weight loss at 36 weeks.
-        Phase 3 trials are underway.
-      </p>
-
-      <p>
-        <strong>CagriSema</strong> (Novo Nordisk) combines semaglutide with cagrilintide (an amylin
-        analog). The REDEFINE program is testing this combination, with early data suggesting weight
-        loss potentially exceeding individual components.
-      </p>
-
-      <p>
-        Expect more effective drugs, more delivery options (oral, higher doses), and eventually
-        lower costs as competition increases. But for now, semaglutide and tirzepatide are the
-        options on the table.
+        <strong>Glemway</strong> (Novo Nordisk) combines semaglutide with cagrilintide, an amylin
+        analog, in one weekly injection. The FDA approved it in December 2026 for weight loss. Novo
+        Nordisk expects US sales to start in January 2027.
       </p>
 
       <h2 className="text-2xl font-bold mt-10 mb-4">Making Your Decision</h2>
 
       <p>
-        Talk to your doctor. They know your medical history, your insurance situation, and your
-        goals. What I can tell you from the data: tirzepatide produces more weight loss with fewer
-        GI side effects. Semaglutide has stronger cardiovascular outcomes data. Both work. Neither
-        is cheap.
+        Talk to your doctor. They know your medical history and your goals. In a direct trial,
+        tirzepatide led to more weight loss. In people with existing cardiovascular disease,
+        semaglutide has shown fewer heart attacks, strokes and cardiovascular deaths than placebo.
       </p>
 
       <p>
-        Whichever medication you choose, the basics still apply. Eat enough protein (our{' '}
+        For a rough idea of calorie and protein targets on either drug, use our{' '}
         <Link href="/glp1-calculator" className="text-blue-600 dark:text-blue-400 hover:underline">
           GLP-1 calculator
-        </Link>{' '}
-        can help you figure out exactly how much). Do resistance training. Stay hydrated. Titrate
-        slowly. Track your progress beyond just the scale.
+        </Link>
+        .
       </p>
-
-      <p>The medication is a tool. What you do with it is up to you.</p>
 
       <div className="neumorph p-6 rounded-lg mt-8">
         <h2 className="text-xl font-semibold mb-4">Sources</h2>
         <ul className="space-y-1 text-sm text-gray-600 dark:text-gray-400">
           <li>
-            Wilding JPH, et al. “Once-Weekly Semaglutide in Adults with Overweight or Obesity.”
-            NEJM, 2021. (STEP 1)
+            <a
+              href="https://discovery.ucl.ac.uk/10127569/1/nejmoa2032183.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Wilding JPH, et al. Once-Weekly Semaglutide in Adults with Overweight or Obesity.
+              NEJM, 2021
+            </a>{' '}
+            (STEP 1)
           </li>
           <li>
             Jastreboff AM, et al. “Tirzepatide Once Weekly for the Treatment of Obesity.” NEJM,
             2022. (SURMOUNT-1)
           </li>
           <li>
-            Frias JP, et al. “Tirzepatide versus Semaglutide Once Weekly in Patients with Type 2
-            Diabetes.” NEJM, 2021. (SURPASS-2)
+            <a
+              href="https://ecommons.cornell.edu/server/api/core/bitstreams/7cf94f75-cce1-45a1-9575-894cf339774b/content"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Tirzepatide as Compared with Semaglutide for the Treatment of Obesity. NEJM, 2025
+            </a>{' '}
+            (SURMOUNT-5)
+          </li>
+          <li>
+            <a
+              href="https://investor.lilly.com/news-releases/news-release-details/lillys-surpass-2-results-published-new-england-journal-medicine"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              SURPASS-2 results, Lilly news release
+            </a>{' '}
+            (Frias JP, et al. NEJM, 2021)
           </li>
           <li>
             Lincoff AM, et al. “Semaglutide and Cardiovascular Outcomes in Obesity without
@@ -750,17 +646,148 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
             2023.
           </li>
           <li>
-            Wharton S, et al. “Orforglipron, a non-peptide oral GLP-1 receptor agonist, in adults
-            with obesity.” Nature Medicine, 2023.
+            <a
+              href="https://lilly.gcs-web.com/news-releases/news-release-details/fda-approves-lillys-mounjaro-tirzepatide-reduce-cardiovascular"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Mounjaro cardiovascular approval and SURPASS-CVOT, Lilly news release, August 2026
+            </a>
           </li>
           <li>
-            Knop FK, et al. “Oral Semaglutide 50 mg Taken Once Daily in Adults with Overweight or
-            Obesity.” Lancet, 2023. (OASIS 1)
+            <a
+              href="https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916472"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Wegovy tablet approval, Novo Nordisk announcement, December 2025
+            </a>
           </li>
-          <li>Ozempic (semaglutide) Prescribing Information. Novo Nordisk, 2024.</li>
-          <li>Wegovy (semaglutide) Prescribing Information. Novo Nordisk, 2024.</li>
-          <li>Mounjaro (tirzepatide) Prescribing Information. Eli Lilly, 2024.</li>
-          <li>Zepbound (tirzepatide) Prescribing Information. Eli Lilly, 2024.</li>
+          <li>
+            <a
+              href="https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/218316Orig1s000StatR.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              FDA statistical review of Wegovy tablets
+            </a>{' '}
+            (OASIS 4)
+          </li>
+          <li>
+            <a
+              href="https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              FDA. Approval of Foundayo (orforglipron), April 2026
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Glemway approval, Novo Nordisk announcement, 2026
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              FDA. Safety labeling changes for GLP-1 receptor agonists (NAION), November 2026
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Ozempic (semaglutide) prescribing information, DailyMed
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Wegovy (semaglutide) prescribing information, DailyMed
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Zepbound (tirzepatide) prescribing information, DailyMed
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.novocare.com/pharmacy/wegovy.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Wegovy self-pay prices, NovoCare
+            </a>{' '}
+            (checked December 26, 2026)
+          </li>
+          <li>
+            <a
+              href="https://www.lilly.com/lillydirect/medicines/zepbound"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Zepbound self-pay prices, LillyDirect
+            </a>{' '}
+            (checked December 26, 2026)
+          </li>
+          <li>
+            <a
+              href="https://www.medicare.gov/publications/12234-medicare-glp-1-bridge-glp-1-drugs-for-50-a-month.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              Medicare GLP-1 Bridge fact sheet
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              FDA. Concerns with unapproved GLP-1 drugs used for weight loss
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.fda.gov/drugs/drug-alerts-and-statements/fda-clarifies-policies-compounders-national-glp-1-supply-begins-stabilize"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 dark:text-blue-400 hover:underline"
+            >
+              FDA. Policies for compounders as the GLP-1 supply stabilizes
+            </a>
+          </li>
         </ul>
       </div>
     </div>

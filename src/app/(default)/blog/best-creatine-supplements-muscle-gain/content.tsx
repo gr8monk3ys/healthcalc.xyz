@@ -37,7 +37,7 @@ const jsonLd = {
   headline: 'Best Creatine Supplements for Muscle Gain in 2026',
   description: 'A comparison of the best creatine supplements for muscle gain with dosing notes.',
   datePublished: '2026-02-08',
-  dateModified: '2026-02-08',
+  dateModified: '2026-12-26',
   author: {
     '@type': 'Organization',
     name: 'HealthCalc',
@@ -99,7 +99,9 @@ const BestCreatineSupplementsMuscleGainPageContent = (
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Creatine Supplements for Muscle Gain in 2026
         </h1>
-        <p className="text-gray-500 italic">Published: February 8, 2026 &middot; 12 min read</p>
+        <p className="text-gray-500 italic">
+          Published: February 8, 2026 &middot; Updated December 26, 2026 &middot; 12 min read
+        </p>
       </div>
 
       <div className="prose prose-lg max-w-none">
@@ -291,9 +293,9 @@ const BestCreatineSupplementsMuscleGainPageContent = (
               naturally in red meat and fish. Your body already makes about 1g per day on its own.
             </li>
             <li>
-              It will not damage your kidneys if they are healthy. This myth will not die. Decades
-              of research in healthy adults show no kidney problems from creatine supplementation at
-              recommended doses.
+              It has not been shown to harm healthy kidneys. Studies in healthy adults have not
+              found kidney problems at recommended doses. Do not take creatine if you have kidney
+              problems, or if you are pregnant or nursing, unless your doctor says so.
             </li>
           </ul>
         </div>
@@ -616,26 +618,23 @@ const BestCreatineSupplementsMuscleGainPageContent = (
             <span className="text-2xl font-bold text-accent">Premium</span>
           </div>
           <p className="mb-4">
-            This is the most expensive creatine on the list and it is the only one that is not just
-            creatine. Transparent Labs combines 5g of creatine monohydrate with 1.5g of HMB
-            (beta-hydroxy beta-methylbutyrate) and 2000 IU of Vitamin D. HMB has some evidence for
-            reducing muscle breakdown, especially during hard training phases or caloric deficits.
-            Vitamin D is something most people are deficient in and it plays a role in muscle
-            function.
+            This is the most expensive creatine on the list, and it is not just creatine.
+            Transparent Labs combines 5g of creatine monohydrate with 1.5g of HMB (beta-hydroxy
+            beta-methylbutyrate) and 2000 IU of Vitamin D. The evidence for HMB is mixed. The 1.5g
+            here is half the 3g a day that studies typically use, and experts have not agreed on
+            whether it is useful over several months or longer. About 5% of Americans are at risk of
+            vitamin D deficiency and 18% of inadequacy.
           </p>
           <p className="mb-4">
             Is the combination worth the premium price? That depends. If you would be buying
             creatine, HMB, and Vitamin D separately anyway, bundling them saves you money and
             hassle. If you just want creatine and nothing else, you are paying a premium for
-            ingredients you may not need. This product makes the most sense for intermediate to
-            advanced lifters during a cut, when preserving muscle mass matters most. The HMB could
-            provide a small but real benefit in that context. During a bulk, just buy plain creatine
-            monohydrate instead.
+            ingredients you may not need. Most people can buy plain creatine monohydrate instead.
           </p>
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
             <li>5g Creatine Monohydrate per serving</li>
-            <li>1.5g HMB for muscle preservation</li>
+            <li>1.5g HMB</li>
             <li>2000 IU Vitamin D3</li>
             <li>5mg BioPerine for absorption</li>
             <li>No artificial sweeteners, colors, or fillers</li>
@@ -645,7 +644,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
           <h4 className="font-semibold mt-4 mb-2">Who it is best for:</h4>
           <p>
             Intermediate to advanced lifters who want a multi-ingredient formula, especially during
-            cutting phases. If you are using our{' '}
+            cutting phases. With our{' '}
             <Link href="/protein" className="text-accent hover:underline">
               Protein Calculator
             </Link>{' '}
@@ -653,13 +652,12 @@ const BestCreatineSupplementsMuscleGainPageContent = (
             <Link href="/one-rep-max" className="text-accent hover:underline">
               One Rep Max Calculator
             </Link>{' '}
-            to track performance during a deficit, the HMB in this product may help preserve your
-            strength levels.
+            you can check whether your strength holds up during a deficit.
           </p>
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
             <p className="text-sm">
               <strong>Pros:</strong> Thoughtful formula with HMB and Vitamin D, fully transparent
-              labeling, no junk ingredients, potentially useful during cutting phases
+              labeling, no artificial sweeteners or colors
             </p>
             <p className="text-sm mt-2">
               <strong>Cons:</strong> Most expensive option by far, HMB evidence is mixed and not as
@@ -764,8 +762,6 @@ const BestCreatineSupplementsMuscleGainPageContent = (
           <h3 className="font-semibold mb-2">Do I need to cycle creatine?</h3>
           <p className="mb-4">
             No. There is no evidence that cycling creatine (taking breaks) provides any benefit.
-            Your body does not build a tolerance to creatine the way it does to caffeine. Take it
-            every day indefinitely.
           </p>
           <h3 className="font-semibold mb-2">Will creatine make me look fat or bloated?</h3>
           <p className="mb-4">
@@ -779,20 +775,17 @@ const BestCreatineSupplementsMuscleGainPageContent = (
           </p>
           <h3 className="font-semibold mb-2">Is creatine safe for teenagers?</h3>
           <p className="mb-4">
-            The research on creatine in adolescents is limited compared to adults, but nothing
-            suggests it is harmful. The American College of Sports Medicine and the International
-            Society of Sports Nutrition both consider it safe for healthy individuals. That said,
-            any teenager should talk to a doctor first and focus on proper training and nutrition
-            before adding any supplement.
+            Experts disagree. The American Academy of Orthopaedic Surgeons says people under 18
+            should not take creatine. The International Society of Sports Nutrition accepts it only
+            for young athletes in serious, supervised training who eat well and stay within
+            recommended doses. Long-term data in teens are limited.
           </p>
           <h3 className="font-semibold mb-2">Does creatine cause hair loss?</h3>
           <p>
-            One single study from 2009 found that creatine increased DHT levels in rugby players.
-            DHT is linked to male pattern baldness. That study has never been replicated and had
-            serious methodological problems. The vast majority of evidence does not support a
-            connection between creatine and hair loss. But if you are genetically predisposed to
-            balding and worried about it, the hesitation is understandable. It is just not supported
-            by the current body of research.
+            One small study from 2009 found that creatine raised DHT levels in rugby players. DHT is
+            linked to male pattern baldness. A 12-week trial in 2025 (45 men randomized, 38
+            completed) found no difference in DHT or hair measures. Some authors had supplement
+            industry ties.
           </p>
         </div>
 
@@ -821,7 +814,7 @@ const BestCreatineSupplementsMuscleGainPageContent = (
           </li>
           <li>
             <strong>For cutting phases:</strong> <strong>Transparent Labs Creatine HMB</strong> if
-            you want the added benefit of HMB for muscle preservation during a deficit.
+            you want a product that also contains HMB. The evidence for HMB is mixed.
           </li>
         </ul>
 
@@ -838,6 +831,60 @@ const BestCreatineSupplementsMuscleGainPageContent = (
           </Link>{' '}
           over time and you will have objective proof of whether it is working for you.
         </p>
+
+        <h2 className="text-2xl font-bold mt-8 mb-4">References</h2>
+        <ul className="list-disc list-outside pl-5 space-y-1 text-sm">
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              International Society of Sports Nutrition position stand on creatine
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://orthoinfo.org/staying-healthy/dietnutrition/creatine-supplements"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              American Academy of Orthopaedic Surgeons. Creatine supplements
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12020143/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              Creatine and hair loss: 12-week randomized trial, 2025
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              NIH Office of Dietary Supplements. Exercise and athletic performance
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              NIH Office of Dietary Supplements. Vitamin D
+            </a>
+          </li>
+        </ul>
 
         <div className="mt-8 pt-8 border-t">
           <h3 className="text-xl font-semibold mb-4">Related calculators</h3>

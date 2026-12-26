@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { calculateBMR, processGLP1Calculation } from './glp1Calculator';
 import { GLP1FormValues } from '@/types/glp1Calculator';
+import { GLP1_WARNINGS } from '@/constants/glp1Calculator';
 
 describe('GLP-1 Calculator', () => {
   describe('calculateBMR', () => {
@@ -53,19 +54,26 @@ describe('GLP-1 Calculator', () => {
 
     it('should provide adequate protein for weight loss', () => {
       const result = processGLP1Calculation(baseValues);
-      // Weight loss: 1.2-1.6 g/kg for 90kg = 108-144g
+      // Weight loss: 1.2-1.6 g/kg for 90kg = 108-144g, capped at 120g
       expect(result.proteinMinGrams).toBe(108); // 90 * 1.2
-      expect(result.proteinMaxGrams).toBe(144); // 90 * 1.6
+      expect(result.proteinMaxGrams).toBe(120);
     });
 
     it('should calculate higher protein for muscle preservation goal', () => {
       const result = processGLP1Calculation({
         ...baseValues,
+        weight: 70,
         goal: 'muscle-preservation',
       });
-      // Muscle preservation: 1.4-2.0 g/kg for 90kg = 126-180g
-      expect(result.proteinMinGrams).toBe(126);
-      expect(result.proteinMaxGrams).toBe(180);
+      // Muscle preservation: 1.4-1.6 g/kg for 70kg = 98-112g
+      expect(result.proteinMinGrams).toBe(98);
+      expect(result.proteinMaxGrams).toBe(112);
+    });
+
+    it('should cap protein at 120 g a day for heavier people', () => {
+      const result = processGLP1Calculation({ ...baseValues, weight: 150 });
+      expect(result.proteinMinGrams).toBe(120);
+      expect(result.proteinMaxGrams).toBe(120);
     });
 
     it('should apply different appetite reduction per medication', () => {
@@ -117,10 +125,23 @@ describe('GLP-1 Calculator', () => {
 
     it('should calculate positive expected weight loss', () => {
       const result = processGLP1Calculation(baseValues);
-      expect(result.expectedWeightLossPerWeek.min).toBeGreaterThan(0);
-      expect(result.expectedWeightLossPerWeek.max).toBeGreaterThan(
-        result.expectedWeightLossPerWeek.min
-      );
+      // (2817 - 2113) * 30 / 7700 = 2.74 kg
+      expect(result.expectedMonthlyWeightLoss).toBe(2.7);
+    });
+
+    it('should never expect negative loss or raise calories above maintenance', () => {
+      // TDEE is 1,022 kcal, already under the 1,200 floor
+      const result = processGLP1Calculation({
+        ...baseValues,
+        gender: 'female',
+        weight: 45,
+        height: 150,
+        age: 75,
+        activityLevel: 'sedentary',
+      });
+      expect(result.adjustedCalories).toBe(result.tdee);
+      expect(result.expectedMonthlyWeightLoss).toBe(0);
+      expect(result.warnings).toContain(GLP1_WARNINGS.lowCalorie);
     });
 
     it('should include warnings and nutrient priorities', () => {
@@ -160,9 +181,15 @@ describe('GLP-1 Calculator', () => {
 
     it('should handle maintenance goal with lower protein', () => {
       const result = processGLP1Calculation({ ...baseValues, goal: 'maintenance' });
-      // Maintenance: 1.0-1.4 g/kg for 90kg = 90-126g
+      // Maintenance: 1.0-1.4 g/kg for 90kg = 90-126g, capped at 120g
       expect(result.proteinMinGrams).toBe(90);
-      expect(result.proteinMaxGrams).toBe(126);
+      expect(result.proteinMaxGrams).toBe(120);
+    });
+
+    it('should give maintenance calories and no expected loss for the maintenance goal', () => {
+      const result = processGLP1Calculation({ ...baseValues, goal: 'maintenance' });
+      expect(result.adjustedCalories).toBe(result.tdee);
+      expect(result.expectedMonthlyWeightLoss).toBe(0);
     });
   });
 });

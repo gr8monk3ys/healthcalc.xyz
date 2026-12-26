@@ -40,7 +40,7 @@ const jsonLd = {
   description:
     'Compare the best supplements for muscle building, fat loss, and overall health. Covers Optimum Nutrition, Thorne, Nordic Naturals, and more top-rated supplements.',
   datePublished: '2026-02-08',
-  dateModified: '2026-02-08',
+  dateModified: '2026-12-26',
   author: {
     '@type': 'Organization',
     name: 'HealthCalc',
@@ -125,7 +125,9 @@ const BestSupplementsFitnessGoalsPageContent = (
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Supplements for Your Fitness Goals in 2026
         </h1>
-        <p className="text-gray-500 italic">Published: February 8, 2026 • 14 min read</p>
+        <p className="text-gray-500 italic">
+          Published: February 8, 2026 • Updated December 26, 2026 • 14 min read
+        </p>
       </div>
 
       <div className="prose prose-lg max-w-none">
@@ -293,10 +295,9 @@ const BestSupplementsFitnessGoalsPageContent = (
 
         <p>
           In this guide, we review six supplements that cover the most common fitness needs: protein
-          for muscle recovery, creatine for strength, a multivitamin for micronutrient gaps,
-          omega-3s for joint and heart health, and a pre-workout for training performance. What
-          matters most when comparing them is third-party testing, ingredient transparency, and
-          value for money.
+          for muscle recovery, creatine for strength, a multivitamin for micronutrient gaps, an
+          omega-3, and a pre-workout for training performance. What matters most when comparing them
+          is third-party testing, ingredient transparency, and value for money.
         </p>
 
         <h2 className="text-2xl font-bold mt-8 mb-4">What to Look for in Fitness Supplements</h2>
@@ -335,7 +336,7 @@ const BestSupplementsFitnessGoalsPageContent = (
         <div className="neumorph p-6 rounded-lg my-6">
           <div className="flex justify-between items-start mb-4">
             <div>
-              <span className="facts-mark mb-2 inline-block text-sm">Editor’s Choice</span>
+              <span className="facts-mark mb-2 inline-block text-sm">Best Overall</span>
               <h3 className="text-xl font-semibold">Optimum Nutrition Gold Standard 100% Whey</h3>
             </div>
             <span className="text-2xl font-bold text-accent">Mid-range</span>
@@ -520,8 +521,9 @@ const BestSupplementsFitnessGoalsPageContent = (
           <p>
             Anyone engaged in resistance training or high-intensity exercise. Creatine increases
             phosphocreatine stores in your muscles, allowing you to produce more ATP during heavy
-            lifts. Research consistently shows 5-10% improvements in strength and power output. It
-            also supports muscle hydration and may benefit cognitive function.
+            lifts. Research consistently shows 5-10% improvements in strength and power output. Do
+            not take creatine if you have kidney problems, or if you are pregnant or nursing, unless
+            your doctor says so.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Calculator Relevance:</h4>
@@ -649,17 +651,19 @@ const BestSupplementsFitnessGoalsPageContent = (
           </div>
 
           <p className="mb-4">
-            Omega-3 fatty acids are essential for recovery, joint health, and reducing inflammation
-            from intense training. Nordic Naturals is the number one selling omega-3 brand in the
-            United States, and their Ultimate Omega delivers a concentrated 1280mg of omega-3s per
-            serving in the highly bioavailable triglyceride form. Every batch is third-party tested
-            for purity and freshness.
+            Evidence that omega-3 supplements help healthy people is mixed. The American Heart
+            Association does not recommend them for people without high cardiovascular risk. High
+            doses (4 g a day) slightly raised atrial fibrillation risk in trials of people with, or
+            at high risk of, heart disease. Ask your doctor first if you take warfarin or another
+            anticoagulant. Nordic Naturals is the number one selling omega-3 brand in the United
+            States, and their Ultimate Omega delivers a concentrated 1280mg of omega-3s per serving
+            in the triglyceride form. Every batch is third-party tested for purity and freshness.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
             <li>1280mg total omega-3s per serving (650mg EPA + 450mg DHA)</li>
-            <li>Triglyceride form for superior absorption (up to 70% better than ethyl ester)</li>
+            <li>Triglyceride form, which is absorbed somewhat better than ethyl ester</li>
             <li>Third-party tested for environmental toxins, heavy metals, and oxidation</li>
             <li>Friend of the Sea certified for sustainability</li>
             <li>Lemon-flavored soft gels (no fishy aftertaste)</li>
@@ -669,23 +673,17 @@ const BestSupplementsFitnessGoalsPageContent = (
 
           <h4 className="font-semibold mt-4 mb-2">Who It’s Best For:</h4>
           <p>
-            Anyone who trains regularly and wants to support joint health, reduce exercise-induced
-            inflammation, and maintain cardiovascular health. Omega-3s are especially important if
-            you do not eat fatty fish at least twice per week. Research also suggests omega-3s may
-            improve muscle protein synthesis when combined with resistance training.
+            People who rarely eat fish and whose doctor agrees that a supplement makes sense for
+            them.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Calculator Relevance:</h4>
           <p>
-            Use alongside our{' '}
+            Two soft gels add only a little fat, but our{' '}
             <Link href="/macro" className="text-accent hover:underline">
               Macro Calculator
             </Link>{' '}
-            to ensure your fat intake includes adequate omega-3s. If your{' '}
-            <Link href="/tdee" className="text-accent hover:underline">
-              TDEE
-            </Link>{' '}
-            plan has you eating less dietary fat, supplementation becomes even more important.
+            shows how it fits your daily total.
           </p>
 
           <div className="mt-4 p-3 bg-gray-50 rounded-lg">
@@ -728,16 +726,16 @@ const BestSupplementsFitnessGoalsPageContent = (
           <p className="mb-4">
             Transparent Labs BULK stands out in a crowded pre-workout market by doing exactly what
             its brand name implies: being completely transparent about every ingredient and dose.
-            There are no proprietary blends hiding underdosed ingredients. Every component is
-            included at clinically studied dosages, making this one of the most effective
-            pre-workouts available.
+            There are no proprietary blends hiding underdosed ingredients.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Key Features:</h4>
           <ul className="list-disc list-outside pl-5 space-y-1">
-            <li>8g citrulline malate (clinically dosed for pumps and endurance)</li>
+            <li>
+              8g citrulline malate (evidence for exercise benefits is limited and conflicting)
+            </li>
             <li>4g beta-alanine (reduces muscle fatigue during high-rep sets)</li>
-            <li>200mg caffeine from natural sources (effective without overstimulation)</li>
+            <li>200mg caffeine from natural sources</li>
             <li>Zero proprietary blends - every dose clearly listed</li>
             <li>No artificial sweeteners, colors, or preservatives</li>
             <li>Includes 1.3g taurine and 1g tyrosine for focus</li>
@@ -748,8 +746,11 @@ const BestSupplementsFitnessGoalsPageContent = (
           <p>
             Lifters and athletes who want maximum performance from their workouts without mystery
             ingredients. Particularly valuable during a cutting phase when energy is lower due to
-            reduced calorie intake. The moderate caffeine dose (200mg, roughly two cups of coffee)
-            provides energy without the jitters or crash that higher-stimulant products cause.
+            reduced calorie intake. One serving has 200 mg of caffeine, about what a 12-ounce coffee
+            can contain. The FDA cites 400 mg a day from all sources as an amount not generally
+            linked to negative effects in most adults. Skip it, or ask a doctor first, if you are
+            pregnant, sensitive to caffeine, or have a medical condition or take medication it could
+            affect.
           </p>
 
           <h4 className="font-semibold mt-4 mb-2">Calculator Relevance:</h4>
@@ -831,7 +832,7 @@ const BestSupplementsFitnessGoalsPageContent = (
                 <td className="border p-3">Nordic Naturals Omega</td>
                 <td className="border p-3 text-center">Budget</td>
                 <td className="border p-3 text-center">Omega-3</td>
-                <td className="border p-3 text-center">Joint & heart health</td>
+                <td className="border p-3 text-center">EPA and DHA</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="border p-3">Transparent Labs BULK</td>
@@ -852,9 +853,8 @@ const BestSupplementsFitnessGoalsPageContent = (
           </p>
           <ul className="list-disc list-outside pl-5 space-y-2">
             <li>
-              <strong>Scientific Evidence:</strong> Every supplement category (protein, creatine,
-              omega-3, etc.) is backed by robust peer-reviewed research. Skip trendy or unproven
-              ingredients.
+              <strong>Scientific Evidence:</strong> The evidence is strong for protein and creatine,
+              and mixed for omega-3s and many pre-workout ingredients.
             </li>
             <li>
               <strong>Third-Party Verification:</strong> Look for products with NSF Certified for
@@ -922,16 +922,12 @@ const BestSupplementsFitnessGoalsPageContent = (
             micronutrient gaps from reduced food intake
           </li>
           <li>
-            <strong>Overall health:</strong> <strong>Nordic Naturals Ultimate Omega</strong> and the{' '}
-            <strong>Garden of Life Multivitamin</strong> form a solid foundation for anyone
-          </li>
-          <li>
-            <strong>Maximum performance:</strong> All six supplements work synergistically for
-            serious athletes. Start with protein and creatine, then add the rest over time.
+            <strong>Everything else:</strong> Start with protein and creatine. Add another
+            supplement only if you have a reason to.
           </li>
           <li>
             <strong>On a tight budget:</strong> <strong>Myprotein Impact Whey</strong> and a generic
-            creatine monohydrate will give you 80% of the results for a fraction of the cost
+            creatine monohydrate cost less than the premium options
           </li>
         </ul>
 
@@ -947,6 +943,60 @@ const BestSupplementsFitnessGoalsPageContent = (
           </Link>{' '}
           to dial in your nutrition first, then add supplements strategically to fill the gaps.
         </p>
+
+        <h2 className="text-2xl font-bold mt-8 mb-4">References</h2>
+        <ul className="list-disc list-outside pl-5 space-y-1 text-sm">
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              International Society of Sports Nutrition position stand on creatine
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://orthoinfo.org/staying-healthy/dietnutrition/creatine-supplements"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              American Academy of Orthopaedic Surgeons. Creatine supplements
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              NIH Office of Dietary Supplements. Omega-3 fatty acids
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              NIH Office of Dietary Supplements. Exercise and athletic performance
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              FDA. How much caffeine is too much?
+            </a>
+          </li>
+        </ul>
 
         <div className="mt-8 pt-8 border-t">
           <h3 className="text-xl font-semibold mb-4">Related Calculators</h3>

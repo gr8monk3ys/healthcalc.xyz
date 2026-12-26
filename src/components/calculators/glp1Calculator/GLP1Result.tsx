@@ -18,13 +18,13 @@ const GLP1ResultDisplay: React.FC<GLP1ResultDisplayProps> = ({ result, medicatio
   const fatCalories = result.fatGrams * 9;
   const carbCalories = result.carbGrams * 4;
 
-  const monthlyLossMin = Math.round(result.expectedWeightLossPerWeek.min * 4.3 * 10) / 10;
-  const monthlyLossMax = Math.round(result.expectedWeightLossPerWeek.max * 4.3 * 10) / 10;
-
   const macros = [
     {
       label: 'Protein',
-      grams: `${result.proteinMinGrams}-${result.proteinMaxGrams}`,
+      grams:
+        result.proteinMinGrams === result.proteinMaxGrams
+          ? result.proteinMinGrams
+          : `${result.proteinMinGrams}-${result.proteinMaxGrams}`,
       calories: proteinCalories,
       share: result.proteinPercentage,
     },
@@ -68,7 +68,9 @@ const GLP1ResultDisplay: React.FC<GLP1ResultDisplayProps> = ({ result, medicatio
       <div className="facts-row">
         <span>Difference from TDEE</span>
         <span className="facts-mark">
-          -{calorieReduction} kcal ({calorieReductionPercent}%)
+          {calorieReduction > 0
+            ? `-${calorieReduction} kcal (${calorieReductionPercent}%)`
+            : 'None'}
         </span>
       </div>
 
@@ -106,27 +108,29 @@ const GLP1ResultDisplay: React.FC<GLP1ResultDisplayProps> = ({ result, medicatio
 
       <div className="mt-6 border-t-4 border-ink pt-2">
         <div className="flex items-baseline justify-between gap-4">
-          <h3>Daily Hydration Target</h3>
+          <h3>Daily Fluid Guide</h3>
           <p className="shrink-0 text-xl font-black tabular-nums">{result.hydrationLiters}L</p>
         </div>
         <p className="mt-1 text-sm">
-          Minimum daily water intake (GLP-1 medications increase dehydration risk)
+          A rough guide, not a minimum. Follow your doctor’s advice if you have heart or kidney
+          disease.
         </p>
       </div>
 
-      <div className="mt-4 border-t border-ink pt-2">
-        <div className="flex items-baseline justify-between gap-4">
-          <h3>Expected Monthly Weight Loss</h3>
-          <p className="shrink-0 text-xl font-black tabular-nums">
-            {monthlyLossMin} - {monthlyLossMax} kg
+      {result.expectedMonthlyWeightLoss > 0 && (
+        <div className="mt-4 border-t border-ink pt-2">
+          <div className="flex items-baseline justify-between gap-4">
+            <h3>Expected Monthly Weight Loss</h3>
+            <p className="shrink-0 text-xl font-black tabular-nums">
+              {result.expectedMonthlyWeightLoss} kg
+            </p>
+          </div>
+          <p className="mt-1 text-sm">
+            A rough estimate from your calorie deficit, not a trial result. Your own result may
+            differ.
           </p>
         </div>
-        <p className="mt-1 text-sm">
-          Based on weekly loss of {result.expectedWeightLossPerWeek.min} -{' '}
-          {result.expectedWeightLossPerWeek.max} kg. Individual results vary based on adherence,
-          exercise, and metabolic factors.
-        </p>
-      </div>
+      )}
 
       {[
         { title: 'Nutrient Priorities on GLP-1 Therapy', items: result.nutrientPriorities },
