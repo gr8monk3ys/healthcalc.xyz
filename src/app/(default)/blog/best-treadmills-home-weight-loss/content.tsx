@@ -6,12 +6,12 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Treadmills for Home Weight Loss in 2026 | HealthCalc Blog',
   description:
-    'Honest reviews of the best home treadmills for weight loss. Compare NordicTrack Commercial 1750, Sole F80, ProForm Pro 2000, Horizon 7.0 AT, and budget options.',
+    'A comparison of the best home treadmills for weight loss. Covers NordicTrack Commercial 1750, Sole F80, ProForm Pro 2000, Horizon 7.0 AT, and budget options.',
   keywords:
     'best treadmills 2026, home treadmills weight loss, NordicTrack Commercial 1750, Sole F80, ProForm Pro 2000, Horizon 7.0 AT, budget treadmills',
   openGraph: {
     title: 'Best Treadmills for Home Weight Loss in 2026 | HealthCalc Blog',
-    description: 'Honest reviews of the best home treadmills for weight loss and cardio training.',
+    description: 'A comparison of the best home treadmills for weight loss and cardio training.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-treadmills-home-weight-loss',
     images: [
@@ -34,8 +34,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: 'Best Treadmills for Home Weight Loss in 2026',
-  description:
-    'Compare the best home treadmills for weight loss and cardio training with honest reviews.',
+  description: 'Compare the best home treadmills for weight loss and cardio training.',
   datePublished: '2026-02-08',
   dateModified: '2026-02-08',
   author: { '@type': 'Organization', name: 'HealthCalc', url: 'https://www.healthcalc.xyz' },

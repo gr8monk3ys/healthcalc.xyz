@@ -473,10 +473,7 @@ const ScienceOfTDEEPageContent = (
         Common Mistakes People Make with TDEE
       </h2>
 
-      <p>
-        After years of reading forums and working through nutrition questions, I see the same errors
-        over and over.
-      </p>
+      <p>These are the errors to watch for.</p>
 
       <p>
         <strong>Trusting the number too much.</strong> A calculator says 2,400, so someone eats

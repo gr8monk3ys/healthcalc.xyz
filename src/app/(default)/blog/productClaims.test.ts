@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 
@@ -14,6 +14,17 @@ const CLAIMS = [
   /\bhands-on\b/i,
   /\bfriends? who\b/i,
   /\b\d\.\d\/5\b/,
+  /\b(?:honest|in-depth) reviews?\b/i,
+];
+
+// The site has one author, a software engineer. Articles once spoke as a soldier,
+// a coach and a lifter who never existed. An opinion ("I think") is fine; a life
+// story is not. State the fact, or write to the reader as "you".
+const INVENTED_EXPERIENCE = [
+  /\bI(?:['’]ve| have| had) (?:personally |also |always )?(?:been|seen|watched|coached|trained|graded|tested|tried|tracked|owned|used|gained|lost|met|spent|talked|gotten)\b/i,
+  /\bI (?:personally )?(?:spent|scored|bought|built my|tested|tracked|gained|lost|own|remember|coach|weigh|measured|started lifting|learned this|see (?:it|the same|people)|watch \w+)\b/i,
+  /\bmy (?:friend|clients?|knees?|calipers|(?:smart |own )?scale|5K|(?:own )?training|twenties|first (?:year|attempt|ACFT))\b/i,
+  /\btalking to (?:clinicians|doctors|patients)\b/i,
 ];
 
 // Class names (my-6) and what a reader would say or ask are not claims.
@@ -25,7 +36,18 @@ function copy(source: string): string {
     .replace(/\s+/g, ' ');
 }
 
-const posts = readdirSync(__dirname).filter(name => name.startsWith('best-'));
+const allPosts = readdirSync(__dirname).filter(name =>
+  existsSync(join(__dirname, name, 'content.tsx'))
+);
+const posts = allPosts.filter(name => name.startsWith('best-'));
+
+function offenders(slug: string, claims: RegExp[]): string[] {
+  const text = copy(readFileSync(join(__dirname, slug, 'content.tsx'), 'utf8'));
+  return claims.flatMap(claim => {
+    const at = text.search(claim);
+    return at < 0 ? [] : [`${claim}: ...${text.slice(Math.max(0, at - 40), at + 60)}...`];
+  });
+}
 
 describe('product guides', () => {
   it('finds the guides', () => {
@@ -33,12 +55,12 @@ describe('product guides', () => {
   });
 
   it.each(posts)('%s claims no product testing or personal use', slug => {
-    const text = copy(readFileSync(join(__dirname, slug, 'content.tsx'), 'utf8'));
-    const offenders = CLAIMS.flatMap(claim => {
-      const at = text.search(claim);
-      return at < 0 ? [] : [`${claim}: ...${text.slice(Math.max(0, at - 40), at + 60)}...`];
-    });
+    expect(offenders(slug, CLAIMS)).toEqual([]);
+  });
+});
 
-    expect(offenders).toEqual([]);
+describe('every article', () => {
+  it.each(allPosts)('%s invents no personal experience', slug => {
+    expect(offenders(slug, INVENTED_EXPERIENCE)).toEqual([]);
   });
 });

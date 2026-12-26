@@ -2,7 +2,7 @@ import React from 'react';
 import type { HeartRateZonesResult } from '@/types/heartRateZones';
 import NextSteps from '@/components/calculators/NextSteps';
 import ReviewedBy from '@/components/ReviewedBy';
-import { EDITORIAL_TEAM } from '@/constants/reviewers';
+import { SITE_AUTHOR } from '@/constants/reviewers';
 
 interface HeartRateZonesResultProps {
   result: HeartRateZonesResult | null;
@@ -49,6 +49,14 @@ export default function HeartRateZonesResult({ result }: HeartRateZonesResultPro
         </table>
       </div>
 
+      {result.method === 'karvonen' ? (
+        <p className="text-sm text-gray-600 mt-3">
+          These zones use heart rate reserve. ACSM counts 60% or more of heart rate reserve as
+          vigorous, so Zone 2 here is harder than Zone 2 from a percentage of max heart rate. For an
+          easy session, aim for about 40 to 59% of reserve and check that you can still talk.
+        </p>
+      ) : null}
+
       <NextSteps
         insight={`Your max heart rate of ${result.maxHeartRate} bpm gives you ${result.zones.length} training zones to work with. Use these tools to build a complete training plan.`}
         steps={[
@@ -71,7 +79,7 @@ export default function HeartRateZonesResult({ result }: HeartRateZonesResultPro
         ]}
       />
 
-      <ReviewedBy reviewer={EDITORIAL_TEAM} lastReviewed="2026-02-01" />
+      <ReviewedBy reviewer={SITE_AUTHOR} lastReviewed="2026-02-01" />
     </div>
   );
 }

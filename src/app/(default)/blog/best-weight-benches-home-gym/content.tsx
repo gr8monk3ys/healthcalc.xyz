@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Weight Benches for Home Gym in 2026 | HealthCalc Blog',
   description:
-    'Compare the best weight benches for your home gym in 2026. Honest reviews of REP Fitness AB-3000, Bowflex 5.1S, Fitness Reality 1000, FLYBIRD, and Rogue Adjustable Bench 3.0 with real pros, cons, and pricing.',
+    'Compare the best weight benches for your home gym in 2026. Covers REP Fitness AB-3000, Bowflex 5.1S, Fitness Reality 1000, FLYBIRD, and Rogue Adjustable Bench 3.0 with pros, cons, and pricing.',
   keywords:
     'best weight bench 2026, home gym bench, adjustable weight bench, REP Fitness AB-3000, Bowflex 5.1S, Fitness Reality 1000, FLYBIRD bench, Rogue Adjustable Bench, flat incline decline bench, home gym equipment',
   openGraph: {
     title: 'Best Weight Benches for Home Gym in 2026 | HealthCalc Blog',
     description:
-      'Compare the best weight benches for your home gym in 2026. Honest reviews of REP Fitness, Bowflex, Fitness Reality, FLYBIRD, and Rogue with real pros, cons, and pricing.',
+      'Compare the best weight benches for your home gym in 2026. Covers REP Fitness, Bowflex, Fitness Reality, FLYBIRD, and Rogue with pros, cons, and pricing.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-weight-benches-home-gym',
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Weight Benches for Home Gym in 2026 | HealthCalc Blog',
     description:
-      'Compare the best weight benches for your home gym in 2026. Honest reviews with real pros, cons, and pricing.',
+      'Compare the best weight benches for your home gym in 2026. Pros, cons, and pricing.',
     images: ['/images/blog/best-weight-benches-home-gym.jpg'],
   },
 };
@@ -38,7 +38,7 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Weight Benches for Home Gym in 2026',
   description:
-    'Compare the best weight benches for your home gym in 2026. Honest reviews of REP Fitness AB-3000, Bowflex 5.1S, Fitness Reality 1000, FLYBIRD, and Rogue Adjustable Bench 3.0.',
+    'Compare the best weight benches for your home gym in 2026. Covers REP Fitness AB-3000, Bowflex 5.1S, Fitness Reality 1000, FLYBIRD, and Rogue Adjustable Bench 3.0.',
   datePublished: '2026-02-08',
   dateModified: '2026-02-08',
   author: {

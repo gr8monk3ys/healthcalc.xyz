@@ -11,8 +11,7 @@ export const metadata: Metadata = {
     'best blender bottle 2026, protein shaker cup, BlenderBottle Classic, BlenderBottle Pro Series, Helimix Vortex, Ice Shaker, SHAKESPHERE Tumbler, shaker bottle, protein shake mixer',
   openGraph: {
     title: 'Best Blender Bottles and Shaker Cups in 2026 | HealthCalc Blog',
-    description:
-      'Compare the best blender bottles and shaker cups for protein shakes with honest reviews.',
+    description: 'Compare the best blender bottles and shaker cups for protein shakes.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-blender-bottles-protein-shakes',
     images: [
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Blender Bottles and Shaker Cups in 2026',
     description:
-      'Honest reviews of the best shaker bottles for protein shakes, pre-workout, and smoothies.',
+      'A comparison of the best shaker bottles for protein shakes, pre-workout, and smoothies.',
     images: ['/images/blog/best-blender-bottles-protein-shakes.jpg'],
   },
 };

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     'best protein bars 2026, high protein bars, Quest protein bars, Barebells, RXBAR, ONE bar, low sugar protein bars, protein snacks, macro-friendly bars',
   openGraph: {
     title: 'Best Protein Bars for On-the-Go Nutrition in 2026 | HealthCalc Blog',
-    description: 'Compare the best protein bars for on-the-go nutrition with honest reviews.',
+    description: 'Compare the best protein bars for on-the-go nutrition.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-protein-bars-on-the-go',
     images: [
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Best Protein Bars for On-the-Go Nutrition in 2026',
-    description: 'Honest reviews of the best protein bars for macros and convenience.',
+    description: 'A comparison of the best protein bars for macros and convenience.',
     images: ['/images/blog/best-protein-bars-on-the-go.jpg'],
   },
 };

@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Barbell Weight Sets for Your Home Gym in 2026 | HealthCalc Blog',
   description:
-    'Compare the best barbell weight sets for home workouts in 2026. Honest reviews of CAP Barbell, REP Fitness, BalanceFrom, Fitness Gear, and Rogue Echo with real pros, cons, and pricing.',
+    'Compare the best barbell weight sets for home workouts in 2026. Covers CAP Barbell, REP Fitness, BalanceFrom, Fitness Gear, and Rogue Echo with pros, cons, and pricing.',
   keywords:
     'best barbell weight sets 2026, home gym barbell sets, CAP Barbell 300-lb set, REP Fitness iron plates, BalanceFrom cast iron, Rogue Echo bumper plates, Olympic barbell sets, home gym equipment',
   openGraph: {
     title: 'Best Barbell Weight Sets for Your Home Gym in 2026 | HealthCalc Blog',
     description:
-      'Compare the best barbell weight sets for home workouts in 2026. Honest reviews of CAP Barbell, REP Fitness, BalanceFrom, Fitness Gear, and Rogue Echo.',
+      'Compare the best barbell weight sets for home workouts in 2026. Covers CAP Barbell, REP Fitness, BalanceFrom, Fitness Gear, and Rogue Echo.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-barbell-weight-sets-home-gym',
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Barbell Weight Sets for Your Home Gym in 2026 | HealthCalc Blog',
     description:
-      'Compare the best barbell weight sets for home workouts in 2026. Honest reviews with real pros, cons, and pricing.',
+      'Compare the best barbell weight sets for home workouts in 2026. Pros, cons, and pricing.',
     images: ['/images/blog/best-barbell-weight-sets-home-gym.jpg'],
   },
 };
@@ -38,7 +38,7 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Barbell Weight Sets for Your Home Gym in 2026',
   description:
-    'Compare the best barbell weight sets for home workouts in 2026. Honest reviews of CAP Barbell 300-lb Olympic Set, REP Fitness Iron Plates, BalanceFrom Cast Iron Plates, Fitness Gear 300 lb Set, and Rogue Echo Bumper Plates.',
+    'Compare the best barbell weight sets for home workouts in 2026. Covers CAP Barbell 300-lb Olympic Set, REP Fitness Iron Plates, BalanceFrom Cast Iron Plates, Fitness Gear 300 lb Set, and Rogue Echo Bumper Plates.',
   datePublished: '2026-02-08',
   dateModified: '2026-02-08',
   author: {

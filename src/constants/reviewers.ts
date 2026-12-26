@@ -6,10 +6,10 @@ export interface Reviewer {
   bio?: string;
 }
 
-/** Content is credited to the team; individual reviewers are only named when
- *  they are real, verifiable people. */
-export const EDITORIAL_TEAM: Reviewer = {
-  name: 'HealthCalc Editorial Team',
+/** Content is credited to the site. Name a person or a team here only when they
+ *  exist and really reviewed the page. */
+export const SITE_AUTHOR: Reviewer = {
+  name: 'HealthCalc',
   credentials: '',
-  title: 'Writers and editors',
+  title: 'Written by a software engineer, not a clinician',
 };

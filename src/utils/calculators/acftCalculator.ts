@@ -1,253 +1,127 @@
 /**
- * ACFT (Army Combat Fitness Test) Score Calculator
+ * Army Fitness Test (AFT) score calculator.
  *
- * Scientific References:
- * - U.S. Army ACFT Standards (FM 7-22, 2022)
- * - Army Regulation 350-1: Army Training and Leader Development
- * - ACFT scoring tables effective April 2023
- *
- * Methodology: Converts raw performance values to 0-100 point scores
- * per event using interpolation against official scoring tables.
- * Total score is the sum of all 6 events (0-600).
+ * Each event scores 0-100 from the official tables; the total is out of 500.
+ * General standard: 60 per event and 300 total, on tables for sex and age.
+ * Combat standard: 60 per event and 350 total, on one table for everyone,
+ * by age. https://www.army.mil/aft/
  */
-
-import { ACFTFormValues, ACFTEventScore, ACFTResult } from '@/types/acftCalculator';
 
 import {
-  ScoreBreakpoint,
-  DEADLIFT_SCORES_MALE,
-  DEADLIFT_SCORES_FEMALE,
-  SPT_SCORES_MALE,
-  SPT_SCORES_FEMALE,
-  HRP_SCORES_MALE,
-  HRP_SCORES_FEMALE,
-  SDC_SCORES_MALE,
-  SDC_SCORES_FEMALE,
-  PLANK_SCORES_MALE,
-  PLANK_SCORES_FEMALE,
-  TMR_SCORES_MALE,
-  TMR_SCORES_FEMALE,
-  MINIMUM_PASSING_SCORE,
-  CATEGORY_THRESHOLDS,
+  ACFTAgeGroup,
+  ACFTEvent,
+  ACFTEventScore,
+  ACFTFormValues,
+  ACFTResult,
+} from '@/types/acftCalculator';
+import {
   EVENT_NAMES,
+  LOWER_IS_BETTER,
+  MINIMUM_PASSING_SCORE,
+  SCORE_TABLES,
+  STANDARDS,
+  columnIndex,
 } from '@/constants/acftCalculator';
-import { lastOf, type NonEmptyArray } from '@/utils/nonEmpty';
 
-/**
- * Interpolate score from breakpoint table (higher raw = better)
- */
-function interpolateHigherBetter(raw: number, table: NonEmptyArray<ScoreBreakpoint>): number {
-  const [top, ...lowerRows] = table;
-  if (raw >= top.raw) return top.points;
-  const bottom = lastOf(table);
-  if (raw <= bottom.raw) return bottom.points;
-
-  let upper = top;
-  for (const lower of lowerRows) {
-    if (raw >= lower.raw) {
-      const ratio = (raw - lower.raw) / (upper.raw - lower.raw);
-      return Math.round(lower.points + ratio * (upper.points - lower.points));
-    }
-    upper = lower;
-  }
-  return 0;
+/** Points for a performance: the highest score whose standard it meets. */
+export function scoreEvent(event: ACFTEvent, raw: number, column: number): number {
+  const met = SCORE_TABLES[event][column]?.find(row =>
+    LOWER_IS_BETTER.has(event) ? raw <= row.raw : raw >= row.raw
+  );
+  return met?.points ?? 0;
 }
 
-/**
- * Interpolate score from breakpoint table (lower raw = better, e.g. time events)
- */
-function interpolateLowerBetter(raw: number, table: NonEmptyArray<ScoreBreakpoint>): number {
-  const [best, ...slowerRows] = table;
-  if (raw <= best.raw) return best.points;
-  const slowest = lastOf(table);
-  if (raw >= slowest.raw) return slowest.points;
-
-  let better = best;
-  for (const worse of slowerRows) {
-    if (raw <= worse.raw) {
-      const ratio = (worse.raw - raw) / (worse.raw - better.raw);
-      return Math.round(worse.points + ratio * (better.points - worse.points));
-    }
-    better = worse;
-  }
-  return 0;
+/** Show a raw value in the event's own unit. */
+export function formatPerformance(event: ACFTEvent, raw: number): string {
+  if (event === 'deadlift') return `${raw} lbs`;
+  if (event === 'handReleasePushups') return `${raw} reps`;
+  return `${Math.floor(raw / 60)}:${String(raw % 60).padStart(2, '0')}`;
 }
 
-/**
- * Format seconds as mm:ss
- */
-function formatTime(seconds: number): string {
-  const mins = Math.floor(seconds / 60);
-  const secs = seconds % 60;
-  return `${mins}:${secs.toString().padStart(2, '0')}`;
+/** The performance that earns a score, for example 60 points to pass. */
+export function standardFor(
+  event: ACFTEvent,
+  points: number,
+  ageGroup: ACFTAgeGroup,
+  usesFemaleColumn: boolean
+): string {
+  const row = SCORE_TABLES[event][columnIndex(ageGroup, usesFemaleColumn)]?.find(
+    breakpoint => breakpoint.points === points
+  );
+  return row ? formatPerformance(event, row.raw) : '';
 }
 
-/**
- * Calculate ACFT score from raw event performances
- */
+const RECOMMENDATIONS: Record<ACFTEvent, string> = {
+  deadlift:
+    'Deadlift is below 60 points. Build up gradually with hex bar deadlifts and Romanian deadlifts.',
+  handReleasePushups:
+    'Hand-release push-ups are below 60 points. Practice them regularly and add pressing work for the chest and triceps.',
+  sprintDragCarry:
+    'Sprint-drag-carry is below 60 points. Practice the full event, plus sled drags, carries and short sprints.',
+  plank: 'Plank is below 60 points. Add short plank holds several times a week and lengthen them.',
+  twoMileRun:
+    'The two-mile run is below 60 points. Mix easy runs with intervals and build weekly mileage gradually.',
+};
+
 export function calculateACFT(values: ACFTFormValues): ACFTResult {
   if (values.deadliftWeight < 0) throw new Error('Deadlift weight must be non-negative');
-  if (values.standingPowerThrow < 0) throw new Error('Standing power throw must be non-negative');
   if (values.handReleasePushups < 0) throw new Error('Push-up reps must be non-negative');
   if (values.sprintDragCarryTime < 0)
     throw new Error('Sprint-drag-carry time must be non-negative');
   if (values.plankTime < 0) throw new Error('Plank time must be non-negative');
   if (values.twoMileRunTime < 0) throw new Error('Two-mile run time must be non-negative');
 
-  const isMale = values.gender === 'male';
+  const { label: standardLabel, minimumTotal: requiredTotal } = STANDARDS[values.standard];
+  const usesFemaleColumn = values.standard === 'general' && values.gender === 'female';
+  const column = columnIndex(values.ageGroup, usesFemaleColumn);
 
-  // Score each event
-  const deadliftPoints = interpolateHigherBetter(
-    values.deadliftWeight,
-    isMale ? DEADLIFT_SCORES_MALE : DEADLIFT_SCORES_FEMALE
-  );
-  const sptPoints = interpolateHigherBetter(
-    values.standingPowerThrow,
-    isMale ? SPT_SCORES_MALE : SPT_SCORES_FEMALE
-  );
-  const hrpPoints = interpolateHigherBetter(
-    values.handReleasePushups,
-    isMale ? HRP_SCORES_MALE : HRP_SCORES_FEMALE
-  );
-  const sdcPoints = interpolateLowerBetter(
-    values.sprintDragCarryTime,
-    isMale ? SDC_SCORES_MALE : SDC_SCORES_FEMALE
-  );
-  const plankPoints = interpolateHigherBetter(
-    values.plankTime,
-    isMale ? PLANK_SCORES_MALE : PLANK_SCORES_FEMALE
-  );
-  const tmrPoints = interpolateLowerBetter(
-    values.twoMileRunTime,
-    isMale ? TMR_SCORES_MALE : TMR_SCORES_FEMALE
-  );
-
-  const eventScores: ACFTEventScore[] = [
-    {
-      event: 'deadlift',
-      eventName: EVENT_NAMES.deadlift,
-      rawValue: values.deadliftWeight,
-      rawDisplay: `${values.deadliftWeight} lbs`,
-      points: deadliftPoints,
-      passing: deadliftPoints >= MINIMUM_PASSING_SCORE,
-      category: getEventCategory(deadliftPoints),
-    },
-    {
-      event: 'standingPowerThrow',
-      eventName: EVENT_NAMES.standingPowerThrow,
-      rawValue: values.standingPowerThrow,
-      rawDisplay: `${values.standingPowerThrow} m`,
-      points: sptPoints,
-      passing: sptPoints >= MINIMUM_PASSING_SCORE,
-      category: getEventCategory(sptPoints),
-    },
-    {
-      event: 'handReleasePushups',
-      eventName: EVENT_NAMES.handReleasePushups,
-      rawValue: values.handReleasePushups,
-      rawDisplay: `${values.handReleasePushups} reps`,
-      points: hrpPoints,
-      passing: hrpPoints >= MINIMUM_PASSING_SCORE,
-      category: getEventCategory(hrpPoints),
-    },
-    {
-      event: 'sprintDragCarry',
-      eventName: EVENT_NAMES.sprintDragCarry,
-      rawValue: values.sprintDragCarryTime,
-      rawDisplay: formatTime(values.sprintDragCarryTime),
-      points: sdcPoints,
-      passing: sdcPoints >= MINIMUM_PASSING_SCORE,
-      category: getEventCategory(sdcPoints),
-    },
-    {
-      event: 'plank',
-      eventName: EVENT_NAMES.plank,
-      rawValue: values.plankTime,
-      rawDisplay: formatTime(values.plankTime),
-      points: plankPoints,
-      passing: plankPoints >= MINIMUM_PASSING_SCORE,
-      category: getEventCategory(plankPoints),
-    },
-    {
-      event: 'twoMileRun',
-      eventName: EVENT_NAMES.twoMileRun,
-      rawValue: values.twoMileRunTime,
-      rawDisplay: formatTime(values.twoMileRunTime),
-      points: tmrPoints,
-      passing: tmrPoints >= MINIMUM_PASSING_SCORE,
-      category: getEventCategory(tmrPoints),
-    },
+  const performances: [ACFTEvent, number][] = [
+    ['deadlift', values.deadliftWeight],
+    ['handReleasePushups', values.handReleasePushups],
+    ['sprintDragCarry', values.sprintDragCarryTime],
+    ['plank', values.plankTime],
+    ['twoMileRun', values.twoMileRunTime],
   ];
 
-  const totalScore = eventScores.reduce((sum, e) => sum + e.points, 0);
-  const allPassing = eventScores.every(e => e.passing);
-  const minimumPassingMet = allPassing && totalScore >= 360;
+  const eventScores = performances.map(([event, rawValue]): ACFTEventScore => {
+    const points = scoreEvent(event, rawValue, column);
+    return {
+      event,
+      eventName: EVENT_NAMES[event],
+      rawValue,
+      rawDisplay: formatPerformance(event, rawValue),
+      points,
+      passing: points >= MINIMUM_PASSING_SCORE,
+      passingStandard: standardFor(event, MINIMUM_PASSING_SCORE, values.ageGroup, usesFemaleColumn),
+    };
+  });
 
-  const overallCategory = getOverallCategory(totalScore, allPassing);
+  const totalScore = eventScores.reduce((sum, score) => sum + score.points, 0);
+  const failed = eventScores.filter(score => !score.passing);
+  const passing = failed.length === 0 && totalScore >= requiredTotal;
 
-  const strengths = eventScores
-    .filter(e => e.points >= 80)
-    .map(e => `${e.eventName}: ${e.points} points`);
-  const weaknesses = eventScores
-    .filter(e => e.points < 60)
-    .map(e => `${e.eventName}: ${e.points} points`);
-
-  const recommendations: string[] = [];
-  for (const event of eventScores) {
-    if (event.points < 60) {
-      recommendations.push(getEventRecommendation(event.event, event.points));
-    }
+  const recommendations = failed.map(score => RECOMMENDATIONS[score.event]);
+  if (totalScore < requiredTotal) {
+    recommendations.push(
+      `The total is ${requiredTotal - totalScore} points short of the ${requiredTotal} this standard needs.`
+    );
   }
   if (recommendations.length === 0) {
     recommendations.push(
-      'All events meet passing standards. Focus on raising your weakest event to improve overall score.'
+      'Every event meets the standard. Raising your lowest event is the simplest way to add points.'
     );
   }
 
+  const describe = (score: ACFTEventScore) => `${score.eventName}: ${score.points} points`;
+
   return {
     totalScore,
+    requiredTotal,
+    standardLabel,
     eventScores,
-    passing: minimumPassingMet,
-    minimumPassingMet,
-    overallCategory,
-    strengths,
-    weaknesses,
+    passing,
+    strengths: eventScores.filter(score => score.points >= 80).map(describe),
+    weaknesses: failed.map(describe),
     recommendations,
   };
-}
-
-function getEventCategory(points: number): string {
-  if (points >= 90) return 'Gold';
-  if (points >= 80) return 'Silver';
-  if (points >= 70) return 'Bronze';
-  if (points >= 60) return 'Pass';
-  return 'Fail';
-}
-
-function getOverallCategory(totalScore: number, allPassing: boolean): string {
-  if (!allPassing) return 'Fail';
-  for (const threshold of CATEGORY_THRESHOLDS) {
-    if (totalScore >= threshold.min) return threshold.label;
-  }
-  return 'Fail';
-}
-
-function getEventRecommendation(event: string, points: number): string {
-  const deficit = MINIMUM_PASSING_SCORE - points;
-  switch (event) {
-    case 'deadlift':
-      return `Deadlift needs ${deficit} more points. Focus on progressive overload with hex bar deadlifts and Romanian deadlifts.`;
-    case 'standingPowerThrow':
-      return `Standing Power Throw needs improvement. Practice explosive hip extension with medicine ball throws and power cleans.`;
-    case 'handReleasePushups':
-      return `Hand Release Push-Ups need work. Build endurance with daily push-up practice and chest/tricep accessory work.`;
-    case 'sprintDragCarry':
-      return `Sprint-Drag-Carry needs improvement. Practice the full event and work on sled drags, farmer carries, and sprint intervals.`;
-    case 'plank':
-      return `Plank hold needs improvement. Build core endurance with progressive plank holds and anti-extension exercises.`;
-    case 'twoMileRun':
-      return `Two-Mile Run needs improvement. Incorporate interval training, tempo runs, and build weekly mileage gradually.`;
-    default:
-      return `Focus on improving ${event} performance.`;
-  }
 }

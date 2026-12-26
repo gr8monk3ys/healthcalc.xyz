@@ -8,8 +8,7 @@ const BodyFatInfo: React.FC = () => {
     <InfoSection title="About Body Fat Percentage">
       <p>
         Body fat percentage is the amount of fat mass in your body compared to your total body
-        weight. It’s a more accurate measure of fitness than BMI because it distinguishes between
-        fat and lean mass (muscle, bone, organs, etc.).
+        weight. Unlike BMI, it separates fat from lean mass (muscle, bone, organs, etc.).
       </p>
 
       <h3 className="font-medium mt-4">Why Body Fat Matters</h3>
@@ -30,15 +29,16 @@ const BodyFatInfo: React.FC = () => {
           <h4 className="font-medium">U.S. Navy Method</h4>
           <p className="text-sm">
             Uses measurements of waist, neck, and hip (for women) circumferences to estimate body
-            fat. It’s simple and requires only a tape measure.
+            fat. It’s simple and requires only a tape measure. Men: measure the waist at the navel.
+            Women: measure at the narrowest part of the waist.
           </p>
         </div>
 
         <div>
           <h4 className="font-medium">Skinfold Measurements</h4>
           <p className="text-sm">
-            Uses calipers to measure the thickness of skin folds at specific body sites. More
-            accurate than circumference methods but requires proper technique.
+            Uses calipers to measure the thickness of skin folds at specific body sites. The result
+            depends heavily on the skill of the person measuring.
           </p>
         </div>
 
@@ -53,8 +53,8 @@ const BodyFatInfo: React.FC = () => {
         <div>
           <h4 className="font-medium">Professional Methods</h4>
           <p className="text-sm">
-            DEXA scans, hydrostatic weighing, and BodPod measurements provide the most accurate
-            results but require specialized equipment.
+            DEXA scans, hydrostatic weighing, and BodPod measurements are closer to the reference
+            methods researchers use, but they need specialized equipment and still have error.
           </p>
         </div>
       </div>

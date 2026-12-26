@@ -3,8 +3,8 @@
 import dynamic from 'next/dynamic';
 import React, { useState } from 'react';
 import { calculateACFT } from '@/utils/calculators/acftCalculator';
-import { ACFTResult, ACFTFormValues, ACFTAgeGroup } from '@/types/acftCalculator';
-import { AGE_GROUP_LABELS, EVENT_NAMES } from '@/constants/acftCalculator';
+import { ACFTResult, ACFTFormValues, ACFTAgeGroup, ACFTStandard } from '@/types/acftCalculator';
+import { AGE_GROUP_LABELS, EVENT_NAMES, STANDARDS } from '@/constants/acftCalculator';
 import { isEmpty } from '@/utils/validation';
 import CalculatorPageLayout from '@/components/calculators/CalculatorPageLayout';
 import ACFTResultDisplay from '@/components/calculators/acftCalculator/ACFTResult';
@@ -17,34 +17,34 @@ const SaveResult = dynamic(() => import('@/components/SaveResult'));
 
 const faqs = [
   {
-    question: 'What is the ACFT and how is it scored?',
+    question: 'Is the ACFT still the Army’s fitness test?',
     answer:
-      'The Army Combat Fitness Test (ACFT) is the U.S. Army’s official fitness assessment, replacing the older APFT. It consists of 6 events: 3 Repetition Maximum Deadlift, Standing Power Throw, Hand Release Push-Ups, Sprint-Drag-Carry, Plank, and 2-Mile Run. Each event is scored from 0-100 points, for a maximum total of 600. A minimum of 60 points per event is required to pass, and the overall minimum passing score is 360. Soldiers who score 540+ earn Gold tier, 480+ Silver, and 420+ Bronze.',
+      'No. The Army Fitness Test (AFT) replaced the Army Combat Fitness Test (ACFT) as the test of record on June 1, 2025. The standing power throw was dropped. Five events remain: the 3 repetition maximum deadlift, hand-release push-up, sprint-drag-carry, plank and two-mile run. This calculator uses the AFT tables that took effect that day.',
   },
   {
-    question: 'What are the minimum passing standards for the ACFT?',
+    question: 'What score do I need to pass the AFT?',
     answer:
-      'To pass the ACFT, you must score at least 60 points on every event. There is no passing by total score alone. If you score 100 on five events but only 50 on one, you fail. The minimum passing total is 360 points (60 per event times 6 events). Standards differ by gender: for example, the male minimum deadlift for 60 points is approximately 200 lbs, while the female minimum is approximately 130 lbs.',
+      'You need at least 60 points in every event. The general standard also needs 300 points in total, which is what 60 in each of the five events adds up to. The combat standard, for Soldiers in designated combat specialties, needs 350 in total. Each event is worth up to 100 points, so the maximum is 500.',
   },
   {
-    question: 'How do age groups affect ACFT scoring?',
+    question: 'What is the difference between the general and combat standards?',
     answer:
-      'As of the current ACFT implementation, the test uses gender-based scoring tables rather than age-specific tables for determining raw score-to-point conversions. However, age groups may affect promotion-board considerations and commander assessments. The 10 age groups range from 17-21 up to 62+. All soldiers, regardless of age, must meet the same minimum passing score of 60 points per event.',
+      'The general standard uses separate tables for men and women. The combat standard uses one table for everyone. Both change with age. The combat standard took effect on January 1, 2026 for active duty Soldiers and June 1, 2026 for the Reserve and National Guard. Check with your unit if you are not sure which one applies to you.',
   },
   {
-    question: 'How should I prepare for the Sprint-Drag-Carry event?',
+    question: 'Do age and sex change the score?',
     answer:
-      'The Sprint-Drag-Carry (SDC) is a complex event with five 50-meter shuttles: sprint, sled drag (90 lbs), lateral shuffle, hand-carry (two 40-lb kettlebells), and sprint. Train with actual sled drags if possible, farmer carries with heavy kettlebells or dumbbells, lateral agility drills, and short sprint intervals. Practice transitions between movements. Most soldiers lose time on the sled drag and carries, so prioritize grip strength and posterior chain conditioning.',
+      'Age always does. There are ten age groups, from 17-21 to over 62. Sex changes the score only on the general standard, and not for the plank, where men and women share the same times.',
   },
   {
-    question: 'What is the best way to improve my 2-Mile Run time?',
+    question: 'What if my result falls between two rows of the official table?',
     answer:
-      'Improving your 2-Mile Run requires a mix of training approaches. Run at least 3-4 times per week, mixing easy runs (conversational pace) for base building, tempo runs at your target pace, and interval sessions (400m or 800m repeats). Gradually increase weekly mileage by no more than 10% per week. Many soldiers also benefit from strength training for running economy, especially single-leg exercises and core work. Avoid running the same distance at the same pace every day.',
+      'You get the score of the last standard you met. For a man aged 17 to 21, a 330 lb deadlift scores 98 and 340 lb scores 100, so 335 lb scores 98. The calculator works the same way.',
   },
   {
-    question: 'How often should I take the ACFT?',
+    question: 'What is the sprint-drag-carry?',
     answer:
-      'The Army requires soldiers to take a record ACFT at least once per year (twice per year for most). You can take diagnostic (practice) tests more frequently to track progress. Allow at least 4-6 weeks of focused training between test attempts to see meaningful improvement. Taking a diagnostic monthly while training is a good strategy for identifying weaknesses and measuring progress without the pressure of a record test.',
+      'It is five 50-meter shuttles done back to back for time: a sprint, a sled drag, a lateral shuffle, a carry with two 40 lb kettlebells, and a second sprint. The sled is loaded to 90 lb.',
   },
 ];
 
@@ -73,7 +73,7 @@ function useACFTCalculatorState() {
   const [gender, setGender] = useState<'male' | 'female'>('male');
   const [ageGroup, setAgeGroup] = useState<ACFTAgeGroup>('22-26');
   const [deadliftWeight, setDeadliftWeight] = useState<number | ''>('');
-  const [standingPowerThrow, setStandingPowerThrow] = useState<number | ''>('');
+  const [standard, setStandard] = useState<ACFTStandard>('general');
   const [handReleasePushups, setHandReleasePushups] = useState<number | ''>('');
   const [sdcMinutes, setSdcMinutes] = useState<number | ''>('');
   const [sdcSeconds, setSdcSeconds] = useState<number | ''>('');
@@ -89,8 +89,8 @@ function useACFTCalculatorState() {
     setAgeGroup,
     deadliftWeight,
     setDeadliftWeight,
-    standingPowerThrow,
-    setStandingPowerThrow,
+    standard,
+    setStandard,
     handReleasePushups,
     setHandReleasePushups,
     sdcMinutes,
@@ -128,10 +128,10 @@ type ACFTCalculatorViewProps = Pick<
   | 'setPlankSeconds'
   | 'setSdcMinutes'
   | 'setSdcSeconds'
-  | 'setStandingPowerThrow'
+  | 'setStandard'
   | 'setTmrMinutes'
   | 'setTmrSeconds'
-  | 'standingPowerThrow'
+  | 'standard'
   | 'tmrMinutes'
   | 'tmrSeconds'
 > & {
@@ -153,8 +153,8 @@ export default function ACFTCalculator({ serverHeader }: { serverHeader?: React.
     setAgeGroup,
     deadliftWeight,
     setDeadliftWeight,
-    standingPowerThrow,
-    setStandingPowerThrow,
+    standard,
+    setStandard,
     handReleasePushups,
     setHandReleasePushups,
     sdcMinutes,
@@ -181,13 +181,6 @@ export default function ACFTCalculator({ serverHeader }: { serverHeader?: React.
           newErrors.deadliftWeight = 'Deadlift weight is required';
         } else if (Number(deadliftWeight) < 0 || Number(deadliftWeight) > 600) {
           newErrors.deadliftWeight = 'Enter a weight between 0 and 600 lbs';
-        }
-
-        // Validate standing power throw
-        if (isEmpty(standingPowerThrow)) {
-          newErrors.standingPowerThrow = 'Standing power throw distance is required';
-        } else if (Number(standingPowerThrow) < 0 || Number(standingPowerThrow) > 15) {
-          newErrors.standingPowerThrow = 'Enter a distance between 0 and 15 meters';
         }
 
         // Validate hand release push-ups
@@ -244,7 +237,7 @@ export default function ACFTCalculator({ serverHeader }: { serverHeader?: React.
           gender,
           ageGroup,
           deadliftWeight: Number(deadliftWeight),
-          standingPowerThrow: Number(standingPowerThrow),
+          standard,
           handReleasePushups: Number(handReleasePushups),
           sprintDragCarryTime,
           plankTime,
@@ -269,7 +262,7 @@ export default function ACFTCalculator({ serverHeader }: { serverHeader?: React.
       setGender('male');
       setAgeGroup('22-26');
       setDeadliftWeight('');
-      setStandingPowerThrow('');
+      setStandard('general');
       setHandReleasePushups('');
       setSdcMinutes('');
       setSdcSeconds('');
@@ -303,11 +296,11 @@ export default function ACFTCalculator({ serverHeader }: { serverHeader?: React.
     setPlankSeconds,
     setSdcMinutes,
     setSdcSeconds,
-    setStandingPowerThrow,
+    setStandard,
     setTmrMinutes,
     setTmrSeconds,
     showResult,
-    standingPowerThrow,
+    standard,
     tmrMinutes,
     tmrSeconds,
   });
@@ -335,31 +328,31 @@ function renderACFTCalculatorView({
   setPlankSeconds,
   setSdcMinutes,
   setSdcSeconds,
-  setStandingPowerThrow,
+  setStandard,
   setTmrMinutes,
   setTmrSeconds,
   showResult,
-  standingPowerThrow,
+  standard,
   tmrMinutes,
   tmrSeconds,
 }: ACFTCalculatorViewProps) {
   return (
     <CalculatorPageLayout
       serverHeader={serverHeader}
-      title="ACFT Score Calculator"
-      description="Calculate your Army Combat Fitness Test score across all 6 events. Enter your raw performance values to get your total score, pass/fail status, category tier, and personalized training recommendations."
+      title="Army Fitness Test (AFT) Calculator"
+      description="Score all five events of the Army Fitness Test on the official tables, by age and sex. The AFT replaced the ACFT on June 1, 2025."
       calculatorSlug="acft-calculator"
-      shareTitle="ACFT Score Calculator | Army Combat Fitness Test Scoring"
-      shareDescription="Calculate your ACFT score instantly. Get event-by-event breakdowns, pass/fail status, and training recommendations for all 6 events."
-      shareHashtags={['ACFT', 'ArmyFitness', 'MilitaryFitness', 'CombatFitness']}
+      shareTitle="Army Fitness Test (AFT) Calculator"
+      shareDescription="Score all five Army Fitness Test events and see whether you meet the general or combat standard."
+      shareHashtags={['AFT', 'ArmyFitness', 'MilitaryFitness']}
       relatedArticles={blogArticles}
       faqs={faqs}
       structuredData={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'ACFT Score Calculator',
+        name: 'Army Fitness Test (AFT) Calculator',
         description:
-          'Calculate your Army Combat Fitness Test (ACFT) score across all 6 events with instant results and training recommendations.',
+          'Score all five Army Fitness Test (AFT) events on the official tables, for the general or combat standard.',
         url: 'https://www.healthcalc.xyz/acft-calculator',
       }}
       showResultsCapture={showResult}
@@ -373,7 +366,7 @@ function renderACFTCalculatorView({
             }}
             className="neumorph p-6 rounded-lg space-y-6"
           >
-            <h2 className="text-xl font-semibold mb-4">Calculate Your ACFT Score</h2>
+            <h2 className="text-xl font-semibold mb-4">Calculate Your AFT Score</h2>
 
             {/* Gender */}
             <div>
@@ -390,6 +383,32 @@ function renderACFTCalculatorView({
                 <option value="male">Male</option>
                 <option value="female">Female</option>
               </select>
+            </div>
+
+            {/* Standard */}
+            <div>
+              <label htmlFor="standard" className="block text-sm font-medium mb-1">
+                Standard
+              </label>
+              <select
+                name="standard"
+                id="standard"
+                value={standard}
+                onChange={e => setStandard(e.target.value as ACFTStandard)}
+                aria-describedby="standard-hint"
+                className="w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              >
+                {(Object.entries(STANDARDS) as [ACFTStandard, { label: string }][]).map(
+                  ([value, { label }]) => (
+                    <option key={value} value={value}>
+                      {label}
+                    </option>
+                  )
+                )}
+              </select>
+              <p id="standard-hint" className="mt-1 text-sm">
+                Combat is for designated combat specialties. It scores men and women on one table.
+              </p>
             </div>
 
             {/* Age Group */}
@@ -442,40 +461,6 @@ function renderACFTCalculatorView({
               {errors.deadliftWeight && (
                 <p id="deadliftWeight-error" role="alert" className="text-red-500 text-sm mt-1">
                   {errors.deadliftWeight}
-                </p>
-              )}
-            </div>
-
-            {/* Standing Power Throw */}
-            <div>
-              <label htmlFor="standingPowerThrow" className="block text-sm font-medium mb-1">
-                {EVENT_NAMES.standingPowerThrow} (meters)
-              </label>
-              <input
-                aria-invalid={errors.standingPowerThrow ? true : undefined}
-                aria-describedby={
-                  errors.standingPowerThrow ? 'standingPowerThrow-error' : undefined
-                }
-                name="standingPowerThrow"
-                autoComplete="off"
-                inputMode="decimal"
-                type="number"
-                id="standingPowerThrow"
-                value={standingPowerThrow}
-                onChange={e =>
-                  setStandingPowerThrow(e.target.value === '' ? '' : parseFloat(e.target.value))
-                }
-                className={`w-full p-3 neumorph-inset rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
-                  errors.standingPowerThrow ? 'border border-red-500' : ''
-                }`}
-                placeholder="e.g. 9.5 (meters)…"
-                min="0"
-                max="15"
-                step="0.1"
-              />
-              {errors.standingPowerThrow && (
-                <p id="standingPowerThrow-error" role="alert" className="text-red-500 text-sm mt-1">
-                  {errors.standingPowerThrow}
                 </p>
               )}
             </div>
@@ -710,7 +695,7 @@ function renderACFTCalculatorView({
             {/* Buttons */}
             <div>
               <button type="submit" className="ui-btn-primary w-full">
-                Calculate ACFT Score
+                Calculate AFT Score
               </button>
               <button
                 type="button"
@@ -736,10 +721,10 @@ function renderACFTCalculatorView({
 
               <SaveResult
                 calculatorType="acft-calculator"
-                calculatorName="ACFT Score Calculator"
+                calculatorName="Army Fitness Test (AFT) Calculator"
                 data={{
                   totalScore: result.totalScore,
-                  overallCategory: result.overallCategory,
+                  standard: result.standardLabel,
                   passing: result.passing,
                   eventScores: result.eventScores.map(e => ({
                     event: e.eventName,
@@ -752,26 +737,31 @@ function renderACFTCalculatorView({
           )}
 
           <div className="neumorph p-6 rounded-lg">
-            <h2>Understanding Your ACFT Score</h2>
+            <h2>How the AFT Is Scored</h2>
             <div className="space-y-3">
               <p>
-                <strong>Scoring:</strong> Each of the 6 events is scored from 0-100 points, for a
-                maximum total of 600. You must score at least 60 points on every event to pass.
+                <strong>Events:</strong> Each of the five events scores 0 to 100 points, for a
+                maximum of 500. You need at least 60 in every event.
               </p>
               <p>
-                <strong>Category Tiers:</strong> Gold requires 540+ total (90+ avg per event),
-                Silver requires 480+ (80+ avg), Bronze requires 420+ (70+ avg), and Pass requires
-                360+ (60+ avg) with no event below 60.
+                <strong>General standard:</strong> 300 points in total, on tables for your sex and
+                age group.
               </p>
               <p>
-                <strong>Gender-Based Scoring:</strong> The ACFT uses separate scoring tables for
-                males and females. Raw performance values are converted to points using
-                gender-specific breakpoints that reflect physiological differences.
+                <strong>Combat standard:</strong> 350 points in total, on one table for everyone, by
+                age group. It applies to designated combat specialties.
               </p>
               <p>
-                <strong>Training Focus:</strong> Prioritize your weakest events first. A balanced
-                approach across all 6 events is more effective than maxing out one or two events
-                while neglecting others.
+                <strong>Source:</strong>{' '}
+                <a
+                  href="https://www.army.mil/aft/"
+                  className="underline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  The Army’s AFT page
+                </a>{' '}
+                has the full score tables and event rules. This site is not run by the Army.
               </p>
             </div>
           </div>

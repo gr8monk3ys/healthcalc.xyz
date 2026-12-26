@@ -149,7 +149,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
       'Compare calorie counting vs macro tracking to find which approach works best for your personality and goals.',
     slug: 'counting-calories-vs-tracking-macros',
     date: 'January 16, 2026',
-    readTime: '11 min read',
+    readTime: '6 min read',
     category: 'Nutrition',
     image: '/images/blog/counting-calories-vs-tracking-macros.jpg',
     keywords:
@@ -159,23 +159,23 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'How Fast Can You Build Muscle? Natural Expectations and Reality',
     description:
-      'Realistic muscle building timelines based on research. Progressive overload, nutrition, and what to expect in your first year.',
+      'Realistic muscle gain rates by training level, where the numbers come from and what affects them.',
     slug: 'how-fast-can-you-build-muscle',
     date: 'January 19, 2026',
-    readTime: '13 min read',
+    readTime: '11 min read',
     category: 'Training',
     image: '/images/blog/how-fast-can-you-build-muscle.jpg',
     keywords:
-      'muscle building, muscle gain rate, Alan Aragon model, newbie gains, progressive overload, muscle growth timeline, hypertrophy, natural muscle building',
+      'muscle building, muscle gain rate, realistic muscle gain, newbie gains, progressive overload, muscle growth timeline, hypertrophy, natural muscle building',
     seoTitle: 'How Fast Can You Build Muscle? Realistic Expectations | HealthCalc Blog',
   },
   {
     title: 'Cardio vs Weights for Fat Loss: What Science Actually Says',
     description:
-      'The truth about cardio versus resistance training for fat loss. Learn what research shows about EPOC, muscle mass, and metabolism - plus practical training splits that work.',
+      'Cardio versus resistance training for fat loss: what trials found about weight, muscle and afterburn, plus training splits.',
     slug: 'cardio-vs-weights-fat-loss',
     date: 'January 21, 2026',
-    readTime: '13 min read',
+    readTime: '5 min read',
     category: 'Training',
     image: '/images/blog/cardio-vs-weights-fat-loss.jpg',
     keywords:
@@ -186,10 +186,10 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Treadmill vs Exercise Bike: Which Burns More Calories?',
     description:
-      'Compare treadmills and exercise bikes for calorie burn, joint impact, and weight loss effectiveness with real data.',
+      'At the same effort the two burn about the same. Compare calorie estimates, joint load, space and cost.',
     slug: 'treadmill-vs-exercise-bike-calories',
     date: 'January 23, 2026',
-    readTime: '11 min read',
+    readTime: '8 min read',
     category: 'Comparisons',
     image: '/images/blog/treadmill-vs-exercise-bike-calories.jpg',
     keywords:
@@ -207,7 +207,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
     image: '/images/blog/adjustable-dumbbells-vs-barbell-home-gym.jpg',
     affiliate: true,
     keywords:
-      'adjustable dumbbells vs barbell, home gym equipment, dumbbells or barbell first, home gym on a budget, Bowflex SelectTech 552, PowerBlock Elite, CAP Barbell Olympic set, REP Fitness plates, strength training equipment',
+      'adjustable dumbbells vs barbell, home gym equipment, dumbbells or barbell first, home gym on a budget, PowerBlock Elite, CAP Barbell Olympic set, REP Fitness plates, strength training equipment',
     seoTitle:
       'Adjustable Dumbbells vs Barbell for Home Gym: Which Should You Buy First? | HealthCalc Blog',
   },
@@ -312,7 +312,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Home Gym Equipment for Beginners in 2026',
     description:
-      'Build an effective home gym on any budget with these beginner-friendly picks for resistance bands, dumbbells, mats, and more.',
+      'Build an effective home gym on any budget with these beginner-friendly picks for resistance bands, mats, kettlebells, and more.',
     slug: 'best-home-gym-equipment-beginners',
     date: 'February 3, 2026',
     readTime: '11 min read',
@@ -320,7 +320,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
     image: '/images/blog/best-home-gym-equipment-beginners.jpg',
     affiliate: true,
     keywords:
-      'home gym equipment, beginner home gym, resistance bands, yoga mat, adjustable dumbbells, pull-up bar, kettlebell, jump rope, best home gym 2026, budget home gym',
+      'home gym equipment, beginner home gym, resistance bands, yoga mat, pull-up bar, kettlebell, jump rope, best home gym 2026, budget home gym',
     seoTitle: 'Best Home Gym Equipment for Beginners in 2026 | HealthCalc Blog',
   },
   {
@@ -508,15 +508,15 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Adjustable Dumbbells for Your Home Gym in 2026',
     description:
-      'Compare the best adjustable dumbbells for home workouts. Reviews of Bowflex SelectTech 552, PowerBlock Elite EXP, NordicTrack, Flybird, and Amazon Basics with real pros and cons.',
+      'Compare the best adjustable dumbbells for home workouts. Covers PowerBlock Elite EXP, NordicTrack, Flybird, and Amazon Basics, plus the BowFlex 552 recall.',
     slug: 'best-adjustable-dumbbells-home-gym',
     date: 'February 10, 2026',
-    readTime: '14 min read',
+    readTime: '13 min read',
     category: 'Product Reviews',
     image: '/images/blog/best-adjustable-dumbbells-home-gym.jpg',
     affiliate: true,
     keywords:
-      'best adjustable dumbbells 2026, adjustable dumbbells home gym, Bowflex SelectTech 552, PowerBlock Elite EXP, NordicTrack Select-A-Weight, Flybird dumbbells, budget adjustable dumbbells, home gym dumbbells',
+      'best adjustable dumbbells 2026, adjustable dumbbells home gym, BowFlex 552 recall, PowerBlock Elite EXP, NordicTrack Select-A-Weight, Flybird dumbbells, budget adjustable dumbbells, home gym dumbbells',
     seoTitle: 'Best Adjustable Dumbbells for Your Home Gym in 2026 | HealthCalc Blog',
   },
   {
@@ -737,7 +737,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
       'Everything you need to know about GLP-1 receptor agonists for weight loss, from clinical trial data to real-world expectations.',
     slug: 'complete-guide-glp1-weight-loss',
     date: 'February 16, 2026',
-    readTime: '18 min read',
+    readTime: '12 min read',
     category: 'Health & Science',
     image: '/images/blog/complete-guide-glp1-weight-loss.jpg',
     featured: true,
@@ -751,7 +751,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
       'A detailed look at GLP-1 medication side effects from clinical trials, with practical management strategies.',
     slug: 'glp1-side-effects-what-to-expect',
     date: 'February 16, 2026',
-    readTime: '16 min read',
+    readTime: '11 min read',
     category: 'Health & Science',
     image: '/images/blog/glp1-side-effects-what-to-expect.jpg',
     keywords:
@@ -764,7 +764,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
       'Compare semaglutide and tirzepatide medications for weight loss with clinical trial data, cost analysis, and practical guidance.',
     slug: 'ozempic-vs-wegovy-vs-mounjaro-comparison',
     date: 'February 16, 2026',
-    readTime: '20 min read',
+    readTime: '11 min read',
     category: 'Comparisons',
     image: '/images/blog/ozempic-vs-wegovy-vs-mounjaro-comparison.jpg',
     keywords:
@@ -774,44 +774,44 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
 
   // ─── ACFT Niche Hub ────────────────────────────────────────────────
   {
-    title: 'The Complete Guide to the Army Combat Fitness Test (ACFT)',
+    title: 'Army Fitness Test (AFT) Guide: The Five Events',
     description:
-      'Everything you need to know about the ACFT: all 6 events, scoring, form cues, and training strategies.',
+      'What the Army Fitness Test involves since it replaced the ACFT: the five events, the scoring and how to prepare.',
     slug: 'complete-acft-guide',
     date: 'February 16, 2026',
-    readTime: '22 min read',
+    readTime: '3 min read',
     category: 'Training',
     image: '/images/blog/complete-acft-guide.jpg',
     featured: true,
     keywords:
-      'ACFT guide, Army Combat Fitness Test, ACFT events, ACFT scoring, deadlift, standing power throw, hand release push-ups, sprint drag carry, leg tuck, two mile run',
-    seoTitle: 'The Complete Guide to the Army Combat Fitness Test (ACFT) | HealthCalc',
+      'AFT guide, Army Fitness Test, AFT events, AFT scoring, ACFT replacement, deadlift, hand release push-ups, sprint drag carry, plank, two mile run',
+    seoTitle: 'Army Fitness Test (AFT) Guide: The Five Events | HealthCalc',
   },
   {
-    title: 'ACFT Training Plan: Event-by-Event Breakdown',
+    title: 'Army Fitness Test Training: A Sample 8-Week Plan',
     description:
-      'Targeted training programs for each ACFT event with periodization, workout programming, and progression strategies.',
+      'A sample 8-week plan for the five Army Fitness Test events, from building a base to the week before the test.',
     slug: 'acft-training-plan-event-breakdown',
     date: 'February 16, 2026',
-    readTime: '18 min read',
+    readTime: '3 min read',
     category: 'Training',
     image: '/images/blog/acft-training-plan-event-breakdown.jpg',
     keywords:
-      'ACFT training plan, ACFT workout, ACFT deadlift training, sprint drag carry training, hand release push-ups, ACFT preparation, Army fitness training',
-    seoTitle: 'ACFT Training Plan: Event-by-Event Breakdown | HealthCalc',
+      'AFT training plan, Army Fitness Test workout, sprint drag carry training, hand release push-ups, two mile run training, ACFT training plan',
+    seoTitle: 'Army Fitness Test Training: A Sample 8-Week Plan | HealthCalc',
   },
   {
-    title: 'ACFT Scoring Standards: What You Need to Know',
+    title: 'Army Fitness Test Scoring: Standards by Age and Sex',
     description:
-      'Complete ACFT scoring tables by gender and age group, promotion point implications, and test day strategy.',
+      'What it takes to pass and to max each Army Fitness Test event, by age and sex, for the general and combat standards.',
     slug: 'acft-scoring-standards-what-you-need',
     date: 'February 16, 2026',
-    readTime: '24 min read',
+    readTime: '3 min read',
     category: 'Training',
     image: '/images/blog/acft-scoring-standards-what-you-need.jpg',
     keywords:
-      'ACFT scoring, ACFT standards, ACFT score chart, ACFT age groups, ACFT promotion points, Army fitness standards, ACFT minimum score',
-    seoTitle: 'ACFT Scoring Standards: What You Need to Know | HealthCalc',
+      'AFT scoring, AFT standards, AFT score chart, Army Fitness Test minimum score, AFT combat standard, ACFT scoring',
+    seoTitle: 'Army Fitness Test Scoring by Age and Sex | HealthCalc',
   },
 
   // ─── Educational Deep Guides ───────────────────────────────────────
@@ -873,7 +873,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
       'The physiology of heart rate zones, why 220-minus-age is wrong, and how to use polarized training for better results.',
     slug: 'heart-rate-training-science',
     date: 'February 16, 2026',
-    readTime: '16 min read',
+    readTime: '10 min read',
     category: 'Training',
     image: '/images/blog/heart-rate-training-science.jpg',
     keywords:
@@ -886,7 +886,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
       'How sleep affects body composition, athletic performance, and health, with evidence-based strategies for better recovery.',
     slug: 'sleep-recovery-science',
     date: 'February 16, 2026',
-    readTime: '15 min read',
+    readTime: '7 min read',
     category: 'Health & Science',
     image: '/images/blog/sleep-recovery-science.jpg',
     keywords:
@@ -909,10 +909,10 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Calorie Counting: Does It Actually Work?',
     description:
-      'An honest look at calorie counting from the research: accuracy issues, psychological effects, and who it works best for.',
+      'What research says about calorie counting: accuracy issues, psychological effects, and who it works best for.',
     slug: 'calorie-counting-does-it-work',
     date: 'February 16, 2026',
-    readTime: '13 min read',
+    readTime: '11 min read',
     category: 'Nutrition',
     image: '/images/blog/calorie-counting-does-it-work.jpg',
     keywords:

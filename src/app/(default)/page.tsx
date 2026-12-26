@@ -65,9 +65,9 @@ const featuredCalculators = [
     path: '/glp1-calculator',
   },
   {
-    title: 'Army ACFT Calculator',
+    title: 'Army Fitness Test Calculator',
     description:
-      'Score all six events of the Army Combat Fitness Test with age and gender adjustments.',
+      'Score all five events of the AFT, which replaced the ACFT, on the official tables.',
     path: '/acft-calculator',
   },
 ];

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Best Workout Headphones for the Gym in 2026 | HealthCalc Blog',
     description:
-      'Honest reviews of the best workout headphones and earbuds for gym, running, and HIIT.',
+      'A comparison of the best workout headphones and earbuds for gym, running, and HIIT.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-workout-headphones-gym',
     images: [

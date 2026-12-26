@@ -182,7 +182,7 @@ export const SEARCH_INDEX_PAGES: SearchIndex = {
     type: 'page',
     category: 'Blog',
     content:
-      'The HealthCalc blog provides evidence-based articles and guides on health, fitness, nutrition, and weight management. Our content is written by health professionals and fitness experts to help you make informed decisions about your health and fitness journey.',
+      'The HealthCalc blog provides evidence-based articles and guides on health, fitness, nutrition, and weight management. Articles cite the studies and guidelines they use. They are written by a software engineer, not a clinician.',
   },
   about: {
     title: 'About HealthCalc',
@@ -191,7 +191,7 @@ export const SEARCH_INDEX_PAGES: SearchIndex = {
     url: '/about',
     type: 'page',
     content:
-      'HealthCalc is dedicated to providing accurate, evidence-based health and fitness calculators and information to help you make informed decisions about your health. Our team of health professionals and fitness experts develops and reviews all content to ensure it meets the highest standards of accuracy and reliability.',
+      'HealthCalc is dedicated to providing accurate, evidence-based health and fitness calculators and information to help you make informed decisions about your health. It is built and written by one software engineer, not a medical team, and each calculator names the published formula it uses.',
   },
   contact: {
     title: 'Contact HealthCalc',

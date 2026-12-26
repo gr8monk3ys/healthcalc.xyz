@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     'best massage gun 2026, Theragun Elite, Hypervolt 2, RENPHO R3, Ekrin B37, Bob and Brad Q2 Mini, percussion massager, muscle recovery, workout recovery, deep tissue massage',
   openGraph: {
     title: 'Best Massage Guns for Muscle Recovery in 2026 | HealthCalc Blog',
-    description: 'Honest reviews of the best percussion massage guns for recovery.',
+    description: 'A comparison of the best percussion massage guns for recovery.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-massage-guns-recovery',
     images: [

@@ -60,7 +60,7 @@ const blogPosts: BlogPost[] = [
   {
     title: 'Best Home Gym Equipment for Beginners in 2026',
     description:
-      'Build an effective home gym on any budget with these beginner-friendly picks for resistance bands, dumbbells, mats, and more.',
+      'Build an effective home gym on any budget with these beginner-friendly picks for resistance bands, mats, kettlebells, and more.',
     slug: 'best-home-gym-equipment-beginners',
     date: 'February 8, 2026',
     category: 'Product Reviews',
@@ -172,7 +172,7 @@ const blogPosts: BlogPost[] = [
   {
     title: 'Best Adjustable Dumbbells for Your Home Gym in 2026',
     description:
-      'Compare the best adjustable dumbbells for home workouts. Reviews of Bowflex SelectTech 552, PowerBlock Elite EXP, NordicTrack, Flybird, and Amazon Basics with real pros and cons.',
+      'Compare the best adjustable dumbbells for home workouts. Covers PowerBlock Elite EXP, NordicTrack, Flybird, and Amazon Basics, plus the BowFlex 552 recall.',
     slug: 'best-adjustable-dumbbells-home-gym',
     date: 'February 8, 2026',
     category: 'Product Reviews',
@@ -324,7 +324,7 @@ const blogPosts: BlogPost[] = [
   {
     title: 'How Fast Can You Build Muscle? Natural Expectations and Reality',
     description:
-      'Realistic muscle building timelines based on research. Progressive overload, nutrition, and what to expect in your first year.',
+      'Realistic muscle gain rates by training level, where the numbers come from and what affects them.',
     slug: 'how-fast-can-you-build-muscle',
     date: 'February 8, 2026',
     category: 'Training',
@@ -332,7 +332,7 @@ const blogPosts: BlogPost[] = [
   {
     title: 'Treadmill vs Exercise Bike: Which Burns More Calories?',
     description:
-      'Compare treadmills and exercise bikes for calorie burn, joint impact, and weight loss effectiveness with real data.',
+      'At the same effort the two burn about the same. Compare calorie estimates, joint load, space and cost.',
     slug: 'treadmill-vs-exercise-bike-calories',
     date: 'February 8, 2026',
     category: 'Comparisons',
@@ -356,7 +356,7 @@ const blogPosts: BlogPost[] = [
   {
     title: 'Cardio vs Weights for Fat Loss: What Science Actually Says',
     description:
-      'The truth about cardio versus resistance training for fat loss. Learn what research shows about EPOC, muscle mass, and metabolism - plus practical training splits that work.',
+      'Cardio versus resistance training for fat loss: what trials found about weight, muscle and afterburn, plus training splits.',
     slug: 'cardio-vs-weights-fat-loss',
     date: 'February 8, 2026',
     category: 'Training',

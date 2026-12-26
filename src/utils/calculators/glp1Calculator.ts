@@ -5,10 +5,9 @@
  * for users on GLP-1 receptor agonist medications.
  *
  * Scientific References:
- * - Wilding et al. (2021): STEP 1 - Semaglutide reduces calorie intake ~20-35%
- * - Jastreboff et al. (2022): SURMOUNT-1 - Tirzepatide 5-15mg weight loss 15-22.5%
- * - Heymsfield et al. (2023): ~25-40% of weight lost on GLP-1s is lean mass
- * - Mechanick et al. (2023): Protein intake 1.2-1.6 g/kg recommended on GLP-1 therapy
+ * - Mozaffarian et al. (2025), joint advisory on nutrition during GLP-1 therapy:
+ *   protein 1.2-1.6 g/kg a day or 80-120 g a day; calorie reductions of 16-39%
+ *   https://pmc.ncbi.nlm.nih.gov/articles/PMC12125019/
  * - Mifflin-St Jeor (1990): BMR estimation formula
  *
  * Formula:
@@ -16,7 +15,8 @@
  *   Male: 10 * weight(kg) + 6.25 * height(cm) - 5 * age + 5
  *   Female: 10 * weight(kg) + 6.25 * height(cm) - 5 * age - 161
  * TDEE = BMR * activity_multiplier
- * Adjusted Calories = TDEE * (1 - appetite_reduction_factor)
+ * Adjusted Calories = TDEE * (1 - appetite_reduction_factor), or TDEE for maintenance.
+ * The appetite reduction factors are assumptions.
  */
 
 import { calculateBMR as calculateMifflinBMR } from './tdee';
@@ -25,6 +25,7 @@ import {
   MEDICATION_INFO,
   ACTIVITY_MULTIPLIERS,
   PROTEIN_TARGETS,
+  MAX_PROTEIN_GRAMS,
   MINIMUM_CALORIES,
   FIBER_RANGE,
   NUTRIENT_PRIORITIES,
@@ -64,23 +65,24 @@ export function processGLP1Calculation(values: GLP1FormValues): GLP1Result {
   const activityMultiplier = ACTIVITY_MULTIPLIERS[activityLevel];
   const tdee = bmr * activityMultiplier;
 
-  // Step 3: Apply medication-specific appetite reduction
-  const medInfo = MEDICATION_INFO[medication];
-  let adjustedCalories = Math.round(tdee * (1 - medInfo.appetiteReduction));
-
-  // Step 4: Enforce minimum calorie floor
+  // Step 3: Apply medication-specific appetite reduction. The low-intake floor never
+  // lifts the target above maintenance calories.
   const minCal = MINIMUM_CALORIES[gender];
-  const warnings: string[] = [];
+  const reducedCalories = tdee * (1 - MEDICATION_INFO[medication].appetiteReduction);
+  const adjustedCalories = Math.round(
+    goal === 'maintenance' ? tdee : Math.max(reducedCalories, Math.min(minCal, tdee))
+  );
 
-  if (adjustedCalories < minCal) {
-    adjustedCalories = minCal;
+  // Step 4: Warn about low intake
+  const warnings: string[] = [];
+  if (adjustedCalories <= minCal) {
     warnings.push(GLP1_WARNINGS.lowCalorie);
   }
 
   // Step 5: Calculate protein targets
   const proteinTargets = PROTEIN_TARGETS[goal];
-  const proteinMinGrams = Math.round(weight * proteinTargets.min);
-  const proteinMaxGrams = Math.round(weight * proteinTargets.max);
+  const proteinMinGrams = Math.min(MAX_PROTEIN_GRAMS, Math.round(weight * proteinTargets.min));
+  const proteinMaxGrams = Math.min(MAX_PROTEIN_GRAMS, Math.round(weight * proteinTargets.max));
   const proteinGrams = Math.round((proteinMinGrams + proteinMaxGrams) / 2);
   const proteinCalories = proteinGrams * 4;
   const proteinPercentage = Math.round((proteinCalories / adjustedCalories) * 100);
@@ -97,12 +99,9 @@ export function processGLP1Calculation(values: GLP1FormValues): GLP1Result {
   // Step 8: Hydration (0.033 L per kg body weight, minimum 2L)
   const hydrationLiters = Math.max(2, Math.round(weight * 0.033 * 10) / 10);
 
-  // Step 9: Expected weight loss
-  const weeklyDeficit = (tdee - adjustedCalories) * 7;
-  const expectedWeightLossPerWeek = {
-    min: Math.round((weeklyDeficit / 7700) * 10) / 10, // 7700 cal per kg fat
-    max: Math.round((weeklyDeficit / 7700) * 1.3 * 10) / 10, // medication boost
-  };
+  // Step 9: Expected weight loss in 30 days, at 7700 kcal per kg of fat
+  const dailyDeficit = Math.round(tdee) - adjustedCalories;
+  const expectedMonthlyWeightLoss = Math.round(((dailyDeficit * 30) / 7700) * 10) / 10;
 
   // Step 10: Add standard warnings
   warnings.push(GLP1_WARNINGS.highProtein);
@@ -119,7 +118,7 @@ export function processGLP1Calculation(values: GLP1FormValues): GLP1Result {
     carbGrams,
     fiberMinGrams: FIBER_RANGE.min,
     hydrationLiters,
-    expectedWeightLossPerWeek,
+    expectedMonthlyWeightLoss,
     nutrientPriorities: [...NUTRIENT_PRIORITIES],
     warnings,
     bmr: Math.round(bmr),
