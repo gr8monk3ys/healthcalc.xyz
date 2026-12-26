@@ -301,17 +301,45 @@ describe('Body Fat Calculation', () => {
     });
   });
 
+  describe('results that fall between the chart rows', () => {
+    // The chart lists whole numbers; the calculator shows one decimal.
+    it('should give every value from 0 to 60 a named category', () => {
+      for (const gender of ['male', 'female'] as const) {
+        for (let value = 0; value <= 60; value += 0.1) {
+          expect(getBodyFatCategory(gender, value).name).not.toBe('Unknown');
+        }
+      }
+    });
+
+    it('should keep a value in its row until the next row starts', () => {
+      expect(getBodyFatCategory('female', 24.5).name).toBe('Fitness');
+      expect(getBodyFatCategory('female', 31.6).name).toBe('Average');
+      expect(getBodyFatCategory('male', 13.9).name).toBe('Athletic');
+      expect(getBodyFatCategory('female', 6.3).name).toBe('Below Essential Fat');
+    });
+  });
+
   describe('getHealthyBodyFatRange', () => {
+    it('should not call an Average result too high', () => {
+      for (const [gender, value] of [
+        ['female', 29.4],
+        ['male', 22],
+      ] as const) {
+        expect(getBodyFatCategory(gender, value).name).toBe('Average');
+        expect(value).toBeLessThan(getHealthyBodyFatRange(gender).max);
+      }
+    });
+
     it('should return healthy range for males', () => {
       const range = getHealthyBodyFatRange('male');
       expect(range.min).toBe(14);
-      expect(range.max).toBe(17);
+      expect(range.max).toBe(24);
     });
 
     it('should return healthy range for females', () => {
       const range = getHealthyBodyFatRange('female');
       expect(range.min).toBe(21);
-      expect(range.max).toBe(24);
+      expect(range.max).toBe(31);
     });
   });
 

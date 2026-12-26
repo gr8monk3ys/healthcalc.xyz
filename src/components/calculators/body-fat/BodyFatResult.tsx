@@ -18,6 +18,9 @@ interface BodyFatResultDisplayProps {
   method: string;
 }
 
+/** The chart lists whole numbers, so 31.6% is still in a range that ends at 31. */
+const isAboveRange = (value: number, range: { max: number }) => Math.floor(value) > range.max;
+
 function getBodyFatNextSteps(
   bodyFatPercentage: number,
   healthyRange: { min: number; max: number }
@@ -26,11 +29,11 @@ function getBodyFatNextSteps(
   steps: { label: string; description: string; href: string; highlight?: boolean }[];
 } {
   const isBelow = bodyFatPercentage < healthyRange.min;
-  const isAbove = bodyFatPercentage > healthyRange.max;
+  const isAbove = isAboveRange(bodyFatPercentage, healthyRange);
 
   if (isBelow) {
     return {
-      insight: `At ${formatNumber(bodyFatPercentage, 1)}% body fat, you are below the recommended range. If you are an athlete this may be expected during competition, but it is worth monitoring your health closely.`,
+      insight: `At ${formatNumber(bodyFatPercentage, 1)}% body fat, you are below this range. That is common in trained athletes. If you are not one, measure again before you read much into it.`,
       steps: [
         {
           label: 'FFMI Calculator',
@@ -54,7 +57,7 @@ function getBodyFatNextSteps(
 
   if (isAbove) {
     return {
-      insight: `At ${formatNumber(bodyFatPercentage, 1)}% body fat, you are above the recommended range. A combination of calorie management and resistance training is the most effective approach.`,
+      insight: `At ${formatNumber(bodyFatPercentage, 1)}% body fat, you are above this range. If you want to lower it, a modest calorie deficit with resistance training helps you lose fat and keep muscle.`,
       steps: [
         {
           label: 'Body Recomposition',
@@ -77,7 +80,7 @@ function getBodyFatNextSteps(
   }
 
   return {
-    insight: `At ${formatNumber(bodyFatPercentage, 1)}% body fat, you are within the healthy range. These tools can help you fine-tune your fitness and nutrition.`,
+    insight: `At ${formatNumber(bodyFatPercentage, 1)}% body fat, you are within this range. These tools can help you fine-tune your fitness and nutrition.`,
     steps: [
       {
         label: 'FFMI Calculator',
@@ -111,12 +114,15 @@ const BodyFatResultDisplay: React.FC<BodyFatResultDisplayProps> = ({
     [result.bodyFatPercentage, result.healthyRange]
   );
 
-  // Get the appropriate gauge segments based on gender
+  // Every category gets an equal fifth of the bar; the marker sits where the
+  // result falls inside its own category.
   const getGaugePosition = () => {
-    // Calculate position on the gauge (0-100%)
-    const maxValue = gender === 'male' ? 35 : 45;
-    const position = Math.min(Math.max((result.bodyFatPercentage / maxValue) * 100, 0), 100);
-    return position;
+    const starts = [0, ...BODY_FAT_CATEGORIES.slice(1).map(({ ranges }) => ranges[gender].min)];
+    const index = starts.findLastIndex(start => result.bodyFatPercentage >= start);
+    const start = starts[index] ?? 0;
+    const end = starts[index + 1] ?? start + 15;
+    const within = Math.min((result.bodyFatPercentage - start) / (end - start), 1);
+    return ((index + within) / starts.length) * 100;
   };
 
   // Get category description
@@ -136,23 +142,10 @@ const BodyFatResultDisplay: React.FC<BodyFatResultDisplayProps> = ({
         </div>
 
         <div className="relative h-6 neumorph-inset rounded-full overflow-hidden">
-          <div className="absolute inset-0 flex">
-            <div
-              className="h-full border-r border-ink last:border-r-0"
-              style={{ width: '15%' }}
-            ></div>
-            <div
-              className="h-full border-r border-ink last:border-r-0"
-              style={{ width: '25%' }}
-            ></div>
-            <div
-              className="h-full border-r border-ink last:border-r-0"
-              style={{ width: '20%' }}
-            ></div>
-            <div
-              className="h-full border-r border-ink last:border-r-0"
-              style={{ width: '40%' }}
-            ></div>
+          <div className="absolute inset-0 grid grid-cols-5">
+            {BODY_FAT_CATEGORIES.map(({ name }) => (
+              <div key={name} className="h-full border-r border-ink last:border-r-0"></div>
+            ))}
           </div>
 
           <div
@@ -163,7 +156,7 @@ const BodyFatResultDisplay: React.FC<BodyFatResultDisplayProps> = ({
           ></div>
         </div>
 
-        <div className="flex justify-between text-xs mt-1">
+        <div className="grid grid-cols-5 text-center text-xs mt-1">
           <span>Essential</span>
           <span>Athletic</span>
           <span>Fitness</span>
@@ -203,14 +196,15 @@ const BodyFatResultDisplay: React.FC<BodyFatResultDisplayProps> = ({
       </div>
 
       <div className="mb-6">
-        <h3 className="font-medium mb-2">Healthy Range for Your Gender</h3>
+        <h3 className="font-medium mb-2">Fitness to Average Range</h3>
         <div className="neumorph-inset p-4 rounded-lg">
           <p className="font-medium text-lg">
             {formatNumber(result.healthyRange.min, 1)}% - {formatNumber(result.healthyRange.max, 1)}
             %
           </p>
           <p className="text-sm text-gray-600 mt-1 dark:text-gray-400">
-            Based on {gender === 'male' ? 'male' : 'female'} fitness standards
+            For {gender === 'male' ? 'men' : 'women'}, from the American Council on Exercise chart.
+            It describes groups of people and is not a medical cut-off.
           </p>
         </div>
       </div>
@@ -226,21 +220,20 @@ const BodyFatResultDisplay: React.FC<BodyFatResultDisplayProps> = ({
         <h3 className="font-medium mb-2">What This Means</h3>
         <p className="mb-2">
           {result.bodyFatPercentage < result.healthyRange.min
-            ? `Your body fat percentage is below the healthy range for your gender. While having low body fat can be beneficial for certain athletic performances, having too little body fat can negatively impact hormone production, immune function, and overall health.`
-            : result.bodyFatPercentage <= result.healthyRange.max
-              ? `Your body fat percentage is within the healthy range for your gender. This level of body fat is associated with good health and physical performance.`
-              : `Your body fat percentage is above the recommended range for your gender. Excess body fat, especially around the abdomen, is associated with increased health risks including heart disease, type 2 diabetes, and certain cancers.`}
+            ? 'Your estimate is below the fitness to average range. That is common in trained athletes. Very low body fat can affect hormones, immunity and overall health.'
+            : isAboveRange(result.bodyFatPercentage, result.healthyRange)
+              ? 'Your estimate is above the fitness to average range. Higher body fat, especially around the waist, is linked to a higher risk of heart disease, type 2 diabetes and some cancers.'
+              : 'Your estimate is within the fitness to average range.'}
         </p>
         <p className="text-sm text-gray-600 dark:text-gray-400">
-          Note: This calculation is based on the {method} method, which provides an estimate. For
-          the most accurate body fat measurement, consider methods like DEXA scans or hydrostatic
-          weighing performed by healthcare professionals.
+          This comes from the {method} and is an estimate. It can be off by several percentage
+          points for any one person, so the trend over time tells you more than one reading.
         </p>
       </div>
 
       <NextSteps insight={nextStepsData.insight} steps={nextStepsData.steps} />
 
-      <ReviewedBy reviewer={SITE_AUTHOR} lastReviewed="2026-02-01" />
+      <ReviewedBy reviewer={SITE_AUTHOR} lastReviewed="2026-12-26" />
     </div>
   );
 };

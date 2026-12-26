@@ -118,38 +118,22 @@ export function getBodyFatCategory(
   gender: Gender,
   bodyFatPercentage: number
 ): { name: string; color: string } {
-  for (const category of BODY_FAT_CATEGORIES) {
-    const range = gender === 'male' ? category.ranges.male : category.ranges.female;
+  // A row runs until the next one starts, so 24.5% stays in the 21-24 row.
+  const category = BODY_FAT_CATEGORIES.findLast(
+    ({ ranges }) => bodyFatPercentage >= ranges[gender].min
+  );
 
-    if (range.max === undefined) {
-      if (bodyFatPercentage >= range.min) {
-        return { name: category.name, color: category.color };
-      }
-    } else if (bodyFatPercentage >= range.min && bodyFatPercentage <= range.max) {
-      return { name: category.name, color: category.color };
-    }
-  }
-
-  // Default fallback (should not reach here if categories are properly defined)
-  return { name: 'Unknown', color: '#6B7280' };
+  return category
+    ? { name: category.name, color: category.color }
+    : { name: 'Below Essential Fat', color: '#6B7280' };
 }
 
 /**
- * Get the healthy body fat range for a given gender
- * @param gender Gender ('male' or 'female')
- * @returns Healthy range object with min and max values
+ * The Fitness and Average rows of the chart together. Average is not linked to
+ * extra health risk, so it must not read as too high.
  */
 export function getHealthyBodyFatRange(gender: Gender): { min: number; max: number } {
-  // Find the "Fitness" category
-  const fitnessCategory = BODY_FAT_CATEGORIES.find(cat => cat.name === 'Fitness');
-
-  if (fitnessCategory) {
-    const range = gender === 'male' ? fitnessCategory.ranges.male : fitnessCategory.ranges.female;
-    return { min: range.min, max: range.max || range.min };
-  }
-
-  // Default fallback values if category not found
-  return gender === 'male' ? { min: 14, max: 17 } : { min: 21, max: 24 };
+  return gender === 'male' ? { min: 14, max: 24 } : { min: 21, max: 31 };
 }
 
 /**
