@@ -67,11 +67,11 @@ export default function BodyCompositionGuide() {
           everything else.
         </p>
         <p className="text-gray-600 mb-3">
-          Circumference methods are typically within a few percentage points of laboratory methods
-          for many people, but error grows at the extremes of body size. Smart scales using
-          bioelectrical impedance are affected by hydration, meals, and exercise. DEXA scans are
-          more precise but cost more. Whichever method you use, stick with the same one to track
-          change.
+          In studies, tape-measure results were typically several points away from DEXA, and some
+          people were off by more. Smart scales using bioelectrical impedance are affected by
+          hydration, meals, and exercise. DEXA is a common reference, but it costs more and can
+          still be a few points off for one person. Whichever method you use, stick with the same
+          one to track change.
         </p>
         <p className="text-gray-600 mb-3">
           The American Council on Exercise publishes widely used reference ranges. It describes

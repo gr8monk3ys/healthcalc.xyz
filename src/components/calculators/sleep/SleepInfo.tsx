@@ -9,7 +9,10 @@ export default function SleepInfo() {
         rested. This calculator suggests bedtimes or wake times based on common cycle lengths.
       </p>
       <ul className="list-disc list-outside pl-5 text-gray-600 space-y-2">
-        <li>Aim for 4-6 cycles (6 to 9 hours) whenever possible.</li>
+        <li>
+          Adults are advised to get 7 or more hours a night, so aim for 5 cycles (7.5 hours) or
+          more.
+        </li>
         <li>Keep a consistent schedule to improve sleep quality.</li>
         <li>Reduce screen time and caffeine close to bedtime.</li>
       </ul>

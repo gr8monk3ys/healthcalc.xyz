@@ -15,13 +15,13 @@ import RelatedGuides from '@/components/RelatedGuides';
 export const metadata: Metadata = {
   title: 'The Pros and Cons of Different Body Fat Measurement Methods | HealthCalc Blog',
   description:
-    'Compare DEXA scans, skinfold calipers, smart scales, and the Navy method for measuring body fat, with real accuracy ranges and typical costs for each method.',
+    'Compare DEXA scans, skinfold calipers, smart scales, and the Navy method for measuring body fat, with what studies say about accuracy and typical costs for each method.',
   keywords:
     'body fat measurement, DEXA scan, skinfold calipers, Navy method, bioelectrical impedance, body fat percentage, hydrostatic weighing, accuracy, body composition',
   openGraph: {
     title: 'The Pros and Cons of Different Body Fat Measurement Methods | HealthCalc Blog',
     description:
-      'Compare DEXA scans, skinfold calipers, smart scales, and the Navy method for measuring body fat, with real accuracy ranges and typical costs for each method.',
+      'Compare DEXA scans, skinfold calipers, smart scales, and the Navy method for measuring body fat, with what studies say about accuracy and typical costs for each method.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/measuring-body-fat',
     images: [
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'The Pros and Cons of Different Body Fat Measurement Methods | HealthCalc Blog',
     description:
-      'Compare DEXA scans, skinfold calipers, smart scales, and the Navy method for measuring body fat, with real accuracy ranges and typical costs for each method.',
+      'Compare DEXA scans, skinfold calipers, smart scales, and the Navy method for measuring body fat, with what studies say about accuracy and typical costs for each method.',
     images: ['/images/blog/measuring-body-fat.jpg'],
   },
   alternates: {
@@ -79,11 +79,11 @@ const blogArticles = [
 const articleData = {
   title: 'The Pros and Cons of Different Body Fat Measurement Methods',
   description:
-    'Compare DEXA scans, skinfold calipers, smart scales, and the Navy method for measuring body fat, with real accuracy ranges and typical costs for each method.',
+    'Compare DEXA scans, skinfold calipers, smart scales, and the Navy method for measuring body fat, with what studies say about accuracy and typical costs for each method.',
   url: 'https://www.healthcalc.xyz/blog/measuring-body-fat',
   imageUrl: 'https://www.healthcalc.xyz/images/blog/measuring-body-fat.jpg',
   datePublished: '2026-01-05T08:00:00Z',
-  dateModified: '2026-10-01T08:00:00Z',
+  dateModified: '2026-12-26T08:00:00Z',
   authorName: 'HealthCalc',
 };
 
@@ -102,7 +102,7 @@ const MeasuringBodyFatPageContent = (
         The Pros and Cons of Different Body Fat Measurement Methods
       </h1>
       <p className="text-gray-500 italic">
-        Published: January 5, 2026 • Updated: October 1, 2026, 12 min read
+        Published: January 5, 2026 • Updated December 26, 2026 • 11 min read
       </p>
     </div>
 
@@ -111,7 +111,7 @@ const MeasuringBodyFatPageContent = (
       <SocialShare
         url="/blog/measuring-body-fat"
         title="The Pros and Cons of Different Body Fat Measurement Methods"
-        description="Compare DEXA scans, skinfold calipers, smart scales, and the Navy method for measuring body fat, with real accuracy ranges and typical costs for each method."
+        description="Compare DEXA scans, skinfold calipers, smart scales, and the Navy method for measuring body fat, with what studies say about accuracy and typical costs for each method."
         hashtags={['bodyfat', 'fitness', 'measurement', 'dexa', 'health']}
       />
     </div>
@@ -129,19 +129,17 @@ const MeasuringBodyFatPageContent = (
             No body fat measurement method is 100% accurate; each has strengths and limitations
           </li>
           <li>
-            DEXA scans provide the most accurate measurements but are expensive and less accessible
+            DEXA is a common reference method, but it costs more and can still be a few points off
+            for one person
           </li>
           <li>
-            The Navy method offers a good balance of accuracy and accessibility for most people
+            The Navy method needs only a tape measure, but results are often several points off
           </li>
           <li>
-            Bioelectrical impedance scales are convenient but can be significantly affected by
-            hydration levels
+            Smart scales are convenient, but do not use one if you have a pacemaker or other
+            implanted medical device
           </li>
-          <li>
-            Consistency in measurement method and conditions is more important than absolute
-            accuracy
-          </li>
+          <li>To track change, use the same method under the same conditions each time</li>
         </ul>
       </div>
 
@@ -182,17 +180,11 @@ const MeasuringBodyFatPageContent = (
         </li>
       </ul>
 
-      <p>
-        The methods below are ordered from most accurate (and least accessible) to most accessible
-        (and least accurate).
-      </p>
+      <p>The methods below start with lab methods and end with ones you can do at home.</p>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Laboratory Methods</h2>
 
-      <p>
-        Laboratory methods offer the highest accuracy but typically require specialized equipment
-        and trained technicians.
-      </p>
+      <p>Laboratory methods need specialized equipment and trained technicians.</p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">
         1. DEXA (Dual-Energy X-ray Absorptiometry)
@@ -200,16 +192,14 @@ const MeasuringBodyFatPageContent = (
 
       <div className="neumorph p-6 rounded-lg my-4">
         <p>
-          DEXA was originally developed to measure bone density, but it turns out the same
-          technology works well for body composition. It uses low-dose X-rays at two energy levels
-          to distinguish between bone, fat tissue, and lean soft tissue.
+          DEXA was originally developed to measure bone density, and is also used for body
+          composition. It uses low-dose X-rays at two energy levels to distinguish between bone, fat
+          tissue, and lean soft tissue.
         </p>
 
         <h4 className="font-semibold mt-4 mb-2">Pros:</h4>
         <ul className="list-disc list-outside pl-5 space-y-1">
-          <li>
-            Considered the most accurate method available outside of research settings (±1-2% error)
-          </li>
+          <li>Widely used as a reference in studies</li>
           <li>Provides regional body composition data (trunk, arms, legs, etc.)</li>
           <li>Measures bone density alongside body fat</li>
           <li>Non-invasive and quick (typically 10-20 minutes)</li>
@@ -227,11 +217,7 @@ const MeasuringBodyFatPageContent = (
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">Accuracy:</h4>
-        <p>
-          DEXA is considered accurate to within ±1-2% of true body fat percentage when performed
-          correctly. However, factors like hydration status and recent exercise can still affect
-          results.
-        </p>
+        <p>DEXA is a common reference, but it can still be a few points off for one person.</p>
       </div>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">
@@ -248,8 +234,8 @@ const MeasuringBodyFatPageContent = (
 
         <h4 className="font-semibold mt-4 mb-2">Pros:</h4>
         <ul className="list-disc list-outside pl-5 space-y-1">
-          <li>Highly accurate when performed correctly (±1.5-2.5% error)</li>
-          <li>Long-established method with extensive research validation</li>
+          <li>Used in research for decades</li>
+
           <li>No radiation exposure</li>
         </ul>
 
@@ -264,9 +250,8 @@ const MeasuringBodyFatPageContent = (
 
         <h4 className="font-semibold mt-4 mb-2">Accuracy:</h4>
         <p>
-          When performed by trained technicians with cooperative subjects, hydrostatic weighing is
-          accurate to within ±1.5-2.5% of true body fat percentage. However, residual air in the
-          lungs and gastrointestinal tract can affect measurements.
+          Air left in the lungs or gut can affect the result. It depends on a full exhale and a
+          trained technician.
         </p>
       </div>
 
@@ -283,7 +268,6 @@ const MeasuringBodyFatPageContent = (
 
         <h4 className="font-semibold mt-4 mb-2">Pros:</h4>
         <ul className="list-disc list-outside pl-5 space-y-1">
-          <li>Comparable accuracy to hydrostatic weighing (±2-3% error)</li>
           <li>More comfortable and convenient than underwater weighing</li>
           <li>Quick procedure (about 5-10 minutes)</li>
           <li>No radiation exposure</li>
@@ -302,27 +286,32 @@ const MeasuringBodyFatPageContent = (
 
         <h4 className="font-semibold mt-4 mb-2">Accuracy:</h4>
         <p>
-          The Bod Pod is generally accurate to within ±2-3% of true body fat percentage. Accuracy
-          can be affected by factors like facial and body hair, clothing, and body temperature.
+          A 2021 study found a standard error of about 2.2 points. For one person, the result could
+          be about 4.5 points off either way. Hair, clothing and body temperature can affect it.
         </p>
       </div>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Clinical Methods</h2>
 
       <p>
-        These show up in gyms, clinics, and sometimes your bathroom. They are more accessible than
-        lab methods, with moderate accuracy.
+        These show up in gyms, clinics, and sometimes your bathroom. They are easier to get than lab
+        methods.
       </p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">4. Bioelectrical Impedance Analysis (BIA)</h3>
 
       <div className="neumorph p-6 rounded-lg my-4">
         <p>
-          BIA devices send a small, safe electrical current through the body and measure the
-          resistance (impedance) to that current. Since fat contains less water than muscle, it
-          conducts electricity differently, allowing the device to estimate body fat percentage.
+          BIA devices send a small electrical current through the body and measure the resistance
+          (impedance) to that current. Since fat contains less water than muscle, it conducts
+          electricity differently, allowing the device to estimate body fat percentage.{' '}
+        </p>{' '}
+        <p className="mt-4">
+          {' '}
+          <strong>Safety:</strong> Do not use a body fat scale if you have a pacemaker or other
+          implanted medical device. The scale sends a small current through your body. Readings are
+          not accurate in pregnancy.{' '}
         </p>
-
         <h4 className="font-semibold mt-4 mb-2">Pros:</h4>
         <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
@@ -332,25 +321,18 @@ const MeasuringBodyFatPageContent = (
           <li>Quick and easy to perform</li>
           <li>Relatively affordable (consumer devices $30-150, professional assessments $15-50)</li>
         </ul>
-
         <h4 className="font-semibold mt-4 mb-2">Cons:</h4>
         <ul className="list-disc list-outside pl-5 space-y-1">
-          <li>Significantly affected by hydration status</li>
-          <li>
-            Results can vary based on recent food intake, exercise, alcohol consumption, and
-            menstrual cycle
-          </li>
+          <li>Water just before you step on can raise the reading by a point or so</li>
+          <li>Not accurate in pregnancy</li>
           <li>Less accurate for very lean or obese individuals</li>
           <li>Different devices can give substantially different readings</li>
         </ul>
-
         <h4 className="font-semibold mt-4 mb-2">Accuracy:</h4>
         <p>
-          Consumer BIA devices typically have an error range of ±3-8%, while professional
-          multi-frequency devices may achieve ±3-4% accuracy under optimal conditions. The accuracy
-          depends heavily on consistent measurement conditions.
+          A study of three smart scales found they read fat mass 2.2 to 4.4 kg below DEXA (median
+          error). It called them “not accurate for body composition.”
         </p>
-
         <h4 className="font-semibold mt-4 mb-2">Types of BIA Devices:</h4>
         <ul className="list-disc list-outside pl-5 space-y-1">
           <li>
@@ -394,9 +376,7 @@ const MeasuringBodyFatPageContent = (
 
         <h4 className="font-semibold mt-4 mb-2">Accuracy:</h4>
         <p>
-          When performed by a trained professional using appropriate equations, skinfold
-          measurements can be accurate to within ±3-4% of true body fat percentage. However, when
-          performed by inexperienced individuals, the error can exceed ±8%.
+          A trained tester’s result is typically within about 4 points, but larger errors happen.
         </p>
 
         <h4 className="font-semibold mt-4 mb-2">Common Measurement Sites:</h4>
@@ -414,9 +394,7 @@ const MeasuringBodyFatPageContent = (
 
       <h2 className="text-2xl font-bold mt-8 mb-4">At-Home Methods</h2>
 
-      <p>
-        These methods need little or no special equipment. They trade some accuracy for convenience.
-      </p>
+      <p>These methods need little or no special equipment. Expect a rough estimate.</p>
 
       <h3 className="text-xl font-semibold mt-6 mb-3">
         6. Navy Method (Circumference Measurements)
@@ -434,7 +412,7 @@ const MeasuringBodyFatPageContent = (
           <li>Requires only a tape measure</li>
           <li>Easy to perform at home</li>
           <li>Non-invasive and comfortable</li>
-          <li>Surprisingly accurate for many people</li>
+
           <li>Free to perform (after purchasing a tape measure)</li>
         </ul>
 
@@ -443,13 +421,13 @@ const MeasuringBodyFatPageContent = (
           <li>Less accurate for individuals with atypical fat distribution</li>
           <li>Doesn’t account for differences in muscle mass</li>
           <li>Requires precise measurement technique</li>
-          <li>Not as accurate for very lean or obese individuals</li>
+          <li>Tends to read too high in lean people and too low in people with more body fat</li>
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">Accuracy:</h4>
         <p>
-          Studies show the Navy Method falls within ±3-4% of DEXA measurements for most people,
-          which is respectable given that all you need is a tape measure. Our{' '}
+          In studies, tape results were typically several points away from DEXA, and some people
+          were off by more. Our{' '}
           <Link href="/body-fat" className="text-accent hover:underline">
             Body Fat Calculator
           </Link>{' '}
@@ -482,11 +460,7 @@ const MeasuringBodyFatPageContent = (
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">Accuracy:</h4>
-        <p>
-          Visual estimation typically has an error range of ±5-9% even when performed by experienced
-          professionals. For self-assessment, the error can be even larger. This method is best used
-          for rough estimates only.
-        </p>
+        <p>This is a rough guess.</p>
       </div>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Emerging Technologies</h2>
@@ -518,9 +492,7 @@ const MeasuringBodyFatPageContent = (
 
         <h4 className="font-semibold mt-4 mb-2">Accuracy:</h4>
         <p>
-          The accuracy of 3D scanning for body fat assessment varies significantly depending on the
-          system and software. The best systems can achieve accuracy comparable to BIA (±3-5%),
-          while others may be less reliable.
+          Accuracy varies between systems. Ask the provider what their system was compared with.
         </p>
       </div>
 
@@ -549,11 +521,7 @@ const MeasuringBodyFatPageContent = (
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">Accuracy:</h4>
-        <p>
-          The accuracy of smartphone apps for body fat estimation is generally poor, with error
-          ranges often exceeding ±8-10%. These apps should be considered experimental and used
-          primarily for tracking relative changes rather than absolute values.
-        </p>
+        <p>Treat these apps as experimental. Do not rely on the number they give.</p>
       </div>
 
       <h2 className="text-2xl font-bold mt-8 mb-4">Comparison of Methods</h2>
@@ -563,7 +531,7 @@ const MeasuringBodyFatPageContent = (
           <thead>
             <tr className="border-b">
               <th className="py-3 px-4 text-left">Method</th>
-              <th className="py-3 px-4 text-left">Typical Error Range</th>
+              <th className="py-3 px-4 text-left">What Studies Show</th>
               <th className="py-3 px-4 text-left">Cost</th>
               <th className="py-3 px-4 text-left">Accessibility</th>
               <th className="py-3 px-4 text-left">Best For</th>
@@ -572,63 +540,63 @@ const MeasuringBodyFatPageContent = (
           <tbody>
             <tr className="border-b">
               <td className="py-3 px-4">DEXA Scan</td>
-              <td className="py-3 px-4">±1-2%</td>
+              <td className="py-3 px-4">Common reference, can be a few points off</td>
               <td className="py-3 px-4">$50-150</td>
               <td className="py-3 px-4">Low</td>
-              <td className="py-3 px-4">Highest accuracy needs, research</td>
+              <td className="py-3 px-4">Reference scans, research</td>
             </tr>
             <tr className="border-b">
               <td className="py-3 px-4">Hydrostatic Weighing</td>
-              <td className="py-3 px-4">±1.5-2.5%</td>
+              <td className="py-3 px-4">Not listed here</td>
               <td className="py-3 px-4">$50-100</td>
               <td className="py-3 px-4">Low</td>
-              <td className="py-3 px-4">High accuracy needs, research</td>
+              <td className="py-3 px-4">Research</td>
             </tr>
             <tr className="border-b">
               <td className="py-3 px-4">Bod Pod</td>
-              <td className="py-3 px-4">±2-3%</td>
+              <td className="py-3 px-4">Can be about 4.5 points off for one person</td>
               <td className="py-3 px-4">$40-100</td>
               <td className="py-3 px-4">Low</td>
               <td className="py-3 px-4">Those who can’t do underwater weighing</td>
             </tr>
             <tr className="border-b">
               <td className="py-3 px-4">Professional BIA</td>
-              <td className="py-3 px-4">±3-4%</td>
+              <td className="py-3 px-4">Not listed here</td>
               <td className="py-3 px-4">$15-50</td>
               <td className="py-3 px-4">Medium</td>
               <td className="py-3 px-4">Regular monitoring in clinical settings</td>
             </tr>
             <tr className="border-b">
               <td className="py-3 px-4">Consumer BIA Scales</td>
-              <td className="py-3 px-4">±3-8%</td>
+              <td className="py-3 px-4">Fat mass read 2.2 to 4.4 kg low in one study</td>
               <td className="py-3 px-4">$30-150</td>
               <td className="py-3 px-4">High</td>
               <td className="py-3 px-4">Tracking trends at home</td>
             </tr>
             <tr className="border-b">
               <td className="py-3 px-4">Skinfold (Professional)</td>
-              <td className="py-3 px-4">±3-4%</td>
+              <td className="py-3 px-4">Within about 4 points, sometimes more</td>
               <td className="py-3 px-4">$15-50</td>
               <td className="py-3 px-4">Medium</td>
               <td className="py-3 px-4">Tracking site-specific changes</td>
             </tr>
             <tr className="border-b">
               <td className="py-3 px-4">Skinfold (Self)</td>
-              <td className="py-3 px-4">±5-8%</td>
+              <td className="py-3 px-4">Not listed here</td>
               <td className="py-3 px-4">$20-50</td>
               <td className="py-3 px-4">Medium</td>
               <td className="py-3 px-4">Those comfortable with the technique</td>
             </tr>
             <tr className="border-b">
               <td className="py-3 px-4">Navy Method</td>
-              <td className="py-3 px-4">±3-4%</td>
+              <td className="py-3 px-4">Typically several points off, sometimes more</td>
               <td className="py-3 px-4">$5-10</td>
               <td className="py-3 px-4">High</td>
               <td className="py-3 px-4">Home measurement, general population</td>
             </tr>
             <tr>
               <td className="py-3 px-4">Visual Estimation</td>
-              <td className="py-3 px-4">±5-9%</td>
+              <td className="py-3 px-4">Rough guess</td>
               <td className="py-3 px-4">Free</td>
               <td className="py-3 px-4">High</td>
               <td className="py-3 px-4">Rough estimates only</td>
@@ -646,12 +614,11 @@ const MeasuringBodyFatPageContent = (
         <ul className="list-disc list-outside pl-5 space-y-3">
           <li>
             <strong>Purpose</strong>: Are you tracking changes over time, or do you need a precise
-            absolute measurement? For tracking trends, consistency of method is more important than
-            absolute accuracy.
+            absolute measurement? For trends, use the same method each time.
           </li>
           <li>
-            <strong>Budget</strong>: How much are you willing to spend? Laboratory methods provide
-            greater accuracy but at a higher cost.
+            <strong>Budget</strong>: How much are you willing to spend? Laboratory methods cost
+            more.
           </li>
           <li>
             <strong>Accessibility</strong>: What methods are available to you? Consider both
@@ -674,8 +641,7 @@ const MeasuringBodyFatPageContent = (
         <div className="neumorph p-4 rounded-lg">
           <h4 className="font-semibold mb-2">For General Health Assessment:</h4>
           <p>
-            The Navy Method offers a good balance of accuracy, accessibility, and cost for most
-            people. Our{' '}
+            The Navy Method is cheap and easy, and gives a rough estimate. Our{' '}
             <Link href="/body-fat" className="text-accent hover:underline">
               Body Fat Calculator
             </Link>{' '}
@@ -701,10 +667,7 @@ const MeasuringBodyFatPageContent = (
 
         <div className="neumorph p-4 rounded-lg">
           <h4 className="font-semibold mb-2">For Research or Medical Purposes:</h4>
-          <p>
-            DEXA, hydrostatic weighing, or Bod Pod measurements provide the necessary accuracy for
-            research or medical applications.
-          </p>
+          <p>Studies usually use DEXA, hydrostatic weighing or the Bod Pod.</p>
         </div>
 
         <RelatedCalculatorLinks slugs={['body-fat', 'bmi', 'lean-body-mass', 'body-frame-size']} />
@@ -743,9 +706,9 @@ const MeasuringBodyFatPageContent = (
             Measure at the same time of day (preferably morning, after using the bathroom and before
             eating)
           </li>
-          <li>Maintain consistent hydration status</li>
+
           <li>Avoid measuring after exercise</li>
-          <li>For women, be aware that menstrual cycle can affect measurements</li>
+
           <li>Use the same device or practitioner for repeated measurements</li>
           <li>Follow specific protocols for your chosen method</li>
           <li>Take multiple measurements and average them when possible</li>
@@ -758,18 +721,15 @@ const MeasuringBodyFatPageContent = (
 
         <h4 className="font-semibold mt-4 mb-2">For BIA Measurements:</h4>
         <ul className="list-disc list-outside pl-5 space-y-1">
-          <li>Avoid alcohol for 24 hours before measuring</li>
-          <li>Avoid caffeine for 4 hours before measuring</li>
-          <li>Ensure normal hydration (not dehydrated or over-hydrated)</li>
-          <li>Measure before eating or at least 2-3 hours after a meal</li>
+          <li>Measure at the same time each day</li>
+          <li>Do not drink a lot of water just before measuring</li>
           <li>Empty your bladder before measuring</li>
-          <li>Avoid exercise for at least 12 hours before measuring</li>
         </ul>
 
         <h4 className="font-semibold mt-4 mb-2">For Navy Method Measurements:</h4>
         <ul className="list-disc list-outside pl-5 space-y-1">
           <li>Use a flexible but non-stretching tape measure</li>
-          <li>Measure waist at the narrowest point (or at the navel if no obvious narrowing)</li>
+          <li>Men: measure at the navel. Women: measure at the narrowest part of the waist.</li>
           <li>Measure neck just below the larynx (Adam’s apple)</li>
           <li>For women, measure hips at the widest point</li>
           <li>Keep the tape measure snug but not tight</li>
@@ -852,34 +812,28 @@ const MeasuringBodyFatPageContent = (
 
       <ul className="list-disc list-outside pl-5 space-y-3 my-4">
         <li>
-          <strong>For most people</strong>, the Navy Method is the most practical option: it is
-          free, requires no special equipment, and its accuracy is within a few percent of lab
-          methods. Our{' '}
+          <strong>For most people</strong>, the Navy Method is the most practical option. It needs
+          only a tape measure, and it gives a rough estimate. Our{' '}
           <Link href="/body-fat" className="text-accent hover:underline">
             Body Fat Calculator
           </Link>{' '}
           makes this method easy to use.
         </li>
         <li>
-          <strong>For those with access and budget</strong>, periodic DEXA scans provide the most
-          accurate assessment.
+          <strong>For those with access and budget</strong>, a DEXA scan now and then gives a second
+          reference.
         </li>
         <li>
-          <strong>For regular tracking</strong>, consistent use of BIA scales or the Navy Method is
-          practical and effective.
+          <strong>For regular tracking</strong>, use a BIA scale or the Navy Method the same way
+          each time.
         </li>
         <li>
           <strong>For athletes and fitness enthusiasts</strong>, a combination of methods (e.g.,
-          occasional DEXA or Bod Pod with more frequent skinfold or Navy measurements) may be
-          optimal.
+          occasional DEXA or Bod Pod with more frequent skinfold or Navy measurements) can work.
         </li>
       </ul>
 
-      <p>
-        Whatever you pick, stick with it. A BIA scale that reads 3% high will still show you whether
-        you are gaining or losing fat, as long as you measure under the same conditions each time.
-        Consistency in method beats accuracy in any single reading.
-      </p>
+      <p>Whatever you pick, stick with it. Look at the trend over months, not one reading.</p>
 
       <div className="neumorph p-6 rounded-lg mt-8">
         <h3 className="text-xl font-semibold mb-4">Tools to Help You Measure and Track Body Fat</h3>
@@ -922,8 +876,107 @@ const MeasuringBodyFatPageContent = (
             Funct Imaging. 2015;35(2):81-97.
           </li>
           <li>
-            Peterson JT, et al. Accuracy of Navy body composition assessment. Mil Med.
-            2016;181(9):1115-1120.
+            <a
+              href="https://www.cambridge.org/core/product/2653EB19A2CA66CD730B422FAA23DE64/core-reader"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              Tinsley GM, et al. Study comparing body composition methods. British Journal of
+              Nutrition, 2021.
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2850896"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              Study of how closely DEXA matches other lab methods for body fat.
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.frontiersin.org/articles/10.3389/fphys.2022.868627/full"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              Potter AW, et al. Study of tape-measure body fat estimates. Frontiers in Physiology,
+              2022.
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10282178"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              Foulis SA, et al. Study of tape measurement sites and body fat. 2023.
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2925069"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              Study of skinfold caliper estimates of body fat.
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8122302/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              Study of three smart scales compared with DEXA.
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://academic.oup.com/milmed/article/182/7/e1908/4158569"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              Combest TM, et al. Study of circumference body fat estimates. Military Medicine,
+              2017;182(7):e1908.
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9124033/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              Study of drinking water and body fat scale readings.
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7953795"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              Study of food, water, exercise and body fat scale readings.
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://support.withings.com/hc/en-us/articles/218438708-Body-Frequently-asked-questions-about-safety"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              Withings. Body scale safety questions.
+            </a>
           </li>
           <li>
             Ackland TR, et al. Current status of body composition assessment in sport: review and

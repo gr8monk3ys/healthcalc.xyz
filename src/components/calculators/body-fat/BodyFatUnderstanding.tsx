@@ -80,17 +80,17 @@ const BodyFatUnderstanding: React.FC = () => {
       <p className="mb-2">All body fat measurement methods have limitations:</p>
       <ul className="list-disc pl-5 space-y-1">
         <li>
-          Navy method and other circumference-based calculations provide estimates that may vary by
-          3-5%
+          Tape measure methods such as the Navy equation are estimates, and for any one person they
+          can miss by several percentage points
         </li>
         <li>
           Skinfold measurements require proper technique and can vary based on the tester’s skill
         </li>
-        <li>Even DEXA scans (considered the gold standard) have a margin of error of 1-2%</li>
+        <li>DEXA is a reference method, but its results also differ between machines and visits</li>
       </ul>
       <p className="mt-2">
-        For the most accurate assessment, use the same measurement method consistently and track
-        trends over time rather than focusing on a single measurement.
+        Use the same method each time, under the same conditions, and track trends over time rather
+        than focusing on a single measurement.
       </p>
 
       <p className="mt-4">
