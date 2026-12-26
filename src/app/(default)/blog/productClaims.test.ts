@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import { BLOG_REGISTRY } from '@/lib/blog/registry';
 
 // Nobody here has tested, owned or used the products in the "best X" guides, so
 // the copy can't say or imply that anyone did. State what a product is and who
@@ -14,7 +15,8 @@ const CLAIMS = [
   /\bhands-on\b/i,
   /\bfriends? who\b/i,
   /\b\d\.\d\/5\b/,
-  /\b(?:honest|in-depth) reviews?\b/i,
+  /\b(?:honest|in-depth|product) reviews?\b/i,
+  /(?:^|[.] )Reviews of\b/,
 ];
 
 // The site has one author, a software engineer. Articles once spoke as a soldier,
@@ -52,6 +54,12 @@ function offenders(slug: string, claims: RegExp[]): string[] {
 describe('product guides', () => {
   it('finds the guides', () => {
     expect(posts.length).toBeGreaterThan(0);
+  });
+
+  it('calls the guides guides in the blog list', () => {
+    const listed = BLOG_REGISTRY.filter(post => posts.includes(post.slug));
+    expect(listed.filter(post => post.category !== 'Product Guides')).toEqual([]);
+    expect(listed.filter(post => /\breviews?\b/i.test(post.description))).toEqual([]);
   });
 
   it.each(posts)('%s claims no product testing or personal use', slug => {

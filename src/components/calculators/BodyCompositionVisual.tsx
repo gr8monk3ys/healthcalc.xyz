@@ -129,8 +129,8 @@ export default function BodyCompositionVisual({
     <section className={`border-t-4 border-ink pt-3 ${className}`}>
       <h3 className="mb-1 text-base font-semibold">Body Composition Visual</h3>
       <p className="mb-4 text-sm text-gray-600 dark:text-gray-300">
-        A visual comparison of your current composition vs a{' '}
-        {hasPersonalizedReference ? 'age and sex adjusted' : 'general'} reference profile.
+        A visual comparison of your current composition vs{' '}
+        {hasPersonalizedReference ? 'an age and sex adjusted' : 'a general'} reference profile.
       </p>
 
       <div className="grid divide-y divide-ink sm:grid-cols-2 sm:divide-x sm:divide-y-0">

@@ -6,7 +6,7 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Jump Ropes for Cardio and Weight Loss in 2026 | HealthCalc Blog',
   description:
-    'Compare the best jump ropes for cardio, weight loss, and HIIT. Reviews of Crossrope, WOD Nation, Rogue, and more.',
+    'Compare the best jump ropes for cardio, weight loss, and HIIT. Covers Crossrope, WOD Nation, Rogue, and more.',
   keywords:
     'best jump rope 2026, jump rope weight loss, Crossrope, WOD Nation, speed rope, weighted jump rope, cardio jump rope',
   openGraph: {
@@ -87,7 +87,7 @@ const BestJumpRopesCardioWeightLossPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Jump Ropes for Cardio and Weight Loss in 2026
         </h1>

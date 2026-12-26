@@ -64,7 +64,7 @@ const BLOG_CATEGORIES: BlogCategory[] = [
   },
   {
     id: 'product-reviews',
-    label: 'Product Reviews',
+    label: 'Product Guides',
     description:
       'Buying guides for fitness trackers, scales, apps, and equipment for health tracking.',
     priority: 21,
@@ -77,7 +77,7 @@ const BLOG_CATEGORIES: BlogCategory[] = [
  * Any category not listed here is treated as educational.
  */
 const CATEGORY_TYPE_MAP: Record<string, BlogCategory['type']> = {
-  'Product Reviews': 'review',
+  'Product Guides': 'review',
   Comparisons: 'comparison',
 };
 
@@ -91,7 +91,7 @@ export function getCategoryType(categoryLabel: string): BlogCategory['type'] {
 export function getCategoryBadgeLabel(type: BlogCategory['type']): string {
   switch (type) {
     case 'review':
-      return 'Review';
+      return 'Buying guide';
     case 'comparison':
       return 'Comparison';
     case 'educational':

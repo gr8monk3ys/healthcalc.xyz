@@ -6,7 +6,7 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Pre-Workout Supplements for Energy in 2026 | HealthCalc Blog',
   description:
-    'Compare the best pre-workout supplements for energy and performance. Reviews of C4 Original, Optimum Nutrition, Legion Pulse, Transparent Labs, and Ghost Legend with honest ingredient breakdowns.',
+    'Compare the best pre-workout supplements for energy and performance. Covers C4 Original, Optimum Nutrition, Legion Pulse, Transparent Labs, and Ghost Legend with honest ingredient breakdowns.',
   keywords:
     'best pre-workout supplements 2026, C4 pre-workout, Optimum Nutrition pre-workout, Legion Pulse, Transparent Labs BULK, Ghost Legend, caffeine pre-workout, natural pre-workout, energy supplements',
   openGraph: {
@@ -88,7 +88,7 @@ const BestPreWorkoutSupplementsEnergyPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Pre-Workout Supplements for Energy in 2026
         </h1>

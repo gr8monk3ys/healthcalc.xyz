@@ -6,7 +6,7 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Compression Gear for Recovery in 2026 | HealthCalc Blog',
   description:
-    'Compare the best compression tights, socks, and gear for faster recovery. Reviews of 2XU MCS, CEP Compression Socks, Under Armour HeatGear, CW-X Stabilyx, and CompressionZ.',
+    'Compare the best compression tights, socks, and gear for faster recovery. Covers 2XU MCS, CEP Compression Socks, Under Armour HeatGear, CW-X Stabilyx, and CompressionZ.',
   keywords:
     'best compression gear 2026, 2XU compression tights, CEP compression socks, Under Armour HeatGear, CW-X Stabilyx, compression leggings recovery',
   openGraph: {
@@ -88,7 +88,7 @@ const BestCompressionGearRecoveryPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Compression Gear for Recovery in 2026
         </h1>

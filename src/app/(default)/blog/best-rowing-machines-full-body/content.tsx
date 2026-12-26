@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Rowing Machines for Full-Body Workouts in 2026 | HealthCalc Blog',
   description:
-    'Compare the best rowing machines for home cardio and strength training. Reviews of Concept2 Model D, Hydrow, Sunny Health, and more with honest pros and cons.',
+    'Compare the best rowing machines for home cardio and strength training. Covers Concept2 Model D, Hydrow, Sunny Health, and more with pros and cons.',
   keywords:
     'best rowing machines 2026, rowing machine reviews, Concept2 Model D, home rowing machine, cardio equipment, full-body workout, indoor rowing, air rower, water rower',
   openGraph: {
     title: 'Best Rowing Machines for Full-Body Workouts in 2026 | HealthCalc Blog',
     description:
-      'Compare the best rowing machines for home cardio and strength training. Reviews of Concept2 Model D, Hydrow, Sunny Health, and more.',
+      'Compare the best rowing machines for home cardio and strength training. Covers Concept2 Model D, Hydrow, Sunny Health, and more.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-rowing-machines-full-body',
     images: [
@@ -85,7 +85,7 @@ const BestRowingMachinesFullBodyPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Rowing Machines for Full-Body Workouts in 2026
         </h1>

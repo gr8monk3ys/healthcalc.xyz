@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Kitchen Scales for Portion Control and Calorie Tracking in 2026 | HealthCalc Blog',
   description:
-    'Compare the top food scales for accurate portion control and calorie counting. Reviews of OXO, Etekcity, URAMAZ, and more digital kitchen scales.',
+    'Compare the top food scales for accurate portion control and calorie counting. Covers OXO, Etekcity, URAMAZ, and more digital kitchen scales.',
   keywords:
     'kitchen scale, food scale, portion control scale, calorie counting scale, best food scale 2026, digital kitchen scale, nutrition scale, meal prep scale',
   openGraph: {
     title: 'Best Kitchen Scales for Portion Control and Calorie Tracking in 2026 | HealthCalc Blog',
     description:
-      'Compare the top food scales for accurate portion control and calorie counting. Reviews of OXO, Etekcity, URAMAZ, and more digital kitchen scales.',
+      'Compare the top food scales for accurate portion control and calorie counting. Covers OXO, Etekcity, URAMAZ, and more digital kitchen scales.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-kitchen-scales-portion-control',
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Kitchen Scales for Portion Control and Calorie Tracking in 2026 | HealthCalc Blog',
     description:
-      'Compare the top food scales for accurate portion control and calorie counting. Reviews of OXO, Etekcity, URAMAZ, and more digital kitchen scales.',
+      'Compare the top food scales for accurate portion control and calorie counting. Covers OXO, Etekcity, URAMAZ, and more digital kitchen scales.',
     images: ['/images/blog/best-kitchen-scales-portion-control.jpg'],
   },
 };
@@ -38,7 +38,7 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Kitchen Scales for Portion Control and Calorie Tracking in 2026',
   description:
-    'Compare the top food scales for accurate portion control and calorie counting. Reviews of OXO, Etekcity, URAMAZ, and more digital kitchen scales.',
+    'Compare the top food scales for accurate portion control and calorie counting. Covers OXO, Etekcity, URAMAZ, and more digital kitchen scales.',
   datePublished: '2026-02-02',
   dateModified: '2026-02-02',
   author: {
@@ -105,7 +105,7 @@ const BestKitchenScalesPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Kitchen Scales for Portion Control and Calorie Tracking in 2026
         </h1>

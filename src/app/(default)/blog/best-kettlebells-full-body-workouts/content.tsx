@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Kettlebells for Full-Body Workouts in 2026 | HealthCalc Blog',
   description:
-    'Compare the best kettlebells for home workouts, swings, and strength training. Reviews of Kettlebell Kings, CAP Barbell, Rogue, and more.',
+    'Compare the best kettlebells for home workouts, swings, and strength training. Covers Kettlebell Kings, CAP Barbell, Rogue, and more.',
   keywords:
     'best kettlebell 2026, kettlebell workouts, Kettlebell Kings, CAP Barbell, Rogue kettlebell, cast iron kettlebell, home gym kettlebell',
   openGraph: {
     title: 'Best Kettlebells for Full-Body Workouts in 2026 | HealthCalc Blog',
     description:
-      'Compare the best kettlebells for home workouts, swings, and strength training. Reviews of Kettlebell Kings, CAP Barbell, Rogue, and more.',
+      'Compare the best kettlebells for home workouts, swings, and strength training. Covers Kettlebell Kings, CAP Barbell, Rogue, and more.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-kettlebells-full-body-workouts',
     images: [
@@ -97,7 +97,7 @@ const BestKettlebellsFullBodyWorkoutsPageContent = (
     <div className="max-w-4xl mx-auto">
       {/* Header */}
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Kettlebells for Full-Body Workouts in 2026
         </h1>

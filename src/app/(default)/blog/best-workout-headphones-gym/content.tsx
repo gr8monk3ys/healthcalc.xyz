@@ -6,7 +6,7 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Workout Headphones for the Gym in 2026 | HealthCalc Blog',
   description:
-    'Compare the best workout headphones and earbuds for the gym, running, and HIIT. Reviews of Beats Fit Pro, Jabra Elite 8, Shokz OpenRun, and more.',
+    'Compare the best workout headphones and earbuds for the gym, running, and HIIT. Covers Beats Fit Pro, Jabra Elite 8, Shokz OpenRun, and more.',
   keywords:
     'best workout headphones 2026, gym earbuds, Beats Fit Pro, Jabra Elite 8, Shokz OpenRun, sweatproof earbuds, running headphones',
   openGraph: {
@@ -96,7 +96,7 @@ const BestWorkoutHeadphonesGymPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Workout Headphones for the Gym in 2026
         </h1>

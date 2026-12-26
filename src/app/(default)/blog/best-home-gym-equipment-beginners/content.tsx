@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Home Gym Equipment for Beginners in 2026 | HealthCalc Blog',
   description:
-    'Discover the best home gym equipment for beginners in 2026. Reviews of resistance bands, yoga mats, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
+    'Discover the best home gym equipment for beginners in 2026. Covers resistance bands, yoga mats, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
   keywords:
     'home gym equipment, beginner home gym, resistance bands, yoga mat, pull-up bar, kettlebell, jump rope, best home gym 2026, budget home gym',
   openGraph: {
     title: 'Best Home Gym Equipment for Beginners in 2026 | HealthCalc Blog',
     description:
-      'Discover the best home gym equipment for beginners in 2026. Reviews of resistance bands, yoga mats, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
+      'Discover the best home gym equipment for beginners in 2026. Covers resistance bands, yoga mats, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-home-gym-equipment-beginners',
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Home Gym Equipment for Beginners in 2026 | HealthCalc Blog',
     description:
-      'Discover the best home gym equipment for beginners in 2026. Reviews of resistance bands, yoga mats, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
+      'Discover the best home gym equipment for beginners in 2026. Covers resistance bands, yoga mats, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
     images: ['/images/blog/best-home-gym-equipment-beginners.jpg'],
   },
 };
@@ -38,7 +38,7 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Home Gym Equipment for Beginners in 2026',
   description:
-    'Discover the best home gym equipment for beginners in 2026. Reviews of resistance bands, yoga mats, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
+    'Discover the best home gym equipment for beginners in 2026. Covers resistance bands, yoga mats, pull-up bars, kettlebells, and jump ropes to build your first home gym.',
   datePublished: '2026-02-08',
   dateModified: '2026-12-26',
   author: {
@@ -113,7 +113,7 @@ const BestHomeGymEquipmentPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Home Gym Equipment for Beginners in 2026
         </h1>
