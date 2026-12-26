@@ -601,7 +601,7 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
         <ul className="space-y-1 text-sm text-gray-600 dark:text-gray-400">
           <li>
             <a
-              href="https://discovery.ucl.ac.uk/10127569/1/nejmoa2032183.pdf"
+              href="https://discovery.ucl.ac.uk/id/eprint/10127569/1/nejmoa2032183.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 dark:text-blue-400 hover:underline"
@@ -617,7 +617,7 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
           </li>
           <li>
             <a
-              href="https://ecommons.cornell.edu/server/api/core/bitstreams/7cf94f75-cce1-45a1-9575-894cf339774b/content"
+              href="https://pubmed.ncbi.nlm.nih.gov/40353578/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 dark:text-blue-400 hover:underline"
@@ -738,7 +738,7 @@ const OzempicVsWegovyVsMounjaroComparisonPageContent = (
           </li>
           <li>
             <a
-              href="https://www.novocare.com/pharmacy/wegovy.html"
+              href="https://www.novocare.com/delivery/wegovy.html"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 dark:text-blue-400 hover:underline"

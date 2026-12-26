@@ -518,7 +518,7 @@ const CompleteGuideGLP1WeightLossPageContent = (
         <ul className="space-y-1 text-sm text-gray-600 dark:text-gray-400">
           <li>
             <a
-              href="https://discovery.ucl.ac.uk/10127569/1/nejmoa2032183.pdf"
+              href="https://discovery.ucl.ac.uk/id/eprint/10127569/1/nejmoa2032183.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 dark:text-blue-400 hover:underline"
@@ -653,7 +653,7 @@ const CompleteGuideGLP1WeightLossPageContent = (
           </li>
           <li>
             <a
-              href="https://www.novocare.com/pharmacy/wegovy.html"
+              href="https://www.novocare.com/delivery/wegovy.html"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 dark:text-blue-400 hover:underline"

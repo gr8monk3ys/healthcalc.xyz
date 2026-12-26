@@ -720,7 +720,7 @@ const HowToMeasureBodyFatAtHomeContentContent = (
       <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-400">
         <li>
           <a
-            href="https://www.cambridge.org/core/product/2653EB19A2CA66CD730B422FAA23DE64/core-reader"
+            href="https://www.cambridge.org/core/journals/british-journal-of-nutrition/article/fivecomponent-model-validation-of-reference-laboratory-and-field-methods-of-body-composition-assessment/2653EB19A2CA66CD730B422FAA23DE64"
             target="_blank"
             rel="noopener noreferrer"
             className="text-blue-600 dark:text-blue-400 hover:underline"
@@ -743,7 +743,7 @@ const HowToMeasureBodyFatAtHomeContentContent = (
         </li>
         <li>
           <a
-            href="https://www.frontiersin.org/articles/10.3389/fphys.2022.868627/full"
+            href="https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2022.868627/full"
             target="_blank"
             rel="noopener noreferrer"
             className="text-blue-600 dark:text-blue-400 hover:underline"

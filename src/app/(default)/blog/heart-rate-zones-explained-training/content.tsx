@@ -675,7 +675,7 @@ const HeartRateZonesExplainedPageContent = (
           </li>
           <li>
             <a
-              href="https://www.ntnu.edu/cerg/hrmax-info"
+              href="https://www.ntnu.edu/cerg/hrmax"
               target="_blank"
               rel="noopener noreferrer"
               className="text-accent hover:underline"

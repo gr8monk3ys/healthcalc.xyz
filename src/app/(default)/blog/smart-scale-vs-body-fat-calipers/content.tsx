@@ -822,7 +822,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
           </li>
           <li>
             <a
-              href="https://www.cambridge.org/core/product/2653EB19A2CA66CD730B422FAA23DE64/core-reader"
+              href="https://www.cambridge.org/core/journals/british-journal-of-nutrition/article/fivecomponent-model-validation-of-reference-laboratory-and-field-methods-of-body-composition-assessment/2653EB19A2CA66CD730B422FAA23DE64"
               target="_blank"
               rel="noopener noreferrer"
               className="text-accent hover:underline"
@@ -845,7 +845,7 @@ const SmartScaleVsBodyFatCalipersContentContent = (
           </li>
           <li>
             <a
-              href="https://www.frontiersin.org/articles/10.3389/fphys.2022.868627/full"
+              href="https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2022.868627/full"
               target="_blank"
               rel="noopener noreferrer"
               className="text-accent hover:underline"

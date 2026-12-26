@@ -346,4 +346,7 @@ export const SCORE_TABLES: Record<ACFTEvent, ScoreBreakpoint[][]> = {
 };
 
 /** Events where a lower number is a better performance. */
-export const LOWER_IS_BETTER: ReadonlySet<ACFTEvent> = new Set(['sprintDragCarry', 'twoMileRun']);
+export const LOWER_IS_BETTER: ReadonlySet<ACFTEvent> = new Set<ACFTEvent>([
+  'sprintDragCarry',
+  'twoMileRun',
+]);
