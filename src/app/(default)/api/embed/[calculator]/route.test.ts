@@ -94,15 +94,14 @@ describe('GET /api/embed/[calculator]', () => {
     'gives the same Navy body fat as the site for a $gender',
     async ({ gender, waist, neck, height, hip, expected }) => {
       const res = await GET(makeRequest('/api/embed/body-fat'), makeParams('body-fat'));
-      const html = await res.text();
-      document.documentElement.innerHTML = html;
+      document.documentElement.innerHTML = await res.text();
       const fields = { gender, waist, neck, height, hip: hip ?? '' };
       for (const [id, value] of Object.entries(fields)) {
         document.querySelector<HTMLInputElement | HTMLSelectElement>(`#${id}`)!.value =
           String(value);
       }
 
-      const script = defined(/<script>([\s\S]*?)<\/script>/.exec(html)?.[1]);
+      const script = defined(document.querySelector('script')?.textContent);
       const result = new Function(`${script}\nreturn calculate();`)() as { value: string };
 
       expect(result.value).toBe(`${expected}%`);
