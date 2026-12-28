@@ -121,7 +121,7 @@ const BestSupplementsFitnessGoalsPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Supplements for Your Fitness Goals in 2026
         </h1>
@@ -294,7 +294,7 @@ const BestSupplementsFitnessGoalsPageContent = (
         </div>
 
         <p>
-          In this guide, we review six supplements that cover the most common fitness needs: protein
+          In this guide, we cover six supplements that cover the most common fitness needs: protein
           for muscle recovery, creatine for strength, a multivitamin for micronutrient gaps, an
           omega-3, and a pre-workout for training performance. What matters most when comparing them
           is third-party testing, ingredient transparency, and value for money.

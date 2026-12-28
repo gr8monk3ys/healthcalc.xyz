@@ -119,7 +119,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'How to Measure Body Fat at Home: Methods, Accuracy, and What Works',
     description:
-      'Learn how to measure body fat at home with the Navy method, calipers, smart scales, and more. Honest accuracy comparisons.',
+      'Learn how to measure body fat at home with the Navy method, calipers, smart scales, and more. With how accurate each one is.',
     slug: 'how-to-measure-body-fat-at-home',
     date: 'January 12, 2026',
     readTime: '15 min read',
@@ -233,7 +233,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
     slug: 'best-smart-scales-body-composition',
     date: 'January 29, 2026',
     readTime: '12 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-smart-scales-body-composition.jpg',
     affiliate: true,
     keywords:
@@ -247,7 +247,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
     slug: 'best-fitness-trackers-calorie-tracking',
     date: 'January 30, 2026',
     readTime: '15 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-fitness-trackers-calorie-tracking.jpg',
     affiliate: true,
     keywords:
@@ -261,7 +261,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
     slug: 'best-kitchen-scales-portion-control',
     date: 'January 31, 2026',
     readTime: '10 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-kitchen-scales-portion-control.jpg',
     affiliate: true,
     keywords:
@@ -276,7 +276,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
     slug: 'best-fitness-apps-macro-tracking',
     date: 'February 1, 2026',
     readTime: '12 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-fitness-apps-macro-tracking.jpg',
     keywords:
       'calorie tracking app, macro tracking app, MyFitnessPal, Cronometer, MacroFactor, Lose It, best diet app 2026, food logging app, nutrition tracker',
@@ -289,7 +289,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
     slug: 'meal-delivery-services-weight-loss',
     date: 'February 2, 2026',
     readTime: '14 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/meal-delivery-services-weight-loss.jpg',
     keywords:
       'meal delivery weight loss, Factor meals, HelloFresh calorie smart, Trifecta nutrition, best diet meal delivery 2026, calorie controlled meals, macro friendly meals',
@@ -302,7 +302,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
     slug: 'best-supplements-fitness-goals',
     date: 'February 2, 2026',
     readTime: '12 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-supplements-fitness-goals.jpg',
     affiliate: true,
     keywords:
@@ -316,7 +316,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
     slug: 'best-home-gym-equipment-beginners',
     date: 'February 3, 2026',
     readTime: '11 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-home-gym-equipment-beginners.jpg',
     affiliate: true,
     keywords:
@@ -326,11 +326,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Treadmills for Home Weight Loss in 2026',
     description:
-      'Compare the best home treadmills for weight loss. Reviews of NordicTrack Commercial 1750, Sole F80, ProForm Pro 2000, Horizon 7.0 AT, and budget options.',
+      'Compare the best home treadmills for weight loss. Covers NordicTrack Commercial 1750, Sole F80, ProForm Pro 2000, Horizon 7.0 AT, and budget options.',
     slug: 'best-treadmills-home-weight-loss',
     date: 'February 4, 2026',
     readTime: '14 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-treadmills-home-weight-loss.jpg',
     affiliate: true,
     keywords:
@@ -340,11 +340,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Running Shoes for Weight Loss in 2026',
     description:
-      'Compare the best running shoes for weight loss and beginners. Reviews of Brooks Ghost 16, HOKA Clifton 9, Nike Pegasus 41, and more.',
+      'Compare the best running shoes for weight loss and beginners. Covers Brooks Ghost 16, HOKA Clifton 9, Nike Pegasus 41, and more.',
     slug: 'best-running-shoes-weight-loss',
     date: 'February 4, 2026',
     readTime: '14 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-running-shoes-weight-loss.jpg',
     affiliate: true,
     keywords:
@@ -354,11 +354,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Resistance Bands for Strength Training in 2026',
     description:
-      'Compare the best resistance bands for home workouts and strength training. Reviews of Fit Simplify, WHATAFIT, Undersun, and more.',
+      'Compare the best resistance bands for home workouts and strength training. Covers Fit Simplify, WHATAFIT, Undersun, and more.',
     slug: 'best-resistance-bands-strength-training',
     date: 'February 5, 2026',
     readTime: '12 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-resistance-bands-strength-training.jpg',
     affiliate: true,
     keywords:
@@ -368,11 +368,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Body Tape Measures for Tracking Composition in 2026',
     description:
-      'Compare the best body tape measures for tracking waist, hip, and body composition changes. Reviews of MyoTape, RENPHO, and more.',
+      'Compare the best body tape measures for tracking waist, hip, and body composition changes. Covers MyoTape, RENPHO, and more.',
     slug: 'best-body-tape-measures-composition',
     date: 'February 5, 2026',
     readTime: '10 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-body-tape-measures-composition.jpg',
     affiliate: true,
     keywords:
@@ -382,11 +382,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Protein Bars for On-the-Go Nutrition in 2026',
     description:
-      'Compare the best protein bars for weight loss, muscle building, and on-the-go nutrition. Reviews of Quest, Barebells, RXBAR, and more.',
+      'Compare the best protein bars for weight loss, muscle building, and on-the-go nutrition. Covers Quest, Barebells, RXBAR, and more.',
     slug: 'best-protein-bars-on-the-go',
     date: 'February 6, 2026',
     readTime: '13 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-protein-bars-on-the-go.jpg',
     affiliate: true,
     keywords:
@@ -396,11 +396,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Foam Rollers and Recovery Tools in 2026',
     description:
-      'Compare the best foam rollers and recovery tools for muscle soreness and workout recovery. Reviews of TriggerPoint GRID, LuxFit, TheraGun Mini, and more.',
+      'Compare the best foam rollers and recovery tools for muscle soreness and workout recovery. Covers TriggerPoint GRID, LuxFit, TheraGun Mini, and more.',
     slug: 'best-foam-rollers-recovery',
     date: 'February 6, 2026',
     readTime: '11 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-foam-rollers-recovery.jpg',
     affiliate: true,
     keywords:
@@ -410,11 +410,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Yoga Mats for Home Workouts in 2026',
     description:
-      'Compare the best yoga mats for home workouts, from premium Manduka PRO to budget BalanceFrom. Reviews with real pros and cons.',
+      'Compare the best yoga mats for home workouts, from premium Manduka PRO to budget BalanceFrom. With the pros and cons of each.',
     slug: 'best-yoga-mats-home-workouts',
     date: 'February 7, 2026',
     readTime: '12 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-yoga-mats-home-workouts.jpg',
     affiliate: true,
     keywords:
@@ -424,11 +424,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Jump Ropes for Cardio and Weight Loss in 2026',
     description:
-      'Compare the best jump ropes for cardio, weight loss, and HIIT workouts. Reviews of Crossrope, WOD Nation, Rogue, and more.',
+      'Compare the best jump ropes for cardio, weight loss, and HIIT workouts. Covers Crossrope, WOD Nation, Rogue, and more.',
     slug: 'best-jump-ropes-cardio-weight-loss',
     date: 'February 7, 2026',
     readTime: '12 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-jump-ropes-cardio-weight-loss.jpg',
     affiliate: true,
     keywords:
@@ -438,11 +438,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Water Bottles for Hydration Tracking in 2026',
     description:
-      'Compare the best water bottles for tracking daily water intake. Reviews of HidrateSpark, Nalgene, Hydro Flask, and more.',
+      'Compare the best water bottles for tracking daily water intake. Covers HidrateSpark, Nalgene, Hydro Flask, and more.',
     slug: 'best-water-bottles-hydration-tracking',
     date: 'February 8, 2026',
     readTime: '11 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-water-bottles-hydration-tracking.jpg',
     affiliate: true,
     keywords:
@@ -452,11 +452,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Kettlebells for Full-Body Workouts in 2026',
     description:
-      'Compare the best kettlebells for home workouts and strength training. Reviews of Kettlebell Kings, CAP Barbell, Rogue, and more.',
+      'Compare the best kettlebells for home workouts and strength training. Covers Kettlebell Kings, CAP Barbell, Rogue, and more.',
     slug: 'best-kettlebells-full-body-workouts',
     date: 'February 8, 2026',
     readTime: '13 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-kettlebells-full-body-workouts.jpg',
     affiliate: true,
     keywords:
@@ -466,11 +466,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Pull-Up Bars for Home Fitness in 2026',
     description:
-      'Compare the best pull-up bars for home workouts. Reviews of doorway, wall-mount, and freestanding options.',
+      'Compare the best pull-up bars for home workouts. Covers doorway, wall-mount, and freestanding options.',
     slug: 'best-pull-up-bars-home-fitness',
     date: 'February 9, 2026',
     readTime: '14 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-pull-up-bars-home-fitness.jpg',
     affiliate: true,
     keywords:
@@ -480,11 +480,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Heart Rate Monitors for Training in 2026',
     description:
-      'Compare the best heart rate monitors and chest straps for accurate training data. Reviews of Polar H10, Garmin HRM-Pro, and more.',
+      'Compare the best heart rate monitors and chest straps for accurate training data. Covers Polar H10, Garmin HRM-Pro, and more.',
     slug: 'best-heart-rate-monitors-training',
     date: 'February 9, 2026',
     readTime: '13 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-heart-rate-monitors-training.jpg',
     affiliate: true,
     keywords:
@@ -494,11 +494,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Workout Headphones for the Gym in 2026',
     description:
-      'Compare the best workout headphones and earbuds for the gym, running, and HIIT. Reviews of Beats Fit Pro, Jabra Elite 8, Shokz OpenRun, and more.',
+      'Compare the best workout headphones and earbuds for the gym, running, and HIIT. Covers Beats Fit Pro, Jabra Elite 8, Shokz OpenRun, and more.',
     slug: 'best-workout-headphones-gym',
     date: 'February 10, 2026',
     readTime: '12 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-workout-headphones-gym.jpg',
     affiliate: true,
     keywords:
@@ -512,7 +512,7 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
     slug: 'best-adjustable-dumbbells-home-gym',
     date: 'February 10, 2026',
     readTime: '13 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-adjustable-dumbbells-home-gym.jpg',
     affiliate: true,
     keywords:
@@ -522,11 +522,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Blender Bottles and Shaker Cups in 2026',
     description:
-      'Compare the best blender bottles and shaker cups for protein shakes. Reviews of BlenderBottle Classic, BlenderBottle Pro, Helimix, Ice Shaker, and SHAKESPHERE.',
+      'Compare the best blender bottles and shaker cups for protein shakes. Covers BlenderBottle Classic, BlenderBottle Pro, Helimix, Ice Shaker, and SHAKESPHERE.',
     slug: 'best-blender-bottles-protein-shakes',
     date: 'February 11, 2026',
     readTime: '14 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-blender-bottles-protein-shakes.jpg',
     affiliate: true,
     keywords:
@@ -536,11 +536,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Pre-Workout Supplements for Energy in 2026',
     description:
-      'Compare the best pre-workout supplements for energy and performance. Reviews of C4 Original, Optimum Nutrition, Legion Pulse, Transparent Labs, and Ghost Legend.',
+      'Compare the best pre-workout supplements for energy and performance. Covers C4 Original, Optimum Nutrition, Legion Pulse, Transparent Labs, and Ghost Legend.',
     slug: 'best-pre-workout-supplements-energy',
     date: 'February 11, 2026',
     readTime: '12 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-pre-workout-supplements-energy.jpg',
     affiliate: true,
     keywords:
@@ -550,11 +550,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Rowing Machines for Full-Body Workouts in 2026',
     description:
-      'Compare the best rowing machines for home cardio and strength training. Reviews of Concept2 Model D, Hydrow, Sunny Health, and more with honest pros and cons.',
+      'Compare the best rowing machines for home cardio and strength training. Covers Concept2 Model D, Hydrow, Sunny Health, and more with pros and cons.',
     slug: 'best-rowing-machines-full-body',
     date: 'February 12, 2026',
     readTime: '13 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-rowing-machines-full-body.jpg',
     affiliate: true,
     keywords:
@@ -564,11 +564,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Exercise Bikes for Weight Loss in 2026',
     description:
-      'Compare the best exercise bikes for home weight loss. Reviews of Schwinn IC4, Sunny Health, Bowflex VeloCore, and more.',
+      'Compare the best exercise bikes for home weight loss. Covers Schwinn IC4, Sunny Health, Bowflex VeloCore, and more.',
     slug: 'best-exercise-bikes-weight-loss',
     date: 'February 12, 2026',
     readTime: '14 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-exercise-bikes-weight-loss.jpg',
     affiliate: true,
     keywords:
@@ -578,11 +578,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Weight Benches for Home Gym in 2026',
     description:
-      'Compare the best weight benches for home workouts. Reviews of REP AB-3000, Bowflex 5.1S, Fitness Reality, and more.',
+      'Compare the best weight benches for home workouts. Covers REP AB-3000, Bowflex 5.1S, Fitness Reality, and more.',
     slug: 'best-weight-benches-home-gym',
     date: 'February 13, 2026',
     readTime: '12 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-weight-benches-home-gym.jpg',
     affiliate: true,
     keywords:
@@ -592,11 +592,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Creatine Supplements for Muscle Gain in 2026',
     description:
-      'Compare the best creatine supplements for muscle gain and performance. Reviews of Optimum Nutrition, Thorne, BulkSupplements, and more.',
+      'Compare the best creatine supplements for muscle gain and performance. Covers Optimum Nutrition, Thorne, BulkSupplements, and more.',
     slug: 'best-creatine-supplements-muscle-gain',
     date: 'February 13, 2026',
     readTime: '12 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-creatine-supplements-muscle-gain.jpg',
     affiliate: true,
     keywords:
@@ -606,11 +606,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Massage Guns for Muscle Recovery in 2026',
     description:
-      'Compare the best percussion massage guns for post-workout recovery. Reviews of Theragun Elite, Hypervolt 2, RENPHO R3, and more.',
+      'Compare the best percussion massage guns for post-workout recovery. Covers Theragun Elite, Hypervolt 2, RENPHO R3, and more.',
     slug: 'best-massage-guns-recovery',
     date: 'February 14, 2026',
     readTime: '12 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-massage-guns-recovery.jpg',
     affiliate: true,
     keywords:
@@ -620,11 +620,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Meal Prep Containers for Weight Loss in 2026',
     description:
-      'Compare the best meal prep containers for portion control and weight loss. Reviews of Prep Naturals, Freshware, Fitpacker, and more.',
+      'Compare the best meal prep containers for portion control and weight loss. Covers Prep Naturals, Freshware, Fitpacker, and more.',
     slug: 'best-meal-prep-containers-weight-loss',
     date: 'February 14, 2026',
     readTime: '10 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-meal-prep-containers-weight-loss.jpg',
     affiliate: true,
     keywords:
@@ -634,11 +634,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Workout Gloves for Weightlifting in 2026',
     description:
-      'Compare the best workout gloves for weightlifting and CrossFit. Reviews of Harbinger Pro, Fit Active Sports, RIMSports, and more.',
+      'Compare the best workout gloves for weightlifting and CrossFit. Covers Harbinger Pro, Fit Active Sports, RIMSports, and more.',
     slug: 'best-workout-gloves-weightlifting',
     date: 'February 15, 2026',
     readTime: '10 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-workout-gloves-weightlifting.jpg',
     affiliate: true,
     keywords:
@@ -648,11 +648,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Ab Rollers for Core Training in 2026',
     description:
-      'Compare the top ab rollers and ab wheels for building core strength. Reviews of Perfect Fitness Ab Carver Pro, Vinsguir, and more.',
+      'Compare the top ab rollers and ab wheels for building core strength. Covers Perfect Fitness Ab Carver Pro, Vinsguir, and more.',
     slug: 'best-ab-rollers-core-training',
     date: 'February 15, 2026',
     readTime: '10 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-ab-rollers-core-training.jpg',
     affiliate: true,
     keywords:
@@ -662,11 +662,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Gym Bags for Workout Gear in 2026',
     description:
-      'Compare the best gym bags and duffel bags for workout gear. Reviews of Adidas Defender, Under Armour Undeniable, Nike Brasilia, and more.',
+      'Compare the best gym bags and duffel bags for workout gear. Covers Adidas Defender, Under Armour Undeniable, Nike Brasilia, and more.',
     slug: 'best-gym-bags-workout-gear',
     date: 'February 16, 2026',
     readTime: '10 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-gym-bags-workout-gear.jpg',
     affiliate: true,
     keywords:
@@ -676,11 +676,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Compression Gear for Recovery in 2026',
     description:
-      'Compare the best compression clothing for workout recovery and performance. Reviews of 2XU, CEP, Under Armour HeatGear, and more.',
+      'Compare the best compression clothing for workout recovery and performance. Covers 2XU, CEP, Under Armour HeatGear, and more.',
     slug: 'best-compression-gear-recovery',
     date: 'February 16, 2026',
     readTime: '11 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-compression-gear-recovery.jpg',
     affiliate: true,
     keywords:
@@ -690,11 +690,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Barbell Weight Sets for Home Gym in 2026',
     description:
-      'Compare the best barbell and weight plate sets for home gyms. Reviews of CAP 300lb set, REP Iron Plates, and more.',
+      'Compare the best barbell and weight plate sets for home gyms. Covers CAP 300lb set, REP Iron Plates, and more.',
     slug: 'best-barbell-weight-sets-home-gym',
     date: 'February 16, 2026',
     readTime: '12 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-barbell-weight-sets-home-gym.jpg',
     affiliate: true,
     keywords:
@@ -704,11 +704,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Fitness Trackers for Kids in 2026',
     description:
-      'Compare the best fitness trackers and smartwatches for kids. Reviews of Fitbit Ace 3, Garmin Vivofit Jr 3, BIGGERFIVE, and more.',
+      'Compare the best fitness trackers and smartwatches for kids. Covers Fitbit Ace 3, Garmin Vivofit Jr 3, BIGGERFIVE, and more.',
     slug: 'best-fitness-trackers-kids',
     date: 'February 16, 2026',
     readTime: '11 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-fitness-trackers-kids.jpg',
     affiliate: true,
     keywords:
@@ -718,11 +718,11 @@ export const BLOG_REGISTRY: BlogPostEntry[] = [
   {
     title: 'Best Sleep Trackers for Recovery in 2026',
     description:
-      'Compare the best sleep trackers for workout recovery and health. Reviews of Oura Ring, Whoop 4.0, Fitbit Sense 2, and more.',
+      'Compare the best sleep trackers for workout recovery and health. Covers Oura Ring, Whoop 4.0, Fitbit Sense 2, and more.',
     slug: 'best-sleep-trackers-recovery',
     date: 'February 16, 2026',
     readTime: '13 min read',
-    category: 'Product Reviews',
+    category: 'Product Guides',
     image: '/images/blog/best-sleep-trackers-recovery.jpg',
     affiliate: true,
     keywords:

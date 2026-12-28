@@ -6,7 +6,7 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Body Tape Measures for Tracking Body Composition in 2026 | HealthCalc Blog',
   description:
-    'Find the best body tape measures for tracking waist, hips, and body composition. Reviews of MyoTape, RENPHO Smart, and more for accurate WHR and body fat measurements.',
+    'Find the best body tape measures for tracking waist, hips, and body composition. Covers MyoTape, RENPHO Smart, and more for accurate WHR and body fat measurements.',
   keywords:
     'best body tape measure 2026, body measuring tape, waist measurement tape, RENPHO smart tape measure, MyoTape, body composition tracking, WHR measurement, waist-to-hip ratio',
   openGraph: {
@@ -83,7 +83,7 @@ const BestBodyTapeMeasuresCompositionPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Body Tape Measures for Tracking Body Composition in 2026
         </h1>

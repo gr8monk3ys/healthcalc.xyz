@@ -6,7 +6,7 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Foam Rollers and Recovery Tools in 2026 | HealthCalc Blog',
   description:
-    'Compare the best foam rollers and recovery tools for muscle soreness, back pain, and workout recovery. Reviews of TriggerPoint GRID, LuxFit, TheraGun Mini, and more.',
+    'Compare the best foam rollers and recovery tools for muscle soreness, back pain, and workout recovery. Covers TriggerPoint GRID, LuxFit, TheraGun Mini, and more.',
   keywords:
     'best foam roller 2026, TriggerPoint GRID, LuxFit foam roller, TheraGun Mini, recovery tools, muscle recovery, foam rolling, massage gun, Chirp Wheel',
   openGraph: {
@@ -79,7 +79,7 @@ const BestFoamRollersRecoveryPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Foam Rollers and Recovery Tools in 2026
         </h1>

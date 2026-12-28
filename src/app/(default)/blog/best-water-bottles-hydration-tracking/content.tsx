@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Water Bottles for Hydration Tracking in 2026 | HealthCalc Blog',
   description:
-    'Compare the best water bottles for tracking daily water intake. Reviews of HidrateSpark, Nalgene, Hydro Flask, and more.',
+    'Compare the best water bottles for tracking daily water intake. Covers HidrateSpark, Nalgene, Hydro Flask, and more.',
   keywords:
     'best water bottle 2026, hydration tracking, HidrateSpark, Nalgene, Hydro Flask, water intake, smart water bottle',
   openGraph: {
     title: 'Best Water Bottles for Hydration Tracking in 2026 | HealthCalc Blog',
     description:
-      'Compare the best water bottles for tracking daily water intake. Reviews of HidrateSpark, Nalgene, Hydro Flask, and more.',
+      'Compare the best water bottles for tracking daily water intake. Covers HidrateSpark, Nalgene, Hydro Flask, and more.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-water-bottles-hydration-tracking',
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Water Bottles for Hydration Tracking in 2026 | HealthCalc Blog',
     description:
-      'Compare the best water bottles for tracking daily water intake. Reviews of HidrateSpark, Nalgene, Hydro Flask, and more.',
+      'Compare the best water bottles for tracking daily water intake. Covers HidrateSpark, Nalgene, Hydro Flask, and more.',
     images: ['/images/blog/best-water-bottles-hydration-tracking.jpg'],
   },
 };
@@ -38,7 +38,7 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Water Bottles for Hydration Tracking in 2026',
   description:
-    'Compare the best water bottles for tracking daily water intake. Reviews of HidrateSpark, Nalgene, Hydro Flask, and more.',
+    'Compare the best water bottles for tracking daily water intake. Covers HidrateSpark, Nalgene, Hydro Flask, and more.',
   datePublished: '2026-02-08',
   dateModified: '2026-02-08',
   author: {
@@ -113,7 +113,7 @@ const BestWaterBottlesHydrationTrackingPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Water Bottles for Hydration Tracking in 2026
         </h1>

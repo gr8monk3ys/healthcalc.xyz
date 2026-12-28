@@ -6,13 +6,13 @@ import StructuredData from '@/components/StructuredData';
 export const metadata: Metadata = {
   title: 'Best Fitness Trackers for Kids in 2026 | HealthCalc Blog',
   description:
-    'Find the best fitness trackers for kids in 2026. Reviews of Fitbit Ace 3, Garmin Vivofit Jr 3, BIGGERFIVE Vigor 2, Garmin Bounce, and XPLORA X6 Play with safety and privacy tips.',
+    'Find the best fitness trackers for kids in 2026. Covers Fitbit Ace 3, Garmin Vivofit Jr 3, BIGGERFIVE Vigor 2, Garmin Bounce, and XPLORA X6 Play with safety and privacy tips.',
   keywords:
     'fitness tracker for kids, kids smartwatch, Fitbit Ace 3, Garmin Vivofit Jr 3, BIGGERFIVE Vigor 2, Garmin Bounce, XPLORA X6 Play, best kids fitness watch 2026, children activity tracker',
   openGraph: {
     title: 'Best Fitness Trackers for Kids in 2026 | HealthCalc Blog',
     description:
-      'Find the best fitness trackers for kids in 2026. Reviews of Fitbit Ace 3, Garmin Vivofit Jr 3, BIGGERFIVE Vigor 2, Garmin Bounce, and XPLORA X6 Play with safety and privacy tips.',
+      'Find the best fitness trackers for kids in 2026. Covers Fitbit Ace 3, Garmin Vivofit Jr 3, BIGGERFIVE Vigor 2, Garmin Bounce, and XPLORA X6 Play with safety and privacy tips.',
     type: 'article',
     url: 'https://www.healthcalc.xyz/blog/best-fitness-trackers-kids',
     images: [
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Fitness Trackers for Kids in 2026 | HealthCalc Blog',
     description:
-      'Find the best fitness trackers for kids in 2026. Reviews of Fitbit Ace 3, Garmin Vivofit Jr 3, BIGGERFIVE Vigor 2, Garmin Bounce, and XPLORA X6 Play with safety and privacy tips.',
+      'Find the best fitness trackers for kids in 2026. Covers Fitbit Ace 3, Garmin Vivofit Jr 3, BIGGERFIVE Vigor 2, Garmin Bounce, and XPLORA X6 Play with safety and privacy tips.',
     images: ['/images/blog/best-fitness-trackers-kids.jpg'],
   },
 };
@@ -38,7 +38,7 @@ const jsonLd = {
   '@type': 'Article',
   headline: 'Best Fitness Trackers for Kids in 2026',
   description:
-    'Find the best fitness trackers for kids in 2026. Reviews of Fitbit Ace 3, Garmin Vivofit Jr 3, BIGGERFIVE Vigor 2, Garmin Bounce, and XPLORA X6 Play with safety and privacy tips.',
+    'Find the best fitness trackers for kids in 2026. Covers Fitbit Ace 3, Garmin Vivofit Jr 3, BIGGERFIVE Vigor 2, Garmin Bounce, and XPLORA X6 Play with safety and privacy tips.',
   datePublished: '2026-02-08',
   dateModified: '2026-02-08',
   author: {
@@ -113,7 +113,7 @@ const BestFitnessTrackersKidsPageContent = (
     <StructuredData data={productListJsonLd} />
     <div className="max-w-4xl mx-auto">
       <div className="mb-8">
-        <span className="text-sm font-bold">Product Reviews</span>
+        <span className="text-sm font-bold">Product Guides</span>
         <h1 className="text-3xl md:text-4xl font-bold mt-2 mb-4">
           Best Fitness Trackers for Kids in 2026
         </h1>
