@@ -24,7 +24,7 @@ export const metadata: BlogPostMeta = {
   readTime: '6 min read',
   image: '/images/blog/counting-calories-vs-tracking-macros.jpg',
   date: 'February 8, 2026',
-  author: 'Nataly Scaturchio',
+  author: 'HealthCalc',
 };
 
 const jsonLd = {
@@ -36,8 +36,9 @@ const jsonLd = {
   datePublished: new Date(metadata.date).toISOString(),
   dateModified: new Date('December 26, 2026').toISOString(),
   author: {
-    '@type': 'Person',
+    '@type': 'Organization',
     name: metadata.author,
+    url: 'https://www.healthcalc.xyz',
   },
 };
 
