@@ -1,55 +1,90 @@
 # HealthCalc
 
-Free health and fitness calculators at [healthcalc.xyz](https://healthcalc.xyz): BMI, body fat,
-TDEE, calorie deficit, heart-rate zones and about sixty more, plus a blog. Next.js 16, React 19,
-TypeScript, Tailwind.
+Free health and fitness calculators, from BMI and body fat to the Army fitness test. No account, and
+the math runs in your browser.
 
-The engineering decision that matters: every calculator is a pure function in
-`src/utils/calculators/` with a colocated test file that asserts against hand-computed reference
-values, not against the function's own output. `src/utils/calculators/tdee.test.ts` is the model:
-each case writes out the Mifflin-St Jeor arithmetic (`(10 × 70) + (6.25 × 175) − (5 × 30) + 5 =
-1648.75`) and checks the result to one decimal place. `calculateBMR` and `calculateTDEE` from that
-module are the only BMR/TDEE implementations; calorie-deficit, weight-management and fat-loss
-calculators import them rather than re-deriving. 56 calculator test files, 1,949 unit tests, all
-run in CI alongside a Playwright smoke test that loads every calculator route from the catalog.
+[healthcalc.xyz](https://healthcalc.xyz) · [Design](DESIGN.md) · [Decisions](docs/adr) · [Changelog](CHANGELOG.md)
 
-![HealthCalc home page](docs/screenshot.png)
+![HealthCalc home page: a black and yellow layout with a "Calculator Facts" panel, drawn like a nutrition label, listing 56 calculators in 9 categories](docs/screenshot.png)
 
-## How it fits together
+## The answers are worked out by hand
 
-- `src/constants/calculatorCatalog.ts` lists every calculator (slug, title, category, hub) and is
-  the single source for routes, hub pages and the generated `/sitemap.xml`.
-- Each calculator is `src/app/(default)/<slug>/` (client page + metadata layout) with a JSON API
-  mirror at `/api/<slug>`, and can be embedded via `/api/embed/<slug>`.
-- Results are saved to `localStorage`; signed-in users (Supabase magic link) sync them to Postgres
-  under row-level security.
-- `src/proxy.ts` handles canonical-host redirects, security headers, and sends any locale-prefixed
-  URL back to the English page. Only English ships.
+A test that asserts whatever the function returned last time proves nothing. So every calculator here has
+cases worked out on paper first, with the steps written down and the source named:
 
-## Run
+```ts
+bmi: {
+  basis: 'published',
+  source: 'WHO adult classification: weight ÷ height²; cut-offs 18.5, 25, 30. ...',
+  cases: [
+    {
+      working: '70 ÷ 1.75² = 70 ÷ 3.0625 = 22.857 → 22.9',
+      expected: 22.9,
+      actual: () => round(calculateBMI(175, 70), 1),
+    },
+```
 
-Requires [Bun](https://bun.sh) 1.2+.
+The test reads the working too: it must arrive at the number under test. Adding a calculator without cases
+fails the suite.
+
+`basis` is the honest part. For 37 of the 56 (December 2026), the formula or cut-offs come from the
+named source. For the other 19 it says `site`: the arithmetic is checked, but the rule is this site's
+own or could not be traced to a primary source. The body frame ratios, for example, are "widely
+reprinted; no primary source found". All of it is in
+[`handWorkedCases.test.ts`](src/utils/calculators/handWorkedCases.test.ts).
+
+## What is there
+
+- **Nine categories:** weight loss, body composition, metabolism, nutrition, performance, recovery,
+  pregnancy, vitals and utilities.
+- **Metric or imperial**, switched once in the header. Typed values convert with it.
+- **Saved results** stay in `localStorage`. Sign in with an emailed link and they sync.
+- **Chains** that carry one set of answers through several calculators.
+- **Embeds** for four of them (BMI, TDEE, body fat and calorie deficit), served from `/api/embed/<slug>`.
+- **A blog and guides**, and one search over everything.
+
+The results are estimates, and the pages say so. This is not medical advice. The site carries ads and
+affiliate links.
+
+## Run it
+
+Needs [Bun](https://bun.sh) and Node 24. No environment variables.
 
 ```bash
+git clone https://github.com/gr8monk3ys/healthcalc.xyz.git && cd healthcalc.xyz
 bun install
 bun run dev          # http://localhost:3000
 ```
 
-The site runs with no environment variables. `.env.example` documents the optional ones
-(Supabase, Resend, Postgres, Sentry, analytics).
+`.env.example` documents the optional ones: Supabase, Resend, Postgres, Sentry, analytics and ads.
 
-## Test
+## How it fits together
+
+- `src/constants/calculatorCatalog.ts` lists every calculator. The routes, category pages, sitemap, search
+  index and smoke tests are all built from it, so no page has to hold the count.
+- `src/utils/calculators/` holds the math as pure functions. `calculateBMR` and `calculateTDEE` live in
+  `tdee.ts`; the calorie, macro and keto calculators import them instead of deriving their own.
+- `src/app/(default)/<slug>/` is one calculator's page. They share one form hook and one layout.
+- Saved results live in Supabase behind row-level security. Newsletter and contact submissions go to
+  Postgres in production and `node:sqlite` on your machine
+  ([ADR 0002](docs/adr/0002-saved-results-in-supabase-submissions-in-own-store.md)).
+- `src/proxy.ts` handles the canonical host, security headers and old locale-prefixed URLs. Only English
+  ships.
+
+`bun run create:calculator` scaffolds a new one.
+
+## Development
 
 ```bash
-bun run validate            # prettier + eslint + tsc + vitest
+bun run check               # prettier, eslint, tsc, import boundaries, vitest
 bun run test -- --run       # unit tests only
-bun run build && bun run start
-bun run smoke               # Playwright: every calculator route renders (needs `npx playwright install chromium`)
-bun run test:e2e            # full Playwright suite
+bun run build
+bun run smoke               # Playwright: every calculator route renders
+bun run test:e2e            # the full Playwright suite
 ```
 
-CI (`.github/workflows/ci.yml`) runs all of the above on every push and pull request.
+Playwright needs `npx playwright install chromium` once. CI runs all of it on every pull request.
 
 ## License
 
-[GPL-3.0](LICENSE).
+[GPL-3.0](LICENSE). Made by [Lorenzo Scaturchio](https://lscaturchio.xyz).
